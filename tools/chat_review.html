@@ -121,6 +121,22 @@
     .edit-error { color: #b3261e; font-size: 13px; margin-top: 6px; }
     .edit-modal-footer { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 12px; border-top: 1px solid #e1e5eb; margin-top: 12px; }
     .edit-modal-footer-right { display: flex; gap: 8px; }
+    .eval-launcher-btn { width: 100%; margin-top: 10px; }
+    .eval-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 8px; }
+    .eval-field { display: flex; flex-direction: column; gap: 4px; }
+    .eval-field.full { grid-column: 1 / -1; }
+    .eval-field input[type="text"], .eval-field input[type="number"], .eval-field select { height: 36px; border: 1px solid #c7ced9; border-radius: 6px; padding: 0 9px; background: #fff; width: 100%; }
+    .eval-key-status { font-size: 12px; padding: 6px 10px; border-radius: 6px; margin-top: 4px; }
+    .eval-key-status.ok { background: #dcfce7; color: #166534; border: 1px solid #86efac; }
+    .eval-key-status.missing { background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; }
+    .eval-reviewers-box { display: flex; flex-wrap: wrap; gap: 10px; padding: 8px 10px; border: 1px solid #d5dbe4; border-radius: 6px; background: #f9fafb; font-size: 13px; }
+    .eval-reviewers-box label { display: inline-flex; align-items: center; gap: 5px; margin: 0; font-weight: 500; cursor: pointer; }
+    .eval-progress-bar { height: 8px; background: #e5e7eb; border-radius: 999px; overflow: hidden; margin: 8px 0; }
+    .eval-progress-fill { height: 100%; width: 0%; background: #185abc; transition: width 0.2s ease; }
+    .eval-log { background: #0f172a; color: #e2e8f0; border-radius: 6px; padding: 10px; font-family: Consolas, monospace; font-size: 12px; line-height: 1.45; max-height: 220px; overflow-y: auto; white-space: pre; }
+    .eval-section-divider { margin: 14px 0 10px; padding-top: 12px; border-top: 1px solid #e1e5eb; }
+    .eval-summary-cards { display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0; }
+    .eval-card { padding: 8px 12px; border-radius: 6px; background: #f3f6fb; border: 1px solid #d7e1f1; font-size: 13px; }
     @media (max-width: 760px) {
       .layout { grid-template-columns: 1fr; }
       aside { min-height: 0; max-height: 42vh; border-right: 0; border-bottom: 1px solid #d9dee7; }
@@ -142,6 +158,7 @@
           <input id="add-count" type="number" min="1" value="5" aria-label="Number of chats to add">
           <button id="add-chats" class="primary" type="button">Add Chats</button>
         </div>
+        <button id="open-eval-modal" class="secondary eval-launcher-btn" type="button">Decision Model Eval (Bison / Jev)</button>
       </div>
       <div id="notice" role="status" aria-live="polite"></div>
       <div id="chat-list" class="chat-list" aria-label="Assigned chats"></div>
@@ -223,6 +240,75 @@
           <button id="save-edit" class="primary" type="button" disabled>Replace Chat</button>
         </div>
       </footer>
+    </section>
+  </div>
+  <div id="eval-modal" class="info-modal-backdrop" role="presentation" hidden>
+    <section class="edit-modal" role="dialog" aria-modal="true" aria-labelledby="eval-modal-title">
+      <header class="info-modal-header">
+        <h2 id="eval-modal-title">Run Decision Model Evaluation</h2>
+        <button id="close-eval" class="secondary" type="button">Close</button>
+      </header>
+      <div class="info-content">
+        <div class="eval-grid">
+          <div class="eval-field">
+            <label for="eval-profile">Decision Model</label>
+            <select id="eval-profile"></select>
+          </div>
+          <div class="eval-field">
+            <label for="eval-model">Model ID (optional override)</label>
+            <input id="eval-model" type="text" placeholder="e.g. jev-latest">
+          </div>
+          <div class="eval-field full">
+            <div id="eval-key-status" class="eval-key-status">Loading model profiles...</div>
+          </div>
+          <div class="eval-field">
+            <label for="eval-threshold">Clean Confidence Threshold (0.0 - 1.0)</label>
+            <input id="eval-threshold" type="number" min="0" max="1" step="0.05" value="0.85">
+          </div>
+          <div class="eval-field">
+            <label for="eval-count">Sample Count (-1 = all)</label>
+            <input id="eval-count" type="number" min="-1" step="1" value="-1">
+          </div>
+          <div class="eval-field full">
+            <label>Reviewers</label>
+            <div id="eval-reviewers" class="eval-reviewers-box"></div>
+          </div>
+          <div class="eval-field full">
+            <label style="display:inline-flex; align-items:center; gap:6px; margin:0; font-weight:500;">
+              <input id="eval-paired-only" type="checkbox">
+              Paired chats only (skip unedited reviewed chats)
+            </label>
+          </div>
+        </div>
+        <div id="eval-error" class="edit-error" hidden></div>
+        <div style="display:flex; gap:8px; margin-top:12px;">
+          <button id="run-eval-btn" class="primary" type="button">Run Evaluation</button>
+          <button id="refresh-eval-btn" class="secondary" type="button">Refresh Keys &amp; Reports</button>
+        </div>
+        <div id="eval-progress-wrap" hidden style="margin-top:12px;">
+          <div id="eval-progress-label" style="font-size:13px; color:#37445a;">Running...</div>
+          <div class="eval-progress-bar"><div id="eval-progress-fill" class="eval-progress-fill"></div></div>
+          <div id="eval-summary-cards" class="eval-summary-cards"></div>
+          <pre id="eval-log" class="eval-log"></pre>
+        </div>
+        <div class="eval-section-divider">
+          <h3 style="margin:0 0 8px;">Sweep Thresholds on Saved Report (No API Calls)</h3>
+          <div class="eval-grid">
+            <div class="eval-field">
+              <label for="eval-report-select">Saved Report</label>
+              <select id="eval-report-select"></select>
+            </div>
+            <div class="eval-field">
+              <label for="eval-sweep-thresholds">Thresholds</label>
+              <input id="eval-sweep-thresholds" type="text" value="0.50, 0.60, 0.70, 0.75, 0.80, 0.85, 0.90, 0.95">
+            </div>
+          </div>
+          <div style="margin-top:10px;">
+            <button id="run-sweep-btn" class="secondary" type="button">Sweep Thresholds</button>
+          </div>
+          <pre id="eval-sweep-output" class="eval-log" hidden style="margin-top:10px;"></pre>
+        </div>
+      </div>
     </section>
   </div>
   <script>
@@ -1249,6 +1335,227 @@
       if (event.target === modal) {
         modal.hidden = true;
         state.pendingAction = null;
+      }
+    });
+
+    const evalModal = document.getElementById("eval-modal");
+    const evalState = { models: [], pollTimer: null, jobId: null };
+
+    function setEvalError(message) {
+      const el = document.getElementById("eval-error");
+      el.textContent = message || "";
+      el.hidden = !message;
+    }
+
+    function updateSelectedEvalProfile() {
+      const profileId = document.getElementById("eval-profile").value;
+      const cfg = evalState.models.find(m => m.id === profileId);
+      const keyBox = document.getElementById("eval-key-status");
+      const modelInput = document.getElementById("eval-model");
+      const threshInput = document.getElementById("eval-threshold");
+      if (!cfg) {
+        keyBox.className = "eval-key-status missing";
+        keyBox.textContent = "No model profile selected.";
+        return;
+      }
+      modelInput.value = cfg.model || "";
+      if (typeof cfg.default_threshold === "number") {
+        threshInput.value = String(cfg.default_threshold);
+      }
+      if (cfg.has_key) {
+        keyBox.className = "eval-key-status ok";
+        keyBox.textContent = `Key configured (${cfg.key_env_used}) ✓ · Endpoint: ${cfg.endpoint_url} (${cfg.auth_scheme})`;
+      } else {
+        keyBox.className = "eval-key-status missing";
+        keyBox.textContent = `Missing ${cfg.api_key_env} in .env ✕ · Add ${cfg.api_key_env}=<your-key> to .env and click Refresh.`;
+      }
+      document.getElementById("run-eval-btn").disabled = !cfg.has_key;
+    }
+
+    function renderEvalReviewers(reviewers) {
+      const box = document.getElementById("eval-reviewers");
+      box.replaceChildren();
+      const allLabel = document.createElement("label");
+      const allCb = document.createElement("input");
+      allCb.type = "checkbox";
+      allCb.id = "eval-rev-all";
+      allCb.checked = true;
+      allLabel.append(allCb, "All");
+      box.appendChild(allLabel);
+
+      const itemBoxes = [];
+      for (const name of reviewers) {
+        const lbl = document.createElement("label");
+        const cb = document.createElement("input");
+        cb.type = "checkbox";
+        cb.value = name;
+        cb.className = "eval-rev-item";
+        cb.checked = true;
+        cb.addEventListener("change", () => {
+          allCb.checked = itemBoxes.every(x => x.checked);
+        });
+        lbl.append(cb, name);
+        box.appendChild(lbl);
+        itemBoxes.push(cb);
+      }
+      allCb.addEventListener("change", () => {
+        for (const cb of itemBoxes) cb.checked = allCb.checked;
+      });
+    }
+
+    async function loadEvalModels() {
+      setEvalError("");
+      try {
+        const data = await fetchJson("/api/eval/models");
+        evalState.models = data.models || [];
+        const profileSelect = document.getElementById("eval-profile");
+        profileSelect.replaceChildren();
+        for (const cfg of evalState.models) {
+          const opt = document.createElement("option");
+          opt.value = cfg.id;
+          opt.textContent = `${cfg.label} — ${cfg.has_key ? "key OK" : "missing " + cfg.api_key_env}`;
+          profileSelect.appendChild(opt);
+        }
+        if (data.default_profile) profileSelect.value = data.default_profile;
+        updateSelectedEvalProfile();
+
+        if (!document.getElementById("eval-reviewers").children.length) {
+          renderEvalReviewers(data.reviewers || REVIEWERS);
+        }
+
+        const reportSel = document.getElementById("eval-report-select");
+        const prev = reportSel.value;
+        reportSel.replaceChildren();
+        for (const name of (data.reports || [])) {
+          const opt = document.createElement("option");
+          opt.value = name;
+          opt.textContent = name;
+          reportSel.appendChild(opt);
+        }
+        if (prev && (data.reports || []).includes(prev)) reportSel.value = prev;
+      } catch (error) {
+        setEvalError(error.message);
+      }
+    }
+
+    function renderEvalStatus(job) {
+      const wrap = document.getElementById("eval-progress-wrap");
+      const label = document.getElementById("eval-progress-label");
+      const fill = document.getElementById("eval-progress-fill");
+      const cards = document.getElementById("eval-summary-cards");
+      const logEl = document.getElementById("eval-log");
+      wrap.hidden = false;
+      const pct = job.total > 0 ? Math.round((job.done / job.total) * 100) : 0;
+      fill.style.width = `${pct}%`;
+      if (job.status === "running") {
+        label.textContent = `Running ${job.label} (${job.model}): ${job.done}/${job.total} (${pct}%)`;
+      } else if (job.status === "completed") {
+        label.textContent = `Completed ${job.label} (${job.model}) -> ${job.report_path}`;
+      } else {
+        label.textContent = `Failed: ${job.error || "Unknown error"}`;
+      }
+      cards.replaceChildren();
+      if (job.metrics) {
+        const m = job.metrics;
+        const items = [
+          `Accuracy: ${m.correct}/${m.total_cases} (${(m.accuracy * 100).toFixed(2)}%)`,
+          `Recall: ${(m.recall_original_errors * 100).toFixed(2)}%`,
+          `Specificity: ${(m.specificity_edited_clean * 100).toFixed(2)}%`,
+          `Precision: ${(m.precision * 100).toFixed(2)}%`,
+          `F1: ${(m.f1 * 100).toFixed(2)}%`
+        ];
+        for (const txt of items) {
+          const div = document.createElement("div");
+          div.className = "eval-card";
+          div.textContent = txt;
+          cards.appendChild(div);
+        }
+      }
+      logEl.textContent = (job.logs || []).join("\n");
+      logEl.scrollTop = logEl.scrollHeight;
+    }
+
+    async function pollEvalStatus(jobId) {
+      try {
+        const job = await fetchJson(`/api/eval/status/${encodeURIComponent(jobId)}`);
+        renderEvalStatus(job);
+        if (job.status === "running") {
+          evalState.pollTimer = setTimeout(() => pollEvalStatus(jobId), 1000);
+        } else {
+          document.getElementById("run-eval-btn").disabled = false;
+          await loadEvalModels();
+          if (job.report_name) {
+            document.getElementById("eval-report-select").value = job.report_name;
+          }
+        }
+      } catch (error) {
+        setEvalError(error.message);
+        document.getElementById("run-eval-btn").disabled = false;
+      }
+    }
+
+    document.getElementById("open-eval-modal").addEventListener("click", async () => {
+      evalModal.hidden = false;
+      await loadEvalModels();
+    });
+    document.getElementById("close-eval").addEventListener("click", () => {
+      evalModal.hidden = true;
+    });
+    evalModal.addEventListener("click", event => {
+      if (event.target === evalModal) evalModal.hidden = true;
+    });
+    document.getElementById("eval-profile").addEventListener("change", updateSelectedEvalProfile);
+    document.getElementById("refresh-eval-btn").addEventListener("click", loadEvalModels);
+
+    document.getElementById("run-eval-btn").addEventListener("click", async () => {
+      setEvalError("");
+      if (evalState.pollTimer) clearTimeout(evalState.pollTimer);
+      const selectedReviewers = Array.from(document.querySelectorAll(".eval-rev-item"))
+        .filter(cb => cb.checked)
+        .map(cb => cb.value);
+      if (!selectedReviewers.length) {
+        setEvalError("Select at least one reviewer.");
+        return;
+      }
+      const btn = document.getElementById("run-eval-btn");
+      btn.disabled = true;
+      try {
+        const payload = await fetchJson("/api/eval/run", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            profile: document.getElementById("eval-profile").value,
+            model: document.getElementById("eval-model").value.trim(),
+            reviewers: selectedReviewers,
+            threshold: Number(document.getElementById("eval-threshold").value),
+            count: Number(document.getElementById("eval-count").value),
+            paired_only: document.getElementById("eval-paired-only").checked
+          })
+        });
+        evalState.jobId = payload.job_id;
+        await pollEvalStatus(payload.job_id);
+      } catch (error) {
+        setEvalError(error.message);
+        btn.disabled = false;
+      }
+    });
+
+    document.getElementById("run-sweep-btn").addEventListener("click", async () => {
+      setEvalError("");
+      const out = document.getElementById("eval-sweep-output");
+      try {
+        const payload = await fetchJson("/api/eval/sweep", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            report_name: document.getElementById("eval-report-select").value,
+            thresholds: document.getElementById("eval-sweep-thresholds").value
+          })
+        });
+        out.textContent = `Report: ${payload.report_name}\n\n${payload.table_text}`;
+        out.hidden = false;
+      } catch (error) {
+        setEvalError(error.message);
       }
     });
     if (REVIEWERS.length) loadReviewer();

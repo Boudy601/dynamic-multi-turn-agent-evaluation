@@ -10,6 +10,7 @@ import socket
 import sys
 import tempfile
 import threading
+import uuid
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -96,6 +97,8 @@ class AppContext:
     assignments_dir: Path = ASSIGNMENTS_DIR
     reviews_file: Path = REVIEWS_FILE
     lock: Any = field(default_factory=threading.RLock, repr=False)
+    eval_lock: Any = field(default_factory=threading.RLock, repr=False)
+    eval_jobs: dict[str, dict[str, Any]] = field(default_factory=dict, repr=False)
 
 
 def load_reviews(path: Path) -> dict[str, dict[str, dict[str, Any]]]:
@@ -731,6 +734,22 @@ class ReviewRequestHandler(BaseHTTPRequestHandler):
         if path == "/":
             self._serve_page()
             return
+        if path == "/api/eval/models":
+            try:
+                self._get_eval_models()
+            except (ApiError, ValueError, OSError) as exc:
+                error = exc if isinstance(exc, ApiError) else ApiError(str(exc), 500)
+                self._send_error(error)
+            return
+        eval_prefix = "/api/eval/status/"
+        if path.startswith(eval_prefix):
+            job_id = unquote(path[len(eval_prefix) :]).strip()
+            try:
+                self._get_eval_status(job_id)
+            except (ApiError, ValueError, OSError) as exc:
+                error = exc if isinstance(exc, ApiError) else ApiError(str(exc), 500)
+                self._send_error(error)
+            return
         prefix = "/api/chats/"
         if path.startswith(prefix):
             reviewer_name = unquote(path[len(prefix) :])
@@ -764,9 +783,13 @@ class ReviewRequestHandler(BaseHTTPRequestHandler):
                 self._revert_chat(data)
             elif path == "/api/remove-chat":
                 self._remove_chat(data)
+            elif path == "/api/eval/run":
+                self._start_eval_job(data)
+            elif path == "/api/eval/sweep":
+                self._run_eval_sweep(data)
             else:
                 raise ApiError("Not found", 404)
-        except (ApiError, AssignmentError, InputDataError, OSError) as exc:
+        except (ApiError, AssignmentError, InputDataError, ValueError, OSError) as exc:
             error = exc if isinstance(exc, ApiError) else ApiError(str(exc), 500)
             self._send_error(error)
 
@@ -956,6 +979,261 @@ class ReviewRequestHandler(BaseHTTPRequestHandler):
         self._send_json(
             200,
             {"reviewer": reviewer, "chat_id": chat_id, "chats": chats},
+        )
+
+    @staticmethod
+    def _eval_module() -> Any:
+        eval_dir = str(PROJECT_ROOT / "src" / "evaluation")
+        if eval_dir not in sys.path:
+            sys.path.insert(0, eval_dir)
+        if __name__ == "__main__":
+            sys.modules.setdefault("server", sys.modules[__name__])
+        import evaluate_bison1_decision_model as eval_mod  # type: ignore[import-not-found]
+
+        eval_mod.load_dotenv_file(PROJECT_ROOT / ".env")
+        return eval_mod
+
+    @staticmethod
+    def _sweep_module() -> Any:
+        ReviewRequestHandler._eval_module()
+        import sweep_bison1_thresholds as sweep_mod  # type: ignore[import-not-found]
+
+        return sweep_mod
+
+    def _get_eval_models(self) -> None:
+        eval_mod = self._eval_module()
+        default_profile, models_cfg = eval_mod.load_decision_models()
+        models_out: list[dict[str, Any]] = []
+        for pid, cfg in models_cfg.items():
+            key_val, key_env = eval_mod.resolve_api_key(cfg)
+            models_out.append({
+                "id": pid,
+                "label": str(cfg.get("label", pid)),
+                "provider": str(cfg.get("provider", "")),
+                "model": str(cfg.get("model", "")),
+                "endpoint_url": str(cfg.get("endpoint_url", "")),
+                "auth_scheme": str(cfg.get("auth_scheme", "Api-Key")),
+                "api_key_env": str(cfg.get("api_key_env", "")),
+                "key_env_used": key_env,
+                "has_key": bool(key_val),
+                "default_threshold": float(
+                    cfg.get("default_threshold", eval_mod.DEFAULT_CLEAN_CONFIDENCE_THRESHOLD)
+                ),
+            })
+
+        report_dir = eval_mod.DEFAULT_REPORT_DIR
+        reports: list[str] = []
+        if report_dir.is_dir():
+            candidates = sorted(
+                report_dir.glob("*_eval_*.json"),
+                key=lambda p: (p.stem.rsplit("_eval_", 1)[-1], p.name),
+                reverse=True,
+            )
+            reports = [p.name for p in candidates[:20]]
+
+        self._send_json(
+            200,
+            {
+                "default_profile": default_profile,
+                "models": models_out,
+                "reviewers": self.app.reviewers,
+                "reports": reports,
+            },
+        )
+
+    def _get_eval_status(self, job_id: str) -> None:
+        if not job_id:
+            raise ApiError("job_id is required")
+        with self.app.eval_lock:
+            job = self.app.eval_jobs.get(job_id)
+            if job is None:
+                raise ApiError("Evaluation job not found", 404)
+            snapshot = {
+                **job,
+                "logs": list(job.get("logs", [])),
+            }
+        self._send_json(200, snapshot)
+
+    def _start_eval_job(self, data: Mapping[str, Any]) -> None:
+        eval_mod = self._eval_module()
+        default_profile, models_cfg = eval_mod.load_decision_models()
+
+        raw_profile = data.get("profile")
+        profile_name = str(raw_profile).strip() if isinstance(raw_profile, str) and raw_profile.strip() else None
+        raw_model = data.get("model")
+        model_override = str(raw_model).strip() if isinstance(raw_model, str) and raw_model.strip() else None
+
+        try:
+            profile = eval_mod.resolve_model_profile(
+                profile_name=profile_name,
+                model_override=model_override,
+                models_cfg=models_cfg,
+                default_profile=default_profile,
+            )
+        except ValueError as exc:
+            raise ApiError(str(exc), 400) from exc
+
+        api_key, key_env = eval_mod.resolve_api_key(profile)
+        if not api_key:
+            raise ApiError(
+                f"Missing API key: set {key_env} in .env for profile '{profile['id']}' and retry.",
+                400,
+            )
+
+        raw_reviewers = data.get("reviewers")
+        if isinstance(raw_reviewers, str):
+            reviewers = eval_mod.normalize_reviewers([raw_reviewers])
+        elif isinstance(raw_reviewers, list) and all(isinstance(r, str) for r in raw_reviewers):
+            reviewers = eval_mod.normalize_reviewers(raw_reviewers)
+        elif raw_reviewers is None:
+            reviewers = list(self.app.reviewers)
+        else:
+            raise ApiError("reviewers must be a list of reviewer names or 'all'", 400)
+
+        for name in reviewers:
+            if name not in self.app.reviewers:
+                raise ApiError(f"Unknown reviewer: {name}", 400)
+
+        raw_threshold = data.get("threshold", profile.get("default_threshold", 0.85))
+        try:
+            threshold = float(raw_threshold)
+        except (TypeError, ValueError) as exc:
+            raise ApiError("threshold must be a number between 0.0 and 1.0", 400) from exc
+        if not 0.0 <= threshold <= 1.0:
+            raise ApiError("threshold must be between 0.0 and 1.0", 400)
+
+        raw_count = data.get("count", -1)
+        try:
+            count = int(raw_count)
+        except (TypeError, ValueError) as exc:
+            raise ApiError("count must be -1 or a positive integer", 400) from exc
+        if count != -1 and count <= 0:
+            raise ApiError("count must be -1 or a positive integer", 400)
+
+        paired_only = bool(data.get("paired_only", False))
+
+        # Pre-load cases synchronously so invalid counts/missing chats fail immediately.
+        reviewer_dirs = [self.app.assignments_dir / name for name in reviewers]
+        review_lookup = eval_mod.load_review_lookup(self.app.reviews_file)
+        try:
+            cases, _ = eval_mod.load_evaluation_cases(
+                reviewer_dirs,
+                count,
+                eval_mod.DEFAULT_SEED,
+                review_lookup=review_lookup,
+                include_unmodified=not paired_only,
+            )
+        except (ValueError, FileNotFoundError) as exc:
+            raise ApiError(str(exc), 400) from exc
+
+        job_id = uuid.uuid4().hex[:12]
+        job_state: dict[str, Any] = {
+            "job_id": job_id,
+            "status": "running",
+            "profile": profile["id"],
+            "label": str(profile.get("label", profile["id"])),
+            "model": str(profile["model"]),
+            "reviewers": reviewers,
+            "threshold": threshold,
+            "paired_only": paired_only,
+            "done": 0,
+            "total": len(cases),
+            "logs": [
+                f"Starting {profile.get('label', profile['id'])} ({profile['model']}) "
+                f"on {len(cases)} cases..."
+            ],
+            "report_name": None,
+            "report_path": None,
+            "metrics": None,
+            "metrics_by_variant": None,
+            "error": None,
+        }
+        with self.app.eval_lock:
+            self.app.eval_jobs[job_id] = job_state
+
+        def _worker() -> None:
+            def _on_progress(idx: int, total: int, res: Any) -> None:
+                mark = "PASS" if res.correct else "FAIL"
+                exp_label = "YES" if res.expected_violation else "NO "
+                pred_label = "YES" if res.predicted_violation else "NO "
+                clean_conf = 1.0 - res.probability
+                line = (
+                    f"[{idx:02d}/{total:02d}] {mark} | {res.reviewer:<8} | "
+                    f"{res.pair_filename:<30} | {res.variant:<14} | "
+                    f"exp={exp_label} pred={pred_label} "
+                    f"(p={res.probability:.4f}, clean={clean_conf:.1%})"
+                )
+                with self.app.eval_lock:
+                    job_state["done"] = idx
+                    job_state["total"] = total
+                    job_state["logs"].append(line)
+                    if len(job_state["logs"]) > 250:
+                        job_state["logs"] = job_state["logs"][-250:]
+
+            try:
+                out_path, report = eval_mod.run_evaluation(
+                    profile=profile,
+                    api_key=api_key,
+                    reviewers=reviewers,
+                    count=count,
+                    seed=eval_mod.DEFAULT_SEED,
+                    paired_only=paired_only,
+                    clean_confidence_threshold=threshold,
+                    progress_callback=_on_progress,
+                )
+                with self.app.eval_lock:
+                    job_state["status"] = "completed"
+                    job_state["report_name"] = out_path.name
+                    job_state["report_path"] = out_path.relative_to(PROJECT_ROOT).as_posix()
+                    job_state["metrics"] = report["metrics"]
+                    job_state["metrics_by_variant"] = report["metrics_by_variant"]
+            except Exception as exc:  # noqa: BLE001
+                with self.app.eval_lock:
+                    job_state["status"] = "failed"
+                    job_state["error"] = str(exc)
+                    job_state["logs"].append(f"ERROR: {exc}")
+
+        threading.Thread(target=_worker, daemon=True).start()
+        self._send_json(202, {"job_id": job_id, "total": len(cases)})
+
+    def _run_eval_sweep(self, data: Mapping[str, Any]) -> None:
+        eval_mod = self._eval_module()
+        sweep_mod = self._sweep_module()
+        report_dir = eval_mod.DEFAULT_REPORT_DIR.resolve()
+
+        raw_report = data.get("report_name") or data.get("report_path")
+        if isinstance(raw_report, str) and raw_report.strip():
+            candidate = (report_dir / Path(raw_report.strip()).name).resolve()
+            if not candidate.is_relative_to(report_dir) or not candidate.is_file():
+                raise ApiError(f"Report not found in reports/evaluation: {raw_report}", 404)
+            report_path = candidate
+        else:
+            try:
+                report_path = sweep_mod.find_latest_report(report_dir)
+            except FileNotFoundError as exc:
+                raise ApiError(str(exc), 404) from exc
+
+        raw_thresholds = data.get("thresholds")
+        if isinstance(raw_thresholds, str) and raw_thresholds.strip():
+            thresholds = sweep_mod.parse_thresholds([raw_thresholds])
+        elif isinstance(raw_thresholds, list) and raw_thresholds:
+            thresholds = sweep_mod.parse_thresholds([str(t) for t in raw_thresholds])
+        else:
+            thresholds = list(sweep_mod.DEFAULT_THRESHOLDS)
+
+        report = json.loads(report_path.read_text(encoding="utf-8"))
+        rows = sweep_mod.sweep_report(report, thresholds=thresholds)
+        baseline = report.get("config", {}).get("clean_confidence_threshold")
+        baseline_val = float(baseline) if isinstance(baseline, (int, float)) else None
+        table_text = sweep_mod.format_table(rows, baseline_threshold=baseline_val)
+        self._send_json(
+            200,
+            {
+                "report_name": report_path.name,
+                "baseline_threshold": baseline_val,
+                "rows": rows,
+                "table_text": table_text,
+            },
         )
 
     def _serve_page(self) -> None:

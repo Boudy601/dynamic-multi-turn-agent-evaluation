@@ -1,0 +1,27 @@
+{
+  "default_profile": "bison",
+  "models": {
+    "bison": {
+      "label": "Bison 1 (Baseten)",
+      "provider": "baseten",
+      "endpoint_url": "https://inference.baseten.co/v1/systemone",
+      "model": "decision-models/baseten-bison-latest",
+      "auth_scheme": "Api-Key",
+      "api_key_env": "BASETEN_API_KEY",
+      "fallback_api_key_envs": [],
+      "default_threshold": 0.85
+    },
+    "jev": {
+      "label": "Jev (TypeSafe AI)",
+      "provider": "typesafe",
+      "endpoint_url": "https://api.typesafe.ai/v1/systemone",
+      "model": "jev-latest",
+      "auth_scheme": "Bearer",
+      "api_key_env": "JEV_API_KEY",
+      "fallback_api_key_envs": [
+        "TYPESAFE_API_KEY"
+      ],
+      "default_threshold": 0.85
+    }
+  }
+}

@@ -1,0 +1,380 @@
+{
+  "convo_id": 2777,
+  "scenario": {
+    "personal": {
+      "account_id": "7tqgeommil",
+      "customer_name": "joyce wu",
+      "member_level": "silver",
+      "phone": "(430) 311-9188"
+    },
+    "order": {
+      "street_address": "1633 1st ave",
+      "full_address": "1633 1st ave  san lima, wa 33950",
+      "city": "san lima",
+      "num_products": "1",
+      "order_id": "5696936747",
+      "products": "[{'brand': 'guess', 'product_type': 'jacket', 'amount': 89, 'image_url': 'images/guess-jacket.jpeg'}]",
+      "shipping_status": "in transit",
+      "state": "wa",
+      "zip_code": "33950"
+    },
+    "product": {
+      "names": [
+        "guess jacket"
+      ],
+      "amounts": [
+        89
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_delivery_time"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how may I help you?"
+    ],
+    [
+      "customer",
+      "I want to change the delivery time of my order if it's possible."
+    ],
+    [
+      "agent",
+      "Of course, what type of change did you want to make?"
+    ],
+    [
+      "customer",
+      "Can I get it delivered a little later that day?"
+    ],
+    [
+      "agent",
+      "Let me check on that for you. Can I get your full name or Account ID?"
+    ],
+    [
+      "agent",
+      "And can I get your Order ID as well please"
+    ],
+    [
+      "customer",
+      "My name is Joyce Wu"
+    ],
+    [
+      "customer",
+      "My order id is 5696936747"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joyce Wu."
+    ],
+    [
+      "agent",
+      "Can I also for your account ID please"
+    ],
+    [
+      "customer",
+      "Sure, it's 7TQGEOMMIL"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "What is the shipping status on the item?"
+    ],
+    [
+      "customer",
+      "I just saw it's in transit. Is it too late?"
+    ],
+    [
+      "action",
+      "Shipping status of in transit has been noted."
+    ],
+    [
+      "agent",
+      "Yes, unfortunately since it is in transit, it is too late to change the delivery time."
+    ],
+    [
+      "customer",
+      "Ok, thanks for your help anyway."
+    ],
+    [
+      "agent",
+      "Sorry for the inconvenience, is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "No, that's all I needed."
+    ],
+    [
+      "agent",
+      "Have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how may i help you?",
+      "turn_count": 1,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        97
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i want to change the delivery time of my order if it's possible.",
+      "turn_count": 2,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "of course, what type of change did you want to make?",
+      "turn_count": 3,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        65
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can i get it delivered a little later that day?",
+      "turn_count": 4,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "let me check on that for you. can i get your full name or account id?",
+      "turn_count": 5,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        62
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and can i get your order id as well please",
+      "turn_count": 6,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        69
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my name is joyce wu",
+      "turn_count": 7,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my order id is <order_id>",
+      "turn_count": 8,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joyce wu.",
+      "turn_count": 9,
+      "targets": [
+        "status_delivery_time",
+        "take_action",
+        "pull-up-account",
+        [
+          "joyce wu"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i also for your account id please",
+      "turn_count": 10,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        29
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure, it's <account_id>",
+      "turn_count": 11,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 12,
+      "targets": [
+        "status_delivery_time",
+        "take_action",
+        "verify-identity",
+        [
+          "joyce wu",
+          "7tqgeommil",
+          "5696936747"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 13,
+      "targets": [
+        "status_delivery_time",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is the shipping status on the item?",
+      "turn_count": 14,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        48
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i just saw it's in transit. is it too late?",
+      "turn_count": 15,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of in transit has been noted.",
+      "turn_count": 16,
+      "targets": [
+        "status_delivery_time",
+        "take_action",
+        "shipping-status",
+        [
+          "in transit"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes, unfortunately since it is in transit, it is too late to change the delivery time.",
+      "turn_count": 17,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        19
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok, thanks for your help anyway.",
+      "turn_count": 18,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sorry for the inconvenience, is there anything else i can help you with?",
+      "turn_count": 19,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        32
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that's all i needed.",
+      "turn_count": 20,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great day!",
+      "turn_count": 21,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        3
+      ]
+    }
+  ]
+}

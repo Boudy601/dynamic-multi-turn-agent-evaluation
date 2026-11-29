@@ -1,0 +1,273 @@
+{
+  "convo_id": 4885,
+  "scenario": {
+    "personal": {
+      "customer_name": "joseph banter",
+      "member_level": "gold",
+      "phone": "(277) 341-6741"
+    },
+    "order": {
+      "street_address": "2220 lincoln ave",
+      "full_address": "2220 lincoln ave  san mateo, ny 51909",
+      "city": "san mateo",
+      "state": "ny",
+      "zip_code": "51909"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "account_access",
+    "subflow": "recover_username"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello. How can i help you today?"
+    ],
+    [
+      "customer",
+      "I was going to check my order status but I seem to have forgotten my username"
+    ],
+    [
+      "customer",
+      "can that be retrieved using my name Joseph Banter"
+    ],
+    [
+      "agent",
+      "Ok"
+    ],
+    [
+      "agent",
+      "Let'"
+    ],
+    [
+      "agent",
+      "Let's take a look"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joseph Banter."
+    ],
+    [
+      "agent",
+      "Can you confirm your zip code and phone number?"
+    ],
+    [
+      "customer",
+      "51909 (277) 341-6741"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Great"
+    ],
+    [
+      "agent",
+      "jbanter1 is your username"
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "awesome thanks so much, that was all"
+    ],
+    [
+      "agent",
+      "have a great day"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello. how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        57
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i was going to check my order status but i seem to have forgotten my username",
+      "turn_count": 2,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can that be retrieved using my name joseph banter",
+      "turn_count": 3,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok",
+      "turn_count": 4,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        70
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "let'",
+      "turn_count": 5,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        54
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "let's take a look",
+      "turn_count": 6,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        63
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joseph banter.",
+      "turn_count": 7,
+      "targets": [
+        "recover_username",
+        "take_action",
+        "pull-up-account",
+        [
+          "joseph banter"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can you confirm your zip code and phone number?",
+      "turn_count": 8,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        40
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<zip_code> <phone>",
+      "turn_count": 9,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 10,
+      "targets": [
+        "recover_username",
+        "take_action",
+        "verify-identity",
+        [
+          "joseph banter",
+          "51909",
+          "(277) 341-6741"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great",
+      "turn_count": 11,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        71
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "jbanter1 is your username",
+      "turn_count": 12,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        63
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with today?",
+      "turn_count": 13,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        14
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "awesome thanks so much, that was all",
+      "turn_count": 14,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great day",
+      "turn_count": 15,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        42
+      ]
+    }
+  ]
+}

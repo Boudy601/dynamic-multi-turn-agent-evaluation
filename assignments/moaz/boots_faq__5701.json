@@ -1,0 +1,259 @@
+{
+  "convo_id": 5701,
+  "scenario": {
+    "personal": {
+      "customer_name": "albert sanders",
+      "member_level": "guest",
+      "phone": "(203) 715-3637"
+    },
+    "order": {
+      "street_address": "5506 2nd ave",
+      "full_address": "5506 2nd ave  raleigh, ca 47651",
+      "city": "raleigh",
+      "num_products": "1",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'boots', 'amount': 94, 'image_url': 'images/tommy_hilfiger-boots.jpeg'}]",
+      "state": "ca",
+      "zip_code": "47651"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger boots"
+      ],
+      "amounts": [
+        94
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "boots_other_4"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I help you today?"
+    ],
+    [
+      "customer",
+      "Hi, I'm looking at these Tommy Hilfiger boots and looking to see if there is a warranty"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search boots"
+    ],
+    [
+      "action",
+      "FAQ answer related to boots (other4) was selected."
+    ],
+    [
+      "agent",
+      "There is a 12 month warranty regarding workmanship or material defects for the boots."
+    ],
+    [
+      "agent",
+      "This does not include normal wear and tear of regular use."
+    ],
+    [
+      "customer",
+      "awesome!"
+    ],
+    [
+      "agent",
+      "The 12 month period is from the date of purchase."
+    ],
+    [
+      "customer",
+      "good to know, gonna add them to my cart"
+    ],
+    [
+      "agent",
+      "Is there anything else I can answer for you today?"
+    ],
+    [
+      "customer",
+      "nope"
+    ],
+    [
+      "customer",
+      "thx"
+    ],
+    [
+      "agent",
+      "Have a good day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        98
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i'm looking at these tommy hilfiger boots and looking to see if there is a warranty",
+      "turn_count": 2,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 3,
+      "targets": [
+        "boots",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search boots",
+      "turn_count": 4,
+      "targets": [
+        "boots",
+        "take_action",
+        "search-boots",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to boots (other4) was selected.",
+      "turn_count": 5,
+      "targets": [
+        "boots",
+        "take_action",
+        "select-faq",
+        [
+          "boots_other_4"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "there is a 12 month warranty regarding workmanship or material defects for the boots.",
+      "turn_count": 6,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        87
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "this does not include normal wear and tear of regular use.",
+      "turn_count": 7,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        8
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "awesome!",
+      "turn_count": 8,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the 12 month period is from the date of purchase.",
+      "turn_count": 9,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        84
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "good to know, gonna add them to my cart",
+      "turn_count": 10,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can answer for you today?",
+      "turn_count": 11,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        99
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "nope",
+      "turn_count": 12,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thx",
+      "turn_count": 13,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a good day.",
+      "turn_count": 14,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        42
+      ]
+    }
+  ]
+}

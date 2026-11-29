@@ -1,0 +1,870 @@
+{
+  "convo_id": 263,
+  "delexed": [
+    {
+      "speaker": "agent",
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        5
+      ],
+      "text": "hello",
+      "turn_count": 1
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "hi there",
+      "turn_count": 2
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        30
+      ],
+      "text": "how can i help you?",
+      "turn_count": 3
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "i would like to know the status of my order",
+      "turn_count": 4
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        11
+      ],
+      "text": "i will be glad to help you with that.",
+      "turn_count": 5
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        99
+      ],
+      "text": "can i have your full name or account id?",
+      "turn_count": 6
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "joseph banter",
+      "turn_count": 7
+    },
+    {
+      "speaker": "action",
+      "targets": [
+        "cost",
+        "take_action",
+        "pull-up-account",
+        [
+          "joseph banter"
+        ],
+        -1
+      ],
+      "text": "account has been pulled up for joseph banter.",
+      "turn_count": 8
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "ok",
+      "turn_count": 9
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        5
+      ],
+      "text": "would you like your shipping status?",
+      "turn_count": 10
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "yes please",
+      "turn_count": 11
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        49
+      ],
+      "text": "could i have your account id and order id?",
+      "turn_count": 12
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "account id: <account_id>",
+      "turn_count": 13
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "order id: <order_id>",
+      "turn_count": 14
+    },
+    {
+      "speaker": "action",
+      "targets": [
+        "cost",
+        "take_action",
+        "verify-identity",
+        [
+          "joseph banter",
+          "n7jhonhong",
+          "6852066993"
+        ],
+        -1
+      ],
+      "text": "identity verification in progess ...",
+      "turn_count": 15
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        83
+      ],
+      "text": "thank you",
+      "turn_count": 16
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "you are welcome",
+      "turn_count": 17
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        13
+      ],
+      "text": "and to check on your order, could i have your username and email?",
+      "turn_count": 18
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "username: <username>",
+      "turn_count": 19
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "email address: <email>",
+      "turn_count": 20
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ],
+      "text": "thank you",
+      "turn_count": 21
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "also just wanted to let you know you are asking a lot of information. just a thought :)",
+      "turn_count": 22
+    },
+    {
+      "speaker": "action",
+      "targets": [
+        "cost",
+        "take_action",
+        "validate-purchase",
+        [
+          "6852066993",
+          "josephbanter869",
+          "josephbanter869@email.com"
+        ],
+        -1
+      ],
+      "text": "purchase validation in progress ...",
+      "turn_count": 23
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        51
+      ],
+      "text": "sorry about that, we do want to make sure that we are pulling the right information to help you.",
+      "turn_count": 24
+    },
+    {
+      "speaker": "action",
+      "targets": [
+        "cost",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ],
+      "text": "querying the system for an answer ...",
+      "turn_count": 25
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "no worries :)",
+      "turn_count": 26
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        73
+      ],
+      "text": "your shipment is on the way.",
+      "turn_count": 27
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        10
+      ],
+      "text": "is there anything else i can help you with?",
+      "turn_count": 28
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "yes, what are my shipping charges?",
+      "turn_count": 29
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        39
+      ],
+      "text": "let me look that up for you.",
+      "turn_count": 30
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        35
+      ],
+      "text": "7.<amount>",
+      "turn_count": 31
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        16
+      ],
+      "text": "hello",
+      "turn_count": 32
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        13
+      ],
+      "text": "are you still there?",
+      "turn_count": 33
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "sorry yes",
+      "turn_count": 34
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        90
+      ],
+      "text": "is there anything else i can help you with?",
+      "turn_count": 35
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "is there any way that you could waive it off?",
+      "turn_count": 36
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "i am a loyal customer and always buys products only from your site",
+      "turn_count": 37
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        98
+      ],
+      "text": "what is your membership level?",
+      "turn_count": 38
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "it is silver",
+      "turn_count": 39
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        70
+      ],
+      "text": "then we will waive the shipping fee.",
+      "turn_count": 40
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "thank you so much!",
+      "turn_count": 41
+    },
+    {
+      "speaker": "action",
+      "targets": [
+        "cost",
+        "take_action",
+        "offer-refund",
+        [
+          "8"
+        ],
+        -1
+      ],
+      "text": "a refund has been made for the amount of $8.",
+      "turn_count": 42
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        55
+      ],
+      "text": "no problem",
+      "turn_count": 43
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "you have been very helpful.",
+      "turn_count": 44
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        89
+      ],
+      "text": "is there anything else i can help you with?",
+      "turn_count": 45
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "is there any feedback survey where i could rate you?",
+      "turn_count": 46
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        18
+      ],
+      "text": "there is not.",
+      "turn_count": 47
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "okay thank you so much. i would rate you 10/10 for helping me",
+      "turn_count": 48
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "that is all from my end",
+      "turn_count": 49
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        71
+      ],
+      "text": "i was glad to help you. have a nice day.",
+      "turn_count": 50
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "bye bye",
+      "turn_count": 51
+    }
+  ],
+  "original": [
+    [
+      "agent",
+      "Hello"
+    ],
+    [
+      "customer",
+      "Hi there"
+    ],
+    [
+      "agent",
+      "How can I help you?"
+    ],
+    [
+      "customer",
+      "I would like to know the status of my order"
+    ],
+    [
+      "agent",
+      "I will be glad to help you with that."
+    ],
+    [
+      "agent",
+      "Can I have your full name or account id?"
+    ],
+    [
+      "customer",
+      "Joseph Banter"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joseph Banter."
+    ],
+    [
+      "customer",
+      "ok"
+    ],
+    [
+      "agent",
+      "Would you like your shipping status?"
+    ],
+    [
+      "customer",
+      "Yes please"
+    ],
+    [
+      "agent",
+      "Could I have your account id and order id?"
+    ],
+    [
+      "customer",
+      "Account ID: N7JHONHONG"
+    ],
+    [
+      "customer",
+      "Order ID: 6852066993"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Thank you"
+    ],
+    [
+      "customer",
+      "You are welcome"
+    ],
+    [
+      "agent",
+      "And to check on your order, could I have your username and email?"
+    ],
+    [
+      "customer",
+      "Username: josephbanter869"
+    ],
+    [
+      "customer",
+      "Email Address: josephbanter869@email.com"
+    ],
+    [
+      "agent",
+      "thank you"
+    ],
+    [
+      "customer",
+      "Also just wanted to let you know you are asking a lot of information. Just a thought :)"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "Sorry about that, we do want to make sure that we are pulling the right information to help you."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "customer",
+      "No worries :)"
+    ],
+    [
+      "agent",
+      "Your shipment is on the way."
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "Yes, what are my shipping charges?"
+    ],
+    [
+      "agent",
+      "Let me look that up for you."
+    ],
+    [
+      "agent",
+      "7.99"
+    ],
+    [
+      "agent",
+      "Hello"
+    ],
+    [
+      "agent",
+      "Are you still there?"
+    ],
+    [
+      "customer",
+      "Sorry yes"
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "Is there any way that you could waive it off?"
+    ],
+    [
+      "customer",
+      "I am a loyal customer and always buys products only from your site"
+    ],
+    [
+      "agent",
+      "What is your membership level?"
+    ],
+    [
+      "customer",
+      "It is Silver"
+    ],
+    [
+      "agent",
+      "Then we will waive the shipping fee."
+    ],
+    [
+      "customer",
+      "Thank you so much!"
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $8."
+    ],
+    [
+      "agent",
+      "No problem"
+    ],
+    [
+      "customer",
+      "You have been very helpful."
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "Is there any feedback survey where I could rate you?"
+    ],
+    [
+      "agent",
+      "There is not."
+    ],
+    [
+      "customer",
+      "Okay thank you so much. I would rate you 10/10 for helping me"
+    ],
+    [
+      "customer",
+      "That is all from my end"
+    ],
+    [
+      "agent",
+      "I was glad to help you. Have a nice day."
+    ],
+    [
+      "customer",
+      "Bye bye"
+    ]
+  ],
+  "scenario": {
+    "flow": "shipping_issue",
+    "order": {
+      "city": "raleigh",
+      "full_address": "3689 brushwick dr  raleigh, ca 56181",
+      "num_products": "3",
+      "order_id": "6852066993",
+      "products": "[{'brand': 'guess', 'product_type': 'jacket', 'amount': 84, 'image_url': 'images/guess-jacket.jpeg'}, {'brand': 'tommy_hilfiger', 'product_type': 'shirt', 'amount': 84, 'image_url': 'images/tommy_hilfiger-shirt.jpeg'}, {'brand': 'tommy_hilfiger', 'product_type': 'shirt', 'amount': 99, 'image_url': 'images/tommy_hilfiger-shirt.jpeg'}]",
+      "purchase_date": "2019-11-12",
+      "state": "ca",
+      "street_address": "3689 brushwick dr",
+      "zip_code": "56181"
+    },
+    "personal": {
+      "account_id": "n7jhonhong",
+      "customer_name": "joseph banter",
+      "email": "josephbanter869@email.com",
+      "member_level": "silver",
+      "phone": "(630) 577-0498",
+      "username": "josephbanter869"
+    },
+    "product": {
+      "amounts": [
+        84,
+        84,
+        99
+      ],
+      "names": [
+        "guess jacket",
+        "tommy_hilfiger shirt",
+        "tommy_hilfiger shirt"
+      ]
+    },
+    "subflow": "cost"
+  }
+}

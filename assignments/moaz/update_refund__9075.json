@@ -1,0 +1,401 @@
+{
+  "convo_id": 9075,
+  "scenario": {
+    "personal": {
+      "customer_name": "albert sanders",
+      "email": "as318685@email.com",
+      "member_level": "guest",
+      "phone": "(824) 822-3440",
+      "username": "as318685"
+    },
+    "order": {
+      "street_address": "2322 woodshore st",
+      "full_address": "2322 woodshore st  la fayette, tx 90235",
+      "city": "la fayette",
+      "num_products": "1",
+      "order_id": "1808117222",
+      "packaging": "yes",
+      "payment_method": "credit card",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'shirt', 'amount': 49, 'image_url': 'images/tommy_hilfiger-shirt.jpeg'}]",
+      "purchase_date": "2019-09-20",
+      "state": "tx",
+      "zip_code": "90235"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger shirt"
+      ],
+      "amounts": [
+        49
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "refund_update"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello! Thank you for contacting us today. How can I help you?"
+    ],
+    [
+      "customer",
+      "Hello, I would like to know the state of my refund because I want to add something and use the refund for it"
+    ],
+    [
+      "agent",
+      "Absolutely. Can I get your name please and the reason for the refund?"
+    ],
+    [
+      "customer",
+      "Albert Sanders"
+    ],
+    [
+      "customer",
+      "It did not fit"
+    ],
+    [
+      "agent",
+      "Perfect. Let me pull your account up here quickly."
+    ],
+    [
+      "action",
+      "Account has been pulled up for Albert Sanders."
+    ],
+    [
+      "agent",
+      "Thank you, Albert. Can I also get your username, email, and the Order ID."
+    ],
+    [
+      "customer",
+      "as318685, as318685@email.com, 1808117222"
+    ],
+    [
+      "agent",
+      "I just want to verify, were you looking for the status of the refund or were you looking to add an item to your refund?"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "customer",
+      "I would like to add an item to my refund"
+    ],
+    [
+      "agent",
+      "Perfect. Can you let me know what that item is please?"
+    ],
+    [
+      "customer",
+      "Tommy hilfiger shirt"
+    ],
+    [
+      "action",
+      "A reason of Tommy hilfiger shirt has been recorded."
+    ],
+    [
+      "agent",
+      "Great. How much was the amount of the current refund and how much is the shirt's cost?"
+    ],
+    [
+      "customer",
+      "$100 was trhe refund and $49 is the shirt price"
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $149."
+    ],
+    [
+      "agent",
+      "Perfect. I have updated that refund for you."
+    ],
+    [
+      "agent",
+      "Can I help you with anything else today?"
+    ],
+    [
+      "customer",
+      "That is it, thank you"
+    ],
+    [
+      "agent",
+      "Thank you and have a great afternoon!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello! thank you for contacting us today. how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        42
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello, i would like to know the state of my refund because i want to add something and use the refund for it",
+      "turn_count": 2,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "absolutely. can i get your name please and the reason for the refund?",
+      "turn_count": 3,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        9
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "albert sanders",
+      "turn_count": 4,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it did not fit",
+      "turn_count": 5,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "perfect. let me pull your account up here quickly.",
+      "turn_count": 6,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        40
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for albert sanders.",
+      "turn_count": 7,
+      "targets": [
+        "refund_update",
+        "take_action",
+        "pull-up-account",
+        [
+          "albert sanders"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, albert. can i also get your username, email, and the order id.",
+      "turn_count": 8,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        68
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<username>, <email>, <order_id>",
+      "turn_count": 9,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i just want to verify, were you looking for the status of the refund or were you looking to add an item to your refund?",
+      "turn_count": 10,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        94
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 11,
+      "targets": [
+        "refund_update",
+        "take_action",
+        "validate-purchase",
+        [
+          "as318685",
+          "as318685@email.com",
+          "1808117222"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would like to add an item to my refund",
+      "turn_count": 12,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "perfect. can you let me know what that item is please?",
+      "turn_count": 13,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        97
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "tommy hilfiger shirt",
+      "turn_count": 14,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of tommy hilfiger shirt has been recorded.",
+      "turn_count": 15,
+      "targets": [
+        "refund_update",
+        "take_action",
+        "record-reason",
+        [
+          "tommy hilfiger shirt"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great. how much was the amount of the current refund and how much is the shirt's cost?",
+      "turn_count": 16,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "$100 was trhe refund and $<amount> is the shirt price",
+      "turn_count": 17,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a refund has been made for the amount of $1<amount>.",
+      "turn_count": 18,
+      "targets": [
+        "refund_update",
+        "take_action",
+        "offer-refund",
+        [
+          "149"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "perfect. i have updated that refund for you.",
+      "turn_count": 19,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        28
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i help you with anything else today?",
+      "turn_count": 20,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        28
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that is it, thank you",
+      "turn_count": 21,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you and have a great afternoon!",
+      "turn_count": 22,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        91
+      ]
+    }
+  ]
+}

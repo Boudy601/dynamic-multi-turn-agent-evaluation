@@ -1,0 +1,431 @@
+{
+  "convo_id": 926,
+  "scenario": {
+    "personal": {
+      "account_id": "vqwmies5gn",
+      "customer_name": "norman bouchard",
+      "member_level": "gold",
+      "phone": "(225) 315-4323"
+    },
+    "order": {
+      "street_address": "9083 2nd ave",
+      "full_address": "9083 2nd ave  monterey, ny 16341",
+      "city": "monterey",
+      "num_products": "1",
+      "order_id": "8126637489",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'jeans', 'amount': 54, 'image_url': 'images/michael_kors-jeans.jpeg'}]",
+      "shipping_status": "delivered",
+      "state": "ny",
+      "zip_code": "16341"
+    },
+    "product": {
+      "names": [
+        "michael_kors jeans"
+      ],
+      "amounts": [
+        54
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_downgrade"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, and how may I help you today?"
+    ],
+    [
+      "customer",
+      "Hello! I would like to see about requesting changing my delivery date to next week to avoid the shipping fee's for expedited shipping"
+    ],
+    [
+      "agent",
+      "I can help you, could I please have your full name?"
+    ],
+    [
+      "customer",
+      "Norman Bouchard"
+    ],
+    [
+      "action",
+      "Pulling up account ..."
+    ],
+    [
+      "agent",
+      "Hi, Norman. You want to downgrade your shipping to avoid higher fees, is that correct?"
+    ],
+    [
+      "customer",
+      "That is correct, yes"
+    ],
+    [
+      "agent",
+      "Okay, I will also need your account and order ID."
+    ],
+    [
+      "customer",
+      "my account is VQWMIES5GN"
+    ],
+    [
+      "customer",
+      "order id is 8126637489"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Ok, I've verified the order. Could you please tell me the shipping status?"
+    ],
+    [
+      "customer",
+      "It says delivered now that i check it, but i do not have the product yet"
+    ],
+    [
+      "agent",
+      "I'm sorry, it's too late to change the shipping speed. What level member are you?"
+    ],
+    [
+      "customer",
+      "I am a gold member. Seeing as how it has already shipped, i understand that it can not be changed. I am not unreasonable"
+    ],
+    [
+      "action",
+      "Shipping status of Delivered has been noted."
+    ],
+    [
+      "customer",
+      "It would be very kind of you to take care of me in this situation, but i do not feel it is necessary to be honest."
+    ],
+    [
+      "customer",
+      ":)"
+    ],
+    [
+      "agent",
+      "Well we can credit back your account for the shipping fee."
+    ],
+    [
+      "action",
+      "Membership level of Gold has been noted."
+    ],
+    [
+      "agent",
+      "Is there anything else I can do today?"
+    ],
+    [
+      "customer",
+      "That would be amazing of you, and certainly gather all my good will"
+    ],
+    [
+      "customer",
+      "That will be all, thank you very much and be safe"
+    ],
+    [
+      "agent",
+      "Thanks and have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, and how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello! i would like to see about requesting changing my delivery date to next week to avoid the shipping fee's for expedited shipping",
+      "turn_count": 2,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can help you, could i please have your full name?",
+      "turn_count": 3,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "norman bouchard",
+      "turn_count": 4,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "pulling up account ...",
+      "turn_count": 5,
+      "targets": [
+        "manage_downgrade",
+        null,
+        "pull-up-account",
+        [
+          "norman bouchard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hi, norman. you want to downgrade your shipping to avoid higher fees, is that correct?",
+      "turn_count": 6,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that is correct, yes",
+      "turn_count": 7,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i will also need your account and order id.",
+      "turn_count": 8,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my account is vqwmies5gn",
+      "turn_count": 9,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id is 8126637489",
+      "turn_count": 10,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 11,
+      "targets": [
+        "manage_downgrade",
+        null,
+        "verify-identity",
+        [
+          "norman bouchard",
+          "vqwmies5gn",
+          "8126637489"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, i've verified the order. could you please tell me the shipping status?",
+      "turn_count": 12,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it says delivered now that i check it, but i do not have the product yet",
+      "turn_count": 13,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'm sorry, it's too late to change the shipping speed. what level member are you?",
+      "turn_count": 14,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i am a gold member. seeing as how it has already shipped, i understand that it can not be changed. i am not unreasonable",
+      "turn_count": 15,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of delivered has been noted.",
+      "turn_count": 16,
+      "targets": [
+        "manage_downgrade",
+        null,
+        "shipping-status",
+        [
+          "delivered"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it would be very kind of you to take care of me in this situation, but i do not feel it is necessary to be honest.",
+      "turn_count": 17,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": ":)",
+      "turn_count": 18,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "well we can credit back your account for the shipping fee.",
+      "turn_count": 19,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of gold has been noted.",
+      "turn_count": 20,
+      "targets": [
+        "manage_downgrade",
+        null,
+        "membership",
+        [
+          "gold"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can do today?",
+      "turn_count": 21,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that would be amazing of you, and certainly gather all my good will",
+      "turn_count": 22,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that will be all, thank you very much and be safe",
+      "turn_count": 23,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks and have a great day!",
+      "turn_count": 24,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-11-28T16:10:51+00:00"
+}

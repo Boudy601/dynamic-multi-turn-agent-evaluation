@@ -1,0 +1,465 @@
+{
+  "convo_id": 1419,
+  "scenario": {
+    "personal": {
+      "account_id": "qmfs0h57et",
+      "customer_name": "crystal minh",
+      "email": "crystalminh849@email.com",
+      "member_level": "silver",
+      "phone": "(728) 227-3051",
+      "username": "crystalminh849"
+    },
+    "order": {
+      "street_address": "7597 brushwick dr",
+      "full_address": "7597 brushwick dr  jacksonville, mi 9836",
+      "city": "jacksonville",
+      "num_products": "1",
+      "order_id": "4006534827",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'jacket', 'amount': 89, 'image_url': 'images/tommy_hilfiger-jacket.jpeg'}]",
+      "purchase_date": "2020-01-02",
+      "shipping_status": "in transit",
+      "state": "mi",
+      "zip_code": "9836"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger jacket"
+      ],
+      "amounts": [
+        89
+      ]
+    },
+    "flow": "shipping_issue",
+    "subflow": "status"
+  },
+  "original": [
+    [
+      "customer",
+      "hi, i want to confirm my shipping address"
+    ],
+    [
+      "agent",
+      "Hello, welcome to AcmeBrands! How can I help?"
+    ],
+    [
+      "agent",
+      "YOu would like me to check that we have the correct shipping address on your account?"
+    ],
+    [
+      "customer",
+      "yes"
+    ],
+    [
+      "customer",
+      "is the address for 7597 Brushwick Drive?"
+    ],
+    [
+      "customer",
+      "i just need a yes/no answer"
+    ],
+    [
+      "agent",
+      "I can help you with that, what is your name please?"
+    ],
+    [
+      "customer",
+      "Crystal Minh"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Crystal Minh."
+    ],
+    [
+      "customer",
+      "ok, can you help?"
+    ],
+    [
+      "agent",
+      "yes, I can! could I also have your account ID and order ID so I can look up the order?"
+    ],
+    [
+      "customer",
+      "Account ID: QMFS0H57ET"
+    ],
+    [
+      "customer",
+      "Order ID: 4006534827"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "thanks. to validate the purchase, could I also have your username and email address please?"
+    ],
+    [
+      "customer",
+      "Username: crystalminh849"
+    ],
+    [
+      "customer",
+      "Email Address: crystalminh849@email.com"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "customer",
+      "i have a jacket order in transit, but i got an email notification saying the wrong address"
+    ],
+    [
+      "agent",
+      "ok, let me check our system to see if your order is going to 7597 Brushwick Drive"
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "good news, the answer is yes! your tommy hilfiger jacket is set to ship to 7597 Brushwick Drive in Jacksonville, MI. the email you received was incorrect, sorry for the confusion. your order is still in transit and everything looks as expected."
+    ],
+    [
+      "customer",
+      "great, that's a relief"
+    ],
+    [
+      "agent",
+      "I verified your identity, validated your purchase, and confirmed the order is going to the correct address. is there anything else today?"
+    ],
+    [
+      "customer",
+      "no, that's all. thanks!"
+    ],
+    [
+      "agent",
+      "you're welcome, have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "hi, i want to confirm my shipping address",
+      "turn_count": 1,
+      "targets": [
+        "status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hello, welcome to acmebrands! how can i help?",
+      "turn_count": 2,
+      "targets": [
+        "status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you would like me to check that we have the correct shipping address on your account?",
+      "turn_count": 3,
+      "targets": [
+        "status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 4,
+      "targets": [
+        "status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "is the address for 7597 brushwick drive?",
+      "turn_count": 5,
+      "targets": [
+        "status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i just need a yes/no answer",
+      "turn_count": 6,
+      "targets": [
+        "status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can help you with that, what is your name please?",
+      "turn_count": 7,
+      "targets": [
+        "status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "crystal minh",
+      "turn_count": 8,
+      "targets": [
+        "status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for crystal minh.",
+      "turn_count": 9,
+      "targets": [
+        "status",
+        null,
+        "pull-up-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok, can you help?",
+      "turn_count": 10,
+      "targets": [
+        "status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes, i can! could i also have your account id and order id so i can look up the order?",
+      "turn_count": 11,
+      "targets": [
+        "status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: qmfs0h57et",
+      "turn_count": 12,
+      "targets": [
+        "status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: 4006534827",
+      "turn_count": 13,
+      "targets": [
+        "status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 14,
+      "targets": [
+        "status",
+        null,
+        "verify-identity",
+        [
+          "crystal minh",
+          "qmfs0h57et",
+          "4006534827"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks. to validate the purchase, could i also have your username and email address please?",
+      "turn_count": 15,
+      "targets": [
+        "status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "username: crystalminh849",
+      "turn_count": 16,
+      "targets": [
+        "status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "email address: crystalminh849@email.com",
+      "turn_count": 17,
+      "targets": [
+        "status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 18,
+      "targets": [
+        "status",
+        null,
+        "validate-purchase",
+        [
+          "crystalminh849",
+          "crystalminh849@email.com",
+          "4006534827"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i have a jacket order in transit, but i got an email notification saying the wrong address",
+      "turn_count": 19,
+      "targets": [
+        "status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, let me check our system to see if your order is going to 7597 brushwick drive",
+      "turn_count": 20,
+      "targets": [
+        "status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 21,
+      "targets": [
+        "status",
+        null,
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "good news, the answer is yes! your tommy hilfiger jacket is set to ship to 7597 brushwick drive in jacksonville, mi. the email you received was incorrect, sorry for the confusion. your order is still in transit and everything looks as expected.",
+      "turn_count": 22,
+      "targets": [
+        "status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great, that's a relief",
+      "turn_count": 23,
+      "targets": [
+        "status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i verified your identity, validated your purchase, and confirmed the order is going to the correct address. is there anything else today?",
+      "turn_count": 24,
+      "targets": [
+        "status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that's all. thanks!",
+      "turn_count": 25,
+      "targets": [
+        "status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome, have a great day!",
+      "turn_count": 26,
+      "targets": [
+        "status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

@@ -1,0 +1,568 @@
+{
+  "convo_id": 4936,
+  "scenario": {
+    "personal": {
+      "account_id": "p3jpigfz4t",
+      "customer_name": "sanya afzal",
+      "member_level": "silver",
+      "phone": "(008) 509-9413"
+    },
+    "order": {
+      "street_address": "3749 lincoln ave",
+      "full_address": "3749 lincoln ave  monterey, wa 16682",
+      "city": "monterey",
+      "num_products": "2",
+      "order_id": "8028265568",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'jacket', 'amount': 94, 'image_url': 'images/michael_kors-jacket.jpeg'}, {'brand': 'calvin_klein', 'product_type': 'jeans', 'amount': 69, 'image_url': 'images/calvin_klein-jeans.jpeg'}]",
+      "shipping_status": "out for delivery",
+      "state": "wa",
+      "zip_code": "16682"
+    },
+    "product": {
+      "names": [
+        "michael_kors jacket",
+        "calvin_klein jeans"
+      ],
+      "amounts": [
+        94,
+        69
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_cancel"
+  },
+  "original": [
+    [
+      "customer",
+      "Hi"
+    ],
+    [
+      "agent",
+      "Hi, how can I help you?"
+    ],
+    [
+      "customer",
+      "I just placed an order but I accidentally chose the wrong size for the second item and would like to remove it from the order"
+    ],
+    [
+      "customer",
+      "I did not mean to buy the second item and was hoping you could help me modify the account"
+    ],
+    [
+      "agent",
+      "Okay, can I have your name?"
+    ],
+    [
+      "customer",
+      "Sanya Afzal"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Sanya Afzal."
+    ],
+    [
+      "agent",
+      "Can I have your username, email address and order ID?"
+    ],
+    [
+      "customer",
+      "Order ID: 8028265568"
+    ],
+    [
+      "customer",
+      "I have the phone number"
+    ],
+    [
+      "customer",
+      "does that work?"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Do you have your account number?"
+    ],
+    [
+      "customer",
+      "Account ID: P3JPIGFZ4T"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Okay and what is the status of shipping?"
+    ],
+    [
+      "customer",
+      "Out for delivery"
+    ],
+    [
+      "agent",
+      "Okay and what is your membership level?"
+    ],
+    [
+      "customer",
+      "silver"
+    ],
+    [
+      "action",
+      "Shipping status of out for delivery has been noted."
+    ],
+    [
+      "action",
+      "Membership level of silver has been noted."
+    ],
+    [
+      "agent",
+      "Once you receive the item I can do a refund. You will want to call back at that time and request a return label."
+    ],
+    [
+      "customer",
+      "I see."
+    ],
+    [
+      "customer",
+      "Thank you"
+    ],
+    [
+      "agent",
+      "I'm sorry, I can refund you now"
+    ],
+    [
+      "agent",
+      "and then you will need to call back for label."
+    ],
+    [
+      "customer",
+      "Its a pair of Calvin Klein Jeans for $69"
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $$69."
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $69."
+    ],
+    [
+      "agent",
+      "Okay, you are all set. Is there anything else?"
+    ],
+    [
+      "customer",
+      "Thats all"
+    ],
+    [
+      "customer",
+      "Thank you so much"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "hi",
+      "turn_count": 1,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hi, how can i help you?",
+      "turn_count": 2,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        89
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i just placed an order but i accidentally chose the wrong size for the second item and would like to remove it from the order",
+      "turn_count": 3,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i did not mean to buy the second item and was hoping you could help me modify the account",
+      "turn_count": 4,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, can i have your name?",
+      "turn_count": 5,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        28
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sanya afzal",
+      "turn_count": 6,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for sanya afzal.",
+      "turn_count": 7,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "pull-up-account",
+        [
+          "sanya afzal"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i have your username, email address and order id?",
+      "turn_count": 8,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        20
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 9,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i have the phone number",
+      "turn_count": 10,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "does that work?",
+      "turn_count": 11,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 12,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "verify-identity",
+        [
+          "sanya afzal",
+          "p3jpigfz4t",
+          "8028265568"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you have your account number?",
+      "turn_count": 13,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        36
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: <account_id>",
+      "turn_count": 14,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 15,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "verify-identity",
+        [
+          "sanya afzal",
+          "p3jpigfz4t",
+          "8028265568"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay and what is the status of shipping?",
+      "turn_count": 16,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        22
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "out for delivery",
+      "turn_count": 17,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay and what is your membership level?",
+      "turn_count": 18,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        74
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "silver",
+      "turn_count": 19,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of out for delivery has been noted.",
+      "turn_count": 20,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "shipping-status",
+        [
+          "out for delivery"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of silver has been noted.",
+      "turn_count": 21,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "membership",
+        [
+          "silver"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "once you receive the item i can do a refund. you will want to call back at that time and request a return label.",
+      "turn_count": 22,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        23
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i see.",
+      "turn_count": 23,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you",
+      "turn_count": 24,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'm sorry, i can refund you now",
+      "turn_count": 25,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        77
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and then you will need to call back for label.",
+      "turn_count": 26,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        33
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "its a pair of calvin klein jeans for $<amount>",
+      "turn_count": 27,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a refund has been made for the amount of $$<amount>.",
+      "turn_count": 28,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "offer-refund",
+        [
+          "69"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a refund has been made for the amount of $<amount>.",
+      "turn_count": 29,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "offer-refund",
+        [
+          "69"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, you are all set. is there anything else?",
+      "turn_count": 30,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        33
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thats all",
+      "turn_count": 31,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you so much",
+      "turn_count": 32,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

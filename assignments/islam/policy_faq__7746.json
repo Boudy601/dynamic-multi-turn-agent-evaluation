@@ -1,0 +1,304 @@
+{
+  "convo_id": 7746,
+  "scenario": {
+    "personal": {
+      "customer_name": "alessandro phoenix",
+      "member_level": "gold",
+      "phone": "(379) 710-2437"
+    },
+    "order": {
+      "street_address": "3580 lincoln ave",
+      "full_address": "3580 lincoln ave  jacksonville, mi 65459",
+      "city": "jacksonville",
+      "state": "mi",
+      "zip_code": "65459"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "storewide_query",
+    "subflow": "policy_4"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I help you today?"
+    ],
+    [
+      "customer",
+      "Hi, I was wondering what happens if I'm late paying my subscription fee?"
+    ],
+    [
+      "agent",
+      "Glad to help. May I have your name please?"
+    ],
+    [
+      "customer",
+      "Alessandro Phoenix"
+    ],
+    [
+      "agent",
+      "thanks Alessandro. Give me a second."
+    ],
+    [
+      "action",
+      "Account has been pulled up for Alessandro Phoenix."
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search policy"
+    ],
+    [
+      "action",
+      "FAQ answer related to policy (question4) was selected."
+    ],
+    [
+      "agent",
+      "If you are late on a subscription payment, there is a $2 per day late fee past the due date. However, Gold and Silver members receive a 5-day grace period per month."
+    ],
+    [
+      "customer",
+      "Got it, thanks! I was thinking of buying some things and wasn't sure if being late would stop me from ordering. I'm a gold member, by the way."
+    ],
+    [
+      "agent",
+      "Since you are a Gold member, you get that 5-day grace period each month—so as long as you pay within those 5 days, you won't be charged the $2 daily late fee."
+    ],
+    [
+      "customer",
+      "That's really helpful to know, thanks!"
+    ],
+    [
+      "agent",
+      "You are welcome. Is there anything else that I can help you with?"
+    ],
+    [
+      "customer",
+      "That was it, thanks"
+    ],
+    [
+      "agent",
+      "Have a nice day!"
+    ],
+    [
+      "customer",
+      "You too"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "policy_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i was wondering what happens if i'm late paying my subscription fee?",
+      "turn_count": 2,
+      "targets": [
+        "policy_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "glad to help. may i have your name please?",
+      "turn_count": 3,
+      "targets": [
+        "policy_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "alessandro phoenix",
+      "turn_count": 4,
+      "targets": [
+        "policy_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks alessandro. give me a second.",
+      "turn_count": 5,
+      "targets": [
+        "policy_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for alessandro phoenix.",
+      "turn_count": 6,
+      "targets": [
+        "policy_4",
+        null,
+        "pull-up-account",
+        [
+          "alessandro phoenix"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 7,
+      "targets": [
+        "policy_4",
+        null,
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search policy",
+      "turn_count": 8,
+      "targets": [
+        "policy_4",
+        null,
+        "search-policy",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to policy (question4) was selected.",
+      "turn_count": 9,
+      "targets": [
+        "policy_4",
+        null,
+        "select-faq",
+        [
+          "policy_4"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "if you are late on a subscription payment, there is a $2 per day late fee past the due date. however, gold and silver members receive a 5-day grace period per month.",
+      "turn_count": 10,
+      "targets": [
+        "policy_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "got it, thanks! i was thinking of buying some things and wasn't sure if being late would stop me from ordering. i'm a gold member, by the way.",
+      "turn_count": 11,
+      "targets": [
+        "policy_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "since you are a gold member, you get that 5-day grace period each month—so as long as you pay within those 5 days, you won't be charged the $2 daily late fee.",
+      "turn_count": 12,
+      "targets": [
+        "policy_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's really helpful to know, thanks!",
+      "turn_count": 13,
+      "targets": [
+        "policy_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you are welcome. is there anything else that i can help you with?",
+      "turn_count": 14,
+      "targets": [
+        "policy_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that was it, thanks",
+      "turn_count": 15,
+      "targets": [
+        "policy_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a nice day!",
+      "turn_count": 16,
+      "targets": [
+        "policy_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you too",
+      "turn_count": 17,
+      "targets": [
+        "policy_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-11-28T21:41:58+00:00"
+}

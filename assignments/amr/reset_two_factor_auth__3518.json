@@ -69,43 +69,51 @@
     ],
     [
       "agent",
-      "Thanks Mr. Joseph. To reset your two-factor authentication, I will be sending a special reset code to your email."
-    ],
-    [
-      "agent",
-      "Could you please give me your email address?"
+      "Thank you Mr. Joseph. To reset your two-factor authentication, I will be sending a special reset code to your email address. Could you please confirm your email address for me?"
     ],
     [
       "customer",
-      "okay, it's jb521110@email.com"
+      "okay sure"
+    ],
+    [
+      "customer",
+      "it's jb521110@email.com"
     ],
     [
       "action",
-      "Details have been entered for jb521110@email.com."
+      "Details of jb521110@email.com have been entered."
     ],
     [
       "agent",
-      "All set! I have sent the reset code to your email so you can get back into your account."
+      "Great, I have sent the reset code to jb521110@email.com so you can reset your two-factor authentication and get back into your account."
     ],
     [
       "agent",
-      "Also, to be safe, you should follow best practices for security. I'll send you a link about security best practices right now."
+      "Also, just to be safe, you should follow best practices for security. I'm going to send you a link with security best practices as well."
     ],
     [
       "action",
-      "A link about security best practices has been sent."
+      "Link has been sent."
     ],
     [
       "customer",
-      "oh great, let me check my email"
+      "oh okay great, thank you!"
     ],
     [
       "customer",
-      "I got the code and was able to log in! And I see the security link too."
+      "let me check my email and try to log in right now"
+    ],
+    [
+      "customer",
+      "oh, good"
+    ],
+    [
+      "customer",
+      "I got the reset code and I was just able to log in"
     ],
     [
       "agent",
-      "I'm glad! Anything else you need?"
+      "I'm glad to hear that! Is there anything else you need help with today?"
     ],
     [
       "customer",
@@ -113,7 +121,7 @@
     ],
     [
       "customer",
-      "thanks for your help"
+      "I think that I am okay now, thanks for sending the reset code and the security link"
     ],
     [
       "agent",
@@ -269,7 +277,7 @@
     },
     {
       "speaker": "agent",
-      "text": "thanks mr. joseph. to reset your two-factor authentication, i will be sending a special reset code to your email.",
+      "text": "thank you mr. joseph. to reset your two-factor authentication, i will be sending a special reset code to your email address. could you please confirm your email address for me?",
       "turn_count": 12,
       "targets": [
         "reset_2fa",
@@ -280,8 +288,8 @@
       ]
     },
     {
-      "speaker": "agent",
-      "text": "could you please give me your email address?",
+      "speaker": "customer",
+      "text": "okay sure",
       "turn_count": 13,
       "targets": [
         "reset_2fa",
@@ -293,7 +301,7 @@
     },
     {
       "speaker": "customer",
-      "text": "okay, it's jb521110@email.com",
+      "text": "it's jb521110@email.com",
       "turn_count": 14,
       "targets": [
         "reset_2fa",
@@ -305,7 +313,7 @@
     },
     {
       "speaker": "action",
-      "text": "details have been entered for jb521110@email.com.",
+      "text": "details of jb521110@email.com have been entered.",
       "turn_count": 15,
       "targets": [
         "reset_2fa",
@@ -319,7 +327,7 @@
     },
     {
       "speaker": "agent",
-      "text": "all set! i have sent the reset code to your email so you can get back into your account.",
+      "text": "great, i have sent the reset code to jb521110@email.com so you can reset your two-factor authentication and get back into your account.",
       "turn_count": 16,
       "targets": [
         "reset_2fa",
@@ -331,7 +339,7 @@
     },
     {
       "speaker": "agent",
-      "text": "also, to be safe, you should follow best practices for security. i'll send you a link about security best practices right now.",
+      "text": "also, just to be safe, you should follow best practices for security. i'm going to send you a link with security best practices as well.",
       "turn_count": 17,
       "targets": [
         "reset_2fa",
@@ -343,7 +351,7 @@
     },
     {
       "speaker": "action",
-      "text": "a link about security best practices has been sent.",
+      "text": "link has been sent.",
       "turn_count": 18,
       "targets": [
         "reset_2fa",
@@ -355,7 +363,7 @@
     },
     {
       "speaker": "customer",
-      "text": "oh great, let me check my email",
+      "text": "oh okay great, thank you!",
       "turn_count": 19,
       "targets": [
         "reset_2fa",
@@ -367,7 +375,7 @@
     },
     {
       "speaker": "customer",
-      "text": "i got the code and was able to log in! and i see the security link too.",
+      "text": "let me check my email and try to log in right now",
       "turn_count": 20,
       "targets": [
         "reset_2fa",
@@ -378,8 +386,8 @@
       ]
     },
     {
-      "speaker": "agent",
-      "text": "i'm glad! anything else you need?",
+      "speaker": "customer",
+      "text": "oh, good",
       "turn_count": 21,
       "targets": [
         "reset_2fa",
@@ -391,7 +399,7 @@
     },
     {
       "speaker": "customer",
-      "text": "no, i don't need anything else",
+      "text": "i got the reset code and i was just able to log in",
       "turn_count": 22,
       "targets": [
         "reset_2fa",
@@ -402,9 +410,33 @@
       ]
     },
     {
-      "speaker": "customer",
-      "text": "thanks for your help",
+      "speaker": "agent",
+      "text": "i'm glad to hear that! is there anything else you need help with today?",
       "turn_count": 23,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, i don't need anything else",
+      "turn_count": 24,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i think that i am okay now, thanks for sending the reset code and the security link",
+      "turn_count": 25,
       "targets": [
         "reset_2fa",
         null,
@@ -416,7 +448,7 @@
     {
       "speaker": "agent",
       "text": "it was a pleasure to help you mr. joseph",
-      "turn_count": 24,
+      "turn_count": 26,
       "targets": [
         "reset_2fa",
         null,
@@ -428,7 +460,7 @@
     {
       "speaker": "agent",
       "text": "have a nice day",
-      "turn_count": 25,
+      "turn_count": 27,
       "targets": [
         "reset_2fa",
         null,
@@ -440,7 +472,7 @@
     {
       "speaker": "customer",
       "text": "thanks",
-      "turn_count": 26,
+      "turn_count": 28,
       "targets": [
         "reset_2fa",
         null,
@@ -452,7 +484,7 @@
     {
       "speaker": "customer",
       "text": "you also",
-      "turn_count": 27,
+      "turn_count": 29,
       "targets": [
         "reset_2fa",
         null,

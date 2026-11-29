@@ -1,0 +1,259 @@
+{
+  "convo_id": 1284,
+  "scenario": {
+    "personal": {
+      "customer_name": "joseph banter",
+      "member_level": "gold",
+      "phone": "(482) 298-8508"
+    },
+    "order": {
+      "street_address": "7809 lincoln ave",
+      "full_address": "7809 lincoln ave  newark, mi 1006",
+      "city": "newark",
+      "num_products": "1",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'shirt', 'amount': 59, 'image_url': 'images/calvin_klein-shirt.jpeg'}]",
+      "state": "mi",
+      "zip_code": "1006"
+    },
+    "product": {
+      "names": [
+        "calvin_klein shirt"
+      ],
+      "amounts": [
+        59
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "shirt_how_2"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, my name is Donny. How may I assist you?"
+    ],
+    [
+      "customer",
+      "Hello"
+    ],
+    [
+      "customer",
+      "I am thinking about buying a Calvin Klein shirt that is priced at $59. White shirt with black lettering."
+    ],
+    [
+      "customer",
+      "What I want to know is how do I wash it?"
+    ],
+    [
+      "agent",
+      "Great question! Just one moment while I look that up for you."
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search shirt"
+    ],
+    [
+      "action",
+      "FAQ answer related to shirt (how2) was selected."
+    ],
+    [
+      "agent",
+      "I searched for cleaning information on this shirt and have found this..."
+    ],
+    [
+      "agent",
+      "Even though the shirt is of high quality, it can be washed like most other garments. Toss it in the washer and dryer like you would with anything else and wash normally. It is recommended to use color guard with bleach detergent to keep the colors looking bright."
+    ],
+    [
+      "customer",
+      "Awesome, thank you."
+    ],
+    [
+      "agent",
+      "My pleasure. Is there anything else I could help you with today?"
+    ],
+    [
+      "customer",
+      "That's all, Great job!"
+    ],
+    [
+      "agent",
+      "Thank you. I hope you have a great day and stay healthy out there :)"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, my name is donny. how may i assist you?",
+      "turn_count": 1,
+      "targets": [
+        "shirt_how_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello",
+      "turn_count": 2,
+      "targets": [
+        "shirt_how_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i am thinking about buying a calvin klein shirt that is priced at $59. white shirt with black lettering.",
+      "turn_count": 3,
+      "targets": [
+        "shirt_how_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "what i want to know is how do i wash it?",
+      "turn_count": 4,
+      "targets": [
+        "shirt_how_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great question! just one moment while i look that up for you.",
+      "turn_count": 5,
+      "targets": [
+        "shirt_how_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 6,
+      "targets": [
+        "shirt_how_2",
+        null,
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search shirt",
+      "turn_count": 7,
+      "targets": [
+        "shirt_how_2",
+        null,
+        "search-shirt",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to shirt (how2) was selected.",
+      "turn_count": 8,
+      "targets": [
+        "shirt_how_2",
+        null,
+        "select-faq",
+        [
+          "shirt_how_2"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i searched for cleaning information on this shirt and have found this...",
+      "turn_count": 9,
+      "targets": [
+        "shirt_how_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "even though the shirt is of high quality, it can be washed like most other garments. toss it in the washer and dryer like you would with anything else and wash normally. it is recommended to use color guard with bleach detergent to keep the colors looking bright.",
+      "turn_count": 10,
+      "targets": [
+        "shirt_how_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "awesome, thank you.",
+      "turn_count": 11,
+      "targets": [
+        "shirt_how_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "my pleasure. is there anything else i could help you with today?",
+      "turn_count": 12,
+      "targets": [
+        "shirt_how_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's all, great job!",
+      "turn_count": 13,
+      "targets": [
+        "shirt_how_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. i hope you have a great day and stay healthy out there :)",
+      "turn_count": 14,
+      "targets": [
+        "shirt_how_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

@@ -76,7 +76,15 @@
     ],
     [
       "agent",
-      "What's your membership status?"
+      "Let me dig a bit deeper and see if there was a mistake made with that fee. Just a moment please."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "I checked our system, and it doesn't appear to be an error on our end. What's your membership status?"
     ],
     [
       "customer",
@@ -92,22 +100,6 @@
     ],
     [
       "agent",
-      "Let me dig a bit deeper and see if there was a mistake made with that fee. Just a moment please."
-    ],
-    [
-      "action",
-      "Querying the system for an answer ..."
-    ],
-    [
-      "customer",
-      "Hello?"
-    ],
-    [
-      "agent",
-      "I apologize for the wait, I am still trying to figure out the answer."
-    ],
-    [
-      "agent",
       "Unfortunately the processing fee is being added to customers who have placed orders in the last few weeks, due to the current COVID 19 crisis."
     ],
     [
@@ -116,7 +108,7 @@
     ],
     [
       "customer",
-      "I would like to start a return for this product.  This is a fee that should have been stated on the website prior to the purchase."
+      "I would like to start a return for this product. This is a fee that should have been stated on the website prior to the purchase."
     ],
     [
       "agent",
@@ -124,7 +116,7 @@
     ],
     [
       "customer",
-      "Still in transit.  If you send me the return authorization i will place them back into the mail as soon as i receive them."
+      "Still in transit. If you send me the return authorization i will place them back into the mail as soon as i receive them."
     ],
     [
       "agent",
@@ -162,10 +154,10 @@
       "turn_count": 1,
       "targets": [
         "status_mystery_fee",
-        "retrieve_utterance",
+        null,
         null,
         [],
-        28
+        -1
       ]
     },
     {
@@ -186,10 +178,10 @@
       "turn_count": 3,
       "targets": [
         "status_mystery_fee",
-        "retrieve_utterance",
+        null,
         null,
         [],
-        76
+        -1
       ]
     },
     {
@@ -210,7 +202,7 @@
       "turn_count": 5,
       "targets": [
         "status_mystery_fee",
-        "take_action",
+        null,
         "pull-up-account",
         [
           "david williams"
@@ -224,15 +216,15 @@
       "turn_count": 6,
       "targets": [
         "status_mystery_fee",
-        "retrieve_utterance",
+        null,
         null,
         [],
-        12
+        -1
       ]
     },
     {
       "speaker": "customer",
-      "text": "acc# <account_id>, order id: <order_id>",
+      "text": "acc# snimlzklep, order id: 8827389283",
       "turn_count": 7,
       "targets": [
         "status_mystery_fee",
@@ -248,7 +240,7 @@
       "turn_count": 8,
       "targets": [
         "status_mystery_fee",
-        "take_action",
+        null,
         "verify-identity",
         [
           "david williams",
@@ -264,10 +256,10 @@
       "turn_count": 9,
       "targets": [
         "status_mystery_fee",
-        "retrieve_utterance",
+        null,
         null,
         [],
-        53
+        -1
       ]
     },
     {
@@ -276,10 +268,10 @@
       "turn_count": 10,
       "targets": [
         "status_mystery_fee",
-        "retrieve_utterance",
+        null,
         null,
         [],
-        51
+        -1
       ]
     },
     {
@@ -296,20 +288,44 @@
     },
     {
       "speaker": "agent",
-      "text": "what's your membership status?",
+      "text": "let me dig a bit deeper and see if there was a mistake made with that fee. just a moment please.",
       "turn_count": 12,
       "targets": [
         "status_mystery_fee",
-        "retrieve_utterance",
+        null,
         null,
         [],
-        52
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 13,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i checked our system, and it doesn't appear to be an error on our end. what's your membership status?",
+      "turn_count": 14,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
       ]
     },
     {
       "speaker": "customer",
       "text": "guest",
-      "turn_count": 13,
+      "turn_count": 15,
       "targets": [
         "status_mystery_fee",
         null,
@@ -321,22 +337,22 @@
     {
       "speaker": "agent",
       "text": "thanks for that information.",
-      "turn_count": 14,
+      "turn_count": 16,
       "targets": [
         "status_mystery_fee",
-        "retrieve_utterance",
+        null,
         null,
         [],
-        22
+        -1
       ]
     },
     {
       "speaker": "action",
       "text": "membership level of guest has been noted.",
-      "turn_count": 15,
+      "turn_count": 17,
       "targets": [
         "status_mystery_fee",
-        "take_action",
+        null,
         "membership",
         [
           "guest"
@@ -346,31 +362,7 @@
     },
     {
       "speaker": "agent",
-      "text": "let me dig a bit deeper and see if there was a mistake made with that fee. just a moment please.",
-      "turn_count": 16,
-      "targets": [
-        "status_mystery_fee",
-        "retrieve_utterance",
-        null,
-        [],
-        21
-      ]
-    },
-    {
-      "speaker": "action",
-      "text": "querying the system for an answer ...",
-      "turn_count": 17,
-      "targets": [
-        "status_mystery_fee",
-        "take_action",
-        "ask-the-oracle",
-        [],
-        -1
-      ]
-    },
-    {
-      "speaker": "customer",
-      "text": "hello?",
+      "text": "unfortunately the processing fee is being added to customers who have placed orders in the last few weeks, due to the current covid 19 crisis.",
       "turn_count": 18,
       "targets": [
         "status_mystery_fee",
@@ -382,44 +374,20 @@
     },
     {
       "speaker": "agent",
-      "text": "i apologize for the wait, i am still trying to figure out the answer.",
+      "text": "i apologize for the inconvenience, but it's out of my hands.",
       "turn_count": 19,
       "targets": [
         "status_mystery_fee",
-        "retrieve_utterance",
+        null,
         null,
         [],
-        70
-      ]
-    },
-    {
-      "speaker": "agent",
-      "text": "unfortunately the processing fee is being added to customers who have placed orders in the last few weeks, due to the current covid 19 crisis.",
-      "turn_count": 20,
-      "targets": [
-        "status_mystery_fee",
-        "retrieve_utterance",
-        null,
-        [],
-        10
-      ]
-    },
-    {
-      "speaker": "agent",
-      "text": "i apologize for the inconvenience, but it's out of my hands.",
-      "turn_count": 21,
-      "targets": [
-        "status_mystery_fee",
-        "retrieve_utterance",
-        null,
-        [],
-        93
+        -1
       ]
     },
     {
       "speaker": "customer",
-      "text": "i would like to start a return for this product.  this is a fee that should have been stated on the website prior to the purchase.",
-      "turn_count": 22,
+      "text": "i would like to start a return for this product. this is a fee that should have been stated on the website prior to the purchase.",
+      "turn_count": 20,
       "targets": [
         "status_mystery_fee",
         null,
@@ -431,19 +399,19 @@
     {
       "speaker": "agent",
       "text": "what is the shipping status of the order?",
-      "turn_count": 23,
+      "turn_count": 21,
       "targets": [
         "status_mystery_fee",
-        "retrieve_utterance",
+        null,
         null,
         [],
-        52
+        -1
       ]
     },
     {
       "speaker": "customer",
-      "text": "still in transit.  if you send me the return authorization i will place them back into the mail as soon as i receive them.",
-      "turn_count": 24,
+      "text": "still in transit. if you send me the return authorization i will place them back into the mail as soon as i receive them.",
+      "turn_count": 22,
       "targets": [
         "status_mystery_fee",
         null,
@@ -455,19 +423,19 @@
     {
       "speaker": "agent",
       "text": "unfortunately, david, you will have to wait until your order arrives before we can begin the refund process.",
-      "turn_count": 25,
+      "turn_count": 23,
       "targets": [
         "status_mystery_fee",
-        "retrieve_utterance",
+        null,
         null,
         [],
-        48
+        -1
       ]
     },
     {
       "speaker": "customer",
       "text": "is there a possibility of just refunding the fee, rather then do the return?",
-      "turn_count": 26,
+      "turn_count": 24,
       "targets": [
         "status_mystery_fee",
         null,
@@ -479,19 +447,19 @@
     {
       "speaker": "agent",
       "text": "no, sorry about that.",
-      "turn_count": 27,
+      "turn_count": 25,
       "targets": [
         "status_mystery_fee",
-        "retrieve_utterance",
+        null,
         null,
         [],
-        19
+        -1
       ]
     },
     {
       "speaker": "customer",
       "text": "will i receive a 100% refund for the amount that was charged to my card?",
-      "turn_count": 28,
+      "turn_count": 26,
       "targets": [
         "status_mystery_fee",
         null,
@@ -503,19 +471,19 @@
     {
       "speaker": "agent",
       "text": "i cannot speculate about what will happen in the future, i would advise you to call us back as soon as your order arrives.",
-      "turn_count": 29,
+      "turn_count": 27,
       "targets": [
         "status_mystery_fee",
-        "retrieve_utterance",
+        null,
         null,
         [],
-        31
+        -1
       ]
     },
     {
       "speaker": "customer",
       "text": "i will do that, thank you for your time",
-      "turn_count": 30,
+      "turn_count": 28,
       "targets": [
         "status_mystery_fee",
         null,
@@ -527,14 +495,15 @@
     {
       "speaker": "agent",
       "text": "thanks david, have a great day!",
-      "turn_count": 31,
+      "turn_count": 29,
       "targets": [
         "status_mystery_fee",
-        "retrieve_utterance",
+        null,
         null,
         [],
-        38
+        -1
       ]
     }
-  ]
+  ],
+  "edited_at": "2026-11-29T14:52:17+00:00"
 }

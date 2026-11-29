@@ -1,0 +1,527 @@
+{
+  "convo_id": 1416,
+  "scenario": {
+    "personal": {
+      "account_id": "ilhxesfyfq",
+      "customer_name": "albert sanders",
+      "member_level": "silver",
+      "phone": "(912) 388-5208"
+    },
+    "order": {
+      "street_address": "4786 woodshore st",
+      "full_address": "4786 woodshore st  monterey, ny 73160",
+      "city": "monterey",
+      "num_products": "1",
+      "order_id": "5478568599",
+      "payment_method": "debit card",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'shirt', 'amount': 54, 'image_url': 'images/michael_kors-shirt.jpeg'}]",
+      "shipping_status": "out for delivery",
+      "state": "ny",
+      "zip_code": "73160"
+    },
+    "product": {
+      "names": [
+        "michael_kors shirt"
+      ],
+      "amounts": [
+        54
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_payment_method"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi how may I help you today?"
+    ],
+    [
+      "customer",
+      "Hi, i have a question about the payment method on my order"
+    ],
+    [
+      "customer",
+      "i think it's wrong"
+    ],
+    [
+      "agent",
+      "I can sure help you with that! One moment please."
+    ],
+    [
+      "agent",
+      "to do that, can you give me your full name or account id?"
+    ],
+    [
+      "customer",
+      "Name: Albert Sanders"
+    ],
+    [
+      "agent",
+      "so I can pull up your account"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Albert Sanders."
+    ],
+    [
+      "agent",
+      "OK. So I need to now verify your identity"
+    ],
+    [
+      "agent",
+      "can you please give me your account id and order id?"
+    ],
+    [
+      "customer",
+      "Account ID: ILHXESFYFQ"
+    ],
+    [
+      "customer",
+      "i can't see the order ID"
+    ],
+    [
+      "agent",
+      "it might be under order statement"
+    ],
+    [
+      "agent",
+      "can you find it?"
+    ],
+    [
+      "customer",
+      "oh, yea, there it is!"
+    ],
+    [
+      "customer",
+      "5478568599"
+    ],
+    [
+      "agent",
+      "awesome"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "ok your identity is verified. what is the shipping status of your order?"
+    ],
+    [
+      "customer",
+      "it says out for delivery"
+    ],
+    [
+      "action",
+      "Shipping status of out for delivery has been noted."
+    ],
+    [
+      "agent",
+      "since your order is already out for delivery, I can't change the payment on this order, but a new payment method will apply to your future orders"
+    ],
+    [
+      "agent",
+      "would you still like to change it?"
+    ],
+    [
+      "customer",
+      "yea, it's on my debit card and that's wrong. please switch it to my credit card"
+    ],
+    [
+      "action",
+      "Order has been updated with credit card."
+    ],
+    [
+      "agent",
+      "done! your payment method is now updated to credit card for your future orders"
+    ],
+    [
+      "customer",
+      "ok, good to know"
+    ],
+    [
+      "agent",
+      "is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "nope, i'm good"
+    ],
+    [
+      "agent",
+      "have a nice day then!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i have a question about the payment method on my order",
+      "turn_count": 2,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i think it's wrong",
+      "turn_count": 3,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can sure help you with that! one moment please.",
+      "turn_count": 4,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "to do that, can you give me your full name or account id?",
+      "turn_count": 5,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "name: albert sanders",
+      "turn_count": 6,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "so i can pull up your account",
+      "turn_count": 7,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for albert sanders.",
+      "turn_count": 8,
+      "targets": [
+        "status_payment_method",
+        null,
+        "pull-up-account",
+        [
+          "albert sanders"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok. so i need to now verify your identity",
+      "turn_count": 9,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can you please give me your account id and order id?",
+      "turn_count": 10,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: ilhxesfyfq",
+      "turn_count": 11,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i can't see the order id",
+      "turn_count": 12,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it might be under order statement",
+      "turn_count": 13,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can you find it?",
+      "turn_count": 14,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh, yea, there it is!",
+      "turn_count": 15,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "5478568599",
+      "turn_count": 16,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "awesome",
+      "turn_count": 17,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 18,
+      "targets": [
+        "status_payment_method",
+        null,
+        "verify-identity",
+        [
+          "albert sanders",
+          "ilhxesfyfq",
+          "5478568599"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok your identity is verified. what is the shipping status of your order?",
+      "turn_count": 19,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it says out for delivery",
+      "turn_count": 20,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of out for delivery has been noted.",
+      "turn_count": 21,
+      "targets": [
+        "status_payment_method",
+        null,
+        "shipping-status",
+        [
+          "out for delivery"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "since your order is already out for delivery, i can't change the payment on this order, but a new payment method will apply to your future orders",
+      "turn_count": 22,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "would you still like to change it?",
+      "turn_count": 23,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yea, it's on my debit card and that's wrong. please switch it to my credit card",
+      "turn_count": 24,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with credit card.",
+      "turn_count": 25,
+      "targets": [
+        "status_payment_method",
+        null,
+        "update-order",
+        [
+          "credit card"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "done! your payment method is now updated to credit card for your future orders",
+      "turn_count": 26,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok, good to know",
+      "turn_count": 27,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with?",
+      "turn_count": 28,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "nope, i'm good",
+      "turn_count": 29,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a nice day then!",
+      "turn_count": 30,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

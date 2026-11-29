@@ -1,0 +1,495 @@
+{
+  "convo_id": 4047,
+  "scenario": {
+    "personal": {
+      "account_id": "esiuabitli",
+      "customer_name": "rodriguez domingo",
+      "member_level": "bronze",
+      "phone": "(227) 683-2638"
+    },
+    "order": {
+      "street_address": "7909 circle drive",
+      "full_address": "7909 circle drive  la fayette, wa 93399",
+      "city": "la fayette",
+      "num_products": "1",
+      "order_id": "8868019647",
+      "payment_method": "paypal",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'jacket', 'amount': 79, 'image_url': 'images/michael_kors-jacket.jpeg'}]",
+      "shipping_status": "out for delivery",
+      "state": "wa",
+      "zip_code": "93399"
+    },
+    "product": {
+      "names": [
+        "michael_kors jacket"
+      ],
+      "amounts": [
+        79
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_payment_method"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, how can I help you today?"
+    ],
+    [
+      "agent",
+      "hello?"
+    ],
+    [
+      "customer",
+      "Yes i ordered an item i looked today an seen that  my payment method y be wrong"
+    ],
+    [
+      "customer",
+      "is wron"
+    ],
+    [
+      "customer",
+      "wrong"
+    ],
+    [
+      "customer",
+      "so i would like to check the status of my order"
+    ],
+    [
+      "agent",
+      "ok, I can help you with that. May I have your name please?"
+    ],
+    [
+      "customer",
+      "sure its Rodriguez Domingo"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Rodriguez Domingo."
+    ],
+    [
+      "agent",
+      "Thanks, and how did you pay originally?"
+    ],
+    [
+      "customer",
+      "Through paypal"
+    ],
+    [
+      "action",
+      "A reason of paypal has been recorded."
+    ],
+    [
+      "agent",
+      "ok, thank you"
+    ],
+    [
+      "agent",
+      "Can I have your ZIP code, phone number and PIN number please?"
+    ],
+    [
+      "agent",
+      "Mr Domingo?"
+    ],
+    [
+      "customer",
+      "93399 is my zipcode  Phone Number: (227) 683-2638"
+    ],
+    [
+      "customer",
+      "yes i;m still here just trying to get all the info for you"
+    ],
+    [
+      "customer",
+      "pin is 3568"
+    ],
+    [
+      "agent",
+      "ok, I just need your PIN or username or password"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "perfect, thanks"
+    ],
+    [
+      "agent",
+      "how would you like to pay now?"
+    ],
+    [
+      "customer",
+      "debit card"
+    ],
+    [
+      "action",
+      "Account has been updated with debit card."
+    ],
+    [
+      "customer",
+      "card # 3758 4889 2390 3999 exp date is 12/23 cvv 344"
+    ],
+    [
+      "agent",
+      "OK, I've taken care of that and updated the system. Anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "that will be all, thank you!"
+    ],
+    [
+      "agent",
+      "perfect, have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        31
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hello?",
+      "turn_count": 2,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        32
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes i ordered an item i looked today an seen that  my payment method y be wrong",
+      "turn_count": 3,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "is wron",
+      "turn_count": 4,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "wrong",
+      "turn_count": 5,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "so i would like to check the status of my order",
+      "turn_count": 6,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, i can help you with that. may i have your name please?",
+      "turn_count": 7,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        54
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure its rodriguez domingo",
+      "turn_count": 8,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for rodriguez domingo.",
+      "turn_count": 9,
+      "targets": [
+        "status_payment_method",
+        "take_action",
+        "pull-up-account",
+        [
+          "rodriguez domingo"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks, and how did you pay originally?",
+      "turn_count": 10,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        50
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "through paypal",
+      "turn_count": 11,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of paypal has been recorded.",
+      "turn_count": 12,
+      "targets": [
+        "status_payment_method",
+        "take_action",
+        "record-reason",
+        [
+          "paypal"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, thank you",
+      "turn_count": 13,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        5
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i have your zip code, phone number and pin number please?",
+      "turn_count": 14,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        90
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "mr domingo?",
+      "turn_count": 15,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        43
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<zip_code> is my zipcode  phone number: <phone>",
+      "turn_count": 16,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes i;m still here just trying to get all the info for you",
+      "turn_count": 17,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "pin is 3568",
+      "turn_count": 18,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, i just need your pin or username or password",
+      "turn_count": 19,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        75
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 20,
+      "targets": [
+        "status_payment_method",
+        "take_action",
+        "verify-identity",
+        [
+          "93399",
+          "(227) 683-2638",
+          "3568"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "perfect, thanks",
+      "turn_count": 21,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        62
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how would you like to pay now?",
+      "turn_count": 22,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        54
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "debit card",
+      "turn_count": 23,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with debit card.",
+      "turn_count": 24,
+      "targets": [
+        "status_payment_method",
+        "take_action",
+        "update-account",
+        [
+          "debit card"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "card # 3758 4889 2390 3999 exp date is 12/23 cvv 344",
+      "turn_count": 25,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, i've taken care of that and updated the system. anything else i can help you with?",
+      "turn_count": 26,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        22
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that will be all, thank you!",
+      "turn_count": 27,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "perfect, have a great day!",
+      "turn_count": 28,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        25
+      ]
+    }
+  ]
+}

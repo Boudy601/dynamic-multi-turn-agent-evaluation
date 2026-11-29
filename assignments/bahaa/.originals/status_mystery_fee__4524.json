@@ -1,0 +1,706 @@
+{
+  "convo_id": 4524,
+  "scenario": {
+    "personal": {
+      "account_id": "f6blxkqvdk",
+      "customer_name": "alessandro phoenix",
+      "member_level": "guest",
+      "phone": "(236) 191-8987"
+    },
+    "order": {
+      "street_address": "0884 lincoln ave",
+      "full_address": "0884 lincoln ave  baltimore, mi 95460",
+      "city": "baltimore",
+      "num_products": "1",
+      "order_id": "3900929880",
+      "products": "[{'brand': 'guess', 'product_type': 'shirt', 'amount': 49, 'image_url': 'images/guess-shirt.jpeg'}]",
+      "shipping_status": "order received",
+      "state": "mi",
+      "zip_code": "95460"
+    },
+    "product": {
+      "names": [
+        "guess shirt"
+      ],
+      "amounts": [
+        49
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_mystery_fee"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I assist you today?"
+    ],
+    [
+      "customer",
+      "Hi there, I would like to check the status of my order. There seems to be an additional charge added and there is no explaination for it."
+    ],
+    [
+      "agent",
+      "What's your full name?"
+    ],
+    [
+      "customer",
+      "Alessandro Phoenix"
+    ],
+    [
+      "agent",
+      "Can I have your account and order IDs as well?"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Alessandro Phoenix."
+    ],
+    [
+      "customer",
+      "Account ID: F6BLXKQVDK"
+    ],
+    [
+      "customer",
+      "Order ID: 3900929880"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Thanks for that information, I've located your account with us."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "It looks like the charge is supposed to be there. What's your membership level Alessandro?"
+    ],
+    [
+      "customer",
+      "Guest"
+    ],
+    [
+      "agent",
+      "Got it, thanks."
+    ],
+    [
+      "customer",
+      "I should only have a charge for $49 for the order. My credit card is showing an extra $40."
+    ],
+    [
+      "agent",
+      "I think the charge is probably related to an issue we have been having with our supplier, and we've unfortunately had to apply an extra fee to all current orders."
+    ],
+    [
+      "agent",
+      "I won't be able to remove it, sorry about that."
+    ],
+    [
+      "customer",
+      "You shouldn't add charges to existing orders, just future orders."
+    ],
+    [
+      "customer",
+      "I would not have purchased the shirt otherwise."
+    ],
+    [
+      "agent",
+      "I understand your frustration."
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "I would like to refund the entire order, since its still in the order recieved status."
+    ],
+    [
+      "agent",
+      "I will need your username, email, and order ID please."
+    ],
+    [
+      "customer",
+      "aphoenix"
+    ],
+    [
+      "customer",
+      "apoenix@email.com"
+    ],
+    [
+      "customer",
+      "Order ID: 3900929880"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "I was able to locate your order."
+    ],
+    [
+      "agent",
+      "The available options for a refund are a gift card, paper check, refund credit card, or adding the value to your account."
+    ],
+    [
+      "agent",
+      "Which of those do you prefer?"
+    ],
+    [
+      "customer",
+      "Credit card would be great"
+    ],
+    [
+      "agent",
+      "Okay, I will just apply the refund to the card on file."
+    ],
+    [
+      "customer",
+      "Thank you"
+    ],
+    [
+      "action",
+      "Details of F6BLXKQVDK have been entered."
+    ],
+    [
+      "agent",
+      "You're welcome."
+    ],
+    [
+      "agent",
+      "Based on what you mentioned earlier, is the amount you were charged $89?"
+    ],
+    [
+      "customer",
+      "Yes"
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $89."
+    ],
+    [
+      "agent",
+      "I've refunded your credit card $89. I apologize for the inconvenience. Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "That is everything, thank you."
+    ],
+    [
+      "agent",
+      "Awesome, have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i assist you today?",
+      "turn_count": 1,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        94
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi there, i would like to check the status of my order. there seems to be an additional charge added and there is no explaination for it.",
+      "turn_count": 2,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what's your full name?",
+      "turn_count": 3,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        82
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "alessandro phoenix",
+      "turn_count": 4,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i have your account and order ids as well?",
+      "turn_count": 5,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        51
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for alessandro phoenix.",
+      "turn_count": 6,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "pull-up-account",
+        [
+          "alessandro phoenix"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: <account_id>",
+      "turn_count": 7,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 8,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 9,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "verify-identity",
+        [
+          "alessandro phoenix",
+          "f6blxkqvdk",
+          "3900929880"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks for that information, i've located your account with us.",
+      "turn_count": 10,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        51
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 11,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it looks like the charge is supposed to be there. what's your membership level alessandro?",
+      "turn_count": 12,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        76
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "guest",
+      "turn_count": 13,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "got it, thanks.",
+      "turn_count": 14,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        62
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i should only have a charge for $<amount> for the order. my credit card is showing an extra $40.",
+      "turn_count": 15,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i think the charge is probably related to an issue we have been having with our supplier, and we've unfortunately had to apply an extra fee to all current orders.",
+      "turn_count": 16,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        9
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i won't be able to remove it, sorry about that.",
+      "turn_count": 17,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you shouldn't add charges to existing orders, just future orders.",
+      "turn_count": 18,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would not have purchased the shirt otherwise.",
+      "turn_count": 19,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i understand your frustration.",
+      "turn_count": 20,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        96
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with?",
+      "turn_count": 21,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        66
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would like to refund the entire order, since its still in the order recieved status.",
+      "turn_count": 22,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i will need your username, email, and order id please.",
+      "turn_count": 23,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        37
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "aphoenix",
+      "turn_count": 24,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "apoenix@email.com",
+      "turn_count": 25,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 26,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 27,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "validate-purchase",
+        [
+          "aphoenix",
+          "apoenix@email.com",
+          "3900929880"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i was able to locate your order.",
+      "turn_count": 28,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        41
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the available options for a refund are a gift card, paper check, refund credit card, or adding the value to your account.",
+      "turn_count": 29,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        95
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "which of those do you prefer?",
+      "turn_count": 30,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        72
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "credit card would be great",
+      "turn_count": 31,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i will just apply the refund to the card on file.",
+      "turn_count": 32,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you",
+      "turn_count": 33,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of <account_id> have been entered.",
+      "turn_count": 34,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "enter-details",
+        [
+          "f6blxkqvdk"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome.",
+      "turn_count": 35,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        62
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "based on what you mentioned earlier, is the amount you were charged $89?",
+      "turn_count": 36,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        39
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 37,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a refund has been made for the amount of $89.",
+      "turn_count": 38,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "offer-refund",
+        [
+          "89"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i've refunded your credit card $89. i apologize for the inconvenience. is there anything else i can help you with today?",
+      "turn_count": 39,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        12
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that is everything, thank you.",
+      "turn_count": 40,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "awesome, have a great day!",
+      "turn_count": 41,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        11
+      ]
+    }
+  ]
+}

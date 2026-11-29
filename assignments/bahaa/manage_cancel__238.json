@@ -1,0 +1,420 @@
+{
+  "convo_id": 238,
+  "scenario": {
+    "personal": {
+      "account_id": "dilzaxelfd",
+      "customer_name": "rodriguez domingo",
+      "member_level": "gold",
+      "order_id": "0750097967",
+      "phone": "(920) 209-3285"
+    },
+    "order": {
+      "street_address": "1510 woodshore st",
+      "full_address": "1510 woodshore st  monterey, ny 72325",
+      "city": "monterey",
+      "num_products": "2",
+      "order_id": "0750097967",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'jacket', 'amount': 69, 'image_url': 'images/tommy_hilfiger-jacket.jpeg'}, {'brand': 'michael_kors', 'product_type': 'boots', 'amount': 64, 'image_url': 'images/michael_kors-boots.jpeg'}]",
+      "shipping_status": "delivered",
+      "state": "ny",
+      "zip_code": "72325"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger jacket",
+        "michael_kors boots"
+      ],
+      "amounts": [
+        69,
+        64
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_cancel"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, my name is James?  Can I have your name?"
+    ],
+    [
+      "customer",
+      "James,"
+    ],
+    [
+      "customer",
+      "I just placed an order and need to see about removing an item"
+    ],
+    [
+      "agent",
+      "I can help with that?  Can I have your full name or username?"
+    ],
+    [
+      "customer",
+      "Rodriguez Domingo"
+    ],
+    [
+      "action",
+      "Account for Rodriguez Domingo has been pulled up."
+    ],
+    [
+      "agent",
+      "I need your account ID and your order ID, Mr. Domingo."
+    ],
+    [
+      "customer",
+      "Account id is DILZAXELFD and order #0750097967 is"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Okay,  I need the order's shipping status."
+    ],
+    [
+      "customer",
+      "Shipping Status: Delivered"
+    ],
+    [
+      "action",
+      "Shipping status of Delivered has been noted."
+    ],
+    [
+      "agent",
+      "And what is your membership level?"
+    ],
+    [
+      "customer",
+      "Member Level: Gold"
+    ],
+    [
+      "action",
+      "Membership level of Gold has been noted."
+    ],
+    [
+      "agent",
+      "I can offer a refund now."
+    ],
+    [
+      "customer",
+      "That would be great!  How do I send the boots back?"
+    ],
+    [
+      "agent",
+      "You'll just need to call back to customer support to get a shipping label for the return. To process your refund right now, how much did the boots cost?"
+    ],
+    [
+      "customer",
+      "Got it, thanks. They were $64."
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $64."
+    ],
+    [
+      "agent",
+      "I've gone ahead and processed your $64 refund. Can I help you with anything else?"
+    ],
+    [
+      "customer",
+      "No that is all.  Thank you"
+    ],
+    [
+      "agent",
+      "Have a good day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, my name is james?  can i have your name?",
+      "turn_count": 1,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "james,",
+      "turn_count": 2,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i just placed an order and need to see about removing an item",
+      "turn_count": 3,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can help with that?  can i have your full name or username?",
+      "turn_count": 4,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "rodriguez domingo",
+      "turn_count": 5,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account for rodriguez domingo has been pulled up.",
+      "turn_count": 6,
+      "targets": [
+        "manage_cancel",
+        null,
+        "pull-up-account",
+        [
+          "rodriguez domingo"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i need your account id and your order id, mr. domingo.",
+      "turn_count": 7,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id is dilzaxelfd and order #0750097967 is",
+      "turn_count": 8,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 9,
+      "targets": [
+        "manage_cancel",
+        null,
+        "verify-identity",
+        [
+          "rodriguez domingo",
+          "dilzaxelfd",
+          "0750097967"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay,  i need the order's shipping status.",
+      "turn_count": 10,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "shipping status: delivered",
+      "turn_count": 11,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of delivered has been noted.",
+      "turn_count": 12,
+      "targets": [
+        "manage_cancel",
+        null,
+        "shipping-status",
+        [
+          "delivered"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and what is your membership level?",
+      "turn_count": 13,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "member level: gold",
+      "turn_count": 14,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of gold has been noted.",
+      "turn_count": 15,
+      "targets": [
+        "manage_cancel",
+        null,
+        "membership",
+        [
+          "gold"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can offer a refund now.",
+      "turn_count": 16,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that would be great!  how do i send the boots back?",
+      "turn_count": 17,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you'll just need to call back to customer support to get a shipping label for the return. to process your refund right now, how much did the boots cost?",
+      "turn_count": 18,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "got it, thanks. they were $64.",
+      "turn_count": 19,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a refund has been made for the amount of $64.",
+      "turn_count": 20,
+      "targets": [
+        "manage_cancel",
+        null,
+        "offer-refund",
+        [
+          "64"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i've gone ahead and processed your $64 refund. can i help you with anything else?",
+      "turn_count": 21,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that is all.  thank you",
+      "turn_count": 22,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a good day.",
+      "turn_count": 23,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-11-28T16:08:09+00:00"
+}

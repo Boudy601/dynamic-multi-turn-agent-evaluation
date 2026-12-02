@@ -1,0 +1,346 @@
+{
+  "convo_id": 1837,
+  "scenario": {
+    "personal": {
+      "account_id": "nqnmp15z4a",
+      "customer_name": "chloe zhang",
+      "member_level": "gold",
+      "phone": "(090) 699-6062"
+    },
+    "order": {
+      "street_address": "8734 brushwick dr",
+      "full_address": "8734 brushwick dr  newark, mi 54028",
+      "city": "newark",
+      "num_products": "1",
+      "order_id": "9922688261",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'boots', 'amount': 74, 'image_url': 'images/calvin_klein-boots.jpeg'}]",
+      "shipping_status": "in transit",
+      "state": "mi",
+      "zip_code": "54028"
+    },
+    "product": {
+      "names": [
+        "calvin_klein boots"
+      ],
+      "amounts": [
+        74
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_quantity"
+  },
+  "original": [
+    [
+      "agent",
+      "Welcome to AcmeBrands. How may I help?"
+    ],
+    [
+      "customer",
+      "Hi. I received a confirmation email for a product I ordered, but there were two products in the confirmation. I want to be sure I only have the one I ordered coming."
+    ],
+    [
+      "agent",
+      "OK. Let me check for you."
+    ],
+    [
+      "customer",
+      "thanks"
+    ],
+    [
+      "agent",
+      "May I have your full name or account ID"
+    ],
+    [
+      "customer",
+      "My name is Chloe Zhang"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Chloe Zhang."
+    ],
+    [
+      "agent",
+      "OK Chloe. I have pulled up your account. I now need both your Account ID and Order ID"
+    ],
+    [
+      "customer",
+      "My account Id is NQNMP15Z4A and my order ID is 9922688261"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Thanks. I have verified your identity."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "We double checked on our end and apologize that the email was wrong."
+    ],
+    [
+      "customer",
+      "Okay, great"
+    ],
+    [
+      "agent",
+      "You will only be charged for the one item. We apologize for the confusion."
+    ],
+    [
+      "customer",
+      "Thank you so much"
+    ],
+    [
+      "agent",
+      "Anything else I can help with?"
+    ],
+    [
+      "customer",
+      "No thank you."
+    ],
+    [
+      "agent",
+      "You're welcome, Chloe. Thanks for being our customer."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "welcome to acmebrands. how may i help?",
+      "turn_count": 1,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        72
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi. i received a confirmation email for a product i ordered, but there were two products in the confirmation. i want to be sure i only have the one i ordered coming.",
+      "turn_count": 2,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok. let me check for you.",
+      "turn_count": 3,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        51
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks",
+      "turn_count": 4,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your full name or account id",
+      "turn_count": 5,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        2
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my name is chloe zhang",
+      "turn_count": 6,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for chloe zhang.",
+      "turn_count": 7,
+      "targets": [
+        "status_quantity",
+        "take_action",
+        "pull-up-account",
+        [
+          "chloe zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok chloe. i have pulled up your account. i now need both your account id and order id",
+      "turn_count": 8,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        53
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my account id is <account_id> and my order id is <order_id>",
+      "turn_count": 9,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 10,
+      "targets": [
+        "status_quantity",
+        "take_action",
+        "verify-identity",
+        [
+          "chloe zhang",
+          "nqnmp15z4a",
+          "9922688261"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks. i have verified your identity.",
+      "turn_count": 11,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        32
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 12,
+      "targets": [
+        "status_quantity",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "we double checked on our end and apologize that the email was wrong.",
+      "turn_count": 13,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        34
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay, great",
+      "turn_count": 14,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you will only be charged for the one item. we apologize for the confusion.",
+      "turn_count": 15,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        8
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you so much",
+      "turn_count": 16,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "anything else i can help with?",
+      "turn_count": 17,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        66
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no thank you.",
+      "turn_count": 18,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome, chloe. thanks for being our customer.",
+      "turn_count": 19,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        14
+      ]
+    }
+  ]
+}

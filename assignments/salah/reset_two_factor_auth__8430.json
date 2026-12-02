@@ -1,0 +1,353 @@
+{
+  "convo_id": 8430,
+  "scenario": {
+    "personal": {
+      "customer_name": "crystal minh",
+      "member_level": "gold",
+      "phone": "(188) 172-9158",
+      "security_answer": "singh"
+    },
+    "order": {
+      "street_address": "1072 lincoln ave",
+      "full_address": "1072 lincoln ave  la fayette, tx 32554",
+      "city": "la fayette",
+      "state": "tx",
+      "zip_code": "32554"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "account_access",
+    "subflow": "reset_2fa"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I help you?"
+    ],
+    [
+      "customer",
+      "Hi, i wanted to check on my order but i cant."
+    ],
+    [
+      "customer",
+      "I lost my phone and cant do the two way authentication"
+    ],
+    [
+      "agent",
+      "Okay, I can help you reset that right now. To reset it, I will need to send a special code to your email. Can I have your full name?"
+    ],
+    [
+      "customer",
+      "Crystal Minh"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Crystal Minh."
+    ],
+    [
+      "agent",
+      "Thank you Crystal, may I have your email address to send the reset code?"
+    ],
+    [
+      "customer",
+      "I dont have that with me"
+    ],
+    [
+      "agent",
+      "That's okay! We can bypass that if you give me your PIN number, or I can ask you a security question: What is your mother’s maiden name?"
+    ],
+    [
+      "customer",
+      "Can i give you my new phone number?"
+    ],
+    [
+      "customer",
+      "Oh my mother's maiden name is Singh"
+    ],
+    [
+      "action",
+      "Details of Singh have been entered."
+    ],
+    [
+      "agent",
+      "Thank you! I will send the reset code to the email address saved on file, which is crystalm92@email.com."
+    ],
+    [
+      "customer",
+      "oh thanks i was confused on which account this is for"
+    ],
+    [
+      "agent",
+      "Also, to be safe, you should follow best practices for security. I will send you a link about security best practices right now."
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "customer",
+      "OK thanks i just got it"
+    ],
+    [
+      "agent",
+      "Great, is there anything else you need?"
+    ],
+    [
+      "customer",
+      "No thanks youve been great!"
+    ],
+    [
+      "agent",
+      "Thank you! Enjoy the rest of your day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i wanted to check on my order but i cant.",
+      "turn_count": 2,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i lost my phone and cant do the two way authentication",
+      "turn_count": 3,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i can help you reset that right now. to reset it, i will need to send a special code to your email. can i have your full name?",
+      "turn_count": 4,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "crystal minh",
+      "turn_count": 5,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for crystal minh.",
+      "turn_count": 6,
+      "targets": [
+        "reset_2fa",
+        null,
+        "pull-up-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you crystal, may i have your email address to send the reset code?",
+      "turn_count": 7,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i dont have that with me",
+      "turn_count": 8,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "that's okay! we can bypass that if you give me your pin number, or i can ask you a security question: what is your mother’s maiden name?",
+      "turn_count": 9,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can i give you my new phone number?",
+      "turn_count": 10,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh my mother's maiden name is singh",
+      "turn_count": 11,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of singh have been entered.",
+      "turn_count": 12,
+      "targets": [
+        "reset_2fa",
+        null,
+        "enter-details",
+        [
+          "singh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you! i will send the reset code to the email address saved on file, which is crystalm92@email.com.",
+      "turn_count": 13,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh thanks i was confused on which account this is for",
+      "turn_count": 14,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "also, to be safe, you should follow best practices for security. i will send you a link about security best practices right now.",
+      "turn_count": 15,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 16,
+      "targets": [
+        "reset_2fa",
+        null,
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok thanks i just got it",
+      "turn_count": 17,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, is there anything else you need?",
+      "turn_count": 18,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no thanks youve been great!",
+      "turn_count": 19,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you! enjoy the rest of your day!",
+      "turn_count": 20,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T18:13:16+00:00"
+}

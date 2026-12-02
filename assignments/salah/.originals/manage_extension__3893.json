@@ -1,0 +1,421 @@
+{
+  "convo_id": 3893,
+  "scenario": {
+    "personal": {
+      "account_id": "9grgjqccdq",
+      "customer_name": "crystal minh",
+      "member_level": "gold",
+      "phone": "(891) 360-2719"
+    },
+    "order": {
+      "street_address": "1322 kennedy st",
+      "full_address": "1322 kennedy st  san mateo, tx 95",
+      "city": "san mateo",
+      "order_id": "4630092900",
+      "state": "tx",
+      "zip_code": "95"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "manage_extension"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I help you today?"
+    ],
+    [
+      "customer",
+      "I would like to extend my premium subscription"
+    ],
+    [
+      "agent",
+      "May I have your full name and your account ID?"
+    ],
+    [
+      "customer",
+      "Crystal Minh"
+    ],
+    [
+      "customer",
+      "Account ID: 9GRGJQCCDQ"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Crystal Minh."
+    ],
+    [
+      "agent",
+      "And do you have an order ID?"
+    ],
+    [
+      "customer",
+      "Order ID: 4630092900"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Thank you. The subscription is $99 dollars for a year."
+    ],
+    [
+      "agent",
+      "Would you like to pay in full or put down a partial payment?"
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "customer",
+      "I should already have a subscription, I would just like to extend it because I need more time to raise funds"
+    ],
+    [
+      "agent",
+      "Ok, it will be $49 to extend the subscription."
+    ],
+    [
+      "action",
+      "Details of 49 have been entered."
+    ],
+    [
+      "customer",
+      "Will you consider extending the subscription free of charge"
+    ],
+    [
+      "agent",
+      "Would you like to enter a new credit card or use the card on the account?"
+    ],
+    [
+      "agent",
+      "No, we cannot offer that at this time. A minimum of 49 dollars is needed to extend the service."
+    ],
+    [
+      "customer",
+      "Can a manager help me with this?"
+    ],
+    [
+      "agent",
+      "Can you hold? I will send you to a manager shortly."
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "I can hold"
+    ],
+    [
+      "customer",
+      "I don't need help with anything else"
+    ],
+    [
+      "agent",
+      "Have a good day...a manager will assist you shortly."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        22
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would like to extend my premium subscription",
+      "turn_count": 2,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your full name and your account id?",
+      "turn_count": 3,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        91
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "crystal minh",
+      "turn_count": 4,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: <account_id>",
+      "turn_count": 5,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for crystal minh.",
+      "turn_count": 6,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "pull-up-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and do you have an order id?",
+      "turn_count": 7,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        66
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 8,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 9,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "verify-identity",
+        [
+          "crystal minh",
+          "9grgjqccdq",
+          "4630092900"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. the subscription is $99 dollars for a year.",
+      "turn_count": 10,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        54
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "would you like to pay in full or put down a partial payment?",
+      "turn_count": 11,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        33
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 12,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i should already have a subscription, i would just like to extend it because i need more time to raise funds",
+      "turn_count": 13,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, it will be $49 to extend the subscription.",
+      "turn_count": 14,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        20
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of 49 have been entered.",
+      "turn_count": 15,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "enter-details",
+        [
+          "49"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "will you consider extending the subscription free of charge",
+      "turn_count": 16,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "would you like to enter a new credit card or use the card on the account?",
+      "turn_count": 17,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        56
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no, we cannot offer that at this time. a minimum of 49 dollars is needed to extend the service.",
+      "turn_count": 18,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        51
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can a manager help me with this?",
+      "turn_count": 19,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can you hold? i will send you to a manager shortly.",
+      "turn_count": 20,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        4
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with today?",
+      "turn_count": 21,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        24
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i can hold",
+      "turn_count": 22,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i don't need help with anything else",
+      "turn_count": 23,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a good day...a manager will assist you shortly.",
+      "turn_count": 24,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        87
+      ]
+    }
+  ]
+}

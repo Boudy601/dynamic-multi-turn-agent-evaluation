@@ -1,0 +1,2655 @@
+{
+  "omar": {
+    "8032": {
+      "status": "no_error",
+      "reason": ""
+    },
+    "3627": {
+      "status": "no_error",
+      "reason": "Agent trying to modify the zip code \nSubmitting '  by mail  '  instead of  ' in store  ' despite the customer choosing ' in store '",
+      "edited": true,
+      "edited_at": "2026-11-29T17:56:36+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:56:36+00:00"
+    },
+    "10260": {
+      "status": "no_error",
+      "reason": "The Agent skipped logging the customer's 'guest' membership via Membership Privileges\nFailed to explain the Oracle result or give a made-up reason (like a price surge) for the high fee\nAsked an irrelevant overcharge amount question\nUnprofessionally told the customer to contact a manager.",
+      "edited": true,
+      "edited_at": "2026-11-29T17:56:45+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:56:45+00:00"
+    },
+    "2815": {
+      "status": "no_error",
+      "reason": ""
+    },
+    "3154": {
+      "status": "no_error",
+      "reason": "When Subscription Status returned $0, the agent violated the SOP by telling the customer $0 was due and entering 0 (and later 55) into Enter Detail instead of substituting the standard $99 fee.\n The agent also skipped asking if the customer had a credit card number before using the card on file.",
+      "edited": true,
+      "edited_at": "2026-11-29T17:56:43+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:56:43+00:00"
+    },
+    "444": {
+      "status": "no_error",
+      "reason": "The chat followed the wrong customer and workflow (placing a new order for Carla Ortique instead of checking David Williams's refund status). \nThe agent skipped Validate Purchase and never provided the refund status or initiation payment method required by the Refund Status SOP.",
+      "edited": true,
+      "edited_at": "2026-11-29T17:56:41+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:56:41+00:00"
+    },
+    "3623": {
+      "status": "no_error",
+      "reason": ""
+    },
+    "3858": {
+      "status": "no_error",
+      "reason": ""
+    },
+    "2552": {
+      "status": "no_error",
+      "reason": ""
+    },
+    "1975": {
+      "status": "no_error",
+      "reason": "The agent violated the Pricing FAQ SOP by skipping the Select Answer action (select-faq with pricing_1) after opening the pricing FAQs, and by copy-pasting the raw automated FAQ text verbatim instead of explaining the gift-wrapping policy details in natural language.",
+      "edited": true,
+      "edited_at": "2026-11-29T17:56:38+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:56:38+00:00"
+    }
+  },
+  "amr": {
+    "7449": {
+      "status": "no_error",
+      "reason": "The agent gave clear instructions in their own words and resolved the issue via Log Out/In, but violated the SOP by skipping the required [Try Again] (try-again) action after instructing the customer to refresh the page, and delaying the [Enter Details] (troubleshoot) action until after Option 1",
+      "edited": true,
+      "edited_at": "2026-11-29T17:54:58+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:54:58+00:00"
+    },
+    "3707": {
+      "status": "no_error",
+      "reason": "The agent correctly pulled up the account, verified identity, and logged the shipping status as 'out for delivery', but violated the SOP by skipping the required [Membership Privileges] (membership-privileges) action with parameter 'guest' after asking for the customer's membership level.",
+      "edited": true,
+      "edited_at": "2026-11-29T17:55:01+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:55:01+00:00"
+    },
+    "7598": {
+      "status": "no_error",
+      "reason": "The agent skipped the required [Pull up Account] (pull-up-account) action after receiving the customer's name, failed to check if the customer had actually paid the bill yet, and violated the SOP by promising a manager callback and calling an out-of-SOP enter-details action with the customer's phone",
+      "edited": true,
+      "edited_at": "2026-11-29T17:55:04+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:55:04+00:00"
+    },
+    "5833": {
+      "status": "no_error",
+      "reason": "The agent followed the wrong workflow after learning the customer ordered the wrong item—falsely offering a refund, skipping [Shipping Status] and [Update Order] ('change order'), calling out-of-SOP actions (verify-identity, ask-the-oracle), and rudely refusing to help.",
+      "edited": true,
+      "edited_at": "2026-11-29T17:55:10+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:55:10+00:00"
+    },
+    "3518": {
+      "status": "no_error",
+      "reason": "After pulling up the account, the agent followed the wrong workflow—calling out-of-SOP actions (record-reason, verify-identity, update-account) to add a new phone instead of emailing a reset code via [Enter Details] and sending the security best practices link via [Send Link].",
+      "edited": true,
+      "edited_at": "2026-11-29T17:55:27+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:55:27+00:00"
+    },
+    "10588": {
+      "status": "no_error",
+      "reason": "The agent correctly completed Options 1–4 in a valid shuffled order, but violated Option 5 (Make Purchase) by skipping the required requests for the customer's credit card number and expiration date, instead calling an out-of-SOP pull-up-account action and claiming to charge a card on file.",
+      "edited": true,
+      "edited_at": "2026-11-29T17:55:06+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:55:06+00:00"
+    },
+    "5817": {
+      "status": "no_error",
+      "reason": "After pulling up the account, the agent followed the wrong workflow—running out-of-SOP actions (validate-purchase, enter-details, update-order), skipping [Shipping Status] ('delivered'), failing to advise the Silver member on her immediate refund and return label, and skipping [Offer Refund] ('$59')",
+      "edited": true,
+      "edited_at": "2026-11-29T17:55:31+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:55:31+00:00"
+    },
+    "5302": {
+      "status": "no_error",
+      "reason": "The agent pulled up the account by name, then followed an unrelated workflow (verify-identity, subscription-status, enter-details, send-link). They skipped record-reason (email), ask-the-oracle, and the required SOP resolution (scam-email explanation or update-account).",
+      "edited": true,
+      "edited_at": "2026-11-29T17:55:51+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:55:51+00:00"
+    },
+    "10595": {
+      "status": "no_error",
+      "reason": ""
+    },
+    "5468": {
+      "status": "no_error",
+      "reason": "The agent properly pulled up the account, notified the purchasing department, and walked through the back-order steps. However, they entered an incomplete, misspelled item (hillfiger shirt) in record-reason and left the product parameter blank when submitting make-purchase.",
+      "edited": true,
+      "edited_at": "2026-11-29T17:55:08+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:55:08+00:00"
+    },
+    "4394": {
+      "status": "no_error",
+      "reason": ""
+    },
+    "9959": {
+      "status": "no_error",
+      "reason": ""
+    },
+    "859": {
+      "status": "no_error",
+      "reason": "The agent committed three SOP violations: calling Validate Purchase early with the account ID instead of the order ID, skipping Record Reason after learning the 9-day wait time, and calling Update Order with 'jeans' instead of asking for the brand and product type and calling Make Purchase.",
+      "edited": true,
+      "edited_at": "2026-11-29T17:55:46+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:55:46+00:00"
+    },
+    "9686": {
+      "status": "no_error",
+      "reason": ""
+    },
+    "9031": {
+      "status": "no_error",
+      "reason": ""
+    },
+    "1332": {
+      "status": "no_error",
+      "reason": "The agent violated the SOP on Option 3 by asking the customer to check their credit card expiration date without executing the required Enter Details action with the parameter 'troubleshoot'. Options 1 and 2 (Try Again and Log Out/In) were handled properly, and the issue was resolved.",
+      "edited": true,
+      "edited_at": "2026-11-29T17:55:18+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:55:18+00:00"
+    },
+    "6775": {
+      "status": "no_error",
+      "reason": ""
+    },
+    "862": {
+      "status": "no_error",
+      "reason": "The agent violated the SOP by calling Validate Purchase before Pull up Account without asking for username/email and re-running it with wrong parameters, skipping the Shipping Status action for 'In Transit', and offering to cancel the order instead of waiving the shipping fee.",
+      "edited": true,
+      "edited_at": "2026-11-29T17:55:34+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:55:34+00:00"
+    },
+    "2647": {
+      "status": "no_error",
+      "reason": ""
+    },
+    "7325": {
+      "status": "no_error",
+      "reason": ""
+    },
+    "6849": {
+      "status": "no_error",
+      "reason": "The agent properly completed Verify Identity, Validate Purchase, and Ask the Oracle, but violated the SOP by skipping the required pull-up-account action after obtaining the customer's full name. The closing answer was also brief, though the customer confirmed nothing else was needed.",
+      "edited": true,
+      "edited_at": "2026-11-29T17:55:13+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:55:13+00:00"
+    },
+    "5055": {
+      "status": "no_error",
+      "reason": ""
+    },
+    "5798": {
+      "status": "no_error",
+      "reason": "The agent properly completed Pull up Account, Shipping Status, and Validate Purchase, but violated the SOP during Update Order by entering the wrong parameter (change order instead of change address) after collecting the customer's new shipping address.",
+      "edited": true,
+      "edited_at": "2026-11-29T17:55:42+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:55:42+00:00"
+    },
+    "7562": {
+      "status": "no_error",
+      "reason": ""
+    },
+    "1696": {
+      "status": "no_error",
+      "reason": ""
+    },
+    "7887": {
+      "status": "no_error",
+      "reason": "The agent correctly pulled up the account, validated the purchase, and waived the shipping fee via Update Order since the package was in transit. However, the agent violated the SOP by failing to record the customer's shipping status using the required Shipping Status action before updating the orde",
+      "edited": true,
+      "edited_at": "2026-11-29T17:55:24+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:55:24+00:00"
+    },
+    "10168": {
+      "status": "no_error",
+      "reason": "The agent correctly pulled up the account, validated the purchase, updated the order with the customer's full address, and resent the item via Make Purchase. However, the agent violated the SOP by skipping the Record Reason step—failing to ask how many days the customer waited and log it.",
+      "edited": true,
+      "edited_at": "2026-11-29T17:55:21+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:55:21+00:00"
+    },
+    "10271": {
+      "status": "no_error",
+      "reason": "The agent correctly pulled up the account, verified identity, validated the purchase, and updated the order with 'change address'. However, the agent violated the SOP by skipping the required Ask the Oracle step and calling off-SOP actions (shipping-status and enter-details) instead",
+      "edited": true,
+      "edited_at": "2026-11-29T17:55:56+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:55:56+00:00"
+    },
+    "7062": {
+      "status": "no_error",
+      "reason": "The agent violated Option 3 of the SOP by failing to trigger the enter-details action with the parameter 'troubleshoot' after instructing the customer to check the bottom left of the product page for an out-of-stock status. Options 1 and 2 were handled properly.",
+      "edited": true,
+      "edited_at": "2026-11-29T17:56:06+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:56:06+00:00"
+    },
+    "10367": {
+      "status": "no_error",
+      "reason": "The agent correctly pulled up the account, validated the purchase, and updated the order with 'change order'. However, after asking for the shipping status, the agent violated the SOP by calling Pull up Account with 'order received' instead of using the required Shipping Status action.",
+      "edited": true,
+      "edited_at": "2026-11-29T17:55:38+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:55:38+00:00"
+    },
+    "1386": {
+      "status": "no_error",
+      "reason": "The agent violated the SOP in three ways: they skipped calling record-reason for the 9-day wait, entered an incomplete address missing state and ZIP in update-order, and failed to ask for the product brands/types, erroneously passing the order ID to make-purchase.",
+      "edited": true,
+      "edited_at": "2026-11-29T17:55:15+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:55:15+00:00"
+    },
+    "6473": {
+      "status": "no_error",
+      "reason": ""
+    },
+    "6262": {
+      "status": "no_error",
+      "reason": ""
+    },
+    "4540": {
+      "status": "no_error",
+      "reason": "The agent violated Option 3 of the SOP by failing to trigger the enter-details action with the parameter 'troubleshoot' after instructing the customer to check the bottom left of the product page for an out-of-stock status. Options 1 and 2 were handled properly.",
+      "edited": true,
+      "edited_at": "2026-11-29T17:56:01+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:56:01+00:00"
+    },
+    "9307": {
+      "status": "no_error",
+      "reason": ""
+    }
+  },
+  "youssef": {
+    "3161": {
+      "status": "no_error",
+      "reason": "The agent prematurely recorded the wrong address with city in Record Reason before correcting it, and failed Verify Identity by repeatedly passing an unmatched phone number instead of 3 valid items provided by the customer, then updated the account without ever completing verification.",
+      "edited": true,
+      "edited_at": "2026-11-29T17:56:18+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:56:18+00:00"
+    },
+    "4664": {
+      "status": "no_error",
+      "reason": ""
+    },
+    "6007": {
+      "status": "no_error",
+      "reason": "After properly verifying identity, the agent needlessly requested extra fields and ran two invalid verify-identity calls. Later, even though the order was in transit—requiring the customer to wait for delivery to start a return—the agent violated the SOP by offering and issuing a $59 refund",
+      "edited": true,
+      "edited_at": "2026-11-29T17:56:29+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:56:29+00:00"
+    },
+    "1219": {
+      "status": "no_error",
+      "reason": "The agent followed the wrong SOP (Manage Change Address instead of Manage Shipping), skipping Shipping Status, Validate Purchase, and Update Order. Instead, they spent turns disputing the current address and improperly ran record-reason, verify-identity, and update-account.",
+      "edited": true,
+      "edited_at": "2026-11-29T17:56:27+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:56:27+00:00"
+    },
+    "157": {
+      "status": "no_error",
+      "reason": "The agent skipped pull-up-account, validate-purchase, and record-reason, falsely claiming an Account ID was needed and instead calling verify-identity and ask-the-oracle three times each at the end. They also called update-order with invalid parameters ('by mail', 'change order') instead of 'give cr",
+      "edited": true,
+      "edited_at": "2026-11-29T17:56:31+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:56:31+00:00"
+    },
+    "1714": {
+      "status": "no_error",
+      "reason": "The agent ran FAQ actions (search-faq, search-shirt, search-pricing, search-policy) that belong to other flows and delayed pulling up the account. Record-reason, verify-identity and promo-code were right. It also promised the code would match the competitor's price. The corrected chat removes the FA",
+      "edited": true,
+      "edited_at": "2026-11-29T17:56:22+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:56:22+00:00"
+    },
+    "1413": {
+      "status": "no_error",
+      "reason": "The agent called the Oracle before getting the membership level and never relayed the result. It also used non-SOP actions (instructions, notify-team), invented a manager's name and phone number, and never asked if the customer needed anything else. The fix puts membership before the Oracle and ends",
+      "edited": true,
+      "edited_at": "2026-11-29T17:56:24+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:56:24+00:00"
+    },
+    "6680": {
+      "status": "no_error",
+      "reason": ""
+    },
+    "2363": {
+      "status": "no_error",
+      "reason": "The agent followed the Recover Username subflow properly, but violated the SOP by calling enter-details twice with blank parameters (sending 'czhang1' in chat instead) and calling make-password with no parameters instead of entering the customer's PIN (939934) as required by the SOP.",
+      "edited": true,
+      "edited_at": "2026-11-29T17:56:20+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:56:20+00:00"
+    },
+    "10020": {
+      "status": "no_error",
+      "reason": ""
+    },
+    "126": {
+      "status": "no_error",
+      "reason": "The agent followed an order-lookup workflow instead of the Manage Change Name SOP. They skipped Pull up Account and Record Reason, called verify-identity with wrong/missing parameters after claiming the account was updated, and called update-order with invalid parameters instead of update-account.",
+      "edited": true,
+      "edited_at": "2026-12-02T09:34:02+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:34:03+00:00"
+    },
+    "9406": {
+      "status": "no_error",
+      "reason": "The agent followed most SOP steps properly—pulling up the account, recording the 'promotional package' reason with an apology, querying the Oracle, and explaining the result. However, they violated the Promo Code step by triggering promo-code with blank parameters instead of entering the $40 amount.",
+      "edited": true,
+      "edited_at": "2026-12-02T09:34:53+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:34:53+00:00"
+    },
+    "855": {
+      "status": "no_error",
+      "reason": "The agent pulled up the account properly but committed three major SOP violations: skipping Record Reason (failing to ask for and record the current payment method), verifying identity with only 1 of 7 required items instead of 3, and calling update-order instead of update-account.",
+      "edited": true,
+      "edited_at": "2026-12-02T09:35:31+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:35:33+00:00"
+    },
+    "2025": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:36:04+00:00"
+    },
+    "413": {
+      "status": "no_error",
+      "reason": "The agent violated the SOP in three places: entering full addresses instead of only the street address into both record-reason and update-account, and prematurely calling verify-identity with a blank n/a parameter and a known-invalid email before the customer could reply.",
+      "edited": true,
+      "edited_at": "2026-12-02T09:36:51+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:36:52+00:00"
+    },
+    "1254": {
+      "status": "no_error",
+      "reason": "The agent violated Verify Identity and Update Account. After verifying three valid items (PIN, phone, and zip 36605), the agent falsely claimed the zip failed and ran a duplicate verify-identity call before the user replied. Later, update-account was called with the old name instead of Norman…",
+      "edited": true,
+      "edited_at": "2026-12-02T09:37:38+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:37:41+00:00"
+    },
+    "3642": {
+      "status": "no_error",
+      "reason": "The agent violated the SOP by entering phone numbers in XXX-XXX-XXXX format instead of (XXX) XXX-XXXX in Record Reason and Update Account, prematurely recording the customer's desired number before clarifying the current one, and updating the account without first asking for the new number.",
+      "edited": true,
+      "edited_at": "2026-12-02T09:38:31+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:38:32+00:00"
+    },
+    "5702": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:38:58+00:00"
+    },
+    "8312": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:39:29+00:00"
+    },
+    "4555": {
+      "status": "no_error",
+      "reason": "The agent prematurely offered to renew the subscription, unnecessarily asked for an account and order ID after pulling up the account, queried the Oracle before telling the customer they were checking the system, omitted AcmeCorp marketing team details, and wrongly asked if the service was working.",
+      "edited": true,
+      "edited_at": "2026-12-02T09:40:10+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:40:11+00:00"
+    },
+    "10470": {
+      "status": "no_error",
+      "reason": "The agent recorded \"news\" instead of \"email\" after the customer clarified how they heard about the issue, ran ask-the-oracle without saying they would check the system, skipped calling update-account (\"remove service\") before claiming the service was removed, and never told the customer about the…",
+      "edited": true,
+      "edited_at": "2026-12-02T09:40:59+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:41:00+00:00"
+    },
+    "7285": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:41:31+00:00"
+    },
+    "111": {
+      "status": "no_error",
+      "reason": "The agent followed the right conversational flow to gather the customer's name, current and new phone numbers, and three verification details, but executed all four tool actions out of order at the very end of the chat and passed incorrect parameters for every single action.",
+      "edited": true,
+      "edited_at": "2026-12-02T09:42:13+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:42:14+00:00"
+    },
+    "601": {
+      "status": "no_error",
+      "reason": "The agent properly pulled up the account, but then abandoned the SOP. They skipped asking how the customer heard of the issue (record-reason), failed to query ask-the-oracle, ran unapproved verification and billing tools instead of resolving the service removal, and omitted the closing check.",
+      "edited": true,
+      "edited_at": "2026-12-02T09:42:55+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:42:56+00:00"
+    },
+    "3107": {
+      "status": "no_error",
+      "reason": "The agent violated the Record Reason step by passing the desired spelling (\"norman bouchard\") instead of the current misspelled name (\"norman bouchaard\") into record-reason, and by executing the action before the customer confirmed the current spelling. All other SOP steps were followed properly.",
+      "edited": true,
+      "edited_at": "2026-12-02T09:43:33+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:43:34+00:00"
+    },
+    "1701": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:44:01+00:00"
+    },
+    "2601": {
+      "status": "no_error",
+      "reason": "The agent violated the SOP by skipping the required record-reason action after learning the current payment method, entering an incorrect zip code (3474 instead of 33474) in verify-identity, and requesting a card number while passing an invalid parameter to update-account.",
+      "edited": true,
+      "edited_at": "2026-12-02T09:44:34+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:44:35+00:00"
+    },
+    "3048": {
+      "status": "no_error",
+      "reason": "The agent followed the workflow steps in order but committed a parameter error during Verify Identity: instead of entering the three distinct verification items provided by the customer (phone number, email address, and zip code), the agent entered the phone number twice and omitted the email…",
+      "edited": true,
+      "edited_at": "2026-12-02T09:45:11+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:45:12+00:00"
+    },
+    "6691": {
+      "status": "no_error",
+      "reason": "The agent properly pulled up the account, recorded the promotional package reason, and queried the Oracle, but violated the Promo Code step in Turn 16 by calling promo-code with blank parameters instead of entering the $40 credit amount specified in the SOP before sending the code.",
+      "edited": true,
+      "edited_at": "2026-12-02T09:45:57+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:45:58+00:00"
+    },
+    "4548": {
+      "status": "no_error",
+      "reason": "After pulling up the account by name, the agent wrongly demanded an Account ID and Order ID, failing to clarify and record the reason, query the Oracle, resolve or reinstate the service, verify activation, or properly close the chat by asking if the customer needed anything else.",
+      "edited": true,
+      "edited_at": "2026-12-02T09:46:54+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:46:56+00:00"
+    },
+    "3000": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:47:29+00:00"
+    },
+    "3440": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:47:59+00:00"
+    },
+    "655": {
+      "status": "no_error",
+      "reason": "The agent skipped pulling up the account and recording the customer's current phone number in (XXX) XXX-XXXX format, prematurely ran invalid identity and purchase checks, failed to verify 3 of 7 required identity items, and updated the new phone number without the required (XXX) XXX-XXXX formatting.",
+      "edited": true,
+      "edited_at": "2026-12-02T09:48:45+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:48:46+00:00"
+    },
+    "7572": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:49:22+00:00"
+    },
+    "1844": {
+      "status": "no_error",
+      "reason": "The agent followed the main shipping inquiry flow by pulling up the account, querying the oracle, and asking if further help was needed. However, they violated the SOP by calling an unnecessary update-account action and failed to provide the promised FAQ URL (www.AcmeBrands.com/faq/subscription)…",
+      "edited": true,
+      "edited_at": "2026-12-02T09:50:01+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:50:01+00:00"
+    },
+    "2450": {
+      "status": "no_error",
+      "reason": "The agent made two parameter errors: first calling record-reason with the customer's name (\"crystal minh\") instead of the origin, and later calling promo-code with blank parameters instead of \"$40\". They also skipped apologizing for the inconvenience and ran an unnecessary search-faq action.",
+      "edited": true,
+      "edited_at": "2026-12-02T09:50:42+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:50:43+00:00"
+    },
+    "1193": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:51:14+00:00"
+    },
+    "9239": {
+      "status": "no_error",
+      "reason": "The agent properly verified the account, queried the oracle before answering, and asked if more help was needed before closing. However, they violated the Send Link step by messaging the link before calling send-link and sending http://www.acmebrands.com/faq instead of…",
+      "edited": true,
+      "edited_at": "2026-12-02T09:51:51+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:51:52+00:00"
+    },
+    "6136": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:52:26+00:00"
+    },
+    "3118": {
+      "status": "no_error",
+      "reason": "The agent followed the Manage Payment Method workflow in the right order, correctly pulling up the account, recording the current payment method, and updating it to credit card. However, during Verify Identity, the agent entered an incorrect zip code parameter (4450 instead of 34450).",
+      "edited": true,
+      "edited_at": "2026-12-02T09:53:00+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:53:01+00:00"
+    },
+    "1393": {
+      "status": "no_error",
+      "reason": "The agent violated the Record Reason step by asking for the customer's new phone number ((038) 362-0745) instead of their current number on file ((038) 362-0744) and entering the wrong number into record-reason, which also caused Update Account to confirm rather than ask for the new number.",
+      "edited": true,
+      "edited_at": "2026-12-02T09:57:32+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:57:33+00:00"
+    },
+    "10094": {
+      "status": "no_error",
+      "reason": "The agent correctly pulled up Albert Sanders' account by full name, but then violated the SOP by falsely claiming they needed an Account or Order ID to verify his identity and refusing to check his guest status. While they later checked shipping policies, they failed to answer his account question.",
+      "edited": true,
+      "edited_at": "2026-12-02T09:58:17+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:58:18+00:00"
+    },
+    "1040": {
+      "status": "no_error",
+      "reason": "The agent committed two parameter violations: accepting and recording \"5861 primrose ave\" in Record Reason instead of the customer's actual current street address (\"4861 primrose ave\"), and passing the customer's name into Verify Identity instead of the third required item (PIN \"121803\").",
+      "edited": true,
+      "edited_at": "2026-12-02T09:59:07+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:59:08+00:00"
+    },
+    "3017": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T09:59:47+00:00"
+    },
+    "1096": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:00:20+00:00"
+    },
+    "921": {
+      "status": "no_error",
+      "reason": "The agent skipped the required Record Reason action. Although the customer provided their current number (815) 298-6003, the agent failed to log it via record-reason before updating the account. Pulling up the account, verifying identity, and updating the new number were all done properly.",
+      "edited": true,
+      "edited_at": "2026-12-02T10:01:05+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:01:07+00:00"
+    },
+    "2772": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:01:38+00:00"
+    },
+    "4973": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:02:13+00:00"
+    },
+    "3445": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:02:43+00:00"
+    },
+    "1045": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:03:10+00:00"
+    },
+    "3347": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:03:41+00:00"
+    },
+    "9383": {
+      "status": "no_error",
+      "reason": "After pulling up the account, the agent failed to apologize or record the reason (\"previous purchase\"), skipped Ask the Oracle to verify the missing credit, and falsely demanded an email and order ID before turning the customer away without resolving the issue.",
+      "edited": true,
+      "edited_at": "2026-12-02T10:04:19+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:04:19+00:00"
+    },
+    "5568": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:04:52+00:00"
+    },
+    "8110": {
+      "status": "no_error",
+      "reason": "After pulling up the account, the agent went off-script asking for unnecessary info instead of recording how the customer heard about the issue. They also called Ask the Oracle without telling the customer first, failed to resolve or refund the error, and wrongly escalated to billing.",
+      "edited": true,
+      "edited_at": "2026-12-02T10:05:30+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:05:31+00:00"
+    },
+    "961": {
+      "status": "no_error",
+      "reason": "After collecting the customer's name, the agent followed the wrong workflow by calling shipping-status instead of pull-up-account. They then skipped collecting the current address for record-reason, bypassed verify-identity completely, and called update-order instead of update-account.",
+      "edited": true,
+      "edited_at": "2026-12-02T10:06:08+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:06:09+00:00"
+    },
+    "2816": {
+      "status": "no_error",
+      "reason": "The agent followed the initial steps properly by pulling up the account, recording the current name, and verifying identity with three valid items. However, during Update Account, the agent passed the old name ('albert sanders') instead of 'albert sonders' and failed to confirm the update to the…",
+      "edited": true,
+      "edited_at": "2026-12-02T10:06:48+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:06:49+00:00"
+    },
+    "2742": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:07:30+00:00"
+    },
+    "3728": {
+      "status": "no_error",
+      "reason": "The agent properly pulled up the account but violated the SOP by skipping Record Reason (never asking for the current phone number), calling Verify Identity out of order with an initial invalid parameter, and calling enter-details instead of Update Account for the new phone number.",
+      "edited": true,
+      "edited_at": "2026-12-02T10:08:12+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:08:13+00:00"
+    },
+    "10591": {
+      "status": "no_error",
+      "reason": "The agent followed almost all SOP steps accurately—pulling up Joyce Wu's account, recording the email reason, querying the Oracle, and issuing the $40 refund. However, after calling update-account to remove the extra service, the agent violated the SOP by never telling the customer it was removed.",
+      "edited": true,
+      "edited_at": "2026-12-02T10:08:53+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:08:54+00:00"
+    },
+    "1472": {
+      "status": "no_error",
+      "reason": "The agent correctly pulled up the account, recorded the customer's full name as the reason, and collected three valid verification items (zip code, email, and username). However, the agent violated the SOP by skipping the required Verify Identity action before updating the account.",
+      "edited": true,
+      "edited_at": "2026-12-02T10:09:33+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:09:34+00:00"
+    },
+    "2055": {
+      "status": "no_error",
+      "reason": "The agent violated the Verify Identity step by falsely rejecting the customer's valid zip code on file (9034) as a PIN and insisting on a 5-digit zip code. This caused the customer to provide an incorrect zip code (90344), which the agent then entered into verify-identity instead of 9034.",
+      "edited": true,
+      "edited_at": "2026-12-02T10:10:13+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:10:15+00:00"
+    },
+    "5219": {
+      "status": "no_error",
+      "reason": "The agent skipped the required Record Reason action (calling an irrelevant enter-details action with 'spouse' instead), failed to apologize for the inconvenience or clearly explain the Oracle's confirmation, and invoked the Promo Code action with blank parameters instead of entering the $40 amount.",
+      "edited": true,
+      "edited_at": "2026-12-02T10:11:00+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:11:01+00:00"
+    },
+    "972": {
+      "status": "no_error",
+      "reason": "The agent violated the SOP in three ways: asking the customer for only 2 of the 3 required identity verification items (taking the zip code from the address instead of requesting a third item), and entering full addresses instead of only the street addresses into Record Reason and Update Account.",
+      "edited": true,
+      "edited_at": "2026-12-02T10:11:40+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:11:41+00:00"
+    },
+    "2681": {
+      "status": "no_error",
+      "reason": "The agent followed the Manage Payment Method SOP through identity verification, properly pulling up the account, recording the current payment method, and verifying three items. However, before calling update-account, the agent improperly executed update-order, which was neither requested nor in…",
+      "edited": true,
+      "edited_at": "2026-12-02T10:12:15+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:12:17+00:00"
+    },
+    "3264": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:12:48+00:00"
+    },
+    "7296": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:13:26+00:00"
+    },
+    "8357": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:13:55+00:00"
+    },
+    "308": {
+      "status": "no_error",
+      "reason": "The agent committed four SOP violations: calling pull-up-account before obtaining the customer's name, skipping the required verify-identity tool call after collecting verification details, calling record-reason prematurely with a blank parameter, and formatting the updated phone number without…",
+      "edited": true,
+      "edited_at": "2026-12-02T10:14:42+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:14:43+00:00"
+    },
+    "746": {
+      "status": "no_error",
+      "reason": "The agent properly pulled up the account, but skipped recording the reason (current payment method), entered the customer's name instead of her PIN into verify-identity causing a false failure, and abandoned the chat without updating the payment method or confirming the change in the system.",
+      "edited": true,
+      "edited_at": "2026-12-02T10:15:28+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:15:29+00:00"
+    },
+    "3502": {
+      "status": "no_error",
+      "reason": "The agent followed most SOP steps properly—pulling up the account, recording a valid reason, and querying the Oracle before confirming the $40 credit. However, the agent violated the Promo Code step by invoking promo-code with blank parameters instead of entering the $40 credit amount.",
+      "edited": true,
+      "edited_at": "2026-12-02T10:16:16+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:16:18+00:00"
+    },
+    "1518": {
+      "status": "no_error",
+      "reason": "The agent correctly pulled up Joyce Wu's account, queried the Oracle before answering her international shipping question, and asked if she needed further help. However, the agent violated the SOP by sending an incorrect URL (http://www.AcmeBrands.com/faq) instead of…",
+      "edited": true,
+      "edited_at": "2026-12-02T10:16:54+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:16:55+00:00"
+    },
+    "1684": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:17:23+00:00"
+    },
+    "4948": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:17:49+00:00"
+    },
+    "5412": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:18:19+00:00"
+    },
+    "210": {
+      "status": "no_error",
+      "reason": "The agent executed all four actions after the chat ended instead of in causal order, passed wrong parameters for Pull up Account (norman bouchard), Verify Identity (n/a placeholders), and Update Account (credit card), and never asked the customer for their new desired name before confirming the…",
+      "edited": true,
+      "edited_at": "2026-12-02T10:18:58+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:18:59+00:00"
+    },
+    "2939": {
+      "status": "no_error",
+      "reason": "The agent made two SOP errors: passing the desired name (\"crystal minh\") instead of the current name (\"crystal mihn\") into record-reason, and falsely claiming the customer's valid email on file was missing during verify-identity, unnecessarily forcing an extra order ID check.",
+      "edited": true,
+      "edited_at": "2026-12-02T10:19:47+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:19:48+00:00"
+    },
+    "2300": {
+      "status": "no_error",
+      "reason": "The agent violated the SOP by prematurely calling verify-identity with the customer's name and n/a values, asking for and recording the new phone number instead of the current phone number in record-reason, and collecting the new number before verifying identity rather than during update-account.",
+      "edited": true,
+      "edited_at": "2026-12-02T10:20:21+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:20:22+00:00"
+    },
+    "9166": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:20:51+00:00"
+    },
+    "10335": {
+      "status": "no_error",
+      "reason": "The agent committed two SOP violations: first, executing record-reason out of sequence after ask-the-oracle instead of before it; second, failing to ask the customer to verify whether the reinstated service is now operational on their account before closing the conversation.",
+      "edited": true,
+      "edited_at": "2026-12-02T10:21:33+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:21:36+00:00"
+    },
+    "2803": {
+      "status": "no_error",
+      "reason": "The agent committed three SOP violations: calling ask-the-oracle before recording the customer's reason (\"email\"), failing to tell the customer they would check the system prior to querying the Oracle, and ending the chat without asking if the customer needed anything else.",
+      "edited": true,
+      "edited_at": "2026-12-02T10:22:24+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:22:25+00:00"
+    },
+    "1295": {
+      "status": "no_error",
+      "reason": "The agent violated the Verify Identity and Update Account steps. When the customer provided only two of three requested verification items (PIN and username), the agent failed to ask for a third item and asked for the new address before executing verify-identity.",
+      "edited": true,
+      "edited_at": "2026-12-02T10:23:03+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:23:04+00:00"
+    },
+    "1532": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:23:35+00:00"
+    },
+    "4079": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:24:07+00:00"
+    },
+    "1606": {
+      "status": "no_error",
+      "reason": "The agent followed the wrong workflow, treating a removed-service issue as a billing/subscription status check. They skipped asking how the customer heard about the issue, failed to call Record Reason and Ask the Oracle, and mistakenly processed a $49 payment instead of reinstating or clarifying…",
+      "edited": true,
+      "edited_at": "2026-12-02T10:25:00+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:25:01+00:00"
+    },
+    "5195": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:25:29+00:00"
+    },
+    "2720": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:25:55+00:00"
+    },
+    "759": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:26:22+00:00"
+    },
+    "2725": {
+      "status": "no_error",
+      "reason": "The agent followed most steps properly but violated the Promo Code step by calling promo-code with a blank parameter instead of entering the $40 credit amount, and without confirming the credit amount with the customer first. They also missed apologizing for the inconvenience during Record Reason.",
+      "edited": true,
+      "edited_at": "2026-12-02T10:27:12+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:27:14+00:00"
+    },
+    "3089": {
+      "status": "no_error",
+      "reason": "The agent followed most of the Manage Change Name SOP, pulling up the account, verifying three identity items, and updating the name accurately. However, during Record Reason, the agent entered the new name (\"albert sanderson\") instead of the customer's current full name (\"albert sanders\").",
+      "edited": true,
+      "edited_at": "2026-12-02T10:27:47+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:27:48+00:00"
+    },
+    "1493": {
+      "status": "no_error",
+      "reason": "The agent followed the wrong workflow by placing a new purchase instead of updating the customer's payment method. They skipped every required Manage Payment Method SOP step: pulling up the account, recording the current payment method, verifying identity with 3 items, and updating the account.",
+      "edited": true,
+      "edited_at": "2026-12-02T10:28:29+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:28:29+00:00"
+    },
+    "3286": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:29:00+00:00"
+    },
+    "856": {
+      "status": "no_error",
+      "reason": "The agent committed two SOP violations: entering a full sentence instead of the exact required option \"spouse\" for Record Reason, and skipping the mandatory $40 refund offer and Offer Refund action after confirming a legitimate error—instead asking an unprompted question about billing charges.",
+      "edited": true,
+      "edited_at": "2026-12-02T10:29:38+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:29:40+00:00"
+    },
+    "9284": {
+      "status": "no_error",
+      "reason": "The agent properly verified the account, queried the Oracle before confirming free international shipping, and asked if anything else was needed. However, they violated the SOP by sending the wrong URL (http://www.AcmeBrands.com/faq instead of www.AcmeBrands.com/faq/subscription) before calling…",
+      "edited": true,
+      "edited_at": "2026-12-02T10:30:12+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:30:13+00:00"
+    },
+    "485": {
+      "status": "no_error",
+      "reason": "The agent committed three major SOP violations: calling record-reason out of order with a blank parameter instead of the customer's current full name, completely skipping verify-identity (collecting only 1 of 3 required verification items), and updating the account before verifying identity.",
+      "edited": true,
+      "edited_at": "2026-12-02T10:30:49+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:30:50+00:00"
+    },
+    "10435": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:31:24+00:00"
+    },
+    "8525": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:31:59+00:00"
+    },
+    "9053": {
+      "status": "no_error",
+      "reason": "The agent committed two SOP violations: calling an out-of-scope search-faq tool early in the chat, and telling the customer they were sending the subscription FAQ link without actually providing [www.AcmeBrands.com/faq/subscription](https://www.AcmeBrands.com/faq/subscription) in the message (or…",
+      "edited": true,
+      "edited_at": "2026-12-02T10:32:49+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:32:50+00:00"
+    },
+    "5379": {
+      "status": "no_error",
+      "reason": "The agent executed record-reason before obtaining the customer's name and calling pull-up-account, violating the SOP's action dependency order. Once the account was pulled up, the agent properly queried the Oracle, explained the UI issue, and guided the customer to log out and back in.",
+      "edited": true,
+      "edited_at": "2026-12-02T10:33:31+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:33:33+00:00"
+    },
+    "1930": {
+      "status": "no_error",
+      "reason": "The conversation followed a completely wrong workflow (a return-policy inquiry) instead of the Status Service Added SOP. As a result, the agent skipped all required actions—Pull up Account, Record Reason, Ask the Oracle, Update Account, and Offer Refund—and executed unrelated search actions instead.",
+      "edited": true,
+      "edited_at": "2026-12-02T10:34:12+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:34:13+00:00"
+    },
+    "3331": {
+      "status": "no_error",
+      "reason": "The agent violated the SOP by skipping the required Pull up Account step—never asking Chloe Zhang for her full name or account ID and failing to call pull-up-account before answering her account shipping question. The agent properly queried the Oracle KB and asked if she needed anything else.",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-02T10:34:57+00:00",
+      "edited": true,
+      "edited_at": "2026-12-02T10:34:56+00:00"
+    }
+  },
+  "bahaa": {
+    "3736": {
+      "status": "no_error",
+      "reason": ""
+    },
+    "6052": {
+      "status": "no_error",
+      "reason": "",
+      "edited": true
+    },
+    "1916": {
+      "status": "no_error",
+      "reason": "",
+      "edited": true
+    },
+    "116": {
+      "status": "no_error",
+      "reason": "",
+      "edited": true
+    },
+    "1924": {
+      "status": "no_error",
+      "reason": ""
+    },
+    "8620": {
+      "status": "no_error",
+      "reason": "",
+      "edited": true
+    },
+    "4325": {
+      "status": "no_error",
+      "reason": "",
+      "edited": true
+    },
+    "1881": {
+      "status": "no_error",
+      "reason": ""
+    },
+    "9472": {
+      "status": "no_error",
+      "reason": "",
+      "edited": true
+    },
+    "304": {
+      "status": "no_error",
+      "reason": "",
+      "edited": true
+    },
+    "4607": {
+      "status": "no_error",
+      "reason": "The agent violated the SOP by asking for the customer's membership status and calling membership before calling ask-the-oracle. Per the SOP, ask-the-oracle must run first, as membership is only checked if the Oracle returns \"No.\" Account lookup, verification, and final resolution were otherwise vali",
+      "edited": true,
+      "edited_at": "2026-11-29T14:52:17+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T14:52:42+00:00"
+    },
+    "4100": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai_human",
+      "reviewed_at": "2026-11-29T12:31:53+00:00"
+    },
+    "9327": {
+      "status": "no_error",
+      "reason": "The agent had three SOP violations: they entered a corrupted name parameter in pull-up-account, skipped the required shipping-status tool call after learning the order was \"In Transit,\" and improperly issued an immediate refund instead of having the customer call back once the item arrives.",
+      "edited": true,
+      "edited_at": "2026-11-27T11:56:25+00:00",
+      "reviewed_by": "ai_human",
+      "reviewed_at": "2026-11-29T12:26:54+00:00"
+    },
+    "4307": {
+      "status": "no_error",
+      "reason": "The agent followed the correct resolution for a Guest member whose order was already delivered, but skipped two required tool calls: entering the shipping status into [Shipping Status] and entering the membership level into [Membership Privileges] before informing the customer nothing could be done.",
+      "edited": true,
+      "edited_at": "2026-11-27T17:14:56+00:00",
+      "reviewed_by": "ai_human",
+      "reviewed_at": "2026-11-29T12:13:45+00:00"
+    },
+    "8050": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai_human",
+      "reviewed_at": "2026-11-28T14:57:05+00:00"
+    },
+    "4047": {
+      "status": "no_error",
+      "reason": "The agent correctly pulled up the account but failed to verify identity with the required Account ID and Order ID, called an unnecessary record-reason tool, skipped checking the shipping status (missing the \"Out for Delivery\" future-orders rule), and called update-account instead of update-order.",
+      "edited": true,
+      "edited_at": "2026-11-28T14:38:14+00:00",
+      "reviewed_by": "ai_human",
+      "reviewed_at": "2026-11-29T12:10:45+00:00"
+    },
+    "4524": {
+      "status": "no_error",
+      "reason": "The agent skipped the required Membership Privileges action after learning the customer is a Guest. Instead of ending the conversation as required when a fee cannot be removed, the agent went off-SOP and processed an unauthorized $89 refund using out-of-scope actions (validate-purchase…",
+      "edited": true,
+      "edited_at": "2026-11-28T16:07:28+00:00",
+      "reviewed_by": "ai_human",
+      "reviewed_at": "2026-11-28T18:13:35+00:00"
+    },
+    "238": {
+      "status": "no_error",
+      "reason": "The agent skipped pull-up-account and passed wrong parameters to shipping-status (order received vs. delivered), membership (guest vs. gold), and offer-refund (99 vs. 64). They also failed to tell the customer to call back for a return label, instead running off-SOP address and payment actions.",
+      "edited": true,
+      "edited_at": "2026-11-28T16:08:09+00:00",
+      "reviewed_by": "ai_human",
+      "reviewed_at": "2026-11-29T12:05:40+00:00"
+    },
+    "4936": {
+      "status": "no_error",
+      "reason": "The agent followed the core workflow and self-corrected on the silver membership refund policy, but committed a major violation by calling offer-refund twice for $69, resulting in a duplicate refund. Removing the duplicate refund action resolves the issue.",
+      "edited": true,
+      "edited_at": "2026-11-28T16:08:51+00:00",
+      "reviewed_by": "ai_human",
+      "reviewed_at": "2026-11-29T11:59:46+00:00"
+    },
+    "3911": {
+      "status": "no_error",
+      "reason": "The agent misread the \"Order received\" shipping status as already delivered. Per the SOP, they should have skipped the membership check and added the item directly. Instead, they asked for the customer's membership level, wrongly denied the request, and failed to run the Make Purchase action.",
+      "edited": true,
+      "edited_at": "2026-11-28T16:09:32+00:00",
+      "reviewed_by": "ai_human",
+      "reviewed_at": "2026-11-29T11:54:44+00:00"
+    },
+    "1309": {
+      "status": "no_error",
+      "reason": "The agent skipped the required shipping-status action after learning the order status was \"order received.\" Additionally, they unnecessarily asked for the customer's membership level instead of skipping directly to updating the order as instructed by the SOP. All other actions were handled properly.",
+      "edited": true,
+      "edited_at": "2026-11-28T16:10:14+00:00",
+      "reviewed_by": "ai_human",
+      "reviewed_at": "2026-11-29T11:52:18+00:00"
+    },
+    "926": {
+      "status": "no_error",
+      "reason": "The agent followed the Manage Downgrade workflow accurately for identity verification, shipping status, and Gold membership credit resolution, but committed one major SOP violation by skipping the required Pull up Account action after obtaining the customer's full name.",
+      "edited": true,
+      "edited_at": "2026-11-28T16:10:51+00:00",
+      "reviewed_by": "ai_human",
+      "reviewed_at": "2026-11-29T11:50:27+00:00"
+    },
+    "9684": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai_human",
+      "reviewed_at": "2026-11-29T11:47:50+00:00"
+    },
+    "10193": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai_human",
+      "reviewed_at": "2026-11-29T11:44:40+00:00"
+    },
+    "1508": {
+      "status": "no_error",
+      "reason": "The agent followed the workflow accurately for account lookup, identity verification, policy explanation, and updating the payment method. However, they committed a major SOP violation by skipping the required shipping-status action after the customer confirmed the order was already delivered.",
+      "edited": true,
+      "edited_at": "2026-11-28T16:12:34+00:00",
+      "reviewed_by": "ai_human",
+      "reviewed_at": "2026-11-29T11:41:57+00:00"
+    },
+    "2777": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T18:43:36+00:00"
+    },
+    "903": {
+      "status": "no_error",
+      "reason": "The agent violated the SOP by skipping three required tool calls: pull-up-account after receiving the customer's name and account ID, shipping-status after confirming the order status as \"order received\", and membership-privileges after confirming the customer's \"gold\" membership level.",
+      "edited": true,
+      "edited_at": "2026-11-30T20:57:23+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-30T20:58:14+00:00"
+    },
+    "448": {
+      "status": "no_error",
+      "reason": "The agent called verify-identity before getting the Order ID, skipped asking for shipping status and membership level prior to updating the order, and passed overnight delivery instead of tomorrow to update-order. They also failed to inform the customer that the Gold member upgrade fee is waived.",
+      "edited": true,
+      "edited_at": "2026-11-30T21:04:12+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-30T21:04:31+00:00"
+    },
+    "4595": {
+      "status": "no_error",
+      "reason": "The agent violated the SOP by skipping two required tool calls: shipping-status after learning the order was delivered, and membership-privileges after learning the customer is a Bronze member. Although the final resolution (crediting the shipping fee) was correct, both actions were required beforeh",
+      "edited": true,
+      "edited_at": "2026-11-30T21:06:42+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-30T21:07:08+00:00"
+    },
+    "4045": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-30T21:09:24+00:00"
+    },
+    "6897": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-30T21:11:03+00:00"
+    },
+    "9509": {
+      "status": "no_error",
+      "reason": "The agent followed the wrong SOP (a standard return flow) instead of Manage Cancel. They passed wrong parameters to verify-identity, called irrelevant tools (validate-purchase, enter-details, update-order), and skipped required calls to shipping-status, membership-privileges, and offer-refund",
+      "edited": true,
+      "edited_at": "2026-11-30T21:13:00+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-30T21:18:02+00:00"
+    },
+    "9986": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-30T21:24:08+00:00"
+    },
+    "2131": {
+      "status": "no_error",
+      "reason": "",
+      "edited": true,
+      "edited_at": "2026-11-30T21:27:26+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-30T21:27:40+00:00"
+    },
+    "8969": {
+      "status": "no_error",
+      "reason": "Major SOP violations occurred after calling ask-the-oracle. The agent bypassed both the shipping-status and update-order steps, fabricated an \"out for delivery\" explanation, and failed to apologize when the delivery could not be updated.",
+      "edited": true,
+      "edited_at": "2026-11-30T21:41:04+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-30T21:42:04+00:00"
+    },
+    "3195": {
+      "status": "no_error",
+      "reason": "One major SOP violation occurred in the Shipping Status step: the agent explained the out-for-delivery policy and asked the customer how to proceed before calling the shipping-status action. All other steps, parameters, and the decision to skip updating the order were handled correctly.",
+      "edited": true,
+      "edited_at": "2026-11-30T21:45:53+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-30T21:46:42+00:00"
+    },
+    "3900": {
+      "status": "no_error",
+      "reason": "The agent violated the SOP at turn 23 by mistakenly calling the shipping-status tool with an invalid parameter (\"next week\") instead of update-order. All other required steps—account lookup, identity verification, shipping status check, membership check, and closing—were followed accurately.",
+      "edited": true,
+      "edited_at": "2026-12-01T11:30:41+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-01T11:31:05+00:00"
+    },
+    "3742": {
+      "status": "no_error",
+      "reason": "The agent correctly pulled up the account and verified the customer's identity, but violated the SOP by skipping the required shipping-status action (\"in transit\") before explaining that the order could not be upgraded. The agent also omitted an apology for being unable to change the shipping date.",
+      "edited": true,
+      "edited_at": "2026-12-01T11:34:39+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-01T11:35:08+00:00"
+    },
+    "3040": {
+      "status": "no_error",
+      "reason": "The agent followed most SOP steps properly, including pulling up the account, verifying identity, asking the Oracle, and updating the order. However, after learning the customer is a Gold member, the agent skipped the required Membership Privileges action before offering to remove the fee.",
+      "edited": true,
+      "edited_at": "2026-12-01T11:39:31+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-01T11:39:54+00:00"
+    },
+    "8655": {
+      "status": "no_error",
+      "reason": "The agent promised to remove the fee before calling the membership tool, failed to confirm the exact overcharged fee amount with the customer, and mistakenly called offer-refund for the $59 boot price instead of calling update-order with the confirmed extra fee amount.",
+      "edited": true,
+      "edited_at": "2026-12-01T11:46:24+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-01T11:46:45+00:00"
+    },
+    "7497": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-01T11:50:13+00:00"
+    },
+    "2685": {
+      "status": "no_error",
+      "reason": "The agent violated the Manage Cancel SOP by passing wrong parameters to Verify Identity, running off-SOP actions (validate-purchase, record-reason, enter-details), and completely skipping Shipping Status, Membership Privileges, and the instruction to call back for a return shipping label.",
+      "edited": true,
+      "edited_at": "2026-12-01T12:29:53+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T12:29:54+00:00"
+    },
+    "5521": {
+      "status": "no_error",
+      "reason": "The agent committed two SOP violations: logging the shipping-status action out of order (after already informing the customer that the delivery time couldn't be changed) and failing to apologize to the customer as explicitly required by the SOP when a delivery cannot be modified.",
+      "edited": true,
+      "edited_at": "2026-12-01T12:30:41+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T12:30:42+00:00"
+    },
+    "947": {
+      "status": "no_error",
+      "reason": "The agent violated the SOP by skipping the required shipping-status action after the customer confirmed the order status was \"Order received.\" Although the agent correctly verified identity, consulted the Oracle, and processed the $49 refund, the shipping status was never submitted in the system.",
+      "edited": true,
+      "edited_at": "2026-12-01T12:31:29+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T12:31:29+00:00"
+    },
+    "9901": {
+      "status": "no_error",
+      "reason": "The agent violated the SOP by calling pull-up-account out of order after verify-identity and shipping-status. Additionally, after noting the order was delivered, the agent failed to confirm whether the customer still wanted to update their payment method to PayPal for future orders and never…",
+      "edited": true,
+      "edited_at": "2026-12-01T12:32:35+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T12:32:36+00:00"
+    },
+    "3568": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T12:33:12+00:00"
+    },
+    "920": {
+      "status": "no_error",
+      "reason": "The agent skipped the required Shipping Status action after the customer confirmed their order was already delivered. All other SOP steps—pulling up the account, verifying identity, checking membership level, and apologetically declining to add the item—were handled correctly.",
+      "edited": true,
+      "edited_at": "2026-12-01T12:34:00+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T12:34:00+00:00"
+    },
+    "2030": {
+      "status": "no_error",
+      "reason": "The agent submitted shipping-status late—after giving policy instructions and asking for the item's cost—and violated the SOP by issuing an $89 refund via offer-refund when the order was marked delivered, rather than having the customer call back once it arrives.",
+      "edited": true,
+      "edited_at": "2026-12-01T12:34:49+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T12:34:50+00:00"
+    },
+    "6906": {
+      "status": "no_error",
+      "reason": "The agent correctly executed all tool calls (Pull up Account, Verify Identity, Ask the Oracle, and Membership Privileges) in the proper order. However, they violated the SOP instructions by failing to make up a reason for the higher price (such as a price surge) when the fee could not be removed…",
+      "edited": true,
+      "edited_at": "2026-12-01T12:39:22+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T12:39:24+00:00"
+    },
+    "7509": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T12:43:44+00:00"
+    },
+    "2225": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T16:00:44+00:00"
+    },
+    "7994": {
+      "status": "no_error",
+      "reason": "The agent followed most of the SOP correctly, including pulling up the account, verifying identity, explaining the policy for delivered orders, and updating the payment method to credit card. However, the agent skipped the required shipping-status action after the customer confirmed the order was…",
+      "edited": true,
+      "edited_at": "2026-12-01T16:01:30+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T16:01:31+00:00"
+    },
+    "8771": {
+      "status": "no_error",
+      "reason": "The agent correctly pulled up the account, verified identity, checked the \"In Transit\" shipping status, and noted the Gold membership level. However, they skipped the final Offer Refund step—failing to ask for the second item's cost ($49) and never executing the offer-refund action before ending…",
+      "edited": true,
+      "edited_at": "2026-12-01T16:02:13+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T16:02:13+00:00"
+    },
+    "4826": {
+      "status": "no_error",
+      "reason": "The agent made two SOP violations: entering the wrong Account ID (idflb9zmtfbj instead of flb9zmtfbj) during verify-identity, and skipping the required shipping-status action after the customer confirmed the order was delivered. All other steps and the final resolution were handled correctly.",
+      "edited": true,
+      "edited_at": "2026-12-01T16:03:18+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T16:03:19+00:00"
+    },
+    "5669": {
+      "status": "no_error",
+      "reason": "The agent violated the SOP in two places: after calling ask-the-oracle, they failed to explain the result to the customer in natural language as required. Additionally, when logging the shipping-status action, they entered a misspelled parameter (order recieved instead of order received).",
+      "edited": true,
+      "edited_at": "2026-12-01T16:06:07+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T16:06:07+00:00"
+    },
+    "8985": {
+      "status": "no_error",
+      "reason": "The agent properly pulled up the account, verified identity, queried the Oracle, checked Bronze membership, and refused the refund. However, they violated the SOP by failing to make up a reason for the extra fee (e.g., a price surge) when it couldn't be removed, and unnecessarily asked the…",
+      "edited": true,
+      "edited_at": "2026-12-01T16:07:05+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T16:07:06+00:00"
+    },
+    "2758": {
+      "status": "no_error",
+      "reason": "After verifying identity and querying the Oracle, the agent went off-SOP by asking for membership level, calling membership, and escalating to management. They skipped asking for and submitting the shipping-status (delivered) and failed to instruct the customer to call back to start a return.",
+      "edited": true,
+      "edited_at": "2026-12-01T16:08:00+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T16:08:00+00:00"
+    },
+    "2128": {
+      "status": "no_error",
+      "reason": "The agent correctly pulled up the account, verified identity, and called ask-the-oracle, but failed to explain the Oracle's result in natural language. They then skipped the remaining SOP steps (shipping-status and update-order), instead giving an improvised response about the delivery schedule.",
+      "edited": true,
+      "edited_at": "2026-12-01T16:08:53+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T16:08:53+00:00"
+    },
+    "6462": {
+      "status": "no_error",
+      "reason": "The agent correctly pulled up the account, verified identity, and logged the shipping status. However, when the customer asked to use \"another card,\" the agent failed to clarify the specific payment method and assumed \"credit card\" before calling update-order.",
+      "edited": true,
+      "edited_at": "2026-12-01T16:09:35+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T16:09:36+00:00"
+    },
+    "4127": {
+      "status": "no_error",
+      "reason": "The agent followed the core Status Delivery Time workflow—pulling up the account, verifying identity, asking the Oracle, and updating the order—but violated the SOP by unnecessarily requesting a username and email to run validate-purchase, an action not required for this subflow.",
+      "edited": true,
+      "edited_at": "2026-12-01T16:14:36+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T16:14:36+00:00"
+    },
+    "2443": {
+      "status": "no_error",
+      "reason": "The agent skipped required tool calls for Shipping Status (\"delivered\") and Membership Privileges (\"silver\"). Instead of offering an account credit for the shipping fee per the Silver policy for delivered orders, the agent fabricated an $8 refund and called an unauthorized offer-refund action.",
+      "edited": true,
+      "edited_at": "2026-12-01T16:20:38+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T16:20:39+00:00"
+    },
+    "8390": {
+      "status": "no_error",
+      "reason": "The agent properly pulled up the account, verified identity, and explained the delivered-order policy before logging shipping status. However, when the customer only mentioned \"my card,\" the agent failed to clarify whether it was a credit or debit card and assumed \"credit card\" in update-order.",
+      "edited": true,
+      "edited_at": "2026-12-01T16:23:35+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T16:23:35+00:00"
+    },
+    "9416": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T16:24:05+00:00"
+    },
+    "1837": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T16:24:40+00:00"
+    },
+    "1324": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T16:25:24+00:00"
+    },
+    "4728": {
+      "status": "no_error",
+      "reason": "The agent correctly pulled up the account and verified the customer's identity, but violated the SOP by failing to execute the required shipping-status action after the customer reported the order was out for delivery. Otherwise, the agent properly explained the policy, apologized, and closed the…",
+      "edited": true,
+      "edited_at": "2026-12-01T16:26:01+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T16:26:01+00:00"
+    },
+    "4986": {
+      "status": "no_error",
+      "reason": "The agent properly pulled up the account and verified the customer's identity, but violated the SOP by skipping the required shipping-status action after the customer reported the order was out for delivery. Otherwise, the agent rightly explained the item would arrive today and closed the chat.",
+      "edited": true,
+      "edited_at": "2026-12-01T16:26:44+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T16:26:44+00:00"
+    },
+    "2119": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T16:27:21+00:00"
+    },
+    "4660": {
+      "status": "no_error",
+      "reason": "The agent called validate-purchase instead of verify-identity, skipped the shipping-status tool, and followed the wrong workflow for a Gold member. They gave incorrect drop-off instructions before logging membership, failed to explain the immediate refund/callback label policy, and never called…",
+      "edited": true,
+      "edited_at": "2026-12-01T16:53:43+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T16:53:43+00:00"
+    },
+    "6021": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T16:54:23+00:00"
+    },
+    "1333": {
+      "status": "no_error",
+      "reason": "The agent committed one major SOP violation during the Shipping Status step by submitting the customer's Order ID (6416384753) into the shipping-status action instead of clarifying and entering the actual shipping status (out for delivery). All other SOP steps and parameters were handled properly.",
+      "edited": true,
+      "edited_at": "2026-12-01T16:55:13+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T16:55:14+00:00"
+    },
+    "8521": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T16:55:50+00:00"
+    },
+    "4092": {
+      "status": "no_error",
+      "reason": "The agent followed nearly all SOP steps and tool calls accurately, including account lookup, identity verification, membership check, and fee removal. The only violation occurred after ask-the-oracle, where the agent failed to explain the result in natural language before asking for the customer's…",
+      "edited": true,
+      "edited_at": "2026-12-01T16:56:42+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T16:56:42+00:00"
+    },
+    "7459": {
+      "status": "no_error",
+      "reason": "The agent called an unrequired record-reason action, used wrong fields for verify-identity, skipped the shipping-status check (failing to explain that \"Out for Delivery\" orders only update future orders), and called update-account with \"debit card\" instead of update-order with \"paypal\".",
+      "edited": true,
+      "edited_at": "2026-12-01T16:57:31+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T16:57:32+00:00"
+    },
+    "6038": {
+      "status": "no_error",
+      "reason": "The agent skipped verify-identity and used the wrong tools (validate-purchase, update-order). Because the order was \"In Transit,\" the agent should have checked the customer's membership level, seen they are a Guest, and instructed them to wait for delivery and call back to return the item instead…",
+      "edited": true,
+      "edited_at": "2026-12-01T16:58:17+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T16:58:18+00:00"
+    },
+    "10265": {
+      "status": "no_error",
+      "reason": "The agent followed the workflow accurately through membership verification, but committed an SOP violation at Turn 18 by erroneously calling shipping-status with the product name (guess boots) before calling make-purchase. They also omitted informing the Silver member that the separate order has…",
+      "edited": true,
+      "edited_at": "2026-12-01T16:59:07+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T16:59:08+00:00"
+    },
+    "5689": {
+      "status": "no_error",
+      "reason": "The agent skipped the required shipping-status action after receiving the order status and prematurely confirmed they could change the shipping date before checking membership privileges. All other steps, parameters, and the final update-order resolution were executed correctly.",
+      "edited": true,
+      "edited_at": "2026-12-01T16:59:56+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T16:59:57+00:00"
+    },
+    "4301": {
+      "status": "no_error",
+      "reason": "The agent failed to verify identity with the required Full Name, Account ID, and Order ID. They completely skipped checking the shipping status and failed to warn the customer that changes only apply to future orders since it is \"Out for Delivery.\" Finally, they called update-account instead of…",
+      "edited": true,
+      "edited_at": "2026-12-01T17:00:49+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:00:51+00:00"
+    },
+    "4455": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:01:25+00:00"
+    },
+    "8048": {
+      "status": "no_error",
+      "reason": "The agent violated the SOP by executing the Membership Privileges step after the Oracle confirmed a company error. Per the SOP, when a company mistake occurs, the agent must skip asking for the membership level and proceed directly to confirming the overcharged amount and updating the order.",
+      "edited": true,
+      "edited_at": "2026-12-01T17:02:04+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:02:05+00:00"
+    },
+    "10525": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:02:38+00:00"
+    },
+    "7950": {
+      "status": "no_error",
+      "reason": "The agent followed the wrong workflow (lost package instead of Status Delivery Time). After pulling up the account, they called validate-purchase and record-reason instead of verify-identity, ask-the-oracle, and shipping-status, then used update-order to resend the package without checking its…",
+      "edited": true,
+      "edited_at": "2026-12-01T17:03:26+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:03:27+00:00"
+    },
+    "2668": {
+      "status": "no_error",
+      "reason": "The agent correctly pulled up the account and verified the customer's identity, but violated the SOP by skipping the required shipping-status action after learning the order was delivered, and failing to state that the shipping date could not be changed before ending the chat.",
+      "edited": true,
+      "edited_at": "2026-12-01T17:04:07+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:04:08+00:00"
+    },
+    "1095": {
+      "status": "no_error",
+      "reason": "Two SOP violations occurred: the agent entered a misspelled parameter (order recieved) for shipping-status, and prematurely triggered membership before the customer stated their membership level. All other steps, including account lookup, verification, and order update, were followed correctly.",
+      "edited": true,
+      "edited_at": "2026-12-01T17:11:13+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:11:14+00:00"
+    },
+    "3333": {
+      "status": "no_error",
+      "reason": "The agent skipped the required membership-privileges action after asking for the customer's membership level (\"gold\"), confirming the shipping delay without logging the policy check. All other required actions—pulling up the account, verifying identity, noting shipping status, and updating the…",
+      "edited": true,
+      "edited_at": "2026-12-01T17:11:59+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:12:00+00:00"
+    },
+    "4287": {
+      "status": "no_error",
+      "reason": "The agent failed to verify the customer's identity before checking the shipping status and never called verify-identity even after receiving the Account ID and Order ID. Additionally, for a Guest customer, the agent should clearly state to call back to customer support to start the return process…",
+      "edited": true,
+      "edited_at": "2026-12-01T17:12:50+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:12:50+00:00"
+    },
+    "5791": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:13:32+00:00"
+    },
+    "4023": {
+      "status": "no_error",
+      "reason": "The agent had three SOP violations: redundantly calling pull-up-account twice, passing a garbled name parameter (\"norman bouchard account has been pulle\") into verify-identity, and calling record-reason instead of shipping-status for the order's shipping status.",
+      "edited": true,
+      "edited_at": "2026-12-01T17:14:11+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:14:12+00:00"
+    },
+    "6914": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:14:57+00:00"
+    },
+    "9428": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:15:35+00:00"
+    },
+    "1067": {
+      "status": "no_error",
+      "reason": "The agent swapped parameters on the first Verify Identity call, then abandoned the SOP by falsely claiming a system outage. They skipped Ask the Oracle, Shipping Status, and Update Order/resolution, failing to check for company error or properly apologize that a delivered order's time cannot be…",
+      "edited": true,
+      "edited_at": "2026-12-01T17:16:18+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:16:19+00:00"
+    },
+    "9484": {
+      "status": "no_error",
+      "reason": "The agent correctly handled account lookup, identity verification, Oracle check, and membership verification. However, during Update Order, they asked an irrelevant question about shipping status and entered \"waive fee\" instead of confirming and submitting the numeric overcharged amount without a…",
+      "edited": true,
+      "edited_at": "2026-12-01T17:17:12+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:17:12+00:00"
+    },
+    "2228": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:17:48+00:00"
+    },
+    "306": {
+      "status": "no_error",
+      "reason": "The agent followed the wrong workflow after pulling up the account, calling validate-purchase, record-reason, and offer-refund instead of verify-identity and shipping-status. They also failed to check the customer's Guest membership level and improperly issued an immediate refund instead of…",
+      "edited": true,
+      "edited_at": "2026-12-01T17:18:32+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:18:33+00:00"
+    },
+    "6244": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:19:11+00:00"
+    },
+    "6987": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:19:46+00:00"
+    },
+    "9234": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:20:18+00:00"
+    },
+    "5727": {
+      "status": "no_error",
+      "reason": "The agent followed the core tool sequence (Pull up Account, Verify Identity, Ask the Oracle, Update Order) but violated the Ask the Oracle step by failing to explain the result in natural language before offering to adjust the delivery time. Turn 13 has been updated to communicate the company error.",
+      "edited": true,
+      "edited_at": "2026-12-01T17:21:10+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:21:11+00:00"
+    },
+    "4267": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:21:47+00:00"
+    },
+    "3257": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:22:38+00:00"
+    }
+  },
+  "moaz": {
+    "7676": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-28T21:58:54+00:00"
+    },
+    "5056": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-28T21:58:59+00:00"
+    },
+    "3049": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-28T21:59:02+00:00"
+    },
+    "6520": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-28T21:59:06+00:00"
+    },
+    "9075": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-28T21:59:10+00:00"
+    },
+    "7489": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-28T21:59:14+00:00"
+    },
+    "1136": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-28T21:59:18+00:00"
+    },
+    "4885": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-28T21:59:21+00:00"
+    },
+    "5701": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-28T21:59:25+00:00"
+    },
+    "9069": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-28T21:59:29+00:00"
+    },
+    "1655": {
+      "status": "no_error",
+      "reason": "AA: Agent called promo-code twice (Turns 41, 43) despite one requested discount and no failure on the first call. Removed duplicate at Turn 43; preserved discount amount and empty params, as the SOP requires no amount parameter.",
+      "edited": true,
+      "edited_at": "2026-11-29T02:31:12+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T19:15:25+00:00"
+    },
+    "8065": {
+      "status": "no_error",
+      "reason": "IU: Customer clearly requested a return, but agent unnecessarily asked for clarification at Turn 21, forcing repetition. Original refund_initiate mismatched return-size intent. Fixed Turn 21 and updated workflow, filename, and annotations to return_size.",
+      "edited": true,
+      "edited_at": "2026-11-29T02:31:12+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T19:15:32+00:00"
+    },
+    "807": {
+      "status": "no_error",
+      "reason": "PF, AA, TC, GH: Explained refund policy before select-faq, called notify-team with empty param, promised escalation without executing it, and misclassified policy_3 instead of policy_2. Fixed FAQ class/order, targeted manager, and confirmed escalation without duplicates.",
+      "edited": true,
+      "edited_at": "2026-11-29T02:31:12+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T19:15:37+00:00"
+    },
+    "263": {
+      "status": "no_error",
+      "reason": "PF, AA, TC: Used membership level instead of SOP-required shipping status, issued refund instead of fee waiver, and omitted confirmation. Added in-transit shipping-status supported by dialogue, replaced refund with update-order ('waive fee'), and confirmed execution.",
+      "edited": true,
+      "edited_at": "2026-11-29T02:31:12+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T19:15:27+00:00"
+    },
+    "3779": {
+      "status": "no_error",
+      "reason": "PF: After ask-the-oracle at Turn 36, agent stated delivery time could change without explaining the Oracle result per SOP. Updated Turn 38 to communicate the result consistently with the branch; Oracle outcome is inferred from workflow, not independent data.",
+      "edited": true,
+      "edited_at": "2026-11-29T02:31:12+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T19:15:29+00:00"
+    },
+    "8246": {
+      "status": "no_error",
+      "reason": "PF, AA, IU: Customer sought subscription status, balance due, and payment if needed. Agent treated goals as mutually exclusive, delaying lookup, and used extend instead of renew subscription in update-account. Removed clarification loop and fixed renewal param.",
+      "edited": true,
+      "edited_at": "2026-11-29T02:31:12+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T19:15:41+00:00"
+    },
+    "7647": {
+      "status": "no_error",
+      "reason": "PF, AA, TC: Customer asked to add $64 MK shirt to a $100 refund. Agent skipped record-reason and offer-refund, logged by mail instead of in store, and only promised an update. Added missing actions, set 'in store', refunded $164 total, and confirmed.",
+      "edited": true,
+      "edited_at": "2026-11-29T02:31:12+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T19:15:23+00:00"
+    }
+  },
+  "islam": {
+    "8441": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-28T21:37:00+00:00"
+    },
+    "9566": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-28T21:37:04+00:00"
+    },
+    "1846": {
+      "status": "no_error",
+      "reason": "Executed select-faq (shirt_other_3) out of logical SOP order, after explaining the answer and asking if anything else was needed ,instead of selecting it right after search-shirt.",
+      "edited": true,
+      "edited_at": "2026-11-28T21:37:48+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:57:19+00:00"
+    },
+    "7386": {
+      "status": "no_error",
+      "reason": "Conversation diverged from the boots_how_4 subflow when the customer asked about jeans fabric; the agent skipped search-boots and boots_how_4, searched jeans and shirt instead, selected jeans_other_1, and left the question unresolved.",
+      "edited": true,
+      "edited_at": "2026-11-28T21:38:22+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:57:21+00:00"
+    },
+    "6261": {
+      "status": "no_error",
+      "reason": "Selected the wrong FAQ answer (membership_3 instead of membership_1 for membership levels) and executed select-faq after the conversation had already ended.",
+      "edited": true,
+      "edited_at": "2026-11-28T21:38:47+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:57:24+00:00"
+    },
+    "7585": {
+      "status": "no_error",
+      "reason": "Executed select-faq (timing_2) after the conversation had already ended following the customer's and agent's farewells.",
+      "edited": true,
+      "edited_at": "2026-11-28T21:39:29+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:57:27+00:00"
+    },
+    "9202": {
+      "status": "no_error",
+      "reason": "Gave shifted/incorrect overnight shipping rates ($54.99 for <=5 lbs and duplicate $69.99 for 5-10 lbs and >10 lbs instead of $39.99 / $54.99 / $69.99) and skipped select-faq (pricing_3).",
+      "edited": true,
+      "edited_at": "2026-11-28T21:40:15+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:57:29+00:00"
+    },
+    "1626": {
+      "status": "no_error",
+      "reason": "Skipped the required select-faq (timing_1) action despite searching Timing and answering when the spring collection drops.",
+      "edited": true,
+      "edited_at": "2026-11-28T21:40:56+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:57:32+00:00"
+    },
+    "7348": {
+      "status": "no_error",
+      "reason": "Skipped the required select-faq (pricing_2) action and copy-pasted the raw FAQ text verbatim (including 'tiching') instead of explaining it in natural language.",
+      "edited": true,
+      "edited_at": "2026-11-28T21:41:32+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:57:34+00:00"
+    },
+    "7746": {
+      "status": "no_error",
+      "reason": "Searched wrong categories (membership and timing) instead of Policy, skipped select-faq (policy_4), and followed the wrong workflow by modifying the customer's account (extend subscription) instead of answering the late-payment policy question.",
+      "edited": true,
+      "edited_at": "2026-11-28T21:41:58+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:57:37+00:00"
+    }
+  },
+  "salah": {
+    "285": {
+      "status": "no_error",
+      "reason": "pull-up used misspelled name; off-SOP Verify Identity x4 with n/a order IDs; skipped Record Reason and Ask the Oracle; switched to payment flow (subscription-status, send-link, $14, card details); Update Account entered '14' instead of 'add service'; never checked service is",
+      "edited": true,
+      "edited_at": "2026-11-29T17:58:11+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:58:11+00:00"
+    },
+    "1284": {
+      "status": "no_error",
+      "reason": "agent ran an off-SOP refund flow (verify-identity, pull-up-account, validate-purchase with mismatched/n/a data) and called offer-refund with a blank amount. Shirt washing question was handled correctly. Fixed: removed refund flow, re-simulated from turn 3 around the shirt question (search",
+      "edited": true,
+      "edited_at": "2026-11-29T17:58:01+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:58:01+00:00"
+    },
+    "4583": {
+      "status": "no_error",
+      "reason": "off-SOP troubleshooting (try-again, log-out-in, FAQ searches) and enter-details 'troubleshoot'; customer chose to pay full $99 but '99' was never entered in Enter Detail. Fixed: removed troubleshooting, added enter-details '99' before card question and update-account 'renew subscrip",
+      "edited": true,
+      "edited_at": "2026-11-29T17:58:18+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:58:18+00:00"
+    },
+    "1419": {
+      "status": "no_error",
+      "reason": "used off-SOP Record Reason and Update Account to change address; skipped Verify Identity; first Validate Purchase used name instead of username; skipped Ask the Oracle; re-sent order via make-purchase (duplicate purchase). Fixed: verify-identity, validate-purchase with username, ask",
+      "edited": true,
+      "edited_at": "2026-11-29T17:58:06+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:58:06+00:00"
+    },
+    "1416": {
+      "status": "no_error",
+      "reason": "followed a subscription status flow (subscription-status x2, send-link, username) instead of the payment method SOP; skipped Shipping Status and Update Order. Fixed: re-simulated from turn 2 with shipping-status 'out for delivery' (change applies to future orders only) and upd",
+      "edited": true,
+      "edited_at": "2026-11-29T17:58:13+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:58:13+00:00"
+    },
+    "5334": {
+      "status": "no_error",
+      "reason": "customer waited 3 days but Record Reason was never called. Fixed: added record-reason '3' before the membership check; rest of chat unchanged.",
+      "edited": true,
+      "edited_at": "2026-11-29T17:58:15+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:58:15+00:00"
+    },
+    "1594": {
+      "status": "no_error",
+      "reason": "Select Answer never called for the size/stock question; FAQ answer was copy-pasted; off-SOP membership/policy/pricing searches and promo-code with blank params. Fixed: added select-faq boots_how_3, paraphrased answer, removed off-SOP returns/promo code.",
+      "edited": true,
+      "edited_at": "2026-11-29T17:58:09+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T17:58:09+00:00"
+    },
+    "6214": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:32:34+00:00"
+    },
+    "10262": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:33:15+00:00"
+    },
+    "1665": {
+      "status": "no_error",
+      "reason": "The agent followed most of the Manage Dispute Bill SOP, including pulling up the account, verifying identity, and querying the Oracle for a Bronze member. However, they violated the SOP by skipping the required membership-privileges action after collecting the customer's membership level.",
+      "edited": true,
+      "edited_at": "2026-12-01T17:34:27+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:34:28+00:00"
+    },
+    "1410": {
+      "status": "no_error",
+      "reason": "The agent followed the initial verification, status check, and payment steps correctly, but violated the Send Link step by referencing the link before sending it, omitting the \"account login\" parameter, not explaining it is for signing in, and failing to check or provide the customer's username…",
+      "edited": true,
+      "edited_at": "2026-12-01T17:35:17+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:35:18+00:00"
+    },
+    "1286": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:35:54+00:00"
+    },
+    "6881": {
+      "status": "no_error",
+      "reason": "The agent had two meaningful SOP violations: after checking Subscription Status, they failed to tell the customer the due amount ($20), and when using Send Link, they failed to confirm or provide the customer's username (dwilliams1) and did not specify that the link is for account login.",
+      "edited": true,
+      "edited_at": "2026-12-01T17:36:38+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:36:40+00:00"
+    },
+    "10482": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:37:13+00:00"
+    },
+    "7168": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:37:51+00:00"
+    },
+    "7541": {
+      "status": "no_error",
+      "reason": "The agent unnecessarily requested the customer's PIN and security question and made a duplicate enter-details call despite already having their email. They also mistakenly mentioned emailing a reset link instead of a reset code, and triggered send-link without advising on or mentioning the…",
+      "edited": true,
+      "edited_at": "2026-12-01T17:38:37+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:38:38+00:00"
+    },
+    "7114": {
+      "status": "no_error",
+      "reason": "The agent correctly pulled up the account, verified identity, and checked subscription status. However, they called send-link after saying goodbye instead of when providing the link, misspelled the username (aphonenix1 instead of aphoenix1), and ended the chat without asking if the customer needed…",
+      "edited": true,
+      "edited_at": "2026-12-01T17:39:20+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:39:21+00:00"
+    },
+    "4065": {
+      "status": "no_error",
+      "reason": "The agent violated the SOP by running Verify Identity with an unprovided Order ID before calling Pull up Account, omitting full subscription status details initially, and completely skipping the required Send Link step to provide the account login link and the customer's username (jwu1).",
+      "edited": true,
+      "edited_at": "2026-12-01T17:49:19+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:49:20+00:00"
+    },
+    "7811": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:49:53+00:00"
+    },
+    "1372": {
+      "status": "no_error",
+      "reason": "The agent followed the lookup and status steps properly, but made two SOP violations: giving the customer a misspelled login username (sazfal1 instead of safzal1) when sending the account link, and calling an out-of-SOP action (update-account) after entering the $55 payment detail.",
+      "edited": true,
+      "edited_at": "2026-12-01T17:50:44+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:50:45+00:00"
+    },
+    "8093": {
+      "status": "no_error",
+      "reason": "The agent violated the Send Link step by calling send-link with empty parameters instead of \"account login\", misdescribing the link instead of explaining it is for signing into their account, and failing to provide the customer's username (cminh1). They also omitted the due date when sharing…",
+      "edited": true,
+      "edited_at": "2026-12-01T17:51:32+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:51:33+00:00"
+    },
+    "6041": {
+      "status": "no_error",
+      "reason": "The agent properly pulled up the account, verified identity, and checked the $20 balance due, but then mistakenly sent a login link instead of completing the payment workflow—skipping Enter Detail ($20), asking for a credit card (or using the card on file), and updating the account to renew the…",
+      "edited": true,
+      "edited_at": "2026-12-01T17:52:15+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:52:16+00:00"
+    },
+    "9128": {
+      "status": "no_error",
+      "reason": "The agent properly pulled up the account, verified identity, checked subscription status, and processed the $65 payment. However, for Send Link, they left the parameter blank instead of \"account login\", didn't clarify the link is for signing in, and failed to check or provide the username…",
+      "edited": true,
+      "edited_at": "2026-12-01T17:52:58+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:52:59+00:00"
+    },
+    "180": {
+      "status": "no_error",
+      "reason": "The agent executed all actions at the end of the chat after already stating account details and closing, used wrong/blank parameters for pull-up-account, enter-details, and send-link, triggered invalid update-account calls, and failed to explain the login link or provide the username (asanders1).",
+      "edited": true,
+      "edited_at": "2026-12-01T17:53:52+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:53:54+00:00"
+    },
+    "4512": {
+      "status": "no_error",
+      "reason": "The agent entered a truncated Account ID (85alflg2z instead of u85alflg2z) during identity verification, unnecessarily called ask-the-oracle for a Silver member, and fabricated an explanation about fluctuating bills instead of explaining that Silver members only qualify for refunds under $10.",
+      "edited": true,
+      "edited_at": "2026-12-01T17:54:22+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:54:22+00:00"
+    },
+    "3022": {
+      "status": "no_error",
+      "reason": "The agent violated the Send Link step of the SOP by failing to pass \"account login\" as the parameter in the send-link action, not explaining that the link is for signing into their account, and failing to confirm or provide the customer's username (nbouchard1).",
+      "edited": true,
+      "edited_at": "2026-12-01T17:54:45+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:54:46+00:00"
+    },
+    "8282": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T17:55:08+00:00"
+    },
+    "928": {
+      "status": "no_error",
+      "reason": "The agent violated the Send Link step by triggering send-link twice with blank parameters instead of 'account login', and failed to explicitly explain that the link is for signing into their account. All other SOP steps, identity checks, username generation, and status checks were handled properly.",
+      "edited": true,
+      "edited_at": "2026-12-01T18:09:56+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T18:09:57+00:00"
+    },
+    "882": {
+      "status": "no_error",
+      "reason": "The agent failed to follow the SOP by calling validate-purchase (with missing parameters) instead of verify-identity (using Full Name, Account ID, and Order ID). Additionally, the agent skipped checking membership-privileges for the Gold member before promising and issuing the $64 refund.",
+      "edited": true,
+      "edited_at": "2026-12-01T18:10:22+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T18:10:23+00:00"
+    },
+    "8595": {
+      "status": "no_error",
+      "reason": "The agent violated the Send Link step of the SOP by sending the link with blank parameters instead of \"account login,\" failing to explain that the link is for signing into their account, and omitting the customer's username (jwu1). All other required steps were properly followed.",
+      "edited": true,
+      "edited_at": "2026-12-01T18:10:45+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T18:10:46+00:00"
+    },
+    "3148": {
+      "status": "no_error",
+      "reason": "The agent violated the SOP by completely skipping the required Send Link step. They failed to provide the account login link using the send-link action and did not inform the customer of their username (cminh1) so they could check their subscription details themselves in the future.",
+      "edited": true,
+      "edited_at": "2026-12-01T18:11:10+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T18:11:12+00:00"
+    },
+    "939": {
+      "status": "no_error",
+      "reason": "The agent committed a causal ordering violation by explaining the Silver membership extension policy to the customer before calling the membership action to look it up. All other steps—pulling up the account, verifying identity, checking how late the payment was, and updating the account—were…",
+      "edited": true,
+      "edited_at": "2026-12-01T18:11:36+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T18:11:37+00:00"
+    },
+    "9905": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T18:12:01+00:00"
+    },
+    "661": {
+      "status": "no_error",
+      "reason": "The customer asked for a shipping discount extension instead of a 2FA reset, causing the agent to follow an unrelated workflow. Against the provided Reset Two-Factor Auth SOP, the agent skipped notifying the user of a reset code, collecting an email/PIN via Enter Details, and sending the security…",
+      "edited": true,
+      "edited_at": "2026-12-01T18:12:25+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T18:12:26+00:00"
+    },
+    "7364": {
+      "status": "no_error",
+      "reason": "The agent failed to inform the customer that a special reset code would be sent to their email. Instead, they incorrectly offered a \"security information PDF\" and claimed the send-link action was sending a 2FA reset link rather than the required link about security best practices.",
+      "edited": true,
+      "edited_at": "2026-12-01T18:12:49+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T18:12:49+00:00"
+    },
+    "8430": {
+      "status": "no_error",
+      "reason": "The agent failed to ask the specific security question (\"What is your mother's maiden name?\") required by the SOP when bypassing the missing email address, asking generically for \"a security answer\" instead. They also inaccurately stated they were sending a \"reset link\" rather than a \"reset code.",
+      "edited": true,
+      "edited_at": "2026-12-01T18:13:16+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T18:13:17+00:00"
+    },
+    "960": {
+      "status": "no_error",
+      "reason": "The agent skipped the required verify-identity action after collecting the order ID. Additionally, send-link lacked the 'account login' text parameter, omitted the login explanation and username (cminh1), and the agent refused to process the customer's payment request using enter-detail.",
+      "edited": true,
+      "edited_at": "2026-12-01T18:13:41+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T18:13:41+00:00"
+    },
+    "9169": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T18:14:03+00:00"
+    },
+    "9529": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T18:14:24+00:00"
+    },
+    "3448": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T18:14:45+00:00"
+    },
+    "941": {
+      "status": "no_error",
+      "reason": "The agent violated the SOP by checking Subscription Status before Verify Identity, using the customer's Order ID without ever asking for it, leaving the Send Link parameter blank instead of 'account login', asking about their username after goodbye, and failing to use Enter Detail when the…",
+      "edited": true,
+      "edited_at": "2026-12-01T18:15:27+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T18:15:28+00:00"
+    },
+    "4810": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T18:18:26+00:00"
+    },
+    "1697": {
+      "status": "no_error",
+      "reason": "The agent violated the SOP by completely skipping the required Verify Identity lookup step (and failing to retrieve the customer's Order ID), and later passed a misspelled parameter (\"manger\" instead of \"manager\") into the Notify Internal Team action out of order.",
+      "edited": true,
+      "edited_at": "2026-12-01T18:18:50+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T18:18:50+00:00"
+    },
+    "2207": {
+      "status": "no_error",
+      "reason": "The agent followed the workflow and verified identity properly, but violated the Send Link step by passing empty parameters instead of \"account login\" and failing to explain that the link is for signing into their account.",
+      "edited": true,
+      "edited_at": "2026-12-01T18:19:15+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T18:19:15+00:00"
+    },
+    "3615": {
+      "status": "no_error",
+      "reason": "The agent violated the SOP after pulling up the account by calling an invalid validate-purchase action instead of verify-identity, skipping membership-privileges and ask-the-oracle for a Bronze member, and calling update-order with blank parameters instead of offer-refund.",
+      "edited": true,
+      "edited_at": "2026-12-01T18:19:38+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T18:19:39+00:00"
+    },
+    "3184": {
+      "status": "no_error",
+      "reason": "The agent committed two SOP violations: after receiving the customer's verified PIN (111496), they unnecessarily asked for the mother's maiden name and submitted an uncertain guess (jones) into enter-details, and they triggered send-link without telling the customer about the security best…",
+      "edited": true,
+      "edited_at": "2026-12-01T18:20:02+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T18:20:02+00:00"
+    },
+    "3273": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T18:20:22+00:00"
+    },
+    "6884": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T18:20:43+00:00"
+    },
+    "1577": {
+      "status": "no_error",
+      "reason": "The agent executed verify-identity before pull-up-account, failed to process the customer's request to pay the $14 due amount using enter-detail, and sent the account link without the 'account login' parameter, sign-in explanation, or the customer's username (dwilliams1).",
+      "edited": true,
+      "edited_at": "2026-12-01T18:21:08+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T18:21:09+00:00"
+    },
+    "384": {
+      "status": "no_error",
+      "reason": "The agent skipped the mandatory Verify Identity step before checking the subscription status. Additionally, they sent the account link with blank parameters and omitted the required username (czhang1). Finally, when the customer asked to process the $55 renewal, the agent failed to use the Enter…",
+      "edited": true,
+      "edited_at": "2026-12-01T18:21:29+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T18:21:30+00:00"
+    },
+    "10247": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T18:21:50+00:00"
+    },
+    "162": {
+      "status": "no_error",
+      "reason": "The agent mistakenly triggered a refund, called pull-up-account with the wrong name (joyce wu), skipped verify-identity, failed to adjust an illogical $0 past-due balance (missing the enter-detail payment), and sent send-link without 'account login' text or the username (safzal1).",
+      "edited": true,
+      "edited_at": "2026-12-01T20:11:11+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T20:11:12+00:00"
+    },
+    "5360": {
+      "status": "no_error",
+      "reason": "The agent properly pulled up the account, verified identity, checked subscription status, entered the $49 payment detail, and provided the username jwu1. However, they called an out-of-SOP update-account action and left the send-link parameter blank instead of passing \"account login\".",
+      "edited": true,
+      "edited_at": "2026-12-01T20:12:13+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T20:12:15+00:00"
+    },
+    "2460": {
+      "status": "no_error",
+      "reason": "The agent violated the Membership Privileges step by denying the extension and stating the Guest policy before executing the membership lookup action. All other SOP steps—pulling up the account, verifying identity, and escalating to a manager with phone details—were completed properly.",
+      "edited": true,
+      "edited_at": "2026-12-01T20:12:55+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T20:12:56+00:00"
+    },
+    "10328": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T20:13:35+00:00"
+    },
+    "200": {
+      "status": "no_error",
+      "reason": "The agent opened out of order, executed all tool calls at the end instead of before stating account details, skipped the required Send Link step and username (rdomingo1), entered a wrong parameter ('livingston' instead of '49') in enter-details, and called an invalid update-account action.",
+      "edited": true,
+      "edited_at": "2026-12-01T20:14:18+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T20:14:18+00:00"
+    },
+    "3469": {
+      "status": "no_error",
+      "reason": "The agent skipped Verify Identity and Membership Privileges, mistakenly running Validate Purchase instead. They also called Ask the Oracle despite the customer being a Gold member, and issued an unauthorized Update Account (extend subscription) action after offering the $89 refund.",
+      "edited": true,
+      "edited_at": "2026-12-01T20:15:08+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T20:15:10+00:00"
+    },
+    "6030": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T20:15:41+00:00"
+    },
+    "7118": {
+      "status": "no_error",
+      "reason": "The agent followed almost all SOP steps properly—pulling up the account, verifying identity, confirming the payment method, updating the account, and closing politely. However, they skipped the required Enter Detail action to record the $99 payment amount after the customer confirmed the annual fee.",
+      "edited": true,
+      "edited_at": "2026-12-01T20:19:56+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T20:19:57+00:00"
+    },
+    "10567": {
+      "status": "no_error",
+      "reason": "The agent correctly pulled up the account, verified identity, and processed the $99 refund, but violated the SOP by skipping the required Membership Privileges check after learning the customer was Gold. They also ended the chat without proactively asking if the customer needed anything else.",
+      "edited": true,
+      "edited_at": "2026-12-01T20:24:30+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T20:24:31+00:00"
+    },
+    "5895": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T20:58:02+00:00"
+    },
+    "7959": {
+      "status": "no_error",
+      "reason": "The agent violated the Send Link step by passing empty parameters instead of 'account login' to send-link, mentioning the link before calling the action, and not explicitly explaining that the link is for signing into their account. All other steps and closing instructions were followed properly.",
+      "edited": true,
+      "edited_at": "2026-12-01T20:59:00+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T20:59:00+00:00"
+    },
+    "8945": {
+      "status": "no_error",
+      "reason": "The agent handled verification and payment properly, but made two SOP violations: failing to provide the due date and monthly renewal date after checking subscription status, and calling send-link with blank parameters instead of \"account login\" without stating it is a login link.",
+      "edited": true,
+      "edited_at": "2026-12-01T20:59:41+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T20:59:42+00:00"
+    },
+    "7302": {
+      "status": "no_error",
+      "reason": "The agent completed account lookup, identity verification, status check, and payment properly, but violated the Send Link step by leaving the link text parameter blank instead of 'account login' and closing the chat without confirming or providing the customer's username (czhang1).",
+      "edited": true,
+      "edited_at": "2026-12-01T21:00:26+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:00:27+00:00"
+    },
+    "2932": {
+      "status": "no_error",
+      "reason": "The agent followed the workflow accurately except during the Verify Identity step, where a typo appended 'thanks' to the Order ID parameter ('5232526775thanks' instead of '5232526775'). All other required actions, confirmations, and polite closing steps were completed properly.",
+      "edited": true,
+      "edited_at": "2026-12-01T21:00:56+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:00:58+00:00"
+    },
+    "775": {
+      "status": "no_error",
+      "reason": "The agent had two major SOP violations: they skipped calling Verify Identity (failing to collect the Order ID after getting the Account ID) before checking Subscription Status, and they failed to execute Send Link with 'account login' or provide the customer's username (cminh1) before closing.",
+      "edited": true,
+      "edited_at": "2026-12-01T21:01:40+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:01:40+00:00"
+    },
+    "2482": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:02:12+00:00"
+    },
+    "6728": {
+      "status": "no_error",
+      "reason": "The agent violated the SOP by calling enter-details ($49) before informing the customer of the balance or obtaining payment consent, omitting the subscription due/renewal date, failing to provide the customer's username (czhang1), and calling send-link with blank parameters instead of 'account…",
+      "edited": true,
+      "edited_at": "2026-12-01T21:02:57+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:02:57+00:00"
+    },
+    "5730": {
+      "status": "no_error",
+      "reason": "The agent mostly followed the SOP—pulling up the account, verifying identity, checking status, and processing the $14 payment—but violated the Send Link step by leaving the parameter blank instead of \"account login,\" not explaining the link is for account sign-in, and omitting her username (jwu1).",
+      "edited": true,
+      "edited_at": "2026-12-01T21:03:37+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:03:38+00:00"
+    },
+    "7899": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:04:09+00:00"
+    },
+    "2063": {
+      "status": "no_error",
+      "reason": "The agent violated the Enter Details step by submitting a duplicate enter-details action with blank parameters (Turn 10) after already entering the customer's email. They also told the customer a link was sent for 2FA setup instead of a special reset code as required by the SOP.",
+      "edited": true,
+      "edited_at": "2026-12-01T21:04:45+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:04:46+00:00"
+    },
+    "4016": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:05:20+00:00"
+    },
+    "1709": {
+      "status": "no_error",
+      "reason": "The agent failed to confirm the subscription's active status and renewal date details after checking status, called send-link without the required 'account login' parameter, did not provide the customer's username (nbouchard1), and omitted asking if they needed anything else before closing.",
+      "edited": true,
+      "edited_at": "2026-12-01T21:06:09+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:06:10+00:00"
+    },
+    "6551": {
+      "status": "no_error",
+      "reason": "The agent committed three SOP violations: failing to inform the customer that a special reset code would be emailed, skipping the request for an email address before asking for a fallback PIN, and calling send-link without advising the customer on security best practices or mentioning the link.",
+      "edited": true,
+      "edited_at": "2026-12-01T21:06:55+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:06:56+00:00"
+    },
+    "2278": {
+      "status": "no_error",
+      "reason": "The agent followed the wrong workflow (answering general membership-level FAQs instead of a subscription renewal date inquiry) and skipped all required Status Due Date actions: Pull up Account, Verify Identity, Subscription Status, and Send Link (along with providing the account username).",
+      "edited": true,
+      "edited_at": "2026-12-01T21:07:39+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:07:40+00:00"
+    },
+    "1227": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:11:51+00:00"
+    },
+    "486": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:12:24+00:00"
+    },
+    "4504": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:13:08+00:00"
+    },
+    "10320": {
+      "status": "no_error",
+      "reason": "The agent correctly verified the customer, checked subscription status, and processed payment, but called an extraneous ask-the-oracle action and violated the Send Link step by leaving parameters blank, failing to explain the account login link, and not providing the customer's username (jbanter1).",
+      "edited": true,
+      "edited_at": "2026-12-01T21:13:48+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:13:50+00:00"
+    },
+    "3893": {
+      "status": "no_error",
+      "reason": "After verifying identity, the agent skipped checking Membership Privileges for the customer's Gold tier, invented $99 and $49 extension fees, misused Enter Details, and wrongly escalated to a manager instead of calling Update Account ('extend subscription') to grant the extension.",
+      "edited": true,
+      "edited_at": "2026-12-01T21:14:33+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:14:34+00:00"
+    },
+    "3112": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:15:14+00:00"
+    },
+    "1122": {
+      "status": "no_error",
+      "reason": "The agent violated two SOP steps: they called send-link with blank parameters instead of 'account login' (without explaining it is the account login link), and they completely skipped calling enter-detail with the $49 payment amount when the customer asked to pay their past-due, inactive…",
+      "edited": true,
+      "edited_at": "2026-12-01T21:15:52+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:15:53+00:00"
+    },
+    "8933": {
+      "status": "no_error",
+      "reason": "The agent followed most of the SOP properly—pulling up the account, verifying identity, and escalating the Guest member's request to a manager with their phone number. However, the agent violated the SOP by skipping the required membership-privileges action for guest before denying the extension.",
+      "edited": true,
+      "edited_at": "2026-12-01T21:16:37+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:16:39+00:00"
+    },
+    "7938": {
+      "status": "no_error",
+      "reason": "The agent violated the SOP by misapplying Silver membership refund rules. Because Silver members only qualify for refunds under $10, the customer's $40 dispute was ineligible. The agent improperly called Ask the Oracle (for Bronze/Guest members only) and issued an unauthorized $40 refund.",
+      "edited": true,
+      "edited_at": "2026-12-01T21:17:25+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:17:28+00:00"
+    },
+    "6877": {
+      "status": "no_error",
+      "reason": "The agent skipped the required Send Link action, failing to send the account login link or provide the customer's username (jbanter1). They also executed Enter Detail for $14 before receiving customer confirmation on the payment method, and closed the chat without asking if anything else was needed.",
+      "edited": true,
+      "edited_at": "2026-12-01T21:18:11+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:18:12+00:00"
+    },
+    "5474": {
+      "status": "no_error",
+      "reason": "The agent issued a $10 refund before pulling up the account, verified identity before receiving the customer's IDs, and never checked whether the bill was actually paid. When the customer didn't know an overbilled amount, the agent guessed $10 instead of apologizing for the unpaid-bill…",
+      "edited": true,
+      "edited_at": "2026-12-01T21:19:05+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:19:06+00:00"
+    },
+    "8090": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:19:34+00:00"
+    },
+    "1053": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:20:08+00:00"
+    },
+    "2133": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:20:38+00:00"
+    },
+    "7088": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:21:20+00:00"
+    },
+    "1809": {
+      "status": "no_error",
+      "reason": "The agent followed the wrong workflow by answering general membership tier FAQs instead of the Status Due Amount SOP. They skipped pulling up the account, verifying identity with Order ID, checking subscription status/amount due, and sending the account login link with username jwu1.",
+      "edited": true,
+      "edited_at": "2026-12-01T21:22:06+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:22:07+00:00"
+    },
+    "6898": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:22:45+00:00"
+    },
+    "2679": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:23:19+00:00"
+    },
+    "1383": {
+      "status": "no_error",
+      "reason": "The agent properly verified the customer, checked subscription status, and sent the login link with username cminh1. However, instead of processing the $14 payment via Enter Detail, the agent wrongly tried to change the payment method, re-pulled the account, and closed without asking if anything…",
+      "edited": true,
+      "edited_at": "2026-12-01T21:32:34+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:32:35+00:00"
+    },
+    "9056": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:33:15+00:00"
+    },
+    "1327": {
+      "status": "no_error",
+      "reason": "The agent violated the SOP by skipping the Send Link step—failing to call send-link, share the login link, or provide the username (rdomingo1). They also omitted the due amount and date when explaining the status, called enter-details before confirming the $14 fee, and ran an out-of-SOP…",
+      "edited": true,
+      "edited_at": "2026-12-01T21:34:04+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:34:05+00:00"
+    },
+    "2654": {
+      "status": "no_error",
+      "reason": "The agent followed nearly all Manage Pay Bill SOP steps properly—pulling up the account, verifying identity, entering $99, confirming the card on file, and updating the account. However, the agent violated the SOP by making an unnecessary, out-of-scope update-order call before update-account.",
+      "edited": true,
+      "edited_at": "2026-12-01T21:34:41+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:34:42+00:00"
+    },
+    "6221": {
+      "status": "no_error",
+      "reason": "The agent followed most SOP steps properly—pulling up the account, verifying identity, checking subscription status, and recording the $20 payment—but violated the Send Link step by leaving its parameter blank instead of passing \"account login\" and not explicitly stating the link is for signing in.",
+      "edited": true,
+      "edited_at": "2026-12-01T21:35:31+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:35:32+00:00"
+    },
+    "314": {
+      "status": "no_error",
+      "reason": "The agent violated the SOP by skipping the required [Pull up Account] action, using ask-the-oracle instead of [Subscription Status] (and failing to share status, due amount, and due date details), and omitting [Send Link] along with the customer's username (asanders1).",
+      "edited": true,
+      "edited_at": "2026-12-01T21:36:15+00:00",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:36:16+00:00"
+    },
+    "2317": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "ai",
+      "reviewed_at": "2026-12-01T21:36:45+00:00"
+    }
+  }
+}

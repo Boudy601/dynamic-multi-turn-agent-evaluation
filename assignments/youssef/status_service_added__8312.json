@@ -1,0 +1,440 @@
+{
+  "convo_id": 8312,
+  "scenario": {
+    "personal": {
+      "customer_name": "rodriguez domingo",
+      "member_level": "guest"
+    },
+    "order": {
+      "street_address": "3331 1st ave",
+      "full_address": "3331 1st ave  raleigh, mi 86034",
+      "city": "raleigh",
+      "num_products": "1",
+      "products": "[{'brand': 'guess', 'product_type': 'jeans', 'amount': 84, 'image_url': 'images/guess-jeans.jpeg'}]",
+      "state": "mi",
+      "zip_code": "86034"
+    },
+    "product": {
+      "names": [
+        "guess jeans"
+      ],
+      "amounts": [
+        84
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_service_added"
+  },
+  "original": [
+    [
+      "agent",
+      "AcmeBrands, how may I help you?"
+    ],
+    [
+      "customer",
+      "I think I may have a subscription that I didn't order"
+    ],
+    [
+      "agent",
+      "Let me help you with that."
+    ],
+    [
+      "agent",
+      "Could I have your full name or account id?"
+    ],
+    [
+      "customer",
+      "Rodriguez Domingo"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Rodriguez Domingo."
+    ],
+    [
+      "agent",
+      "How did you hear about that subscription?"
+    ],
+    [
+      "customer",
+      "I heard some news about it"
+    ],
+    [
+      "action",
+      "A reason of news has been recorded."
+    ],
+    [
+      "agent",
+      "Let me check the system."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "There is a subscription on your account."
+    ],
+    [
+      "agent",
+      "Let me remove it from your account."
+    ],
+    [
+      "customer",
+      "okay, thanks"
+    ],
+    [
+      "action",
+      "Account has been updated with remove service."
+    ],
+    [
+      "customer",
+      "cool, will I get a refund?"
+    ],
+    [
+      "agent",
+      "That subscription has been removed from your account."
+    ],
+    [
+      "agent",
+      "How much was the subscription, so that I can refund the amount?"
+    ],
+    [
+      "customer",
+      "It should be $40"
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $40."
+    ],
+    [
+      "customer",
+      "great, thanks"
+    ],
+    [
+      "agent",
+      "I apologize for the error. Your refund should be in your account."
+    ],
+    [
+      "agent",
+      "Can I help you with anything else?"
+    ],
+    [
+      "customer",
+      "cool, thanks, that's all"
+    ],
+    [
+      "agent",
+      "Have a good day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "acmebrands, how may i help you?",
+      "turn_count": 1,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        70
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i think i may have a subscription that i didn't order",
+      "turn_count": 2,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "let me help you with that.",
+      "turn_count": 3,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        36
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "could i have your full name or account id?",
+      "turn_count": 4,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        30
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "rodriguez domingo",
+      "turn_count": 5,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for rodriguez domingo.",
+      "turn_count": 6,
+      "targets": [
+        "status_service_added",
+        "take_action",
+        "pull-up-account",
+        [
+          "rodriguez domingo"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how did you hear about that subscription?",
+      "turn_count": 7,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        28
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i heard some news about it",
+      "turn_count": 8,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of news has been recorded.",
+      "turn_count": 9,
+      "targets": [
+        "status_service_added",
+        "take_action",
+        "record-reason",
+        [
+          "news"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "let me check the system.",
+      "turn_count": 10,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        37
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 11,
+      "targets": [
+        "status_service_added",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "there is a subscription on your account.",
+      "turn_count": 12,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        35
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "let me remove it from your account.",
+      "turn_count": 13,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        62
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay, thanks",
+      "turn_count": 14,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with remove service.",
+      "turn_count": 15,
+      "targets": [
+        "status_service_added",
+        "take_action",
+        "update-account",
+        [
+          "remove service"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "cool, will i get a refund?",
+      "turn_count": 16,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "that subscription has been removed from your account.",
+      "turn_count": 17,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        70
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how much was the subscription, so that i can refund the amount?",
+      "turn_count": 18,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        74
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it should be $40",
+      "turn_count": 19,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a refund has been made for the amount of $40.",
+      "turn_count": 20,
+      "targets": [
+        "status_service_added",
+        "take_action",
+        "offer-refund",
+        [
+          "40"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great, thanks",
+      "turn_count": 21,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i apologize for the error. your refund should be in your account.",
+      "turn_count": 22,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        63
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i help you with anything else?",
+      "turn_count": 23,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        52
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "cool, thanks, that's all",
+      "turn_count": 24,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a good day.",
+      "turn_count": 25,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        26
+      ]
+    }
+  ]
+}

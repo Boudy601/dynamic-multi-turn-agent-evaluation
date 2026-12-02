@@ -1,0 +1,370 @@
+{
+  "convo_id": 2939,
+  "scenario": {
+    "personal": {
+      "customer_name": "crystal minh",
+      "email": "cm605083@email.com",
+      "member_level": "gold",
+      "phone": "(622) 720-3142",
+      "username": "cm605083"
+    },
+    "order": {
+      "street_address": "2464 lexington ave",
+      "full_address": "2464 lexington ave  la fayette, tx 11716",
+      "city": "la fayette",
+      "num_products": "1",
+      "order_id": "0552078249",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'boots', 'amount': 89, 'image_url': 'images/calvin_klein-boots.jpeg'}]",
+      "state": "tx",
+      "zip_code": "11716"
+    },
+    "product": {
+      "names": [
+        "calvin_klein boots"
+      ],
+      "amounts": [
+        89
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_change_name"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, what can I help you with today?"
+    ],
+    [
+      "customer",
+      "I'm trying to buy some boots but the name on my account is spelled wrong. i need help changing it"
+    ],
+    [
+      "agent",
+      "Ok, what is your full name or account ID number?"
+    ],
+    [
+      "customer",
+      "my name is crystal minh but on my account it is spelled crystal mihn"
+    ],
+    [
+      "agent",
+      "Great, thanks! I will need a few items to verify your identity before I can change it. Can I please have your zip code, phone number, and email address?"
+    ],
+    [
+      "action",
+      "Account has been pulled up for crystal mihn."
+    ],
+    [
+      "action",
+      "A reason of crystal minh has been recorded."
+    ],
+    [
+      "customer",
+      "zip 11716"
+    ],
+    [
+      "customer",
+      "phone 6227203142"
+    ],
+    [
+      "customer",
+      "email cm605083@email.com"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Hmm, that email  address is not in our system. Do you know either your pin number or a previous order ID number?"
+    ],
+    [
+      "customer",
+      "I forgot my pin but I ordered some boots a few weeks ago"
+    ],
+    [
+      "customer",
+      "order 0552078249"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "action",
+      "Account has been updated with crystal Minh."
+    ],
+    [
+      "agent",
+      "Great, thanks! I've updated your account for you."
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "great thank you! I can't believe I didn't notice I spelled my name wrong until now haha! that's everything thanks!"
+    ],
+    [
+      "agent",
+      "No problem! Have a great day"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, what can i help you with today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        15
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'm trying to buy some boots but the name on my account is spelled wrong. i need help changing it",
+      "turn_count": 2,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, what is your full name or account id number?",
+      "turn_count": 3,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my name is crystal minh but on my account it is spelled crystal mihn",
+      "turn_count": 4,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, thanks! i will need a few items to verify your identity before i can change it. can i please have your zip code, phone number, and email address?",
+      "turn_count": 5,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        41
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for crystal mihn.",
+      "turn_count": 6,
+      "targets": [
+        "manage_change_name",
+        "take_action",
+        "pull-up-account",
+        [
+          "crystal mihn"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of crystal minh has been recorded.",
+      "turn_count": 7,
+      "targets": [
+        "manage_change_name",
+        "take_action",
+        "record-reason",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "zip <zip_code>",
+      "turn_count": 8,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "phone 6227203142",
+      "turn_count": 9,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "email <email>",
+      "turn_count": 10,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 12,
+      "targets": [
+        "manage_change_name",
+        "take_action",
+        "verify-identity",
+        [
+          "11716",
+          "6227203142",
+          "cm605083@email.com"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hmm, that email  address is not in our system. do you know either your pin number or a previous order id number?",
+      "turn_count": 13,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        25
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i forgot my pin but i ordered some boots a few weeks ago",
+      "turn_count": 14,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order <order_id>",
+      "turn_count": 15,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 18,
+      "targets": [
+        "manage_change_name",
+        "take_action",
+        "verify-identity",
+        [
+          "11716",
+          "0552078249",
+          "6227203142"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with crystal minh.",
+      "turn_count": 19,
+      "targets": [
+        "manage_change_name",
+        "take_action",
+        "update-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, thanks! i've updated your account for you.",
+      "turn_count": 20,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        84
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with today?",
+      "turn_count": 21,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        32
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great thank you! i can't believe i didn't notice i spelled my name wrong until now haha! that's everything thanks!",
+      "turn_count": 22,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem! have a great day",
+      "turn_count": 23,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        74
+      ]
+    }
+  ]
+}

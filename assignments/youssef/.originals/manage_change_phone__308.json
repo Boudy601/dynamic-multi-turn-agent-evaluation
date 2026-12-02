@@ -1,0 +1,412 @@
+{
+  "convo_id": 308,
+  "scenario": {
+    "personal": {
+      "customer_name": "joseph banter",
+      "email": "jb000359@email.com",
+      "member_level": "gold",
+      "phone": "(755) 047-8797",
+      "username": "jb000359"
+    },
+    "order": {
+      "street_address": "8435 circle drive",
+      "full_address": "8435 circle drive  brighton, wa 20278",
+      "city": "brighton",
+      "num_products": "1",
+      "order_id": "6148830479",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'jeans', 'amount': 69, 'image_url': 'images/michael_kors-jeans.jpeg'}]",
+      "state": "wa",
+      "zip_code": "20278"
+    },
+    "product": {
+      "names": [
+        "michael_kors jeans"
+      ],
+      "amounts": [
+        69
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_change_phone"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello! How may I help you today?"
+    ],
+    [
+      "customer",
+      "Hello. I want to change the phone number on my account. It's currently off by one digit."
+    ],
+    [
+      "agent",
+      "No problem, one second, please."
+    ],
+    [
+      "action",
+      "Account has been pulled up for ."
+    ],
+    [
+      "agent",
+      "Can I please get your full name or account id?"
+    ],
+    [
+      "customer",
+      "Joseph Banter"
+    ],
+    [
+      "agent",
+      "Thank you, Mr.Banter. Please hold while I pull that up."
+    ],
+    [
+      "action",
+      "Account has been pulled up for ."
+    ],
+    [
+      "agent",
+      "Can I please have you verify your zip code, email address, and password?"
+    ],
+    [
+      "customer",
+      "20278"
+    ],
+    [
+      "customer",
+      "jb000359@email.com"
+    ],
+    [
+      "customer",
+      "8435 Circle Drive  Brighton, WA 20278"
+    ],
+    [
+      "customer",
+      "123123123"
+    ],
+    [
+      "agent",
+      "Thank you, and can you please give me the phone number that is currently on the account?"
+    ],
+    [
+      "action",
+      "A reason of  has been recorded."
+    ],
+    [
+      "customer",
+      "(755) 047-8797"
+    ],
+    [
+      "agent",
+      "Thank you, Mr. Banter. What is the correct phone number that you would like me to add?"
+    ],
+    [
+      "customer",
+      "(755) 047-8798"
+    ],
+    [
+      "action",
+      "Account has been updated with 755-047-8798."
+    ],
+    [
+      "customer",
+      "Thank you"
+    ],
+    [
+      "agent",
+      "Thank you, it has been updated in the system. Is there anything else that I can help you with today?"
+    ],
+    [
+      "customer",
+      "That's it"
+    ],
+    [
+      "agent",
+      "Okay. Have a great day, Mr. Banter!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello! how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        35
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello. i want to change the phone number on my account. it's currently off by one digit.",
+      "turn_count": 2,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem, one second, please.",
+      "turn_count": 3,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        66
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for .",
+      "turn_count": 4,
+      "targets": [
+        "manage_change_phone",
+        "take_action",
+        "pull-up-account",
+        [
+          "joseph banter"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i please get your full name or account id?",
+      "turn_count": 5,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        75
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "joseph banter",
+      "turn_count": 6,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, mr.banter. please hold while i pull that up.",
+      "turn_count": 7,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        47
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for .",
+      "turn_count": 8,
+      "targets": [
+        "manage_change_phone",
+        "take_action",
+        "pull-up-account",
+        [
+          "joseph banter"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i please have you verify your zip code, email address, and password?",
+      "turn_count": 9,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        17
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<zip_code>",
+      "turn_count": 10,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<email>",
+      "turn_count": 11,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<street_address>  brighton, wa <zip_code>",
+      "turn_count": 12,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "123123123",
+      "turn_count": 13,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, and can you please give me the phone number that is currently on the account?",
+      "turn_count": 14,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        75
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of  has been recorded.",
+      "turn_count": 15,
+      "targets": [
+        "manage_change_phone",
+        "take_action",
+        "record-reason",
+        [
+          ""
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<phone>",
+      "turn_count": 16,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, mr. banter. what is the correct phone number that you would like me to add?",
+      "turn_count": 17,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        98
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "(755) 047-8798",
+      "turn_count": 18,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with <phone>.",
+      "turn_count": 19,
+      "targets": [
+        "manage_change_phone",
+        "take_action",
+        "update-account",
+        [
+          "755-047-8798"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you",
+      "turn_count": 20,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, it has been updated in the system. is there anything else that i can help you with today?",
+      "turn_count": 21,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        90
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's it",
+      "turn_count": 22,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay. have a great day, mr. banter!",
+      "turn_count": 23,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        73
+      ]
+    }
+  ]
+}

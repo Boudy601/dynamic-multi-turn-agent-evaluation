@@ -1,0 +1,410 @@
+{
+  "convo_id": 746,
+  "scenario": {
+    "personal": {
+      "customer_name": "joyce wu",
+      "member_level": "silver",
+      "password": "eiuzuprc",
+      "phone": "(279) 005-1967",
+      "pin_number": "187217"
+    },
+    "order": {
+      "street_address": "9682 1st ave",
+      "full_address": "9682 1st ave  raleigh, tx 64557",
+      "city": "raleigh",
+      "num_products": "1",
+      "payment_method": "credit card",
+      "products": "[{'brand': 'guess', 'product_type': 'jacket', 'amount': 59, 'image_url': 'images/guess-jacket.jpeg'}]",
+      "state": "tx",
+      "zip_code": "64557"
+    },
+    "product": {
+      "names": [
+        "guess jacket"
+      ],
+      "amounts": [
+        59
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_payment_method"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, how can I help you?"
+    ],
+    [
+      "customer",
+      "Hello.  My name is Joyce Wu.  I would like to change my primary payment method if possible."
+    ],
+    [
+      "agent",
+      "Sure. Is your order on the way?"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joyce Wu."
+    ],
+    [
+      "customer",
+      "Yes for a Guess Jacket.  I would like to change the payment method please."
+    ],
+    [
+      "agent",
+      "Ok got it. Can I please have your username, email, and order ID?"
+    ],
+    [
+      "customer",
+      "I do not have that information.  My pin number is 187217.  My phone number is (279) 005-1967."
+    ],
+    [
+      "agent",
+      "Ok I see. What is your zip code?"
+    ],
+    [
+      "customer",
+      "64557"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Hm, can you please give me your name with correct spelling again?"
+    ],
+    [
+      "customer",
+      "Joyce Wu"
+    ],
+    [
+      "agent",
+      "Got it. Ok, your username is jwu1"
+    ],
+    [
+      "agent",
+      "Just a moment"
+    ],
+    [
+      "customer",
+      "ok"
+    ],
+    [
+      "agent",
+      "Alright, what is your email address"
+    ],
+    [
+      "customer",
+      "It is not listed here."
+    ],
+    [
+      "agent",
+      "Ok how about your account ID?"
+    ],
+    [
+      "customer",
+      "I gave you all the information I was provided."
+    ],
+    [
+      "agent",
+      "Hm, ok. Without additional information I'm not able to pull up your account or order information."
+    ],
+    [
+      "agent",
+      "I'm sorry about that. I will make a note of this issue so that we can get back to you."
+    ],
+    [
+      "customer",
+      "ok thank you."
+    ],
+    [
+      "agent",
+      "Thanks, have a great day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        83
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello.  my name is joyce wu.  i would like to change my primary payment method if possible.",
+      "turn_count": 2,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure. is your order on the way?",
+      "turn_count": 3,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        75
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joyce wu.",
+      "turn_count": 4,
+      "targets": [
+        "manage_payment_method",
+        "take_action",
+        "pull-up-account",
+        [
+          "joyce wu"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes for a <name>.  i would like to change the payment method please.",
+      "turn_count": 5,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok got it. can i please have your username, email, and order id?",
+      "turn_count": 6,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        90
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i do not have that information.  my pin number is <pin_number>.  my phone number is <phone>.",
+      "turn_count": 7,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok i see. what is your zip code?",
+      "turn_count": 8,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<zip_code>",
+      "turn_count": 9,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 12,
+      "targets": [
+        "manage_payment_method",
+        "take_action",
+        "verify-identity",
+        [
+          "joyce wu",
+          "(279) 005-1967",
+          "64557"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hm, can you please give me your name with correct spelling again?",
+      "turn_count": 13,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        99
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "joyce wu",
+      "turn_count": 14,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "got it. ok, your username is jwu1",
+      "turn_count": 15,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        41
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "just a moment",
+      "turn_count": 16,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        89
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok",
+      "turn_count": 17,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright, what is your email address",
+      "turn_count": 18,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        54
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it is not listed here.",
+      "turn_count": 19,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok how about your account id?",
+      "turn_count": 20,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        47
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i gave you all the information i was provided.",
+      "turn_count": 21,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hm, ok. without additional information i'm not able to pull up your account or order information.",
+      "turn_count": 22,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        4
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'm sorry about that. i will make a note of this issue so that we can get back to you.",
+      "turn_count": 23,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        62
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok thank you.",
+      "turn_count": 24,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks, have a great day.",
+      "turn_count": 25,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        29
+      ]
+    }
+  ]
+}

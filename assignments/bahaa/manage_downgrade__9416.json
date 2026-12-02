@@ -1,0 +1,384 @@
+{
+  "convo_id": 9416,
+  "scenario": {
+    "personal": {
+      "account_id": "imhlxsofj7",
+      "customer_name": "joseph banter",
+      "member_level": "silver",
+      "phone": "(108) 759-4502"
+    },
+    "order": {
+      "street_address": "8992 kennedy st",
+      "full_address": "8992 kennedy st  monterey, wa 46187",
+      "city": "monterey",
+      "num_products": "1",
+      "order_id": "3317858206",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'boots', 'amount': 74, 'image_url': 'images/tommy_hilfiger-boots.jpeg'}]",
+      "shipping_status": "order received",
+      "state": "wa",
+      "zip_code": "46187"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger boots"
+      ],
+      "amounts": [
+        74
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_downgrade"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello! Thank you for contacting us today. How can I help you?"
+    ],
+    [
+      "customer",
+      "would it be possible to move my shipping to next week.  I wanna save on shipping."
+    ],
+    [
+      "agent",
+      "I can check for you. Can I get your name please?"
+    ],
+    [
+      "customer",
+      "Joseph Banter"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joseph Banter."
+    ],
+    [
+      "agent",
+      "Thank you, Joseph. Now can I get your Account and Order IDs please?"
+    ],
+    [
+      "customer",
+      "IMHLXSOFJ7"
+    ],
+    [
+      "customer",
+      "Order ID: 3317858206"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Thank you! What is the shipping status of your order?"
+    ],
+    [
+      "customer",
+      "Order Received"
+    ],
+    [
+      "action",
+      "Shipping status of Order Received has been noted."
+    ],
+    [
+      "agent",
+      "Great. Can you let me know what your membership level is?"
+    ],
+    [
+      "customer",
+      "silver"
+    ],
+    [
+      "action",
+      "Membership level of Silver has been noted."
+    ],
+    [
+      "agent",
+      "Perfect. I am able to delay the shipping date for you. Give me one second to do that."
+    ],
+    [
+      "action",
+      "Order has been updated with next week."
+    ],
+    [
+      "agent",
+      "Okay I have updated that order to next week so that the shipping fees will not be as high."
+    ],
+    [
+      "agent",
+      "Can I help you with anything else today?"
+    ],
+    [
+      "customer",
+      "nope thats all"
+    ],
+    [
+      "agent",
+      "Thank you and have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello! thank you for contacting us today. how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        14
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "would it be possible to move my shipping to next week.  i wanna save on shipping.",
+      "turn_count": 2,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can check for you. can i get your name please?",
+      "turn_count": 3,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        25
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "joseph banter",
+      "turn_count": 4,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joseph banter.",
+      "turn_count": 5,
+      "targets": [
+        "manage_downgrade",
+        "take_action",
+        "pull-up-account",
+        [
+          "joseph banter"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, joseph. now can i get your account and order ids please?",
+      "turn_count": 6,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        0
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<account_id>",
+      "turn_count": 7,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 8,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 9,
+      "targets": [
+        "manage_downgrade",
+        "take_action",
+        "verify-identity",
+        [
+          "joseph banter",
+          "imhlxsofj7",
+          "3317858206"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you! what is the shipping status of your order?",
+      "turn_count": 10,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        28
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order received",
+      "turn_count": 11,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of order received has been noted.",
+      "turn_count": 12,
+      "targets": [
+        "manage_downgrade",
+        "take_action",
+        "shipping-status",
+        [
+          "order received"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great. can you let me know what your membership level is?",
+      "turn_count": 13,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        31
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "silver",
+      "turn_count": 14,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of silver has been noted.",
+      "turn_count": 15,
+      "targets": [
+        "manage_downgrade",
+        "take_action",
+        "membership",
+        [
+          "silver"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "perfect. i am able to delay the shipping date for you. give me one second to do that.",
+      "turn_count": 16,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        12
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with next week.",
+      "turn_count": 17,
+      "targets": [
+        "manage_downgrade",
+        "take_action",
+        "update-order",
+        [
+          "next week"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay i have updated that order to next week so that the shipping fees will not be as high.",
+      "turn_count": 18,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        89
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i help you with anything else today?",
+      "turn_count": 19,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        61
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "nope thats all",
+      "turn_count": 20,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you and have a great day!",
+      "turn_count": 21,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        55
+      ]
+    }
+  ]
+}

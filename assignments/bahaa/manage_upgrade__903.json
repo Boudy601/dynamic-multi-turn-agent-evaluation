@@ -1,0 +1,610 @@
+{
+  "convo_id": 903,
+  "scenario": {
+    "personal": {
+      "account_id": "dk4e5opgjg",
+      "customer_name": "chloe zhang",
+      "member_level": "gold",
+      "phone": "(092) 675-1840"
+    },
+    "order": {
+      "street_address": "7793 1st ave",
+      "full_address": "7793 1st ave  raleigh, ny 92673",
+      "city": "raleigh",
+      "num_products": "1",
+      "order_id": "4635085628",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'boots', 'amount': 59, 'image_url': 'images/michael_kors-boots.jpeg'}]",
+      "shipping_status": "order received",
+      "state": "ny",
+      "zip_code": "92673"
+    },
+    "product": {
+      "names": [
+        "michael_kors boots"
+      ],
+      "amounts": [
+        59
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_upgrade"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi! How can I help you today?"
+    ],
+    [
+      "customer",
+      "Hi! I would like to upgrade to overnight shipping to expedite the shipping process so that I may receive my order by tomorrow morning before i leave for NYC at 7am ."
+    ],
+    [
+      "agent",
+      "Understandable! One moment please"
+    ],
+    [
+      "customer",
+      "waiting!"
+    ],
+    [
+      "customer",
+      "Hi! You still there/"
+    ],
+    [
+      "agent",
+      "Yes! I was just verifying some information. Can I please have your account ID?"
+    ],
+    [
+      "customer",
+      "My order is ID: 4635085628"
+    ],
+    [
+      "agent",
+      "Thanks! I will need that later on but I also need either the Account ID or full name."
+    ],
+    [
+      "agent",
+      "Actually I will need both"
+    ],
+    [
+      "customer",
+      "Sorry, My name is Chloe Zhang and account ID is DK4E50PGJG"
+    ],
+    [
+      "agent",
+      "thanks! no problem"
+    ],
+    [
+      "action",
+      "Pulling up account ..."
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Has the item shipped yet?"
+    ],
+    [
+      "customer",
+      "Good to note that the shipping process is stating that my order has been received which is not the truth.Kindly verify about the shipping status"
+    ],
+    [
+      "agent",
+      "Or I should say, what is the shipping status."
+    ],
+    [
+      "agent",
+      "Ah, I see, one moment please"
+    ],
+    [
+      "customer",
+      "OK!"
+    ],
+    [
+      "action",
+      "Checking shipping status ..."
+    ],
+    [
+      "agent",
+      "Order received just means that acmecorp has received the request not that is had been delivered."
+    ],
+    [
+      "customer",
+      "I get you"
+    ],
+    [
+      "agent",
+      "Now to give you the appropriate shipping quote, what is your membership level?"
+    ],
+    [
+      "customer",
+      "Gold"
+    ],
+    [
+      "action",
+      "Checking membership privileges ..."
+    ],
+    [
+      "action",
+      "Order has been updated with tomorrow."
+    ],
+    [
+      "agent",
+      "That's a great service, the fee is free! I have successfully updated your account."
+    ],
+    [
+      "agent",
+      "Is there anything else you need today?"
+    ],
+    [
+      "customer",
+      "I urgently need my order before 8am tomorrow morning. Please help"
+    ],
+    [
+      "agent",
+      "It will be there before that time."
+    ],
+    [
+      "customer",
+      "Please confirm the time in writing."
+    ],
+    [
+      "agent",
+      "Sure, - Shipping has been upgraded to overnight and will arrive around 7am tomorrow."
+    ],
+    [
+      "agent",
+      "Will that do?"
+    ],
+    [
+      "customer",
+      "Super. Just in case you might want to call me my number is (092) 675-1840 Thank  you so much"
+    ],
+    [
+      "agent",
+      "Great! Thank you for contacting acmecorp and have a good day!"
+    ],
+    [
+      "customer",
+      "Have a great day!!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi! how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi! i would like to upgrade to overnight shipping to expedite the shipping process so that i may receive my order by tomorrow morning before i leave for nyc at 7am .",
+      "turn_count": 2,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "understandable! one moment please",
+      "turn_count": 3,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "waiting!",
+      "turn_count": 4,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi! you still there/",
+      "turn_count": 5,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes! i was just verifying some information. can i please have your account id?",
+      "turn_count": 6,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my order is id: 4635085628",
+      "turn_count": 7,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks! i will need that later on but i also need either the account id or full name.",
+      "turn_count": 8,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "actually i will need both",
+      "turn_count": 9,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sorry, my name is chloe zhang and account id is dk4e50pgjg",
+      "turn_count": 10,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks! no problem",
+      "turn_count": 11,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "pulling up account ...",
+      "turn_count": 12,
+      "targets": [
+        "manage_upgrade",
+        null,
+        "pull-up-account",
+        [
+          "chloe zhang",
+          "dk4e50pgjg"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 13,
+      "targets": [
+        "manage_upgrade",
+        null,
+        "verify-identity",
+        [
+          "chloe zhang",
+          "dk4e50pgjg",
+          "4635085628"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "has the item shipped yet?",
+      "turn_count": 14,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "good to note that the shipping process is stating that my order has been received which is not the truth.kindly verify about the shipping status",
+      "turn_count": 15,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "or i should say, what is the shipping status.",
+      "turn_count": 16,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ah, i see, one moment please",
+      "turn_count": 17,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok!",
+      "turn_count": 18,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "checking shipping status ...",
+      "turn_count": 19,
+      "targets": [
+        "manage_upgrade",
+        null,
+        "shipping-status",
+        [
+          "order received"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "order received just means that acmecorp has received the request not that is had been delivered.",
+      "turn_count": 20,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i get you",
+      "turn_count": 21,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "now to give you the appropriate shipping quote, what is your membership level?",
+      "turn_count": 22,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "gold",
+      "turn_count": 23,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "checking membership privileges ...",
+      "turn_count": 24,
+      "targets": [
+        "manage_upgrade",
+        null,
+        "membership-privileges",
+        [
+          "gold"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with tomorrow.",
+      "turn_count": 25,
+      "targets": [
+        "manage_upgrade",
+        null,
+        "update-order",
+        [
+          "tomorrow"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "that's a great service, the fee is free! i have successfully updated your account.",
+      "turn_count": 26,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else you need today?",
+      "turn_count": 27,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i urgently need my order before 8am tomorrow morning. please help",
+      "turn_count": 28,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it will be there before that time.",
+      "turn_count": 29,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "please confirm the time in writing.",
+      "turn_count": 30,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, - shipping has been upgraded to overnight and will arrive around 7am tomorrow.",
+      "turn_count": 31,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "will that do?",
+      "turn_count": 32,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "super. just in case you might want to call me my number is (092) 675-1840 thank  you so much",
+      "turn_count": 33,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great! thank you for contacting acmecorp and have a good day!",
+      "turn_count": 34,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "have a great day!!",
+      "turn_count": 35,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-11-30T20:57:23+00:00"
+}

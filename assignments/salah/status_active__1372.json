@@ -1,0 +1,486 @@
+{
+  "convo_id": 1372,
+  "scenario": {
+    "personal": {
+      "account_id": "wfhvcstdzx",
+      "customer_name": "sanya afzal",
+      "member_level": "guest",
+      "phone": "(135) 329-1371"
+    },
+    "order": {
+      "street_address": "2743 lincoln ave",
+      "full_address": "2743 lincoln ave  brighton, ca 42068",
+      "city": "brighton",
+      "order_id": "5436755900",
+      "state": "ca",
+      "zip_code": "42068"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "status_questions"
+  },
+  "original": [
+    [
+      "agent",
+      "How can I help you?"
+    ],
+    [
+      "customer",
+      "I might have an issue with my subscription."
+    ],
+    [
+      "agent",
+      "I'm sorry to hear. What kind of issue?"
+    ],
+    [
+      "customer",
+      "Is my subscription active?"
+    ],
+    [
+      "agent",
+      "Can I please have your name and account number?"
+    ],
+    [
+      "customer",
+      "Sanya Afzal"
+    ],
+    [
+      "customer",
+      "WFHVCSTDZX"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Sanya Afzal."
+    ],
+    [
+      "agent",
+      "Thanks Ms. Afzal. Do you have your order number?"
+    ],
+    [
+      "customer",
+      "5436755900"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "agent",
+      "Ms. Afzal, your payment of $55 was due yesterday."
+    ],
+    [
+      "customer",
+      "Uh oh."
+    ],
+    [
+      "customer",
+      "M last payment didn't go through?"
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "agent",
+      "Here is a link for you to easily check on your account."
+    ],
+    [
+      "customer",
+      "Did my last payment get posted?"
+    ],
+    [
+      "customer",
+      "Do I have to make a new payment?"
+    ],
+    [
+      "agent",
+      "You will need your username safzal1 to sign into your account using that link. No, your payment didn't post."
+    ],
+    [
+      "customer",
+      "Let me just pay it now."
+    ],
+    [
+      "agent",
+      "Yes, if you would like to renew $55 is due. Can I take that payment for you?"
+    ],
+    [
+      "customer",
+      "yes"
+    ],
+    [
+      "agent",
+      "Would you like me to use the credit card on file?"
+    ],
+    [
+      "customer",
+      "yes"
+    ],
+    [
+      "action",
+      "Details of $55 have been entered."
+    ],
+    [
+      "agent",
+      "I've renewed your subscription. Is there anything else?"
+    ],
+    [
+      "customer",
+      "that's all thanks."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i might have an issue with my subscription.",
+      "turn_count": 2,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'm sorry to hear. what kind of issue?",
+      "turn_count": 3,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "is my subscription active?",
+      "turn_count": 4,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i please have your name and account number?",
+      "turn_count": 5,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sanya afzal",
+      "turn_count": 6,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "wfhvcstdzx",
+      "turn_count": 7,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for sanya afzal.",
+      "turn_count": 8,
+      "targets": [
+        "status_questions",
+        null,
+        "pull-up-account",
+        [
+          "sanya afzal"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks ms. afzal. do you have your order number?",
+      "turn_count": 9,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "5436755900",
+      "turn_count": 10,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 11,
+      "targets": [
+        "status_questions",
+        null,
+        "verify-identity",
+        [
+          "sanya afzal",
+          "wfhvcstdzx",
+          "5436755900"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 12,
+      "targets": [
+        "status_questions",
+        null,
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ms. afzal, your payment of $55 was due yesterday.",
+      "turn_count": 13,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "uh oh.",
+      "turn_count": 14,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "m last payment didn't go through?",
+      "turn_count": 15,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 16,
+      "targets": [
+        "status_questions",
+        null,
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "here is a link for you to easily check on your account.",
+      "turn_count": 17,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "did my last payment get posted?",
+      "turn_count": 18,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "do i have to make a new payment?",
+      "turn_count": 19,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you will need your username safzal1 to sign into your account using that link. no, your payment didn't post.",
+      "turn_count": 20,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "let me just pay it now.",
+      "turn_count": 21,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes, if you would like to renew $55 is due. can i take that payment for you?",
+      "turn_count": 22,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 23,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "would you like me to use the credit card on file?",
+      "turn_count": 24,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 25,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of $55 have been entered.",
+      "turn_count": 26,
+      "targets": [
+        "status_questions",
+        null,
+        "enter-details",
+        [
+          "55"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i've renewed your subscription. is there anything else?",
+      "turn_count": 27,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's all thanks.",
+      "turn_count": 28,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T17:50:44+00:00"
+}

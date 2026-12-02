@@ -1,0 +1,403 @@
+{
+  "convo_id": 8771,
+  "scenario": {
+    "personal": {
+      "account_id": "hct6uy43id",
+      "customer_name": "chloe zhang",
+      "member_level": "gold",
+      "phone": "(499) 135-3639"
+    },
+    "order": {
+      "street_address": "4609 woodshore st",
+      "full_address": "4609 woodshore st  san mateo, mi 96206",
+      "city": "san mateo",
+      "num_products": "2",
+      "order_id": "5254223009",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'shirt', 'amount': 79, 'image_url': 'images/tommy_hilfiger-shirt.jpeg'}, {'brand': 'tommy_hilfiger', 'product_type': 'jeans', 'amount': 49, 'image_url': 'images/tommy_hilfiger-jeans.jpeg'}]",
+      "shipping_status": "in transit",
+      "state": "mi",
+      "zip_code": "96206"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger shirt",
+        "tommy_hilfiger jeans"
+      ],
+      "amounts": [
+        79,
+        49
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_cancel"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, thanks for contacting Acme client support. How can I help you today?"
+    ],
+    [
+      "customer",
+      "Hi! I need to remove the second item from my order.  I husband hated it"
+    ],
+    [
+      "agent",
+      "That happens sometimes. It's not a problem. Can I start by getting your full name?"
+    ],
+    [
+      "customer",
+      "Chloe Zhang"
+    ],
+    [
+      "agent",
+      "Just a moment. Mrs. Zhang."
+    ],
+    [
+      "action",
+      "Account has been pulled up for Chloe Zhang."
+    ],
+    [
+      "agent",
+      "Can I have your Account ID and your Order ID so that I can look into that order?"
+    ],
+    [
+      "customer",
+      "HCT6UY43ID"
+    ],
+    [
+      "customer",
+      "5254223009"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Now I'll just need you to give me your shipping status."
+    ],
+    [
+      "customer",
+      "In Transit"
+    ],
+    [
+      "action",
+      "Shipping status of In Transit has been noted."
+    ],
+    [
+      "agent",
+      "And just one more thing, can you tell me your membership level?"
+    ],
+    [
+      "customer",
+      "Gold"
+    ],
+    [
+      "action",
+      "Membership level of Gold has been noted."
+    ],
+    [
+      "agent",
+      "I'm going to issue you an immediate refund (because we value our Gold members so highly). When the item arrives, I'll need you to call us back and get a shipping label to return the item. Could you let me know how much the item you want to return cost so I can process that refund?"
+    ],
+    [
+      "customer",
+      "yes thank you, the jeans were $49"
+    ],
+    [
+      "action",
+      "Refund of $49 has been offered."
+    ],
+    [
+      "agent",
+      "All set! I've processed your $49 refund. Is there anything else that I can help you with today?"
+    ],
+    [
+      "customer",
+      "no"
+    ],
+    [
+      "agent",
+      "Thanks for shopping at Acme. Have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, thanks for contacting acme client support. how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi! i need to remove the second item from my order.  i husband hated it",
+      "turn_count": 2,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "that happens sometimes. it's not a problem. can i start by getting your full name?",
+      "turn_count": 3,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "chloe zhang",
+      "turn_count": 4,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "just a moment. mrs. zhang.",
+      "turn_count": 5,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for chloe zhang.",
+      "turn_count": 6,
+      "targets": [
+        "manage_cancel",
+        null,
+        "pull-up-account",
+        [
+          "chloe zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i have your account id and your order id so that i can look into that order?",
+      "turn_count": 7,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hct6uy43id",
+      "turn_count": 8,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "5254223009",
+      "turn_count": 9,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 10,
+      "targets": [
+        "manage_cancel",
+        null,
+        "verify-identity",
+        [
+          "chloe zhang",
+          "hct6uy43id",
+          "5254223009"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "now i'll just need you to give me your shipping status.",
+      "turn_count": 11,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "in transit",
+      "turn_count": 12,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of in transit has been noted.",
+      "turn_count": 13,
+      "targets": [
+        "manage_cancel",
+        null,
+        "shipping-status",
+        [
+          "in transit"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and just one more thing, can you tell me your membership level?",
+      "turn_count": 14,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "gold",
+      "turn_count": 15,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of gold has been noted.",
+      "turn_count": 16,
+      "targets": [
+        "manage_cancel",
+        null,
+        "membership",
+        [
+          "gold"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'm going to issue you an immediate refund (because we value our gold members so highly). when the item arrives, i'll need you to call us back and get a shipping label to return the item. could you let me know how much the item you want to return cost so i can process that refund?",
+      "turn_count": 17,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes thank you, the jeans were $49",
+      "turn_count": 18,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "refund of $49 has been offered.",
+      "turn_count": 19,
+      "targets": [
+        "manage_cancel",
+        null,
+        "offer-refund",
+        [
+          "49"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "all set! i've processed your $49 refund. is there anything else that i can help you with today?",
+      "turn_count": 20,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no",
+      "turn_count": 21,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks for shopping at acme. have a great day!",
+      "turn_count": 22,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T16:02:13+00:00"
+}

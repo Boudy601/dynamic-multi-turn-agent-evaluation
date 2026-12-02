@@ -1,0 +1,326 @@
+{
+  "convo_id": 2450,
+  "scenario": {
+    "personal": {
+      "customer_name": "crystal minh",
+      "member_level": "guest"
+    },
+    "order": {
+      "street_address": "5229 2nd ave",
+      "full_address": "5229 2nd ave  brighton, ca 8888",
+      "city": "brighton",
+      "num_products": "1",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'jacket', 'amount': 84, 'image_url': 'images/calvin_klein-jacket.jpeg'}]",
+      "state": "ca",
+      "zip_code": "8888"
+    },
+    "product": {
+      "names": [
+        "calvin_klein jacket"
+      ],
+      "amounts": [
+        84
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_credit_missing"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello there how can i help you today?"
+    ],
+    [
+      "customer",
+      "Hello. I purchased a promotional package that was supposed to come with a $40 credit, but I don"
+    ],
+    [
+      "customer",
+      "'t see it in my account."
+    ],
+    [
+      "agent",
+      "Okay, to start could you give me your full name and account ID please?"
+    ],
+    [
+      "customer",
+      "My name is Crystal Minh. I don't know my ID, sorry."
+    ],
+    [
+      "action",
+      "Account has been pulled up for Crystal Minh.."
+    ],
+    [
+      "action",
+      "A reason of Crystal Minh. has been recorded."
+    ],
+    [
+      "action",
+      "A reason of promotional Package has been recorded."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "Okay it looks like the credit is indeed missing"
+    ],
+    [
+      "agent",
+      "one moment please"
+    ],
+    [
+      "customer",
+      "Ok"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "A promo code has been created."
+    ],
+    [
+      "agent",
+      "Okay Here is your promo code for $40 credit. XAX91"
+    ],
+    [
+      "agent",
+      "Is there anything else i can help you with?"
+    ],
+    [
+      "customer",
+      "Oh that was super easy, thanks! Nope that's it!"
+    ],
+    [
+      "agent",
+      "No problem, have a nice day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello there how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        74
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello. i purchased a promotional package that was supposed to come with a $40 credit, but i don",
+      "turn_count": 2,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "'t see it in my account.",
+      "turn_count": 3,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, to start could you give me your full name and account id please?",
+      "turn_count": 4,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        69
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my name is crystal minh. i don't know my id, sorry.",
+      "turn_count": 5,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for crystal minh..",
+      "turn_count": 6,
+      "targets": [
+        "status_credit_missing",
+        "take_action",
+        "pull-up-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of crystal minh. has been recorded.",
+      "turn_count": 7,
+      "targets": [
+        "status_credit_missing",
+        "take_action",
+        "record-reason",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of promotional package has been recorded.",
+      "turn_count": 8,
+      "targets": [
+        "status_credit_missing",
+        "take_action",
+        "record-reason",
+        [
+          "promotional package"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 9,
+      "targets": [
+        "status_credit_missing",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay it looks like the credit is indeed missing",
+      "turn_count": 10,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "one moment please",
+      "turn_count": 11,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        96
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok",
+      "turn_count": 12,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 13,
+      "targets": [
+        "status_credit_missing",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a promo code has been created.",
+      "turn_count": 14,
+      "targets": [
+        "status_credit_missing",
+        "take_action",
+        "promo-code",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay here is your promo code for $40 credit. xax91",
+      "turn_count": 15,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        38
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with?",
+      "turn_count": 16,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        65
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh that was super easy, thanks! nope that's it!",
+      "turn_count": 17,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem, have a nice day!",
+      "turn_count": 18,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        88
+      ]
+    }
+  ]
+}

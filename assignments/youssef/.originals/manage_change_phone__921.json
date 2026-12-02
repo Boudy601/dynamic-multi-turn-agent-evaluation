@@ -1,0 +1,541 @@
+{
+  "convo_id": 921,
+  "scenario": {
+    "personal": {
+      "customer_name": "crystal minh",
+      "email": "cminh176@email.com",
+      "member_level": "guest",
+      "phone": "(815) 298-6003",
+      "pin_number": "506560",
+      "username": "cminh176"
+    },
+    "order": {
+      "street_address": "8038 lexington ave",
+      "full_address": "8038 lexington ave  newark, mi 74524",
+      "city": "newark",
+      "num_products": "1",
+      "order_id": "6542161912",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'jacket', 'amount': 74, 'image_url': 'images/calvin_klein-jacket.jpeg'}]",
+      "state": "mi",
+      "zip_code": "74524"
+    },
+    "product": {
+      "names": [
+        "calvin_klein jacket"
+      ],
+      "amounts": [
+        74
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_change_phone"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello"
+    ],
+    [
+      "agent",
+      "How can I help you?"
+    ],
+    [
+      "customer",
+      "I would like to change the number on my account. The is off by one"
+    ],
+    [
+      "agent",
+      "I will be glad to help you with that."
+    ],
+    [
+      "agent",
+      "Could I have your full name or account id?"
+    ],
+    [
+      "customer",
+      "Crystal Minh Account Id: ADR556TYH"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Crystal Minh."
+    ],
+    [
+      "agent",
+      "I need to verify your identify."
+    ],
+    [
+      "agent",
+      "Could I have your zip code"
+    ],
+    [
+      "agent",
+      "pin number"
+    ],
+    [
+      "agent",
+      "username"
+    ],
+    [
+      "agent",
+      "password"
+    ],
+    [
+      "agent",
+      "email address"
+    ],
+    [
+      "agent",
+      "or previous order id"
+    ],
+    [
+      "agent",
+      "You just need to provide three of those."
+    ],
+    [
+      "customer",
+      "Pin Number: 506560 Zip code 74524 Email Address: cminh176@email.com"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Thank you"
+    ],
+    [
+      "customer",
+      "welcome"
+    ],
+    [
+      "agent",
+      "Could have the old number and the new number?"
+    ],
+    [
+      "customer",
+      "Old # (815) 298-6003 New # (815) 298-6005"
+    ],
+    [
+      "agent",
+      "Thank you"
+    ],
+    [
+      "action",
+      "Account has been updated with (815) 298-6005."
+    ],
+    [
+      "agent",
+      "The phone number on the account has been changed."
+    ],
+    [
+      "customer",
+      "Thank you for your help"
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with?"
+    ],
+    [
+      "agent",
+      "You are welcome"
+    ],
+    [
+      "customer",
+      "no that will be all"
+    ],
+    [
+      "agent",
+      "Have a good day."
+    ],
+    [
+      "customer",
+      "you too"
+    ],
+    [
+      "agent",
+      "Goodbye"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello",
+      "turn_count": 1,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how can i help you?",
+      "turn_count": 2,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        65
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would like to change the number on my account. the is off by one",
+      "turn_count": 3,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i will be glad to help you with that.",
+      "turn_count": 4,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        90
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "could i have your full name or account id?",
+      "turn_count": 5,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        6
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "crystal minh account id: adr556tyh",
+      "turn_count": 6,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for crystal minh.",
+      "turn_count": 7,
+      "targets": [
+        "manage_change_phone",
+        "take_action",
+        "pull-up-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i need to verify your identify.",
+      "turn_count": 8,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        64
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "could i have your zip code",
+      "turn_count": 9,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        21
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "pin number",
+      "turn_count": 10,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        2
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "username",
+      "turn_count": 11,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        7
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "password",
+      "turn_count": 12,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        73
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "email address",
+      "turn_count": 13,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        85
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "or previous order id",
+      "turn_count": 14,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        32
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you just need to provide three of those.",
+      "turn_count": 15,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        63
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "pin number: <pin_number> zip code <zip_code> email address: <email>",
+      "turn_count": 16,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 17,
+      "targets": [
+        "manage_change_phone",
+        "take_action",
+        "verify-identity",
+        [
+          "506560",
+          "74524",
+          "cminh176@email.com"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you",
+      "turn_count": 18,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        32
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "welcome",
+      "turn_count": 19,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "could have the old number and the new number?",
+      "turn_count": 20,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "old # <phone> new # (815) 298-6005",
+      "turn_count": 21,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you",
+      "turn_count": 22,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        72
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with <phone>.",
+      "turn_count": 23,
+      "targets": [
+        "manage_change_phone",
+        "take_action",
+        "update-account",
+        [
+          "(815) 298-6005"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the phone number on the account has been changed.",
+      "turn_count": 24,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        62
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you for your help",
+      "turn_count": 25,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with?",
+      "turn_count": 26,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        91
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you are welcome",
+      "turn_count": 27,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        94
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that will be all",
+      "turn_count": 28,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a good day.",
+      "turn_count": 29,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        40
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you too",
+      "turn_count": 30,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "goodbye",
+      "turn_count": 31,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        21
+      ]
+    }
+  ]
+}

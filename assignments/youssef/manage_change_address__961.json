@@ -1,0 +1,431 @@
+{
+  "convo_id": 961,
+  "scenario": {
+    "personal": {
+      "customer_name": "chloe zhang",
+      "email": "czhang02@email.com",
+      "member_level": "gold",
+      "password": "dem3m0zt",
+      "phone": "(007) 616-0721",
+      "username": "czhang02"
+    },
+    "order": {
+      "street_address": "5073 circle drive",
+      "full_address": "5073 circle drive  jacksonville, wa 31272",
+      "city": "jacksonville",
+      "num_products": "1",
+      "products": "[{'brand': 'guess', 'product_type': 'shirt', 'amount': 69, 'image_url': 'images/guess-shirt.jpeg'}]",
+      "state": "wa",
+      "zip_code": "31272"
+    },
+    "product": {
+      "names": [
+        "guess shirt"
+      ],
+      "amounts": [
+        69
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_change_address"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I assist you?"
+    ],
+    [
+      "customer",
+      "hi, I need to correct my address"
+    ],
+    [
+      "agent",
+      "Okay, I can help you with that. Please wait for just a moment."
+    ],
+    [
+      "customer",
+      "hello?"
+    ],
+    [
+      "customer",
+      "okay"
+    ],
+    [
+      "customer",
+      "how long is a moment?"
+    ],
+    [
+      "agent",
+      "So sorry for the delay. Could I get your full name or account ID?"
+    ],
+    [
+      "customer",
+      "Chloe Zhang"
+    ],
+    [
+      "action",
+      "Account for Chloe Zhang has been pulled up."
+    ],
+    [
+      "agent",
+      "Thank you. To get started on updating your address, could you please confirm your current street address?"
+    ],
+    [
+      "customer",
+      "5073 Circle Drive"
+    ],
+    [
+      "action",
+      "Reason 5073 Circle Drive has been recorded."
+    ],
+    [
+      "agent",
+      "Got it, thank you. Before I can update your account, I need to verify your identity. Could you please provide your zip code, phone number, and email address?"
+    ],
+    [
+      "customer",
+      "31272, (007) 616-0721, czhang02@email.com"
+    ],
+    [
+      "action",
+      "Identity has been verified."
+    ],
+    [
+      "agent",
+      "Thank you for verifying your account. What is the new street address you would like to update it to?"
+    ],
+    [
+      "customer",
+      "5074 Circle Drive"
+    ],
+    [
+      "customer",
+      "just the house number needs to be fixed, can you please hurry?"
+    ],
+    [
+      "action",
+      "Account has been updated with 5074 Circle Drive."
+    ],
+    [
+      "agent",
+      "Everything has been updated in the system for you. Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "no thanks"
+    ],
+    [
+      "customer",
+      "bye"
+    ],
+    [
+      "agent",
+      "Thank you for your patience, have a good day."
+    ],
+    [
+      "customer",
+      "you too"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i assist you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i need to correct my address",
+      "turn_count": 2,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i can help you with that. please wait for just a moment.",
+      "turn_count": 3,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello?",
+      "turn_count": 4,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay",
+      "turn_count": 5,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "how long is a moment?",
+      "turn_count": 6,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "so sorry for the delay. could i get your full name or account id?",
+      "turn_count": 7,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "chloe zhang",
+      "turn_count": 8,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account for chloe zhang has been pulled up.",
+      "turn_count": 9,
+      "targets": [
+        "manage_change_address",
+        null,
+        "pull-up-account",
+        [
+          "Chloe Zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. to get started on updating your address, could you please confirm your current street address?",
+      "turn_count": 10,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "5073 circle drive",
+      "turn_count": 11,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "reason 5073 circle drive has been recorded.",
+      "turn_count": 12,
+      "targets": [
+        "manage_change_address",
+        null,
+        "record-reason",
+        [
+          "5073 Circle Drive"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "got it, thank you. before i can update your account, i need to verify your identity. could you please provide your zip code, phone number, and email address?",
+      "turn_count": 13,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "31272, (007) 616-0721, czhang02@email.com",
+      "turn_count": 14,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity has been verified.",
+      "turn_count": 15,
+      "targets": [
+        "manage_change_address",
+        null,
+        "verify-identity",
+        [
+          "31272",
+          "(007) 616-0721",
+          "czhang02@email.com"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for verifying your account. what is the new street address you would like to update it to?",
+      "turn_count": 16,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "5074 circle drive",
+      "turn_count": 17,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "just the house number needs to be fixed, can you please hurry?",
+      "turn_count": 18,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with 5074 circle drive.",
+      "turn_count": 19,
+      "targets": [
+        "manage_change_address",
+        null,
+        "update-account",
+        [
+          "5074 Circle Drive"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "everything has been updated in the system for you. is there anything else i can help you with today?",
+      "turn_count": 20,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no thanks",
+      "turn_count": 21,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "bye",
+      "turn_count": 22,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for your patience, have a good day.",
+      "turn_count": 23,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you too",
+      "turn_count": 24,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-02T10:06:08+00:00"
+}

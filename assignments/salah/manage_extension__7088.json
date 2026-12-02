@@ -1,0 +1,295 @@
+{
+  "convo_id": 7088,
+  "scenario": {
+    "personal": {
+      "account_id": "zzz9aoqnys",
+      "customer_name": "chloe zhang",
+      "member_level": "silver",
+      "phone": "(323) 762-3004"
+    },
+    "order": {
+      "street_address": "5231 primrose ave",
+      "full_address": "5231 primrose ave  san lima, mi 90557",
+      "city": "san lima",
+      "order_id": "2700085273",
+      "state": "mi",
+      "zip_code": "90557"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "manage_extension"
+  },
+  "original": [
+    [
+      "customer",
+      "I would like an extension"
+    ],
+    [
+      "agent",
+      "Okay, I can help you with that. May I have your full name?"
+    ],
+    [
+      "customer",
+      "Chloe Zhang"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Chloe Zhang."
+    ],
+    [
+      "agent",
+      "Thank you. may I also have your account ID and order ID?"
+    ],
+    [
+      "customer",
+      "ZZZ9AOQNYS,2700085273"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Thanks! What is your membership level?"
+    ],
+    [
+      "customer",
+      "Silver"
+    ],
+    [
+      "action",
+      "Membership level of Silver has been noted."
+    ],
+    [
+      "customer",
+      "I would like a 1 day extension please"
+    ],
+    [
+      "agent",
+      "Sure, no problem. Let me take care of that right now."
+    ],
+    [
+      "action",
+      "Account has been updated with extend subscription."
+    ],
+    [
+      "agent",
+      "You're all set! Is there anything else you need?"
+    ],
+    [
+      "customer",
+      "no"
+    ],
+    [
+      "agent",
+      "Okay. Have a wonderful day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "i would like an extension",
+      "turn_count": 1,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i can help you with that. may i have your full name?",
+      "turn_count": 2,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        50
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "chloe zhang",
+      "turn_count": 3,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for chloe zhang.",
+      "turn_count": 4,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "pull-up-account",
+        [
+          "chloe zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. may i also have your account id and order id?",
+      "turn_count": 5,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        90
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<account_id>,<order_id>",
+      "turn_count": 6,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 7,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "verify-identity",
+        [
+          "chloe zhang",
+          "zzz9aoqnys",
+          "2700085273"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks! what is your membership level?",
+      "turn_count": 8,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        92
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "silver",
+      "turn_count": 9,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of silver has been noted.",
+      "turn_count": 10,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "membership",
+        [
+          "silver"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would like a 1 day extension please",
+      "turn_count": 11,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, no problem. let me take care of that right now.",
+      "turn_count": 12,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        15
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with extend subscription.",
+      "turn_count": 13,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "update-account",
+        [
+          "extend subscription"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're all set! is there anything else you need?",
+      "turn_count": 14,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no",
+      "turn_count": 15,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay. have a wonderful day!",
+      "turn_count": 16,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        19
+      ]
+    }
+  ]
+}

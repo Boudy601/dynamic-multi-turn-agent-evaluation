@@ -1,0 +1,347 @@
+{
+  "convo_id": 3615,
+  "scenario": {
+    "personal": {
+      "account_id": "ikngmrhssk",
+      "customer_name": "norman bouchard",
+      "member_level": "bronze",
+      "phone": "(356) 961-4525"
+    },
+    "order": {
+      "street_address": "7238 lexington ave",
+      "full_address": "7238 lexington ave  san lima, mi 81893",
+      "city": "san lima",
+      "num_products": "1",
+      "order_id": "9791274484",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'boots', 'amount': 84, 'image_url': 'images/calvin_klein-boots.jpeg'}]",
+      "state": "mi",
+      "zip_code": "81893"
+    },
+    "product": {
+      "names": [
+        "calvin_klein boots"
+      ],
+      "amounts": [
+        84
+      ]
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "manage_dispute_bill"
+  },
+  "original": [
+    [
+      "agent",
+      "Welcome to AcmeBrands. How may I help?"
+    ],
+    [
+      "customer",
+      "I was charged twice for an item I bought"
+    ],
+    [
+      "agent",
+      "OK. How did you find that out?"
+    ],
+    [
+      "customer",
+      "I noticed it when I was looking at my account"
+    ],
+    [
+      "agent",
+      "OK. Is this for a subscription?"
+    ],
+    [
+      "customer",
+      "No, it was for some boots I bought."
+    ],
+    [
+      "agent",
+      "Okay. May I have your full name or account ID"
+    ],
+    [
+      "customer",
+      "Yes, Norman Bouchard"
+    ],
+    [
+      "customer",
+      "IKNGMRHSSK"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Norman Bouchard."
+    ],
+    [
+      "agent",
+      "OK. I have pulled up your account."
+    ],
+    [
+      "agent",
+      "I need username email address and order id"
+    ],
+    [
+      "customer",
+      "My username is nbouchard. My email is nbouchard@email.com and the order id is 9791274484"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "Thanks."
+    ],
+    [
+      "agent",
+      "Let me update your order."
+    ],
+    [
+      "action",
+      "Order has been updated with ."
+    ],
+    [
+      "agent",
+      "OK. I made the correction. Anything else?"
+    ],
+    [
+      "customer",
+      "No, that's all I needed."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "welcome to acmebrands. how may i help?",
+      "turn_count": 1,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        7
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i was charged twice for an item i bought",
+      "turn_count": 2,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok. how did you find that out?",
+      "turn_count": 3,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        57
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i noticed it when i was looking at my account",
+      "turn_count": 4,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok. is this for a subscription?",
+      "turn_count": 5,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        3
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, it was for some boots i bought.",
+      "turn_count": 6,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay. may i have your full name or account id",
+      "turn_count": 7,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        73
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes, norman bouchard",
+      "turn_count": 8,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<account_id>",
+      "turn_count": 9,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for norman bouchard.",
+      "turn_count": 10,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "pull-up-account",
+        [
+          "norman bouchard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok. i have pulled up your account.",
+      "turn_count": 11,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        99
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i need username email address and order id",
+      "turn_count": 12,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        6
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my username is nbouchard. my email is nbouchard@email.com and the order id is <order_id>",
+      "turn_count": 13,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 14,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "validate-purchase",
+        [
+          "nbouchard",
+          "nbouchard@email.com",
+          "9791274484"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks.",
+      "turn_count": 15,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        39
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "let me update your order.",
+      "turn_count": 16,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        65
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with .",
+      "turn_count": 17,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "update-order",
+        [
+          ""
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok. i made the correction. anything else?",
+      "turn_count": 18,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        90
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that's all i needed.",
+      "turn_count": 19,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

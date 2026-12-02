@@ -1,0 +1,327 @@
+{
+  "convo_id": 8090,
+  "scenario": {
+    "personal": {
+      "account_id": "cbskj9hxs4",
+      "customer_name": "joyce wu",
+      "member_level": "gold",
+      "phone": "(442) 821-0118"
+    },
+    "order": {
+      "street_address": "6403 lincoln ave",
+      "full_address": "6403 lincoln ave  san mateo, tx 7257",
+      "city": "san mateo",
+      "order_id": "6425486835",
+      "state": "tx",
+      "zip_code": "7257"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "manage_extension"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I help you today?"
+    ],
+    [
+      "customer",
+      "Is it possible to get an extension on the premium service for gold members?"
+    ],
+    [
+      "agent",
+      "Let me look into that for you."
+    ],
+    [
+      "customer",
+      "I need a little more time to come up with the full payment"
+    ],
+    [
+      "agent",
+      "I understand, could I get your name or account ID?"
+    ],
+    [
+      "customer",
+      "Joyce Wu"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joyce Wu."
+    ],
+    [
+      "agent",
+      "I'll just need your account ID and order ID, Ms. Wu."
+    ],
+    [
+      "customer",
+      "CBSKJ9HXS4 6425486835"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Thank you."
+    ],
+    [
+      "agent",
+      "And you said you are a gold member right?"
+    ],
+    [
+      "customer",
+      "correct"
+    ],
+    [
+      "action",
+      "Membership level of Gold has been noted."
+    ],
+    [
+      "action",
+      "Account has been updated with extend subscription."
+    ],
+    [
+      "agent",
+      "We're happy to extend your account Ms. Wu. Can I do anything else for you today?"
+    ],
+    [
+      "customer",
+      "no that was all"
+    ],
+    [
+      "agent",
+      "Have a great day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        21
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "is it possible to get an extension on the premium service for gold members?",
+      "turn_count": 2,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "let me look into that for you.",
+      "turn_count": 3,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        3
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i need a little more time to come up with the full payment",
+      "turn_count": 4,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i understand, could i get your name or account id?",
+      "turn_count": 5,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        37
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "joyce wu",
+      "turn_count": 6,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joyce wu.",
+      "turn_count": 7,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "pull-up-account",
+        [
+          "joyce wu"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'll just need your account id and order id, ms. wu.",
+      "turn_count": 8,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        92
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<account_id> <order_id>",
+      "turn_count": 9,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 10,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "verify-identity",
+        [
+          "joyce wu",
+          "cbskj9hxs4",
+          "6425486835"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you.",
+      "turn_count": 11,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        91
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and you said you are a gold member right?",
+      "turn_count": 12,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        82
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "correct",
+      "turn_count": 13,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of gold has been noted.",
+      "turn_count": 14,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "membership",
+        [
+          "gold"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with extend subscription.",
+      "turn_count": 15,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "update-account",
+        [
+          "extend subscription"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "we're happy to extend your account ms. wu. can i do anything else for you today?",
+      "turn_count": 16,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        76
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that was all",
+      "turn_count": 17,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great day.",
+      "turn_count": 18,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        81
+      ]
+    }
+  ]
+}

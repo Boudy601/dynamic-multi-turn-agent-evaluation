@@ -1,0 +1,290 @@
+{
+  "convo_id": 9239,
+  "scenario": {
+    "personal": {
+      "customer_name": "alessandro phoenix",
+      "member_level": "guest"
+    },
+    "order": {
+      "street_address": "2159 2nd ave",
+      "full_address": "2159 2nd ave  brighton, ca 46478",
+      "city": "brighton",
+      "num_products": "1",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'shirt', 'amount': 89, 'image_url': 'images/michael_kors-shirt.jpeg'}]",
+      "state": "ca",
+      "zip_code": "46478"
+    },
+    "product": {
+      "names": [
+        "michael_kors shirt"
+      ],
+      "amounts": [
+        89
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_shipping_question"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can i help you?"
+    ],
+    [
+      "customer",
+      "Yes"
+    ],
+    [
+      "customer",
+      "Does the subscription plan offer free internatonal shipping?"
+    ],
+    [
+      "agent",
+      "I will check on your account"
+    ],
+    [
+      "agent",
+      "Can I get your name."
+    ],
+    [
+      "customer",
+      "Yes Alessandro Phoenix"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Alessandro Phoenix."
+    ],
+    [
+      "agent",
+      "I found your account.  Now I will check"
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "Yes. Your account does offer free international shipping. I will also send you a link so that you can read the faq about all the things you can do on your account."
+    ],
+    [
+      "agent",
+      "http://www.acmebrands.com/faq"
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "agent",
+      "Do you need anymore help?"
+    ],
+    [
+      "customer",
+      "no"
+    ],
+    [
+      "customer",
+      "that is really good news though!!"
+    ],
+    [
+      "agent",
+      "Okay, have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        58
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 2,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "does the subscription plan offer free internatonal shipping?",
+      "turn_count": 3,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i will check on your account",
+      "turn_count": 4,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        11
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i get your name.",
+      "turn_count": 5,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes alessandro phoenix",
+      "turn_count": 6,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for alessandro phoenix.",
+      "turn_count": 7,
+      "targets": [
+        "status_shipping_question",
+        "take_action",
+        "pull-up-account",
+        [
+          "alessandro phoenix"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i found your account.  now i will check",
+      "turn_count": 8,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        99
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 9,
+      "targets": [
+        "status_shipping_question",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes. your account does offer free international shipping. i will also send you a link so that you can read the faq about all the things you can do on your account.",
+      "turn_count": 10,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        96
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "http://www.acmebrands.com/faq",
+      "turn_count": 11,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        25
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 12,
+      "targets": [
+        "status_shipping_question",
+        "take_action",
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you need anymore help?",
+      "turn_count": 13,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        26
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no",
+      "turn_count": 14,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that is really good news though!!",
+      "turn_count": 15,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, have a great day!",
+      "turn_count": 16,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        56
+      ]
+    }
+  ]
+}

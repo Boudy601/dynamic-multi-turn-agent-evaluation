@@ -1,0 +1,309 @@
+{
+  "convo_id": 1493,
+  "scenario": {
+    "personal": {
+      "customer_name": "rodriguez domingo",
+      "member_level": "silver",
+      "password": "1wjaroeo"
+    },
+    "order": {
+      "street_address": "6947 kennedy st",
+      "full_address": "6947 kennedy st  newark, tx 54538",
+      "city": "newark",
+      "num_products": "1",
+      "order_id": "9837118835",
+      "payment_method": "paypal",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'jacket', 'amount': 94, 'image_url': 'images/michael_kors-jacket.jpeg'}]",
+      "state": "tx",
+      "zip_code": "54538"
+    },
+    "product": {
+      "names": [
+        "michael_kors jacket"
+      ],
+      "amounts": [
+        94
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_payment_method"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how may I help you today?"
+    ],
+    [
+      "customer",
+      "Hi, I need to change my payment stuff. When I enter my credit card in, it's not showing up in the usual box."
+    ],
+    [
+      "customer",
+      "Can I just give you a different credit card number?"
+    ],
+    [
+      "agent",
+      "What error message do you get when you put in your credit card number?"
+    ],
+    [
+      "customer",
+      "I can't even remember, I think I know what the issue is. I had an expired card. I have a completely different one, can I just use that?"
+    ],
+    [
+      "agent",
+      "Would you like me to make the purchase for you using your new credit card?"
+    ],
+    [
+      "customer",
+      "My new card is a Visa.. It is 4498429944490000, yes use this for the purchase."
+    ],
+    [
+      "customer",
+      "Order ID: 9837118835 is my identifier, and it's for a Kors Jacket."
+    ],
+    [
+      "agent",
+      "Thank you. One moment please."
+    ],
+    [
+      "agent",
+      "Can I please have the expiration date of your credit card?"
+    ],
+    [
+      "customer",
+      "July 30, 2022"
+    ],
+    [
+      "agent",
+      "Thank you"
+    ],
+    [
+      "action",
+      "A purchase of Kors Jacket was made."
+    ],
+    [
+      "agent",
+      "I have placed your order for you."
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "Ok, thanks, I'm good, goodbye."
+    ],
+    [
+      "agent",
+      "Thank you. Have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        20
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i need to change my payment stuff. when i enter my credit card in, it's not showing up in the usual box.",
+      "turn_count": 2,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can i just give you a different credit card number?",
+      "turn_count": 3,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what error message do you get when you put in your credit card number?",
+      "turn_count": 4,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        9
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i can't even remember, i think i know what the issue is. i had an expired card. i have a completely different one, can i just use that?",
+      "turn_count": 5,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "would you like me to make the purchase for you using your new credit card?",
+      "turn_count": 6,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        41
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my new card is a visa.. it is 4498429<amount>4490000, yes use this for the purchase.",
+      "turn_count": 7,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id> is my identifier, and it's for a kors jacket.",
+      "turn_count": 8,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. one moment please.",
+      "turn_count": 9,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        67
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i please have the expiration date of your credit card?",
+      "turn_count": 10,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        85
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "july 30, 2022",
+      "turn_count": 11,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you",
+      "turn_count": 12,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        13
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a purchase of kors jacket was made.",
+      "turn_count": 13,
+      "targets": [
+        "manage_payment_method",
+        "take_action",
+        "make-purchase",
+        [
+          "kors jacket"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i have placed your order for you.",
+      "turn_count": 14,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with today?",
+      "turn_count": 15,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        43
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok, thanks, i'm good, goodbye.",
+      "turn_count": 16,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. have a great day!",
+      "turn_count": 17,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        35
+      ]
+    }
+  ]
+}

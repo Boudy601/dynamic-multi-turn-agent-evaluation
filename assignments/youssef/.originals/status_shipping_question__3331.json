@@ -1,0 +1,242 @@
+{
+  "convo_id": 3331,
+  "scenario": {
+    "personal": {
+      "customer_name": "chloe zhang",
+      "member_level": "silver"
+    },
+    "order": {
+      "street_address": "0555 lincoln ave",
+      "full_address": "0555 lincoln ave  san mateo, ny 43324",
+      "city": "san mateo",
+      "num_products": "1",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'jeans', 'amount': 89, 'image_url': 'images/calvin_klein-jeans.jpeg'}]",
+      "state": "ny",
+      "zip_code": "43324"
+    },
+    "product": {
+      "names": [
+        "calvin_klein jeans"
+      ],
+      "amounts": [
+        89
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_shipping_question"
+  },
+  "original": [
+    [
+      "agent",
+      "Welcome"
+    ],
+    [
+      "agent",
+      "How may I help you today?"
+    ],
+    [
+      "customer",
+      "I have a question about my premium subscription service"
+    ],
+    [
+      "agent",
+      "please go on. What is the question?"
+    ],
+    [
+      "customer",
+      "I need to know if the service includes international shipping"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search membership"
+    ],
+    [
+      "action",
+      "FAQ answer related to membership (question3) was selected."
+    ],
+    [
+      "agent",
+      "Premium subscription benefits include international shipping. So go ahead, place orders on the products of your choice"
+    ],
+    [
+      "customer",
+      "That's great. Thank you."
+    ],
+    [
+      "agent",
+      "Would this be all for today?"
+    ],
+    [
+      "customer",
+      "Yes, that's all"
+    ],
+    [
+      "agent",
+      "Have a nice day"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "welcome",
+      "turn_count": 1,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        84
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how may i help you today?",
+      "turn_count": 2,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        70
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i have a question about my premium subscription service",
+      "turn_count": 3,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "please go on. what is the question?",
+      "turn_count": 4,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        87
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i need to know if the service includes international shipping",
+      "turn_count": 5,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 6,
+      "targets": [
+        "status_shipping_question",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search membership",
+      "turn_count": 7,
+      "targets": [
+        "status_shipping_question",
+        "take_action",
+        "search-membership",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to membership (question3) was selected.",
+      "turn_count": 8,
+      "targets": [
+        "status_shipping_question",
+        "take_action",
+        "select-faq",
+        [
+          "membership_3"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "premium subscription benefits include international shipping. so go ahead, place orders on the products of your choice",
+      "turn_count": 9,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        72
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's great. thank you.",
+      "turn_count": 10,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "would this be all for today?",
+      "turn_count": 11,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        97
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes, that's all",
+      "turn_count": 12,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a nice day",
+      "turn_count": 13,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        36
+      ]
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "convo_id": 306,
+  "scenario": {
+    "personal": {
+      "account_id": "1n527yvmna",
+      "customer_name": "chloe zhang",
+      "member_level": "guest",
+      "phone": "(885) 708-2971"
+    },
+    "order": {
+      "street_address": "8580 kennedy st",
+      "full_address": "8580 kennedy st  la fayette, mi 30114",
+      "city": "la fayette",
+      "num_products": "2",
+      "order_id": "9605836271",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'boots', 'amount': 54, 'image_url': 'images/michael_kors-boots.jpeg'}, {'brand': 'tommy_hilfiger', 'product_type': 'jeans', 'amount': 49, 'image_url': 'images/tommy_hilfiger-jeans.jpeg'}]",
+      "shipping_status": "out for delivery",
+      "state": "mi",
+      "zip_code": "30114"
+    },
+    "product": {
+      "names": [
+        "michael_kors boots",
+        "tommy_hilfiger jeans"
+      ],
+      "amounts": [
+        54,
+        49
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_cancel"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello! How can I be of assistance to you today?"
+    ],
+    [
+      "customer",
+      "Hi, I recently received my order and my husband doesn't like the jeans, so I want to return those."
+    ],
+    [
+      "agent",
+      "No problem, I can help with that! Do the jeans have any defects?"
+    ],
+    [
+      "customer",
+      "It's actually out for delivery I saw online, but I showed them to him online. Is there anything that can be done about this situation?"
+    ],
+    [
+      "customer",
+      "There are no defects, he just doesn't like the look."
+    ],
+    [
+      "agent",
+      "To get started initiating a return, can I get your full name or account ID?"
+    ],
+    [
+      "customer",
+      "Sure, it is Chloe Zhang."
+    ],
+    [
+      "action",
+      "Account has been pulled up for Chloe Zhang."
+    ],
+    [
+      "agent",
+      "Thank you Chloe! Can I get your username, email address, and order ID?"
+    ],
+    [
+      "customer",
+      "User name ChloeZ, email is czhang@email.com and order ID is 9605836271."
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "Alright Chloe, I have confirmed your purchase. How would you like to receive your refund? Would you like a direct refund to your credit card?"
+    ],
+    [
+      "customer",
+      "Yes, that would be great!"
+    ],
+    [
+      "action",
+      "A reason of Don't like the jeans has been recorded."
+    ],
+    [
+      "agent",
+      "Can I have you confirm the purchase amount and credit card number?"
+    ],
+    [
+      "customer",
+      "Purchase amount was $49 and the card is 8410000000001111."
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $49."
+    ],
+    [
+      "agent",
+      "Thank you for that information! Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "No that was all I needed, thanks for your help!"
+    ],
+    [
+      "agent",
+      "Have a nice day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello! how can i be of assistance to you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        6
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i recently received my order and my husband doesn't like the jeans, so i want to return those.",
+      "turn_count": 2,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem, i can help with that! do the jeans have any defects?",
+      "turn_count": 3,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        94
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it's actually out for delivery i saw online, but i showed them to him online. is there anything that can be done about this situation?",
+      "turn_count": 4,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "there are no defects, he just doesn't like the look.",
+      "turn_count": 5,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "to get started initiating a return, can i get your full name or account id?",
+      "turn_count": 6,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        21
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure, it is chloe zhang.",
+      "turn_count": 7,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for chloe zhang.",
+      "turn_count": 8,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "pull-up-account",
+        [
+          "chloe zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you chloe! can i get your username, email address, and order id?",
+      "turn_count": 9,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        95
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "user name chloez, email is czhang@email.com and order id is <order_id>.",
+      "turn_count": 10,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 12,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "validate-purchase",
+        [
+          "9605836271",
+          "username",
+          "email"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright chloe, i have confirmed your purchase. how would you like to receive your refund? would you like a direct refund to your credit card?",
+      "turn_count": 13,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        41
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes, that would be great!",
+      "turn_count": 14,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of don't like the jeans has been recorded.",
+      "turn_count": 15,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "record-reason",
+        [
+          "don't like the jeans"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i have you confirm the purchase amount and credit card number?",
+      "turn_count": 16,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        46
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "purchase amount was $<amount> and the card is 8410000000001111.",
+      "turn_count": 17,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a refund has been made for the amount of $<amount>.",
+      "turn_count": 18,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "offer-refund",
+        [
+          "49"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for that information! is there anything else i can help you with today?",
+      "turn_count": 19,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        0
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that was all i needed, thanks for your help!",
+      "turn_count": 20,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a nice day!",
+      "turn_count": 21,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        1
+      ]
+    }
+  ]
+}

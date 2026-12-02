@@ -1,0 +1,544 @@
+{
+  "convo_id": 4127,
+  "scenario": {
+    "personal": {
+      "account_id": "s2ufiru9lm",
+      "customer_name": "joseph banter",
+      "member_level": "silver",
+      "phone": "(116) 937-9872"
+    },
+    "order": {
+      "street_address": "5299 circle drive",
+      "full_address": "5299 circle drive  san mateo, tx 15933",
+      "city": "san mateo",
+      "num_products": "1",
+      "order_id": "1871381766",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'jacket', 'amount': 79, 'image_url': 'images/michael_kors-jacket.jpeg'}]",
+      "shipping_status": "out for delivery",
+      "state": "tx",
+      "zip_code": "15933"
+    },
+    "product": {
+      "names": [
+        "michael_kors jacket"
+      ],
+      "amounts": [
+        79
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_delivery_time"
+  },
+  "original": [
+    [
+      "agent",
+      "Welcome to AcmeBrands. How may I help?"
+    ],
+    [
+      "customer",
+      "I need to check my delivery time."
+    ],
+    [
+      "customer",
+      "It says that my package is to be delivered next Friday but it is supposed to be this Friday"
+    ],
+    [
+      "agent",
+      "OK. I can help"
+    ],
+    [
+      "agent",
+      "May I have your full name or account ID"
+    ],
+    [
+      "customer",
+      "Joseph Banter"
+    ],
+    [
+      "customer",
+      "S2UFIRU9LM"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joseph Banter."
+    ],
+    [
+      "agent",
+      "How did you find out about this issue?"
+    ],
+    [
+      "customer",
+      "email"
+    ],
+    [
+      "agent",
+      "OK."
+    ],
+    [
+      "agent",
+      "I need full name account ID and order ID"
+    ],
+    [
+      "customer",
+      "order Id 1871381766"
+    ],
+    [
+      "agent",
+      "sorry, just order ID"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "I have veriified your identity"
+    ],
+    [
+      "agent",
+      "I need username email address"
+    ],
+    [
+      "customer",
+      "username jb76 RTY7U6"
+    ],
+    [
+      "customer",
+      "jb9@email.com"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "OK purchase has been validated"
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "Sorry, there was an error."
+    ],
+    [
+      "agent",
+      "I can fix that for you"
+    ],
+    [
+      "customer",
+      "ty"
+    ],
+    [
+      "agent",
+      "I can change the date. Shall I proceed?"
+    ],
+    [
+      "customer",
+      "yes"
+    ],
+    [
+      "action",
+      "Order has been updated with change date."
+    ],
+    [
+      "agent",
+      "OK. The date has been changed. You are all set Anything else?"
+    ],
+    [
+      "customer",
+      "that"
+    ],
+    [
+      "customer",
+      "s it thanks"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "welcome to acmebrands. how may i help?",
+      "turn_count": 1,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        89
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i need to check my delivery time.",
+      "turn_count": 2,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it says that my package is to be delivered next friday but it is supposed to be this friday",
+      "turn_count": 3,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok. i can help",
+      "turn_count": 4,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        67
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your full name or account id",
+      "turn_count": 5,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        4
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "joseph banter",
+      "turn_count": 6,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<account_id>",
+      "turn_count": 7,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joseph banter.",
+      "turn_count": 8,
+      "targets": [
+        "status_delivery_time",
+        "take_action",
+        "pull-up-account",
+        [
+          "joseph banter"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how did you find out about this issue?",
+      "turn_count": 9,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        37
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "email",
+      "turn_count": 10,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok.",
+      "turn_count": 11,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        26
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i need full name account id and order id",
+      "turn_count": 12,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        55
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id <order_id>",
+      "turn_count": 13,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sorry, just order id",
+      "turn_count": 14,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        33
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 15,
+      "targets": [
+        "status_delivery_time",
+        "take_action",
+        "verify-identity",
+        [
+          "joseph banter",
+          "s2ufiru9lm",
+          "1871381766"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i have veriified your identity",
+      "turn_count": 16,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        26
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i need username email address",
+      "turn_count": 17,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        81
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "username jb76 rty7u6",
+      "turn_count": 18,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "jb9@email.com",
+      "turn_count": 19,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 20,
+      "targets": [
+        "status_delivery_time",
+        "take_action",
+        "validate-purchase",
+        [
+          "jb76rty7u6",
+          "jb9@email.com",
+          "1871381766"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok purchase has been validated",
+      "turn_count": 21,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        11
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 22,
+      "targets": [
+        "status_delivery_time",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sorry, there was an error.",
+      "turn_count": 23,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        73
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can fix that for you",
+      "turn_count": 24,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        73
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ty",
+      "turn_count": 25,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can change the date. shall i proceed?",
+      "turn_count": 26,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        66
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 27,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with change date.",
+      "turn_count": 28,
+      "targets": [
+        "status_delivery_time",
+        "take_action",
+        "update-order",
+        [
+          "change date"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok. the date has been changed. you are all set anything else?",
+      "turn_count": 29,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        54
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that",
+      "turn_count": 30,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "s it thanks",
+      "turn_count": 31,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

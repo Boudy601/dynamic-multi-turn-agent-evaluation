@@ -1,0 +1,317 @@
+{
+  "convo_id": 8048,
+  "scenario": {
+    "personal": {
+      "account_id": "2istrlnd9d",
+      "customer_name": "norman bouchard",
+      "member_level": "silver",
+      "phone": "(920) 123-3092"
+    },
+    "order": {
+      "street_address": "2988 2nd ave",
+      "full_address": "2988 2nd ave  brighton, wa 99445",
+      "city": "brighton",
+      "num_products": "1",
+      "order_id": "3266469061",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'jeans', 'amount': 59, 'image_url': 'images/michael_kors-jeans.jpeg'}]",
+      "shipping_status": "delivered",
+      "state": "wa",
+      "zip_code": "99445"
+    },
+    "product": {
+      "names": [
+        "michael_kors jeans"
+      ],
+      "amounts": [
+        59
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_mystery_fee"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello! Thank you for contacting us today. How can I help you?"
+    ],
+    [
+      "customer",
+      "There seems to be a $79 fee added to my order that I can't figure out what it's for"
+    ],
+    [
+      "agent",
+      "Oh let me look into that for you. Can I have your name, Account ID, and Order ID please?"
+    ],
+    [
+      "customer",
+      "Norman Bouchard"
+    ],
+    [
+      "customer",
+      "Account ID: 2ISTRLND9D"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Norman Bouchard."
+    ],
+    [
+      "customer",
+      "Order ID: 3266469061"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Perfect. Thank you, Norman. Let me look into that for you quickyl."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "Okay, it does look like this was a company error, so I can get that fee removed for you. And you said the fee was $79, correct?"
+    ],
+    [
+      "customer",
+      "yes"
+    ],
+    [
+      "action",
+      "Order has been updated with 79."
+    ],
+    [
+      "agent",
+      "Perfect. Okay that amount will be removed. I apologize for that error."
+    ],
+    [
+      "agent",
+      "Can I help you with anything else today?"
+    ],
+    [
+      "customer",
+      "Nope that is all"
+    ],
+    [
+      "agent",
+      "Thank you and have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello! thank you for contacting us today. how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "there seems to be a $79 fee added to my order that i can't figure out what it's for",
+      "turn_count": 2,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "oh let me look into that for you. can i have your name, account id, and order id please?",
+      "turn_count": 3,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "norman bouchard",
+      "turn_count": 4,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: 2istrlnd9d",
+      "turn_count": 5,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for norman bouchard.",
+      "turn_count": 6,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        "pull-up-account",
+        [
+          "norman bouchard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: 3266469061",
+      "turn_count": 7,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 8,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        "verify-identity",
+        [
+          "norman bouchard",
+          "2istrlnd9d",
+          "3266469061"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "perfect. thank you, norman. let me look into that for you quickyl.",
+      "turn_count": 9,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 10,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, it does look like this was a company error, so i can get that fee removed for you. and you said the fee was $79, correct?",
+      "turn_count": 11,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 12,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with 79.",
+      "turn_count": 13,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        "update-order",
+        [
+          "79"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "perfect. okay that amount will be removed. i apologize for that error.",
+      "turn_count": 14,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i help you with anything else today?",
+      "turn_count": 15,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "nope that is all",
+      "turn_count": 16,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you and have a great day!",
+      "turn_count": 17,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T17:02:04+00:00"
+}

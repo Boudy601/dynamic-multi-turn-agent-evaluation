@@ -1,0 +1,395 @@
+{
+  "convo_id": 4512,
+  "scenario": {
+    "personal": {
+      "account_id": "u85alflg2z",
+      "customer_name": "albert sanders",
+      "member_level": "silver",
+      "phone": "(418) 488-3547"
+    },
+    "order": {
+      "street_address": "8084 brushwick dr",
+      "full_address": "8084 brushwick dr  la fayette, mi 29434",
+      "city": "la fayette",
+      "num_products": "1",
+      "order_id": "7149958247",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'boots', 'amount': 74, 'image_url': 'images/michael_kors-boots.jpeg'}]",
+      "state": "mi",
+      "zip_code": "29434"
+    },
+    "product": {
+      "names": [
+        "michael_kors boots"
+      ],
+      "amounts": [
+        74
+      ]
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "manage_dispute_bill"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi! How may I help you?"
+    ],
+    [
+      "customer",
+      "Hello. I recently signed up for a subscription but it looks like you guys charged me twice for it."
+    ],
+    [
+      "agent",
+      "I see, let's fix that. May I have your full name, account and order IDs?"
+    ],
+    [
+      "customer",
+      "sure, it's Albert Sanders and my account id is U85ALFLG2Z"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Albert Sanders."
+    ],
+    [
+      "agent",
+      "Do you have an order ID?"
+    ],
+    [
+      "customer",
+      "yes its 7149958247"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Thank you, what is your membership status?"
+    ],
+    [
+      "customer",
+      "silver"
+    ],
+    [
+      "action",
+      "Membership level of silver has been noted."
+    ],
+    [
+      "agent",
+      "I see, and what was the extra charge amount?"
+    ],
+    [
+      "customer",
+      "it was 20 dollars"
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "I'm sorry, our system is telling me this was not an error and it likely was just an increase in your bill."
+    ],
+    [
+      "customer",
+      "so you increased the cost of the service??"
+    ],
+    [
+      "agent",
+      "The bills change based on person to person, which is likely what it did with you."
+    ],
+    [
+      "agent",
+      "I'm sorry, I cannot refund a non-error at silver."
+    ],
+    [
+      "customer",
+      "ok i understand"
+    ],
+    [
+      "agent",
+      "May I help you with anything else today/"
+    ],
+    [
+      "customer",
+      "nope thanks"
+    ],
+    [
+      "agent",
+      "Have a good one. Sorry I couldn't help more."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi! how may i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        92
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello. i recently signed up for a subscription but it looks like you guys charged me twice for it.",
+      "turn_count": 2,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i see, let's fix that. may i have your full name, account and order ids?",
+      "turn_count": 3,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        5
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure, it's albert sanders and my account id is <account_id>",
+      "turn_count": 4,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for albert sanders.",
+      "turn_count": 5,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "pull-up-account",
+        [
+          "albert sanders"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you have an order id?",
+      "turn_count": 6,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        29
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes its <order_id>",
+      "turn_count": 7,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 8,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "verify-identity",
+        [
+          "albert sanders",
+          "85alflg2z",
+          "7149958247"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, what is your membership status?",
+      "turn_count": 9,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        21
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "silver",
+      "turn_count": 10,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of silver has been noted.",
+      "turn_count": 11,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "membership",
+        [
+          "silver"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i see, and what was the extra charge amount?",
+      "turn_count": 12,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        76
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it was 20 dollars",
+      "turn_count": 13,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 14,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'm sorry, our system is telling me this was not an error and it likely was just an increase in your bill.",
+      "turn_count": 15,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        37
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "so you increased the cost of the service??",
+      "turn_count": 16,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the bills change based on person to person, which is likely what it did with you.",
+      "turn_count": 17,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        12
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'm sorry, i cannot refund a non-error at silver.",
+      "turn_count": 18,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        49
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok i understand",
+      "turn_count": 19,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i help you with anything else today/",
+      "turn_count": 20,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        28
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "nope thanks",
+      "turn_count": 21,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a good one. sorry i couldn't help more.",
+      "turn_count": 22,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        81
+      ]
+    }
+  ]
+}

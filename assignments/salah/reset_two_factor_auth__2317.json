@@ -1,0 +1,256 @@
+{
+  "convo_id": 2317,
+  "scenario": {
+    "personal": {
+      "customer_name": "joseph banter",
+      "member_level": "silver",
+      "phone": "(350) 579-3643",
+      "security_answer": "alexander"
+    },
+    "order": {
+      "street_address": "6888 lexington ave",
+      "full_address": "6888 lexington ave  raleigh, ny 53220",
+      "city": "raleigh",
+      "state": "ny",
+      "zip_code": "53220"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "account_access",
+    "subflow": "reset_2fa"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how may I help you?"
+    ],
+    [
+      "customer",
+      "Hi I lost my phone number for my two factor authentication"
+    ],
+    [
+      "agent",
+      "Sure, we can reset your 2f auth. I will need either your full name or account ID and your email address."
+    ],
+    [
+      "customer",
+      "Joseph Banter"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joseph Banter."
+    ],
+    [
+      "agent",
+      "Thank you, what is your email address?"
+    ],
+    [
+      "customer",
+      "Jbanter@gmail.com"
+    ],
+    [
+      "action",
+      "Details of Jbanter@gmail.com have been entered."
+    ],
+    [
+      "agent",
+      "I am sending a reset code to your email."
+    ],
+    [
+      "agent",
+      "I am also sending a link with some security practices you should use to keep your account information safe."
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "agent",
+      "The reset code and link have been sent, is there anything else you need today?"
+    ],
+    [
+      "customer",
+      "No that’s all thanks"
+    ],
+    [
+      "agent",
+      "You're welcome, have a nice day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how may i help you?",
+      "turn_count": 1,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        8
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi i lost my phone number for my two factor authentication",
+      "turn_count": 2,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, we can reset your 2f auth. i will need either your full name or account id and your email address.",
+      "turn_count": 3,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        20
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "joseph banter",
+      "turn_count": 4,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joseph banter.",
+      "turn_count": 5,
+      "targets": [
+        "reset_2fa",
+        "take_action",
+        "pull-up-account",
+        [
+          "joseph banter"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, what is your email address?",
+      "turn_count": 6,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        92
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "jbanter@gmail.com",
+      "turn_count": 7,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of jbanter@gmail.com have been entered.",
+      "turn_count": 8,
+      "targets": [
+        "reset_2fa",
+        "take_action",
+        "enter-details",
+        [
+          "jbanter@gmail.com"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i am sending a reset code to your email.",
+      "turn_count": 9,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        37
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i am also sending a link with some security practices you should use to keep your account information safe.",
+      "turn_count": 10,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        25
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 11,
+      "targets": [
+        "reset_2fa",
+        "take_action",
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the reset code and link have been sent, is there anything else you need today?",
+      "turn_count": 12,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        18
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that’s all thanks",
+      "turn_count": 13,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome, have a nice day.",
+      "turn_count": 14,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        8
+      ]
+    }
+  ]
+}

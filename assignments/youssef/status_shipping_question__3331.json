@@ -1,0 +1,293 @@
+{
+  "convo_id": 3331,
+  "scenario": {
+    "personal": {
+      "customer_name": "chloe zhang",
+      "member_level": "silver"
+    },
+    "order": {
+      "street_address": "0555 lincoln ave",
+      "full_address": "0555 lincoln ave  san mateo, ny 43324",
+      "city": "san mateo",
+      "num_products": "1",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'jeans', 'amount': 89, 'image_url': 'images/calvin_klein-jeans.jpeg'}]",
+      "state": "ny",
+      "zip_code": "43324"
+    },
+    "product": {
+      "names": [
+        "calvin_klein jeans"
+      ],
+      "amounts": [
+        89
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_shipping_question"
+  },
+  "original": [
+    [
+      "agent",
+      "Welcome"
+    ],
+    [
+      "agent",
+      "How may I help you today?"
+    ],
+    [
+      "customer",
+      "I have a question about my premium subscription service"
+    ],
+    [
+      "agent",
+      "please go on. What is the question?"
+    ],
+    [
+      "customer",
+      "I need to know if the service includes international shipping"
+    ],
+    [
+      "agent",
+      "I can check that for you. May I have your full name or account ID to pull up your account?"
+    ],
+    [
+      "customer",
+      "My name is Chloe Zhang."
+    ],
+    [
+      "action",
+      "Pulling up account for chloe zhang ..."
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search membership"
+    ],
+    [
+      "action",
+      "FAQ answer related to membership (question3) was selected."
+    ],
+    [
+      "agent",
+      "Your Silver subscription benefits include international shipping. So go ahead, place orders on the products of your choice"
+    ],
+    [
+      "customer",
+      "That's great. Thank you."
+    ],
+    [
+      "agent",
+      "Would this be all for today?"
+    ],
+    [
+      "customer",
+      "Yes, that's all"
+    ],
+    [
+      "agent",
+      "Have a nice day"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "welcome",
+      "turn_count": 1,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how may i help you today?",
+      "turn_count": 2,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i have a question about my premium subscription service",
+      "turn_count": 3,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "please go on. what is the question?",
+      "turn_count": 4,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i need to know if the service includes international shipping",
+      "turn_count": 5,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can check that for you. may i have your full name or account id to pull up your account?",
+      "turn_count": 6,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my name is chloe zhang.",
+      "turn_count": 7,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "pulling up account for chloe zhang ...",
+      "turn_count": 8,
+      "targets": [
+        "status_shipping_question",
+        null,
+        "pull-up-account",
+        [
+          "chloe zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 9,
+      "targets": [
+        "status_shipping_question",
+        null,
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search membership",
+      "turn_count": 10,
+      "targets": [
+        "status_shipping_question",
+        null,
+        "search-membership",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to membership (question3) was selected.",
+      "turn_count": 11,
+      "targets": [
+        "status_shipping_question",
+        null,
+        "select-faq",
+        [
+          "membership_3"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your silver subscription benefits include international shipping. so go ahead, place orders on the products of your choice",
+      "turn_count": 12,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's great. thank you.",
+      "turn_count": 13,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "would this be all for today?",
+      "turn_count": 14,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes, that's all",
+      "turn_count": 15,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a nice day",
+      "turn_count": 16,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-02T10:34:56+00:00"
+}

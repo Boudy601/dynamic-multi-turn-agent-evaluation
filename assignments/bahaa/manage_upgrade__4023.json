@@ -1,0 +1,497 @@
+{
+  "convo_id": 4023,
+  "scenario": {
+    "personal": {
+      "account_id": "envn0airce",
+      "customer_name": "norman bouchard",
+      "member_level": "gold",
+      "phone": "(345) 314-0499"
+    },
+    "order": {
+      "street_address": "6528 lincoln ave",
+      "full_address": "6528 lincoln ave  brighton, ca 96387",
+      "city": "brighton",
+      "num_products": "1",
+      "order_id": "1143088788",
+      "products": "[{'brand': 'guess', 'product_type': 'shirt', 'amount': 74, 'image_url': 'images/guess-shirt.jpeg'}]",
+      "shipping_status": "order received",
+      "state": "ca",
+      "zip_code": "96387"
+    },
+    "product": {
+      "names": [
+        "guess shirt"
+      ],
+      "amounts": [
+        74
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_upgrade"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello! How can i help you today?"
+    ],
+    [
+      "customer",
+      "Hi"
+    ],
+    [
+      "customer",
+      "I'd like to upgrade to overnight shipping because I need my order as soon as possible"
+    ],
+    [
+      "agent",
+      "sure! let me take a look for you"
+    ],
+    [
+      "agent",
+      "What is your full name please?"
+    ],
+    [
+      "customer",
+      "Name: Norman Bouchard"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Norman Bouchard."
+    ],
+    [
+      "agent",
+      "What is yor account id and order id?"
+    ],
+    [
+      "customer",
+      "Account ID: ENVN0AIRCE"
+    ],
+    [
+      "customer",
+      "Order ID: 1143088788"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "What is the shipping status"
+    ],
+    [
+      "customer",
+      "Shipping Status: Order Received"
+    ],
+    [
+      "action",
+      "Shipping status of Order Received has been recorded."
+    ],
+    [
+      "agent",
+      "What is your memberhsip level?"
+    ],
+    [
+      "agent",
+      "so i can tell you the fee"
+    ],
+    [
+      "customer",
+      "Member Level: Gold"
+    ],
+    [
+      "action",
+      "Membership level of Gold has been noted."
+    ],
+    [
+      "agent",
+      "Your fee is waived"
+    ],
+    [
+      "customer",
+      "Thank you"
+    ],
+    [
+      "action",
+      "Order has been updated with tomorrow."
+    ],
+    [
+      "agent",
+      "Your order has been updated to overnight shipping"
+    ],
+    [
+      "customer",
+      "thank you"
+    ],
+    [
+      "customer",
+      "is my order finalized?"
+    ],
+    [
+      "customer",
+      "Hello"
+    ],
+    [
+      "agent",
+      "yes it is"
+    ],
+    [
+      "agent",
+      "sorry!"
+    ],
+    [
+      "agent",
+      "do you need anythign else"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello! how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi",
+      "turn_count": 2,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'd like to upgrade to overnight shipping because i need my order as soon as possible",
+      "turn_count": 3,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure! let me take a look for you",
+      "turn_count": 4,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your full name please?",
+      "turn_count": 5,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "name: norman bouchard",
+      "turn_count": 6,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for norman bouchard.",
+      "turn_count": 7,
+      "targets": [
+        "manage_upgrade",
+        null,
+        "pull-up-account",
+        [
+          "norman bouchard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is yor account id and order id?",
+      "turn_count": 8,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: envn0airce",
+      "turn_count": 9,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: 1143088788",
+      "turn_count": 10,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 11,
+      "targets": [
+        "manage_upgrade",
+        null,
+        "verify-identity",
+        [
+          "norman bouchard",
+          "envn0airce",
+          "1143088788"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is the shipping status",
+      "turn_count": 12,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "shipping status: order received",
+      "turn_count": 13,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of order received has been recorded.",
+      "turn_count": 14,
+      "targets": [
+        "manage_upgrade",
+        null,
+        "shipping-status",
+        [
+          "order received"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your memberhsip level?",
+      "turn_count": 15,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "so i can tell you the fee",
+      "turn_count": 16,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "member level: gold",
+      "turn_count": 17,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of gold has been noted.",
+      "turn_count": 18,
+      "targets": [
+        "manage_upgrade",
+        null,
+        "membership",
+        [
+          "gold"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your fee is waived",
+      "turn_count": 19,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you",
+      "turn_count": 20,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with tomorrow.",
+      "turn_count": 21,
+      "targets": [
+        "manage_upgrade",
+        null,
+        "update-order",
+        [
+          "tomorrow"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your order has been updated to overnight shipping",
+      "turn_count": 22,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you",
+      "turn_count": 23,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "is my order finalized?",
+      "turn_count": 24,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello",
+      "turn_count": 25,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes it is",
+      "turn_count": 26,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sorry!",
+      "turn_count": 27,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you need anythign else",
+      "turn_count": 28,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T17:14:11+00:00"
+}

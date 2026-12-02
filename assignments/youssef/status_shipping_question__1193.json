@@ -1,0 +1,306 @@
+{
+  "convo_id": 1193,
+  "scenario": {
+    "personal": {
+      "customer_name": "sanya afzal",
+      "member_level": "gold"
+    },
+    "order": {
+      "street_address": "9066 1st ave",
+      "full_address": "9066 1st ave  la fayette, ny 45151",
+      "city": "la fayette",
+      "num_products": "1",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'boots', 'amount': 74, 'image_url': 'images/calvin_klein-boots.jpeg'}]",
+      "state": "ny",
+      "zip_code": "45151"
+    },
+    "product": {
+      "names": [
+        "calvin_klein boots"
+      ],
+      "amounts": [
+        74
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_shipping_question"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, how can I help you?"
+    ],
+    [
+      "customer",
+      "hi...I would like to know if I can have a product sent in Canada where I am living for a couple of months"
+    ],
+    [
+      "agent",
+      "Ok sure! Happy to check this for you."
+    ],
+    [
+      "agent",
+      "Can I start with your name?"
+    ],
+    [
+      "customer",
+      "It is sanya afzal"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Sanya Afzal."
+    ],
+    [
+      "agent",
+      "Great. Just a moment please"
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "After looking into it, it looks like your account does not offer international shipping."
+    ],
+    [
+      "agent",
+      "I am going to send you a link with further information about your subscription account details."
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "customer",
+      "Even if I have attained gold level? I am sad to miis out on those calvin klein boots i wanted"
+    ],
+    [
+      "customer",
+      "thank you for the link!"
+    ],
+    [
+      "agent",
+      "Yes unfortunately for all member levels."
+    ],
+    [
+      "agent",
+      "I'm sorry about that. Is there anything else I can do?"
+    ],
+    [
+      "customer",
+      "nothing else....thank you and have a nice day!"
+    ],
+    [
+      "agent",
+      "Great, you too1"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        32
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi...i would like to know if i can have a product sent in canada where i am living for a couple of months",
+      "turn_count": 2,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok sure! happy to check this for you.",
+      "turn_count": 3,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        90
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i start with your name?",
+      "turn_count": 4,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        11
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it is sanya afzal",
+      "turn_count": 5,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for sanya afzal.",
+      "turn_count": 6,
+      "targets": [
+        "status_shipping_question",
+        "take_action",
+        "pull-up-account",
+        [
+          "sanya afzal"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great. just a moment please",
+      "turn_count": 7,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        29
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 8,
+      "targets": [
+        "status_shipping_question",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "after looking into it, it looks like your account does not offer international shipping.",
+      "turn_count": 9,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        58
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i am going to send you a link with further information about your subscription account details.",
+      "turn_count": 10,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        6
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 11,
+      "targets": [
+        "status_shipping_question",
+        "take_action",
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "even if i have attained gold level? i am sad to miis out on those calvin klein boots i wanted",
+      "turn_count": 12,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you for the link!",
+      "turn_count": 13,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes unfortunately for all member levels.",
+      "turn_count": 14,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        36
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'm sorry about that. is there anything else i can do?",
+      "turn_count": 15,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        42
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "nothing else....thank you and have a nice day!",
+      "turn_count": 16,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, you too1",
+      "turn_count": 17,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        12
+      ]
+    }
+  ]
+}

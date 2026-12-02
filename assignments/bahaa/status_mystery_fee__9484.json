@@ -1,0 +1,431 @@
+{
+  "convo_id": 9484,
+  "scenario": {
+    "personal": {
+      "account_id": "ftpnwlbszv",
+      "customer_name": "sanya afzal",
+      "member_level": "gold",
+      "phone": "(146) 184-1528"
+    },
+    "order": {
+      "street_address": "5139 brushwick dr",
+      "full_address": "5139 brushwick dr  baltimore, mi 21145",
+      "city": "baltimore",
+      "num_products": "1",
+      "order_id": "7935838076",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'jeans', 'amount': 74, 'image_url': 'images/calvin_klein-jeans.jpeg'}]",
+      "shipping_status": "in transit",
+      "state": "mi",
+      "zip_code": "21145"
+    },
+    "product": {
+      "names": [
+        "calvin_klein jeans"
+      ],
+      "amounts": [
+        74
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_mystery_fee"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello! Thank you for shopping with AcmeBrands. How may I assist you?"
+    ],
+    [
+      "customer",
+      "Hi...I just bought a pair of calvin klein jeans because I thought the shipping would be free but it seems that a fee has been added and I would like to know why if possible"
+    ],
+    [
+      "agent",
+      "I'm so sorry for the inconvenience!"
+    ],
+    [
+      "agent",
+      "I'll be glad to help you with that. May I get your full name, please?"
+    ],
+    [
+      "customer",
+      "Sanya Afzal"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Sanya Afzal."
+    ],
+    [
+      "agent",
+      "To continue assisting you, may I please get your Account ID and Order ID?"
+    ],
+    [
+      "customer",
+      "account id is FTPNWLBSZV and the order id is 7935838076"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Thank you, Sanya. Let me check the system for you to see what the nature is of this fee that you noticed."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "I do apologize, it does look like an extra fee was assessed. May I ask for your membership level, please?"
+    ],
+    [
+      "customer",
+      "it is gold"
+    ],
+    [
+      "action",
+      "Membership level of Gold has been noted."
+    ],
+    [
+      "agent",
+      "Thank you, Sanya. Good news! As a Gold member, I'm able to refund the fee for you. Would you please let me know the amount that was charged in error?"
+    ],
+    [
+      "customer",
+      "i can't seem to find the amount....I misplace the paper I wrote it on...can you look it up for me?"
+    ],
+    [
+      "customer",
+      "So sorry about that"
+    ],
+    [
+      "agent",
+      "No problem at all! Looking at your order for the $74 Calvin Klein jeans, I see an extra $10 shipping fee was added. Can you confirm if $10 is the amount you'd like removed?"
+    ],
+    [
+      "customer",
+      "Yes, that's the one—$10!"
+    ],
+    [
+      "action",
+      "Order has been updated with 10."
+    ],
+    [
+      "agent",
+      "Thank you! I have updated your order to remove the $10 shipping fee."
+    ],
+    [
+      "agent",
+      "Is there anything more I may help you with today?"
+    ],
+    [
+      "customer",
+      "Thank you so much!"
+    ],
+    [
+      "agent",
+      "Thank you so much for contacting AcmeBrands customer service. Goodbye!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello! thank you for shopping with acmebrands. how may i assist you?",
+      "turn_count": 1,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi...i just bought a pair of calvin klein jeans because i thought the shipping would be free but it seems that a fee has been added and i would like to know why if possible",
+      "turn_count": 2,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'm so sorry for the inconvenience!",
+      "turn_count": 3,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'll be glad to help you with that. may i get your full name, please?",
+      "turn_count": 4,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sanya afzal",
+      "turn_count": 5,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for sanya afzal.",
+      "turn_count": 6,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        "pull-up-account",
+        [
+          "sanya afzal"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "to continue assisting you, may i please get your account id and order id?",
+      "turn_count": 7,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id is ftpnwlbszv and the order id is 7935838076",
+      "turn_count": 8,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 9,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        "verify-identity",
+        [
+          "sanya afzal",
+          "ftpnwlbszv",
+          "7935838076"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, sanya. let me check the system for you to see what the nature is of this fee that you noticed.",
+      "turn_count": 10,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 11,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i do apologize, it does look like an extra fee was assessed. may i ask for your membership level, please?",
+      "turn_count": 12,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it is gold",
+      "turn_count": 13,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of gold has been noted.",
+      "turn_count": 14,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        "membership",
+        [
+          "gold"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, sanya. good news! as a gold member, i'm able to refund the fee for you. would you please let me know the amount that was charged in error?",
+      "turn_count": 15,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i can't seem to find the amount....i misplace the paper i wrote it on...can you look it up for me?",
+      "turn_count": 16,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "so sorry about that",
+      "turn_count": 17,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem at all! looking at your order for the $74 calvin klein jeans, i see an extra $10 shipping fee was added. can you confirm if $10 is the amount you'd like removed?",
+      "turn_count": 18,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes, that's the one—$10!",
+      "turn_count": 19,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with 10.",
+      "turn_count": 20,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        "update-order",
+        [
+          "10"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you! i have updated your order to remove the $10 shipping fee.",
+      "turn_count": 21,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything more i may help you with today?",
+      "turn_count": 22,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you so much!",
+      "turn_count": 23,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you so much for contacting acmebrands customer service. goodbye!",
+      "turn_count": 24,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T17:17:12+00:00"
+}

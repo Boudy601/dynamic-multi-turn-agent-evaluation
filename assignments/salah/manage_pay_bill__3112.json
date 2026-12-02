@@ -1,0 +1,407 @@
+{
+  "convo_id": 3112,
+  "scenario": {
+    "personal": {
+      "account_id": "tuavvoystk",
+      "customer_name": "joseph banter",
+      "member_level": "bronze",
+      "phone": "(274) 450-5980"
+    },
+    "order": {
+      "street_address": "4494 circle drive",
+      "full_address": "4494 circle drive  newark, tx 16677",
+      "city": "newark",
+      "order_id": "3018775018",
+      "state": "tx",
+      "zip_code": "16677"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "manage_pay_bill"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello! Thank you for contacting us today. How can I help you?"
+    ],
+    [
+      "customer",
+      "Hello, I am having an issue paying my annual subscription fee, can you help me"
+    ],
+    [
+      "agent",
+      "Absolutely. Can I get your name please?"
+    ],
+    [
+      "customer",
+      "Joe Banter"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joe Banter."
+    ],
+    [
+      "agent",
+      "Thank you, Joe. Can I just get your Account ID and Order ID as well please?"
+    ],
+    [
+      "customer",
+      "Account ID: TUAVVOYSTK"
+    ],
+    [
+      "customer",
+      "Order ID: 3018775018"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Okay, Joe. Were you looking to Pay the Bill or were you looking to know the due amount?"
+    ],
+    [
+      "customer",
+      "both, actually, please confirm the amount due for my Bronze membership before I pay"
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "agent",
+      "Okay. It looks like the due amount is $55. Would you like to pay the full amount?"
+    ],
+    [
+      "customer",
+      "yeah, and that is the annual amount, right"
+    ],
+    [
+      "action",
+      "Details of 55 have been entered."
+    ],
+    [
+      "agent",
+      "That's correct. Do you have a credit card number you'd like to charge that to or would you like me to charge it to the one on file?"
+    ],
+    [
+      "customer",
+      "use the one on line and email the receipt, okay"
+    ],
+    [
+      "action",
+      "Account has been updated with renew subscription."
+    ],
+    [
+      "agent",
+      "Perfect. In the future if you'd like to find this information you can access it from your account at the following link."
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "agent",
+      "I have renewed that for you. Is there anything else I can help with today?"
+    ],
+    [
+      "customer",
+      "thanks man, have a great day"
+    ],
+    [
+      "agent",
+      "Thank you and have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello! thank you for contacting us today. how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        82
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello, i am having an issue paying my annual subscription fee, can you help me",
+      "turn_count": 2,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "absolutely. can i get your name please?",
+      "turn_count": 3,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        29
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "joe banter",
+      "turn_count": 4,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joe banter.",
+      "turn_count": 5,
+      "targets": [
+        "manage_pay_bill",
+        "take_action",
+        "pull-up-account",
+        [
+          "joe banter"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, joe. can i just get your account id and order id as well please?",
+      "turn_count": 6,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        44
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: <account_id>",
+      "turn_count": 7,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 8,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 10,
+      "targets": [
+        "manage_pay_bill",
+        "take_action",
+        "verify-identity",
+        [
+          "joe banter",
+          "tuavvoystk",
+          "3018775018"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, joe. were you looking to pay the bill or were you looking to know the due amount?",
+      "turn_count": 11,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        59
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "both, actually, please confirm the amount due for my bronze membership before i pay",
+      "turn_count": 12,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 14,
+      "targets": [
+        "manage_pay_bill",
+        "take_action",
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay. it looks like the due amount is $55. would you like to pay the full amount?",
+      "turn_count": 15,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        5
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yeah, and that is the annual amount, right",
+      "turn_count": 16,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of 55 have been entered.",
+      "turn_count": 17,
+      "targets": [
+        "manage_pay_bill",
+        "take_action",
+        "enter-details",
+        [
+          "55"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "that's correct. do you have a credit card number you'd like to charge that to or would you like me to charge it to the one on file?",
+      "turn_count": 18,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        42
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "use the one on line and email the receipt, okay",
+      "turn_count": 19,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with renew subscription.",
+      "turn_count": 20,
+      "targets": [
+        "manage_pay_bill",
+        "take_action",
+        "update-account",
+        [
+          "renew subscription"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "perfect. in the future if you'd like to find this information you can access it from your account at the following link.",
+      "turn_count": 21,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        11
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 22,
+      "targets": [
+        "manage_pay_bill",
+        "take_action",
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i have renewed that for you. is there anything else i can help with today?",
+      "turn_count": 23,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        5
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks man, have a great day",
+      "turn_count": 24,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you and have a great day!",
+      "turn_count": 25,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        11
+      ]
+    }
+  ]
+}

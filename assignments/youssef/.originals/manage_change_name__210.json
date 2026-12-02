@@ -1,0 +1,363 @@
+{
+  "convo_id": 210,
+  "scenario": {
+    "personal": {
+      "customer_name": "david williams",
+      "member_level": "silver",
+      "order_id": "any"
+    },
+    "order": {
+      "street_address": "8228 circle drive",
+      "full_address": "8228 circle drive  san lima, ca 78991",
+      "city": "san lima",
+      "num_products": "1",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'boots', 'amount': 79, 'image_url': 'images/calvin_klein-boots.jpeg'}]",
+      "state": "ca",
+      "zip_code": "78991"
+    },
+    "product": {
+      "names": [
+        "calvin_klein boots"
+      ],
+      "amounts": [
+        79
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_change_name"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I help you?"
+    ],
+    [
+      "customer",
+      "I want to change the name on my account. It's spelled wrong."
+    ],
+    [
+      "agent",
+      "Ok, no problem. Can you tell me your full name, or account ID?"
+    ],
+    [
+      "customer",
+      "David Williams"
+    ],
+    [
+      "agent",
+      "Next I will need to verify your identity."
+    ],
+    [
+      "agent",
+      "I need at least 3 of the following items: ZIp code, phone number, PIN, username, password, email, or order ID."
+    ],
+    [
+      "customer",
+      "ok my zip code is 78991 and my phone number is (123) 456-7890"
+    ],
+    [
+      "agent",
+      "Great, I need one more item from the list above."
+    ],
+    [
+      "customer",
+      "oh sorry, my pin is 5674"
+    ],
+    [
+      "agent",
+      "No problem! One moment please"
+    ],
+    [
+      "agent",
+      "Okay, I have successfully updated everything."
+    ],
+    [
+      "customer",
+      "thanks!"
+    ],
+    [
+      "agent",
+      "Is there anything else I could help you with?"
+    ],
+    [
+      "customer",
+      "no that's it"
+    ],
+    [
+      "agent",
+      "Perfect. Hope you have a good day! Bye"
+    ],
+    [
+      "customer",
+      "bye"
+    ],
+    [
+      "action",
+      "Account has been pulled up for David Williams."
+    ],
+    [
+      "action",
+      "A reason of David Williams has been recorded."
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "action",
+      "Account has been updated with David Williams."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        25
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i want to change the name on my account. it's spelled wrong.",
+      "turn_count": 2,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, no problem. can you tell me your full name, or account id?",
+      "turn_count": 3,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        98
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "david williams",
+      "turn_count": 4,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "next i will need to verify your identity.",
+      "turn_count": 5,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        18
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i need at least 3 of the following items: zip code, phone number, pin, username, password, email, or order id.",
+      "turn_count": 6,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        7
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok my zip code is <zip_code> and my phone number is (123) 456-7890",
+      "turn_count": 7,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, i need one more item from the list above.",
+      "turn_count": 8,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        46
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh sorry, my pin is 5674",
+      "turn_count": 9,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem! one moment please",
+      "turn_count": 10,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        52
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i have successfully updated everything.",
+      "turn_count": 11,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        84
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks!",
+      "turn_count": 12,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i could help you with?",
+      "turn_count": 13,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        41
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that's it",
+      "turn_count": 14,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "perfect. hope you have a good day! bye",
+      "turn_count": 15,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        76
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "bye",
+      "turn_count": 16,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for david williams.",
+      "turn_count": 17,
+      "targets": [
+        "manage_change_name",
+        "take_action",
+        "pull-up-account",
+        [
+          "norman bouchard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of david williams has been recorded.",
+      "turn_count": 18,
+      "targets": [
+        "manage_change_name",
+        "take_action",
+        "record-reason",
+        [
+          "david williams"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 19,
+      "targets": [
+        "manage_change_name",
+        "take_action",
+        "verify-identity",
+        [
+          "david williams",
+          "n/a",
+          "n/a"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with david williams.",
+      "turn_count": 20,
+      "targets": [
+        "manage_change_name",
+        "take_action",
+        "update-account",
+        [
+          "credit card"
+        ],
+        -1
+      ]
+    }
+  ]
+}

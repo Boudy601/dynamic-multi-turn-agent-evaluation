@@ -1,0 +1,571 @@
+{
+  "convo_id": 10328,
+  "scenario": {
+    "personal": {
+      "account_id": "q4ofkwr3ws",
+      "customer_name": "sanya afzal",
+      "member_level": "guest",
+      "phone": "(165) 087-2261"
+    },
+    "order": {
+      "street_address": "7955 circle drive",
+      "full_address": "7955 circle drive  brighton, ny 55884",
+      "city": "brighton",
+      "order_id": "6476641098",
+      "state": "ny",
+      "zip_code": "55884"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "manage_extension"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello! How may I help you?"
+    ],
+    [
+      "customer",
+      "I wanted to inquire about extending my premium subscription service."
+    ],
+    [
+      "agent",
+      "May I have your full name and account ID?"
+    ],
+    [
+      "customer",
+      "Santa Afzal"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Santa Afzal."
+    ],
+    [
+      "customer",
+      "Q4OFKWR3WS"
+    ],
+    [
+      "agent",
+      "Thank you Santa."
+    ],
+    [
+      "agent",
+      "May I have your order ID too please?"
+    ],
+    [
+      "customer",
+      "It’s Sanya"
+    ],
+    [
+      "customer",
+      "damn autocorrect"
+    ],
+    [
+      "agent",
+      "You've been typing Santa a lot, huh?"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Sanya Afzal."
+    ],
+    [
+      "agent",
+      "Thank you Sanya. ;)"
+    ],
+    [
+      "customer",
+      "yea, it’s great!"
+    ],
+    [
+      "agent",
+      "Order ID please?"
+    ],
+    [
+      "customer",
+      "6476641098"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Thank you."
+    ],
+    [
+      "agent",
+      "Sanya, what is your membership level?"
+    ],
+    [
+      "customer",
+      "Guest"
+    ],
+    [
+      "action",
+      "Membership level of guest has been noted."
+    ],
+    [
+      "agent",
+      "We are unable to offer extensions to guest members."
+    ],
+    [
+      "customer",
+      "is there no exemption to this?"
+    ],
+    [
+      "agent",
+      "I am able to contact my manager to get in touch with you."
+    ],
+    [
+      "agent",
+      "May I have your phone number for them to call?"
+    ],
+    [
+      "customer",
+      "That would be helpful, thank you"
+    ],
+    [
+      "customer",
+      "(165) 087-2261"
+    ],
+    [
+      "action",
+      "The manager has been notified."
+    ],
+    [
+      "action",
+      "Details of (165) 087-2261 have been entered."
+    ],
+    [
+      "agent",
+      "Thank you. My manager should be calling you before the day is over."
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "That is it"
+    ],
+    [
+      "agent",
+      "Have a great day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello! how may i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        32
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i wanted to inquire about extending my premium subscription service.",
+      "turn_count": 2,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your full name and account id?",
+      "turn_count": 3,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        88
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "santa afzal",
+      "turn_count": 4,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for santa afzal.",
+      "turn_count": 5,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "pull-up-account",
+        [
+          "sanya afzal"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<account_id>",
+      "turn_count": 6,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you santa.",
+      "turn_count": 7,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your order id too please?",
+      "turn_count": 8,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        65
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it’s sanya",
+      "turn_count": 9,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "damn autocorrect",
+      "turn_count": 10,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you've been typing santa a lot, huh?",
+      "turn_count": 11,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        92
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for sanya afzal.",
+      "turn_count": 12,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "pull-up-account",
+        [
+          "sanya afzal"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you sanya. ;)",
+      "turn_count": 13,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        77
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yea, it’s great!",
+      "turn_count": 14,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "order id please?",
+      "turn_count": 15,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        15
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<order_id>",
+      "turn_count": 16,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 17,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "verify-identity",
+        [
+          "sanya afzal",
+          "q4ofkwr3ws",
+          "6476641098"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you.",
+      "turn_count": 18,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        14
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sanya, what is your membership level?",
+      "turn_count": 19,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        36
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "guest",
+      "turn_count": 20,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of guest has been noted.",
+      "turn_count": 21,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "membership",
+        [
+          "guest"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "we are unable to offer extensions to guest members.",
+      "turn_count": 22,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        43
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "is there no exemption to this?",
+      "turn_count": 23,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i am able to contact my manager to get in touch with you.",
+      "turn_count": 24,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your phone number for them to call?",
+      "turn_count": 25,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        40
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that would be helpful, thank you",
+      "turn_count": 26,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<phone>",
+      "turn_count": 27,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "the manager has been notified.",
+      "turn_count": 28,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "notify-team",
+        [
+          "manager"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of <phone> have been entered.",
+      "turn_count": 29,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "enter-details",
+        [
+          "(165) 087-2261"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. my manager should be calling you before the day is over.",
+      "turn_count": 30,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        76
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with?",
+      "turn_count": 31,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that is it",
+      "turn_count": 32,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great day.",
+      "turn_count": 33,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        65
+      ]
+    }
+  ]
+}

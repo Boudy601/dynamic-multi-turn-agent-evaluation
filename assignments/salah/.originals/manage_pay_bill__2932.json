@@ -1,0 +1,391 @@
+{
+  "convo_id": 2932,
+  "scenario": {
+    "personal": {
+      "account_id": "lh7t6kruhz",
+      "customer_name": "rodriguez domingo",
+      "member_level": "bronze",
+      "phone": "(990) 181-3978"
+    },
+    "order": {
+      "street_address": "6668 woodshore st",
+      "full_address": "6668 woodshore st  brighton, wa 94111",
+      "city": "brighton",
+      "order_id": "5232526775",
+      "state": "wa",
+      "zip_code": "94111"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "manage_pay_bill"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi how can I help you"
+    ],
+    [
+      "customer",
+      "hi there, i want to pay my subscription fee so i can keep my annual subscription active"
+    ],
+    [
+      "agent",
+      "No problem"
+    ],
+    [
+      "agent",
+      "Can I get your full name"
+    ],
+    [
+      "customer",
+      "Rodriguez Domingo"
+    ],
+    [
+      "agent",
+      "and your account id and order id"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Rodriguez Domingo."
+    ],
+    [
+      "agent",
+      "Can I get your account id and order id please?"
+    ],
+    [
+      "customer",
+      "Sure, my account id is LH7T6KRUHZ"
+    ],
+    [
+      "customer",
+      "my order id is 5232526775"
+    ],
+    [
+      "agent",
+      "Thanks"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Do you want to do the full year amount of $99?"
+    ],
+    [
+      "customer",
+      "yes please"
+    ],
+    [
+      "action",
+      "Details of 99 have been entered."
+    ],
+    [
+      "agent",
+      "Do you have a card to use today or should I use the card on file?"
+    ],
+    [
+      "customer",
+      "the card on file would be great"
+    ],
+    [
+      "action",
+      "Account has been updated with renew subscription."
+    ],
+    [
+      "agent",
+      "OK, you're all set for another year"
+    ],
+    [
+      "agent",
+      "Anything else today?"
+    ],
+    [
+      "customer",
+      "that's all, thank you!"
+    ],
+    [
+      "agent",
+      "Have a nice day"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi how can i help you",
+      "turn_count": 1,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        84
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi there, i want to pay my subscription fee so i can keep my annual subscription active",
+      "turn_count": 2,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem",
+      "turn_count": 3,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        21
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i get your full name",
+      "turn_count": 4,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        98
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "rodriguez domingo",
+      "turn_count": 5,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and your account id and order id",
+      "turn_count": 6,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        19
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for rodriguez domingo.",
+      "turn_count": 7,
+      "targets": [
+        "manage_pay_bill",
+        "take_action",
+        "pull-up-account",
+        [
+          "rodriguez domingo"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i get your account id and order id please?",
+      "turn_count": 8,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        26
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure, my account id is <account_id>",
+      "turn_count": 9,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my order id is <order_id>",
+      "turn_count": 10,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks",
+      "turn_count": 11,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 12,
+      "targets": [
+        "manage_pay_bill",
+        "take_action",
+        "verify-identity",
+        [
+          "rodriguez domingo",
+          "lh7t6kruhz",
+          "5232526775thanks"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you want to do the full year amount of $99?",
+      "turn_count": 13,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        42
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes please",
+      "turn_count": 14,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of 99 have been entered.",
+      "turn_count": 15,
+      "targets": [
+        "manage_pay_bill",
+        "take_action",
+        "enter-details",
+        [
+          "99"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you have a card to use today or should i use the card on file?",
+      "turn_count": 16,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        21
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "the card on file would be great",
+      "turn_count": 17,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with renew subscription.",
+      "turn_count": 18,
+      "targets": [
+        "manage_pay_bill",
+        "take_action",
+        "update-account",
+        [
+          "renew subscription"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, you're all set for another year",
+      "turn_count": 19,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        36
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "anything else today?",
+      "turn_count": 20,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        90
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's all, thank you!",
+      "turn_count": 21,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a nice day",
+      "turn_count": 22,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        41
+      ]
+    }
+  ]
+}

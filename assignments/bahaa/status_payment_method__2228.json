@@ -1,0 +1,397 @@
+{
+  "convo_id": 2228,
+  "scenario": {
+    "personal": {
+      "account_id": "78pqal4jtf",
+      "customer_name": "alessandro phoenix",
+      "member_level": "gold",
+      "phone": "(646) 299-2478"
+    },
+    "order": {
+      "street_address": "1017 kennedy st",
+      "full_address": "1017 kennedy st  raleigh, tx 82791",
+      "city": "raleigh",
+      "num_products": "1",
+      "order_id": "0215501496",
+      "payment_method": "credit card",
+      "products": "[{'brand': 'guess', 'product_type': 'jeans', 'amount': 54, 'image_url': 'images/guess-jeans.jpeg'}]",
+      "shipping_status": "out for delivery",
+      "state": "tx",
+      "zip_code": "82791"
+    },
+    "product": {
+      "names": [
+        "guess jeans"
+      ],
+      "amounts": [
+        54
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_payment_method"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi! Thank you for contacting AcmeCorp today. How can I help you?"
+    ],
+    [
+      "customer",
+      "Hey I wanted to check the status of my order because the payment method seems to be wrong"
+    ],
+    [
+      "agent",
+      "Sure I can look into that for you.  Can I start with your full name"
+    ],
+    [
+      "customer",
+      "This is my Account ID: 78PQAL4JTF"
+    ],
+    [
+      "customer",
+      " Alessandro Phoenix"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Alessandro Phoenix."
+    ],
+    [
+      "customer",
+      "Order no 0215501496"
+    ],
+    [
+      "agent",
+      "Thank you.  Give me a moment while I verify your account"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "customer",
+      "It show that it’s out for delivery"
+    ],
+    [
+      "action",
+      "Shipping status of out for delivery has been noted."
+    ],
+    [
+      "customer",
+      "but I have not yet received it"
+    ],
+    [
+      "customer",
+      "but can I change the payment option"
+    ],
+    [
+      "agent",
+      "Since your order is out for delievery already, I can not change the payment method for that order.  But what I can do is change it for future orders"
+    ],
+    [
+      "agent",
+      "What would you like it updated too"
+    ],
+    [
+      "customer",
+      "ok thank you"
+    ],
+    [
+      "customer",
+      "no that’s fine"
+    ],
+    [
+      "agent",
+      "Just to clarify, you do not want to update for the future?"
+    ],
+    [
+      "customer",
+      "no I will do it my self thank you"
+    ],
+    [
+      "agent",
+      "Ok, no problem. Can I help with anything else?"
+    ],
+    [
+      "customer",
+      "no that’s all"
+    ],
+    [
+      "agent",
+      "Great! Enjoy the rest of your day"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi! thank you for contacting acmecorp today. how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        55
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hey i wanted to check the status of my order because the payment method seems to be wrong",
+      "turn_count": 2,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure i can look into that for you.  can i start with your full name",
+      "turn_count": 3,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        65
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "this is my account id: <account_id>",
+      "turn_count": 4,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": " alessandro phoenix",
+      "turn_count": 5,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for alessandro phoenix.",
+      "turn_count": 6,
+      "targets": [
+        "status_payment_method",
+        "take_action",
+        "pull-up-account",
+        [
+          "alessandro phoenix"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order no <order_id>",
+      "turn_count": 7,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you.  give me a moment while i verify your account",
+      "turn_count": 8,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        28
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 9,
+      "targets": [
+        "status_payment_method",
+        "take_action",
+        "verify-identity",
+        [
+          "alessandro phoenix",
+          "78pqal4jtf",
+          "0215501496"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it show that it’s out for delivery",
+      "turn_count": 10,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of out for delivery has been noted.",
+      "turn_count": 11,
+      "targets": [
+        "status_payment_method",
+        "take_action",
+        "shipping-status",
+        [
+          "out for delivery"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "but i have not yet received it",
+      "turn_count": 12,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "but can i change the payment option",
+      "turn_count": 13,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "since your order is out for delievery already, i can not change the payment method for that order.  but what i can do is change it for future orders",
+      "turn_count": 14,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        27
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what would you like it updated too",
+      "turn_count": 15,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        6
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok thank you",
+      "turn_count": 16,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that’s fine",
+      "turn_count": 17,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "just to clarify, you do not want to update for the future?",
+      "turn_count": 18,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        70
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no i will do it my self thank you",
+      "turn_count": 19,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, no problem. can i help with anything else?",
+      "turn_count": 20,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        9
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that’s all",
+      "turn_count": 21,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great! enjoy the rest of your day",
+      "turn_count": 22,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        39
+      ]
+    }
+  ]
+}

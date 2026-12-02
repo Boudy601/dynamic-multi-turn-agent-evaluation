@@ -1,0 +1,298 @@
+{
+  "convo_id": 3257,
+  "scenario": {
+    "personal": {
+      "account_id": "g85yzqwifw",
+      "customer_name": "albert sanders",
+      "member_level": "bronze",
+      "phone": "(083) 047-8349"
+    },
+    "order": {
+      "street_address": "2736 circle drive",
+      "full_address": "2736 circle drive  newark, ca 50432",
+      "city": "newark",
+      "num_products": "1",
+      "order_id": "7736237930",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'shirt', 'amount': 54, 'image_url': 'images/tommy_hilfiger-shirt.jpeg'}]",
+      "shipping_status": "out for delivery",
+      "state": "ca",
+      "zip_code": "50432"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger shirt"
+      ],
+      "amounts": [
+        54
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_quantity"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I help you today?"
+    ],
+    [
+      "customer",
+      "want to check the status of my order because on the email confirmation it says that i ordered two when i actually only ordered one"
+    ],
+    [
+      "agent",
+      "May I have your full name or your Account ID?"
+    ],
+    [
+      "customer",
+      "Albert Sanders. account id is G85YZQWIFW"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Albert Sanders."
+    ],
+    [
+      "agent",
+      "And may I have the order ID?"
+    ],
+    [
+      "customer",
+      "7736237930"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "Ok, I have checked the system and it appears that there was an error in the e-mail."
+    ],
+    [
+      "agent",
+      "Only one item was purchased and ordered."
+    ],
+    [
+      "customer",
+      "ok"
+    ],
+    [
+      "agent",
+      "I apologize for the confusion."
+    ],
+    [
+      "agent",
+      "Is there anything else I can answer for you today?"
+    ],
+    [
+      "customer",
+      "that is all. thank you"
+    ],
+    [
+      "agent",
+      "Have a good day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        9
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "want to check the status of my order because on the email confirmation it says that i ordered two when i actually only ordered one",
+      "turn_count": 2,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your full name or your account id?",
+      "turn_count": 3,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        59
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "albert sanders. account id is <account_id>",
+      "turn_count": 4,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for albert sanders.",
+      "turn_count": 5,
+      "targets": [
+        "status_quantity",
+        "take_action",
+        "pull-up-account",
+        [
+          "albert sanders"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and may i have the order id?",
+      "turn_count": 6,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        27
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<order_id>",
+      "turn_count": 7,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 8,
+      "targets": [
+        "status_quantity",
+        "take_action",
+        "verify-identity",
+        [
+          "albert sanders",
+          "g85yzqwifw",
+          "7736237930"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 9,
+      "targets": [
+        "status_quantity",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, i have checked the system and it appears that there was an error in the e-mail.",
+      "turn_count": 10,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "only one item was purchased and ordered.",
+      "turn_count": 11,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        25
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok",
+      "turn_count": 12,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i apologize for the confusion.",
+      "turn_count": 13,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        32
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can answer for you today?",
+      "turn_count": 14,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        42
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that is all. thank you",
+      "turn_count": 15,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a good day.",
+      "turn_count": 16,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        26
+      ]
+    }
+  ]
+}

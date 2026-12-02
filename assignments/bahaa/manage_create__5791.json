@@ -1,0 +1,510 @@
+{
+  "convo_id": 5791,
+  "scenario": {
+    "personal": {
+      "account_id": "su0u69lyqn",
+      "customer_name": "joyce wu",
+      "member_level": "bronze",
+      "phone": "(765) 003-4122"
+    },
+    "order": {
+      "street_address": "2233 primrose ave",
+      "full_address": "2233 primrose ave  newark, wa 2066",
+      "city": "newark",
+      "num_products": "1",
+      "order_id": "8549461970",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'jeans', 'amount': 54, 'image_url': 'images/michael_kors-jeans.jpeg'}]",
+      "shipping_status": "out for delivery",
+      "state": "wa",
+      "zip_code": "2066"
+    },
+    "product": {
+      "names": [
+        "michael_kors jeans"
+      ],
+      "amounts": [
+        54
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_create"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi! Thanks for contacting Acme. How can I help you today?"
+    ],
+    [
+      "customer",
+      "Hello, my name is Joyce Wu"
+    ],
+    [
+      "agent",
+      "Hi Ms. Wu."
+    ],
+    [
+      "customer",
+      "I forgot to add this great pair of jeans to my order"
+    ],
+    [
+      "customer",
+      "Any chance I can add it now?"
+    ],
+    [
+      "customer",
+      "Great Michael_Kors jeans"
+    ],
+    [
+      "agent",
+      "I can help you with that. One moment, please."
+    ],
+    [
+      "customer",
+      "ok thank you"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joyce Wu."
+    ],
+    [
+      "agent",
+      "I just need a little more info. Can I get your Account ID and Order ID?"
+    ],
+    [
+      "customer",
+      "yes"
+    ],
+    [
+      "customer",
+      "Account ID: SU0U69LYQN"
+    ],
+    [
+      "customer",
+      "Order ID: 8549461970"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Next up, I'll need you to give your shipping status. Can you see that?"
+    ],
+    [
+      "customer",
+      "yes Shipping Status: Out for Delivery"
+    ],
+    [
+      "action",
+      "Shipping status of Out for Delivery has been noted."
+    ],
+    [
+      "agent",
+      "and lastly, I'll need your membership level?"
+    ],
+    [
+      "customer",
+      "It is bronze"
+    ],
+    [
+      "agent",
+      "OKay."
+    ],
+    [
+      "action",
+      "Membership level of bronze has been noted."
+    ],
+    [
+      "agent",
+      "Because the item has already shipped, it's too late to add anything else to that order."
+    ],
+    [
+      "customer",
+      "Ah ok I see"
+    ],
+    [
+      "customer",
+      "That's ok I'll make another one"
+    ],
+    [
+      "customer",
+      "Thanks for trying!"
+    ],
+    [
+      "agent",
+      "It's my pleasure."
+    ],
+    [
+      "agent",
+      "Is there anything else that I can help you with today?"
+    ],
+    [
+      "customer",
+      "that will be all"
+    ],
+    [
+      "agent",
+      "Have a great day and thanks for shopping with Acme."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi! thanks for contacting acme. how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        6
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello, my name is joyce wu",
+      "turn_count": 2,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hi ms. wu.",
+      "turn_count": 3,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        98
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i forgot to add this great pair of jeans to my order",
+      "turn_count": 4,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "any chance i can add it now?",
+      "turn_count": 5,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great <name>",
+      "turn_count": 6,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can help you with that. one moment, please.",
+      "turn_count": 7,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        69
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok thank you",
+      "turn_count": 8,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joyce wu.",
+      "turn_count": 9,
+      "targets": [
+        "manage_create",
+        "take_action",
+        "pull-up-account",
+        [
+          "joyce wu"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i just need a little more info. can i get your account id and order id?",
+      "turn_count": 10,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        75
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 11,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: <account_id>",
+      "turn_count": 12,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 13,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 14,
+      "targets": [
+        "manage_create",
+        "take_action",
+        "verify-identity",
+        [
+          "joyce wu",
+          "su0u69lyqn",
+          "8549461970"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "next up, i'll need you to give your shipping status. can you see that?",
+      "turn_count": 15,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        80
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes shipping status: out for delivery",
+      "turn_count": 16,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of out for delivery has been noted.",
+      "turn_count": 17,
+      "targets": [
+        "manage_create",
+        "take_action",
+        "shipping-status",
+        [
+          "out for delivery"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and lastly, i'll need your membership level?",
+      "turn_count": 18,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        46
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it is bronze",
+      "turn_count": 19,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay.",
+      "turn_count": 20,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        79
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of bronze has been noted.",
+      "turn_count": 21,
+      "targets": [
+        "manage_create",
+        "take_action",
+        "membership",
+        [
+          "bronze"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "because the item has already shipped, it's too late to add anything else to that order.",
+      "turn_count": 22,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        10
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ah ok i see",
+      "turn_count": 23,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's ok i'll make another one",
+      "turn_count": 24,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks for trying!",
+      "turn_count": 25,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it's my pleasure.",
+      "turn_count": 26,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        37
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else that i can help you with today?",
+      "turn_count": 27,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        56
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that will be all",
+      "turn_count": 28,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great day and thanks for shopping with acme.",
+      "turn_count": 29,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        11
+      ]
+    }
+  ]
+}

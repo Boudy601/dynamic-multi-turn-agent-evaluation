@@ -1,0 +1,240 @@
+{
+  "convo_id": 1930,
+  "scenario": {
+    "personal": {
+      "customer_name": "alessandro phoenix",
+      "member_level": "gold"
+    },
+    "order": {
+      "street_address": "2169 circle drive",
+      "full_address": "2169 circle drive  la fayette, wa 85515",
+      "city": "la fayette",
+      "num_products": "1",
+      "products": "[{'brand': 'guess', 'product_type': 'jeans', 'amount': 84, 'image_url': 'images/guess-jeans.jpeg'}]",
+      "state": "wa",
+      "zip_code": "85515"
+    },
+    "product": {
+      "names": [
+        "guess jeans"
+      ],
+      "amounts": [
+        84
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_service_added"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, thank you for contacting AcmeBrand. How can I help you today?"
+    ],
+    [
+      "customer",
+      "Hi, I bougt a Jeans and I want to your return policy?"
+    ],
+    [
+      "agent",
+      "Sure, let me look into this for you."
+    ],
+    [
+      "customer",
+      "I bought 60 days ago. Can I do return"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search jeans"
+    ],
+    [
+      "action",
+      "System Action: search policy"
+    ],
+    [
+      "agent",
+      "Our return policy depends on your membership level."
+    ],
+    [
+      "agent",
+      "Gold members are allowed unlimited returns, silver members can return purchases made in the last 6 months, bronze members can make returns from the last 90 days, and all other members can return purchases made in the past 30 days."
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "No, thank you very much"
+    ],
+    [
+      "agent",
+      "Thank you have a great day!"
+    ],
+    [
+      "customer",
+      "have a nice day"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, thank you for contacting acmebrand. how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i bougt a jeans and i want to your return policy?",
+      "turn_count": 2,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, let me look into this for you.",
+      "turn_count": 3,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        72
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i bought 60 days ago. can i do return",
+      "turn_count": 4,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 5,
+      "targets": [
+        "status_service_added",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search jeans",
+      "turn_count": 7,
+      "targets": [
+        "status_service_added",
+        "take_action",
+        "search-jeans",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search policy",
+      "turn_count": 8,
+      "targets": [
+        "status_service_added",
+        "take_action",
+        "search-policy",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "our return policy depends on your membership level.",
+      "turn_count": 9,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        2
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "gold members are allowed unlimited returns, silver members can return purchases made in the last 6 months, bronze members can make returns from the last 90 days, and all other members can return purchases made in the past 30 days.",
+      "turn_count": 10,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        27
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with today?",
+      "turn_count": 11,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        31
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, thank you very much",
+      "turn_count": 12,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you have a great day!",
+      "turn_count": 13,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        67
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "have a nice day",
+      "turn_count": 14,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

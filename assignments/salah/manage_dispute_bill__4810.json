@@ -1,0 +1,555 @@
+{
+  "convo_id": 4810,
+  "scenario": {
+    "personal": {
+      "account_id": "gmnst3qq7b",
+      "customer_name": "chloe zhang",
+      "member_level": "bronze",
+      "phone": "(796) 696-8159"
+    },
+    "order": {
+      "street_address": "0447 1st ave",
+      "full_address": "0447 1st ave  san lima, mi 77355",
+      "city": "san lima",
+      "num_products": "1",
+      "order_id": "4216069008",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'shirt', 'amount': 94, 'image_url': 'images/michael_kors-shirt.jpeg'}]",
+      "state": "mi",
+      "zip_code": "77355"
+    },
+    "product": {
+      "names": [
+        "michael_kors shirt"
+      ],
+      "amounts": [
+        94
+      ]
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "manage_dispute_bill"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, thank you for contacting us today. How may I help you?"
+    ],
+    [
+      "customer",
+      "I have a question about my account"
+    ],
+    [
+      "agent",
+      "Sure, how can I help?"
+    ],
+    [
+      "customer",
+      "I signed up for the premium subscription service but I just checked and I was charged twice for it!"
+    ],
+    [
+      "customer",
+      "I want one of the charges reversed and a refund please"
+    ],
+    [
+      "agent",
+      "Oh my that's no good. Let's see what I can do to help"
+    ],
+    [
+      "agent",
+      "I'll need a bit of information from you so I can pull everything up."
+    ],
+    [
+      "agent",
+      "First could you provide me with your Full name and Account ID?"
+    ],
+    [
+      "customer",
+      "Chloe Zhang"
+    ],
+    [
+      "customer",
+      "GMNST3QQ7B"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Chloe Zhang."
+    ],
+    [
+      "agent",
+      "Thank you Chloe, and can I have your order ID please?"
+    ],
+    [
+      "customer",
+      "4216069008"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Thank you, I was able to verify your identity. Now could oyu tell me your membership level?"
+    ],
+    [
+      "customer",
+      "bronze"
+    ],
+    [
+      "action",
+      "Membership level of bronze has been noted."
+    ],
+    [
+      "agent",
+      "Let me check with my system to see what might have happened."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "customer",
+      "ok"
+    ],
+    [
+      "agent",
+      "Unfortunately everything appears to be correct for the charges. I apologize for the inconvenience. Was  it possible the bill was just higher than expected?."
+    ],
+    [
+      "customer",
+      "no I see I was charged twice"
+    ],
+    [
+      "agent",
+      "This might have been done because the previous payment processed later than usual butt I can assure you that there was no error in the amount you were charged."
+    ],
+    [
+      "customer",
+      "you're sure? when can I see that on my account?"
+    ],
+    [
+      "agent",
+      "I can send you a link to your account page so you can double check it if you would like"
+    ],
+    [
+      "customer",
+      "ok"
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "agent",
+      "I'm sorry for any inconvenience this may have caused."
+    ],
+    [
+      "agent",
+      "Was there anything else I could help you with?"
+    ],
+    [
+      "customer",
+      "that's it. I'll check the link you sent"
+    ],
+    [
+      "agent",
+      "Alright, if you find it still in error don't hesitate to contact us and do a followup."
+    ],
+    [
+      "agent",
+      "Thank you for shopping with us. Have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, thank you for contacting us today. how may i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        86
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i have a question about my account",
+      "turn_count": 2,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, how can i help?",
+      "turn_count": 3,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        24
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i signed up for the premium subscription service but i just checked and i was charged twice for it!",
+      "turn_count": 4,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i want one of the charges reversed and a refund please",
+      "turn_count": 5,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "oh my that's no good. let's see what i can do to help",
+      "turn_count": 6,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        71
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'll need a bit of information from you so i can pull everything up.",
+      "turn_count": 7,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        52
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "first could you provide me with your full name and account id?",
+      "turn_count": 8,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        37
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "chloe zhang",
+      "turn_count": 9,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<account_id>",
+      "turn_count": 10,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for chloe zhang.",
+      "turn_count": 11,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "pull-up-account",
+        [
+          "chloe zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you chloe, and can i have your order id please?",
+      "turn_count": 12,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        57
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<order_id>",
+      "turn_count": 13,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 14,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "verify-identity",
+        [
+          "chloe zhang",
+          "gmnst3qq7b",
+          "4216069008"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, i was able to verify your identity. now could oyu tell me your membership level?",
+      "turn_count": 15,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        52
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "bronze",
+      "turn_count": 16,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of bronze has been noted.",
+      "turn_count": 17,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "membership",
+        [
+          "bronze"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "let me check with my system to see what might have happened.",
+      "turn_count": 18,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        79
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 19,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok",
+      "turn_count": 20,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "unfortunately everything appears to be correct for the charges. i apologize for the inconvenience. was  it possible the bill was just higher than expected?.",
+      "turn_count": 21,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        22
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no i see i was charged twice",
+      "turn_count": 22,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "this might have been done because the previous payment processed later than usual butt i can assure you that there was no error in the amount you were charged.",
+      "turn_count": 23,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        89
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you're sure? when can i see that on my account?",
+      "turn_count": 24,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can send you a link to your account page so you can double check it if you would like",
+      "turn_count": 25,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        3
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok",
+      "turn_count": 26,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 27,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'm sorry for any inconvenience this may have caused.",
+      "turn_count": 28,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        76
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "was there anything else i could help you with?",
+      "turn_count": 29,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        45
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's it. i'll check the link you sent",
+      "turn_count": 30,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright, if you find it still in error don't hesitate to contact us and do a followup.",
+      "turn_count": 31,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        91
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for shopping with us. have a great day!",
+      "turn_count": 32,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        52
+      ]
+    }
+  ]
+}

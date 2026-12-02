@@ -1,0 +1,580 @@
+{
+  "convo_id": 9509,
+  "scenario": {
+    "personal": {
+      "account_id": "abj9ttqgtf",
+      "customer_name": "norman bouchard",
+      "member_level": "bronze",
+      "phone": "(101) 444-1263"
+    },
+    "order": {
+      "street_address": "1639 brushwick dr",
+      "full_address": "1639 brushwick dr  jacksonville, ny 92686",
+      "city": "jacksonville",
+      "num_products": "2",
+      "order_id": "0114845171",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'shirt', 'amount': 49, 'image_url': 'images/michael_kors-shirt.jpeg'}, {'brand': 'guess', 'product_type': 'boots', 'amount': 84, 'image_url': 'images/guess-boots.jpeg'}]",
+      "shipping_status": "delivered",
+      "state": "ny",
+      "zip_code": "92686"
+    },
+    "product": {
+      "names": [
+        "michael_kors shirt",
+        "guess boots"
+      ],
+      "amounts": [
+        49,
+        84
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_cancel"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how may I help you today?"
+    ],
+    [
+      "customer",
+      "I ordered the wrong size for my second item"
+    ],
+    [
+      "customer",
+      "I had just added it to the cart because I was thinking about it but did not want to actually make the purchase of it."
+    ],
+    [
+      "customer",
+      "the item id like removed was the guess boots"
+    ],
+    [
+      "agent",
+      "Well I can certainly help you with that. Have you already received the item or did you just place the order?"
+    ],
+    [
+      "customer",
+      "Yes it was delivered"
+    ],
+    [
+      "agent",
+      "Sure thing, I can help you get that returned. Can you give me your account ID?"
+    ],
+    [
+      "customer",
+      "ABJ9TTQGTF"
+    ],
+    [
+      "action",
+      "Account has been pulled up for ABJ9TTQGTF."
+    ],
+    [
+      "agent",
+      "Thank you, and can you also give me your username, email address, and order ID so I can get that order verified and pulled up?"
+    ],
+    [
+      "customer",
+      "0114845171 is my order id"
+    ],
+    [
+      "customer",
+      "I dont have the username or email though"
+    ],
+    [
+      "agent",
+      "No problem, I can retrieve that from the system. Do you have your name, phone number, and zip code?"
+    ],
+    [
+      "customer",
+      "Norman Bouchard (101) 444-1263"
+    ],
+    [
+      "customer",
+      "92686"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Great thank you very much. Let me get that order pulled up."
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "Okay, I've got the order pulled up now. To make sure we are able to process your return request, could you give me your membership level?"
+    ],
+    [
+      "customer",
+      "Bronze"
+    ],
+    [
+      "agent",
+      "Thank you, since you are a bronze member, we can process returns for purchases in the last 90 days. When was your purchase made?"
+    ],
+    [
+      "customer",
+      "I dont actually remember the delivery date"
+    ],
+    [
+      "agent",
+      "Do you have your receipt, or is the order still in the original packaging?"
+    ],
+    [
+      "customer",
+      "yes I have the receipt that came with the items"
+    ],
+    [
+      "agent",
+      "Ok great, we can go ahead and initiate a return. Can you give me your address that you'll be shipping the item from?"
+    ],
+    [
+      "customer",
+      "1639 Brushwick Dr  Jacksonville, NY 92686"
+    ],
+    [
+      "action",
+      "Details of 1639 Brushwick Dr Jacksonville, NY 92686 have been entered."
+    ],
+    [
+      "agent",
+      "Great, and how would you like to process the return? The options are by mail, in store, or at a drop off center."
+    ],
+    [
+      "customer",
+      "mail works for me"
+    ],
+    [
+      "action",
+      "Order has been updated with By Mail."
+    ],
+    [
+      "agent",
+      "Alright, we've got your return in the system and you should be receiving a return label by email very shortly. Is there anything else you need help with?"
+    ],
+    [
+      "customer",
+      "that was everything thanks"
+    ],
+    [
+      "agent",
+      "Great, enjoy the rest of your day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        91
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i ordered the wrong size for my second item",
+      "turn_count": 2,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i had just added it to the cart because i was thinking about it but did not want to actually make the purchase of it.",
+      "turn_count": 3,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "the item id like removed was the <name>",
+      "turn_count": 4,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "well i can certainly help you with that. have you already received the item or did you just place the order?",
+      "turn_count": 5,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        49
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes it was delivered",
+      "turn_count": 6,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure thing, i can help you get that returned. can you give me your account id?",
+      "turn_count": 7,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        10
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<account_id>",
+      "turn_count": 8,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for <account_id>.",
+      "turn_count": 9,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "pull-up-account",
+        [
+          "abj9ttqgtf"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, and can you also give me your username, email address, and order id so i can get that order verified and pulled up?",
+      "turn_count": 10,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        48
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<order_id> is my order id",
+      "turn_count": 11,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i dont have the username or email though",
+      "turn_count": 12,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem, i can retrieve that from the system. do you have your name, phone number, and zip code?",
+      "turn_count": 13,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        31
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "norman bouchard <phone>",
+      "turn_count": 14,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<zip_code>",
+      "turn_count": 15,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 16,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "verify-identity",
+        [
+          "norman bouchard",
+          "(101) 444-1263",
+          "92686"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great thank you very much. let me get that order pulled up.",
+      "turn_count": 17,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        4
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 18,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "validate-purchase",
+        [
+          "nbouchard1",
+          "nbouchard@gmail.com",
+          "0114845171"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i've got the order pulled up now. to make sure we are able to process your return request, could you give me your membership level?",
+      "turn_count": 19,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        72
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "bronze",
+      "turn_count": 20,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, since you are a bronze member, we can process returns for purchases in the last 90 days. when was your purchase made?",
+      "turn_count": 21,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        48
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i dont actually remember the delivery date",
+      "turn_count": 22,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you have your receipt, or is the order still in the original packaging?",
+      "turn_count": 23,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        69
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes i have the receipt that came with the items",
+      "turn_count": 24,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok great, we can go ahead and initiate a return. can you give me your address that you'll be shipping the item from?",
+      "turn_count": 25,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        40
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<street_address>  jacksonville, ny <zip_code>",
+      "turn_count": 26,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of <street_address> jacksonville, ny <zip_code> have been entered.",
+      "turn_count": 27,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "enter-details",
+        [
+          "1639 brushwick dr jacksonville, ny 92686"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, and how would you like to process the return? the options are by mail, in store, or at a drop off center.",
+      "turn_count": 28,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        66
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "mail works for me",
+      "turn_count": 29,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with by mail.",
+      "turn_count": 30,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "update-order",
+        [
+          "by mail"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright, we've got your return in the system and you should be receiving a return label by email very shortly. is there anything else you need help with?",
+      "turn_count": 31,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        52
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that was everything thanks",
+      "turn_count": 32,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, enjoy the rest of your day!",
+      "turn_count": 33,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        61
+      ]
+    }
+  ]
+}

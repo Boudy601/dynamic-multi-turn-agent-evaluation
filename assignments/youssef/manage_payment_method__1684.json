@@ -1,0 +1,383 @@
+{
+  "convo_id": 1684,
+  "scenario": {
+    "personal": {
+      "customer_name": "norman bouchard",
+      "email": "normanbouchard975@email.com",
+      "member_level": "guest",
+      "password": "2kmp43gs",
+      "username": "normanbouchard975"
+    },
+    "order": {
+      "street_address": "3828 brushwick dr",
+      "full_address": "3828 brushwick dr  raleigh, wa 37700",
+      "city": "raleigh",
+      "num_products": "1",
+      "order_id": "8176447418",
+      "payment_method": "credit card",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'jeans', 'amount': 99, 'image_url': 'images/michael_kors-jeans.jpeg'}]",
+      "state": "wa",
+      "zip_code": "37700"
+    },
+    "product": {
+      "names": [
+        "michael_kors jeans"
+      ],
+      "amounts": [
+        99
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_payment_method"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, thank you for contacting AcmeBrands. How can I help you today?"
+    ],
+    [
+      "customer",
+      "Hello, my name is Norman Bouchard and I would like to change the primary payment method for my account."
+    ],
+    [
+      "agent",
+      "OK, I can help with that!"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Norman Bouchard."
+    ],
+    [
+      "agent",
+      "Can you provide your current payment method information?"
+    ],
+    [
+      "customer",
+      "Yes, I am currently paying by credit card"
+    ],
+    [
+      "action",
+      "A reason of credit card has been recorded."
+    ],
+    [
+      "agent",
+      "OK, to verify your identity can you provide 3 of these 7 pieces of information? Zip code, phone number, PIN, username, password, email address, or order ID from a previous order?"
+    ],
+    [
+      "customer",
+      "Sure..."
+    ],
+    [
+      "customer",
+      "My username is normanbouchard975, my order id is 8176447418, and my email address is normanbouchard975@email.com"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Great, and what would you like your new payment method to be?"
+    ],
+    [
+      "customer",
+      "I would like to use a new credit card"
+    ],
+    [
+      "action",
+      "Account has been updated with credit card."
+    ],
+    [
+      "agent",
+      "OK, everything has been updated in the system."
+    ],
+    [
+      "customer",
+      "Excellent!"
+    ],
+    [
+      "customer",
+      "I appreciate your fast work on this."
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "That is all today."
+    ],
+    [
+      "customer",
+      "Thank you!"
+    ],
+    [
+      "agent",
+      "Tank you have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, thank you for contacting acmebrands. how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        17
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello, my name is norman bouchard and i would like to change the primary payment method for my account.",
+      "turn_count": 2,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, i can help with that!",
+      "turn_count": 3,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        73
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for norman bouchard.",
+      "turn_count": 4,
+      "targets": [
+        "manage_payment_method",
+        "take_action",
+        "pull-up-account",
+        [
+          "norman bouchard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can you provide your current payment method information?",
+      "turn_count": 5,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        35
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes, i am currently paying by credit card",
+      "turn_count": 6,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of credit card has been recorded.",
+      "turn_count": 7,
+      "targets": [
+        "manage_payment_method",
+        "take_action",
+        "record-reason",
+        [
+          "credit card"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, to verify your identity can you provide 3 of these 7 pieces of information? zip code, phone number, pin, username, password, email address, or order id from a previous order?",
+      "turn_count": 8,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        23
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure...",
+      "turn_count": 9,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my username is <username>, my order id is <order_id>, and my email address is <email>",
+      "turn_count": 10,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 11,
+      "targets": [
+        "manage_payment_method",
+        "take_action",
+        "verify-identity",
+        [
+          "normanbouchard975",
+          "normanbouchard975@email.com",
+          "8176447418"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, and what would you like your new payment method to be?",
+      "turn_count": 12,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        87
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would like to use a new credit card",
+      "turn_count": 13,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with credit card.",
+      "turn_count": 14,
+      "targets": [
+        "manage_payment_method",
+        "take_action",
+        "update-account",
+        [
+          "credit card"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, everything has been updated in the system.",
+      "turn_count": 15,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        12
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "excellent!",
+      "turn_count": 16,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i appreciate your fast work on this.",
+      "turn_count": 17,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with today?",
+      "turn_count": 18,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        94
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that is all today.",
+      "turn_count": 19,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you!",
+      "turn_count": 20,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "tank you have a great day!",
+      "turn_count": 21,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        9
+      ]
+    }
+  ]
+}

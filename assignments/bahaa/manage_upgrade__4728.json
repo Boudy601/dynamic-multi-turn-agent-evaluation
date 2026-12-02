@@ -1,0 +1,317 @@
+{
+  "convo_id": 4728,
+  "scenario": {
+    "personal": {
+      "account_id": "fdp7elebaj",
+      "customer_name": "albert sanders",
+      "member_level": "gold",
+      "phone": "(646) 107-9052"
+    },
+    "order": {
+      "street_address": "7386 lexington ave",
+      "full_address": "7386 lexington ave  newark, ny 13679",
+      "city": "newark",
+      "num_products": "1",
+      "order_id": "3807522877",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'jeans', 'amount': 99, 'image_url': 'images/calvin_klein-jeans.jpeg'}]",
+      "shipping_status": "out for delivery",
+      "state": "ny",
+      "zip_code": "13679"
+    },
+    "product": {
+      "names": [
+        "calvin_klein jeans"
+      ],
+      "amounts": [
+        99
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_upgrade"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, thank you for contacting AcmeBrands. How can I help today?"
+    ],
+    [
+      "customer",
+      "Hi can you upgrade my order to overnight shipping?"
+    ],
+    [
+      "agent",
+      "Let me see what I can do. What is your full name and account ID?"
+    ],
+    [
+      "customer",
+      "Albert Sanders"
+    ],
+    [
+      "customer",
+      "FDP7ELEBAJ"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Albert Sanders."
+    ],
+    [
+      "agent",
+      "And do you have your order ID Albert?"
+    ],
+    [
+      "customer",
+      "3807522877"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "OK, and what is the shipping status of your order?"
+    ],
+    [
+      "customer",
+      "out for delivery"
+    ],
+    [
+      "action",
+      "Shipping status checked: out for delivery"
+    ],
+    [
+      "agent",
+      "I see. Unfortunately at this time I won't be able to upgrade your shipping, however as it is out for delivery it should arrive today anyway."
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "Dang thats what i thought"
+    ],
+    [
+      "customer",
+      "no thanks youve been helpful"
+    ],
+    [
+      "agent",
+      "Thank you, have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, thank you for contacting acmebrands. how can i help today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi can you upgrade my order to overnight shipping?",
+      "turn_count": 2,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "let me see what i can do. what is your full name and account id?",
+      "turn_count": 3,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "albert sanders",
+      "turn_count": 4,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "fdp7elebaj",
+      "turn_count": 5,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for albert sanders.",
+      "turn_count": 6,
+      "targets": [
+        "manage_upgrade",
+        null,
+        "pull-up-account",
+        [
+          "albert sanders"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and do you have your order id albert?",
+      "turn_count": 7,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "3807522877",
+      "turn_count": 8,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 9,
+      "targets": [
+        "manage_upgrade",
+        null,
+        "verify-identity",
+        [
+          "albert sanders",
+          "fdp7elebaj",
+          "3807522877"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, and what is the shipping status of your order?",
+      "turn_count": 10,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "out for delivery",
+      "turn_count": 11,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status checked: out for delivery",
+      "turn_count": 12,
+      "targets": [
+        "manage_upgrade",
+        null,
+        "shipping-status",
+        [
+          "out for delivery"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i see. unfortunately at this time i won't be able to upgrade your shipping, however as it is out for delivery it should arrive today anyway.",
+      "turn_count": 13,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with today?",
+      "turn_count": 14,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "dang thats what i thought",
+      "turn_count": 15,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no thanks youve been helpful",
+      "turn_count": 16,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, have a great day!",
+      "turn_count": 17,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T16:26:01+00:00"
+}

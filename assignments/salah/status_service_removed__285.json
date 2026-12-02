@@ -1,0 +1,486 @@
+{
+  "convo_id": 285,
+  "scenario": {
+    "personal": {
+      "customer_name": "crystal minh",
+      "member_level": "silver"
+    },
+    "order": {
+      "street_address": "9184 lincoln ave",
+      "full_address": "9184 lincoln ave  baltimore, ny 95604",
+      "city": "baltimore",
+      "num_products": "1",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'jacket', 'amount': 94, 'image_url': 'images/tommy_hilfiger-jacket.jpeg'}]",
+      "state": "ny",
+      "zip_code": "95604"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger jacket"
+      ],
+      "amounts": [
+        94
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_service_removed"
+  },
+  "original": [
+    [
+      "agent",
+      "hi, how can I help?"
+    ],
+    [
+      "customer",
+      "hello!"
+    ],
+    [
+      "customer",
+      "I have a problem with my premium subscription"
+    ],
+    [
+      "agent",
+      "sorry to hear that, what is wrong?"
+    ],
+    [
+      "customer",
+      "so, for some reason the premium subscription was removed from my account"
+    ],
+    [
+      "customer",
+      "And I want to get it again"
+    ],
+    [
+      "agent",
+      "what is your name?"
+    ],
+    [
+      "customer",
+      "My name is Crystak Mihn"
+    ],
+    [
+      "agent",
+      "and account ID?"
+    ],
+    [
+      "customer",
+      "2645485"
+    ],
+    [
+      "customer",
+      "sorry, the name was wrong, it's Crystal Minh"
+    ],
+    [
+      "agent",
+      "np, thanks for catching that!"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Crystal Minh."
+    ],
+    [
+      "agent",
+      "got it. how did you hear that your premium subscription was removed?"
+    ],
+    [
+      "customer",
+      "I got an email saying it was taken off my account"
+    ],
+    [
+      "action",
+      "Reason of email has been recorded."
+    ],
+    [
+      "agent",
+      "thanks, let me check our system about this problem"
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "ok, the system shows you are right, the service was removed by mistake"
+    ],
+    [
+      "action",
+      "Account has been updated with add service."
+    ],
+    [
+      "agent",
+      "your premium subscription has been reinstated"
+    ],
+    [
+      "agent",
+      "can you see the service properly activated on your account now?"
+    ],
+    [
+      "customer",
+      "yes, I can see it now"
+    ],
+    [
+      "agent",
+      "wonderful!"
+    ],
+    [
+      "agent",
+      "Is there anything else today?"
+    ],
+    [
+      "customer",
+      "No, thank you!"
+    ],
+    [
+      "agent",
+      "So glad that I could help. Have a great day!"
+    ],
+    [
+      "agent",
+      "Good bye"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, how can i help?",
+      "turn_count": 1,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello!",
+      "turn_count": 2,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i have a problem with my premium subscription",
+      "turn_count": 3,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sorry to hear that, what is wrong?",
+      "turn_count": 4,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "so, for some reason the premium subscription was removed from my account",
+      "turn_count": 5,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "and i want to get it again",
+      "turn_count": 6,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your name?",
+      "turn_count": 7,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my name is crystak mihn",
+      "turn_count": 8,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and account id?",
+      "turn_count": 9,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "2645485",
+      "turn_count": 10,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sorry, the name was wrong, it's crystal minh",
+      "turn_count": 11,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "np, thanks for catching that!",
+      "turn_count": 12,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for crystal minh.",
+      "turn_count": 13,
+      "targets": [
+        "status_service_removed",
+        null,
+        "pull-up-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "got it. how did you hear that your premium subscription was removed?",
+      "turn_count": 14,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i got an email saying it was taken off my account",
+      "turn_count": 15,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "reason of email has been recorded.",
+      "turn_count": 16,
+      "targets": [
+        "status_service_removed",
+        null,
+        "record-reason",
+        [
+          "email"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks, let me check our system about this problem",
+      "turn_count": 17,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 18,
+      "targets": [
+        "status_service_removed",
+        null,
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, the system shows you are right, the service was removed by mistake",
+      "turn_count": 19,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with add service.",
+      "turn_count": 20,
+      "targets": [
+        "status_service_removed",
+        null,
+        "update-account",
+        [
+          "add service"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your premium subscription has been reinstated",
+      "turn_count": 21,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can you see the service properly activated on your account now?",
+      "turn_count": 22,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes, i can see it now",
+      "turn_count": 23,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "wonderful!",
+      "turn_count": 24,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else today?",
+      "turn_count": 25,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, thank you!",
+      "turn_count": 26,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "so glad that i could help. have a great day!",
+      "turn_count": 27,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "good bye",
+      "turn_count": 28,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

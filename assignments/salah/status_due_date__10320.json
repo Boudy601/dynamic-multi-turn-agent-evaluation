@@ -1,0 +1,472 @@
+{
+  "convo_id": 10320,
+  "scenario": {
+    "personal": {
+      "account_id": "zf78knq9k4",
+      "customer_name": "joseph banter",
+      "member_level": "silver",
+      "phone": "(059) 641-4353"
+    },
+    "order": {
+      "street_address": "0374 primrose ave",
+      "full_address": "0374 primrose ave  la fayette, tx 29102",
+      "city": "la fayette",
+      "order_id": "9505184520",
+      "state": "tx",
+      "zip_code": "29102"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "status_due_date"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello"
+    ],
+    [
+      "customer",
+      "hi"
+    ],
+    [
+      "customer",
+      "Can you help me check my account status?"
+    ],
+    [
+      "agent",
+      "You want to know the status of your subscription right??"
+    ],
+    [
+      "customer",
+      "yes. that's right."
+    ],
+    [
+      "agent",
+      "Can you give me your full name or account id please?"
+    ],
+    [
+      "customer",
+      "Account ID: ZF78KNQ9K4"
+    ],
+    [
+      "action",
+      "Account has been pulled up for ZF78KNQ9K4."
+    ],
+    [
+      "agent",
+      "I need your full name and order id for account verification"
+    ],
+    [
+      "customer",
+      "Joseph Banter"
+    ],
+    [
+      "customer",
+      "Order ID: 9505184520"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Verified!"
+    ],
+    [
+      "agent",
+      "I will confirm your account status now"
+    ],
+    [
+      "customer",
+      "okay great"
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "agent",
+      "Your subscription will expire tomorrow. Total due amount is $14."
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "agent",
+      "I've sent you a link to sign into your account so you can look this up yourself in the future. Your username is jbanter1."
+    ],
+    [
+      "customer",
+      "I'd like to pay that now please."
+    ],
+    [
+      "agent",
+      "Ok"
+    ],
+    [
+      "action",
+      "Details of 14 have been entered."
+    ],
+    [
+      "agent",
+      "Payment made"
+    ],
+    [
+      "customer",
+      "You've been a great help. Thanks"
+    ],
+    [
+      "agent",
+      "You are welcome"
+    ],
+    [
+      "agent",
+      "will this be all for today?"
+    ],
+    [
+      "customer",
+      "yes"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello",
+      "turn_count": 1,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi",
+      "turn_count": 2,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can you help me check my account status?",
+      "turn_count": 3,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you want to know the status of your subscription right??",
+      "turn_count": 4,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes. that's right.",
+      "turn_count": 5,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can you give me your full name or account id please?",
+      "turn_count": 6,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: zf78knq9k4",
+      "turn_count": 7,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for zf78knq9k4.",
+      "turn_count": 8,
+      "targets": [
+        "status_due_date",
+        null,
+        "pull-up-account",
+        [
+          "zf78knq9k4"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i need your full name and order id for account verification",
+      "turn_count": 9,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "joseph banter",
+      "turn_count": 10,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: 9505184520",
+      "turn_count": 11,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 12,
+      "targets": [
+        "status_due_date",
+        null,
+        "verify-identity",
+        [
+          "joseph banter",
+          "zf78knq9k4",
+          "9505184520"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "verified!",
+      "turn_count": 13,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i will confirm your account status now",
+      "turn_count": 14,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay great",
+      "turn_count": 15,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 16,
+      "targets": [
+        "status_due_date",
+        null,
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your subscription will expire tomorrow. total due amount is $14.",
+      "turn_count": 17,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 18,
+      "targets": [
+        "status_due_date",
+        null,
+        "send-link",
+        [
+          "account login"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i've sent you a link to sign into your account so you can look this up yourself in the future. your username is jbanter1.",
+      "turn_count": 19,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'd like to pay that now please.",
+      "turn_count": 20,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok",
+      "turn_count": 21,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of 14 have been entered.",
+      "turn_count": 22,
+      "targets": [
+        "status_due_date",
+        null,
+        "enter-details",
+        [
+          "14"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "payment made",
+      "turn_count": 23,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you've been a great help. thanks",
+      "turn_count": 24,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you are welcome",
+      "turn_count": 25,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "will this be all for today?",
+      "turn_count": 26,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 27,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T21:13:48+00:00"
+}

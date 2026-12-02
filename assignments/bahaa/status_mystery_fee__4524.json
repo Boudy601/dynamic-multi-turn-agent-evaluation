@@ -1,0 +1,381 @@
+{
+  "convo_id": 4524,
+  "scenario": {
+    "personal": {
+      "account_id": "f6blxkqvdk",
+      "customer_name": "alessandro phoenix",
+      "member_level": "guest",
+      "phone": "(236) 191-8987"
+    },
+    "order": {
+      "street_address": "0884 lincoln ave",
+      "full_address": "0884 lincoln ave  baltimore, mi 95460",
+      "city": "baltimore",
+      "num_products": "1",
+      "order_id": "3900929880",
+      "products": "[{'brand': 'guess', 'product_type': 'shirt', 'amount': 49, 'image_url': 'images/guess-shirt.jpeg'}]",
+      "shipping_status": "order received",
+      "state": "mi",
+      "zip_code": "95460"
+    },
+    "product": {
+      "names": [
+        "guess shirt"
+      ],
+      "amounts": [
+        49
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_mystery_fee"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I assist you today?"
+    ],
+    [
+      "customer",
+      "Hi there, I would like to check the status of my order. There seems to be an additional charge added and there is no explaination for it."
+    ],
+    [
+      "agent",
+      "What's your full name?"
+    ],
+    [
+      "customer",
+      "Alessandro Phoenix"
+    ],
+    [
+      "agent",
+      "Can I have your account and order IDs as well?"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Alessandro Phoenix."
+    ],
+    [
+      "customer",
+      "Account ID: F6BLXKQVDK"
+    ],
+    [
+      "customer",
+      "Order ID: 3900929880"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Thanks for that information, I've located your account with us."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "It looks like the charge is supposed to be there. What's your membership level Alessandro?"
+    ],
+    [
+      "customer",
+      "Guest"
+    ],
+    [
+      "action",
+      "Checking membership privileges for guest ..."
+    ],
+    [
+      "agent",
+      "Got it, thanks."
+    ],
+    [
+      "customer",
+      "I should only have a charge for $49 for the order. My credit card is showing an extra $40."
+    ],
+    [
+      "agent",
+      "I think the charge is probably related to an issue we have been having with our supplier, and we've unfortunately had to apply an extra fee to all current orders."
+    ],
+    [
+      "agent",
+      "Because your membership level is Guest, I won't be able to remove the extra fee. I'm really sorry about that."
+    ],
+    [
+      "customer",
+      "You shouldn't add charges to existing orders, just future orders."
+    ],
+    [
+      "customer",
+      "I would not have purchased the shirt otherwise."
+    ],
+    [
+      "agent",
+      "I completely understand your frustration, and I sincerely apologize for the inconvenience. Unfortunately, there isn't anything I can do to waive this fee on our end. Thank you for reaching out, and I hope you have a better rest of your day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i assist you today?",
+      "turn_count": 1,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi there, i would like to check the status of my order. there seems to be an additional charge added and there is no explaination for it.",
+      "turn_count": 2,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what's your full name?",
+      "turn_count": 3,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "alessandro phoenix",
+      "turn_count": 4,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i have your account and order ids as well?",
+      "turn_count": 5,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for alessandro phoenix.",
+      "turn_count": 6,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        "pull-up-account",
+        [
+          "alessandro phoenix"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: f6blxkqvdk",
+      "turn_count": 7,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: 3900929880",
+      "turn_count": 8,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 9,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        "verify-identity",
+        [
+          "alessandro phoenix",
+          "f6blxkqvdk",
+          "3900929880"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks for that information, i've located your account with us.",
+      "turn_count": 10,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 11,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it looks like the charge is supposed to be there. what's your membership level alessandro?",
+      "turn_count": 12,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "guest",
+      "turn_count": 13,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "checking membership privileges for guest ...",
+      "turn_count": 14,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        "membership-privileges",
+        [
+          "guest"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "got it, thanks.",
+      "turn_count": 15,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i should only have a charge for $49 for the order. my credit card is showing an extra $40.",
+      "turn_count": 16,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i think the charge is probably related to an issue we have been having with our supplier, and we've unfortunately had to apply an extra fee to all current orders.",
+      "turn_count": 17,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "because your membership level is guest, i won't be able to remove the extra fee. i'm really sorry about that.",
+      "turn_count": 18,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you shouldn't add charges to existing orders, just future orders.",
+      "turn_count": 19,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would not have purchased the shirt otherwise.",
+      "turn_count": 20,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i completely understand your frustration, and i sincerely apologize for the inconvenience. unfortunately, there isn't anything i can do to waive this fee on our end. thank you for reaching out, and i hope you have a better rest of your day.",
+      "turn_count": 21,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-11-28T16:07:28+00:00"
+}

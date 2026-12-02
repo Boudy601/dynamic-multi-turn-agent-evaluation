@@ -1,0 +1,399 @@
+{
+  "convo_id": 1309,
+  "scenario": {
+    "personal": {
+      "account_id": "7hos8rw6wa",
+      "customer_name": "alessandro phoenix",
+      "member_level": "guest",
+      "phone": "(706) 682-2315"
+    },
+    "order": {
+      "street_address": "7915 lexington ave",
+      "full_address": "7915 lexington ave  la fayette, ca 71709",
+      "city": "la fayette",
+      "num_products": "1",
+      "order_id": "9738375289",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'jacket', 'amount': 89, 'image_url': 'images/michael_kors-jacket.jpeg'}]",
+      "shipping_status": "order received",
+      "state": "ca",
+      "zip_code": "71709"
+    },
+    "product": {
+      "names": [
+        "michael_kors jacket"
+      ],
+      "amounts": [
+        89
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_create"
+  },
+  "original": [
+    [
+      "customer",
+      "hello i would like to add an item to my existing order please"
+    ],
+    [
+      "agent",
+      "Sure, what is your full name please?"
+    ],
+    [
+      "customer",
+      "alessandro phoenix"
+    ],
+    [
+      "action",
+      "Account has been pulled up for alessandro phoenix."
+    ],
+    [
+      "agent",
+      "and your account ID please?"
+    ],
+    [
+      "customer",
+      "7HOS8RW6WA"
+    ],
+    [
+      "agent",
+      "I also need your Order ID"
+    ],
+    [
+      "customer",
+      "my order id is9738375289"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "alright i was able to verify, sorry for the delay"
+    ],
+    [
+      "agent",
+      "what would you like to change?"
+    ],
+    [
+      "customer",
+      "i would like to add the Michael Kors jacket for $89 to my order"
+    ],
+    [
+      "agent",
+      "excuse me"
+    ],
+    [
+      "agent",
+      "do you have the shipping status please?"
+    ],
+    [
+      "customer",
+      "it it order recieved"
+    ],
+    [
+      "action",
+      "Shipping status is order received."
+    ],
+    [
+      "agent",
+      "perfect!"
+    ],
+    [
+      "action",
+      "A purchase of Michael Kors jacket was made."
+    ],
+    [
+      "agent",
+      "I have added the jacket to your order"
+    ],
+    [
+      "agent",
+      "Is there anything else?"
+    ],
+    [
+      "customer",
+      "ok thank you that is all i needed today"
+    ],
+    [
+      "agent",
+      "Thanks for being our customer & have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "hello i would like to add an item to my existing order please",
+      "turn_count": 1,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, what is your full name please?",
+      "turn_count": 2,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "alessandro phoenix",
+      "turn_count": 3,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for alessandro phoenix.",
+      "turn_count": 4,
+      "targets": [
+        "manage_create",
+        null,
+        "pull-up-account",
+        [
+          "alessandro phoenix"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and your account id please?",
+      "turn_count": 5,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "7hos8rw6wa",
+      "turn_count": 6,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i also need your order id",
+      "turn_count": 7,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my order id is9738375289",
+      "turn_count": 8,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 9,
+      "targets": [
+        "manage_create",
+        null,
+        "verify-identity",
+        [
+          "alessandro phoenix",
+          "7hos8rw6wa",
+          "9738375289"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright i was able to verify, sorry for the delay",
+      "turn_count": 10,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what would you like to change?",
+      "turn_count": 11,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would like to add the michael kors jacket for $89 to my order",
+      "turn_count": 12,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "excuse me",
+      "turn_count": 13,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you have the shipping status please?",
+      "turn_count": 14,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it it order recieved",
+      "turn_count": 15,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status is order received.",
+      "turn_count": 16,
+      "targets": [
+        "manage_create",
+        null,
+        "shipping-status",
+        [
+          "order received"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "perfect!",
+      "turn_count": 17,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a purchase of michael kors jacket was made.",
+      "turn_count": 18,
+      "targets": [
+        "manage_create",
+        null,
+        "make-purchase",
+        [
+          "michael kors jacket"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i have added the jacket to your order",
+      "turn_count": 19,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else?",
+      "turn_count": 20,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok thank you that is all i needed today",
+      "turn_count": 21,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks for being our customer & have a great day!",
+      "turn_count": 22,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-11-28T16:10:14+00:00"
+}

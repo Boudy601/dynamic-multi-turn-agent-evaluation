@@ -1,0 +1,364 @@
+{
+  "convo_id": 6987,
+  "scenario": {
+    "personal": {
+      "account_id": "jfbowc8nzo",
+      "customer_name": "albert sanders",
+      "member_level": "gold",
+      "phone": "(169) 849-9788"
+    },
+    "order": {
+      "street_address": "9168 1st ave",
+      "full_address": "9168 1st ave  monterey, wa 51943",
+      "city": "monterey",
+      "num_products": "1",
+      "order_id": "6257267792",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'shirt', 'amount': 69, 'image_url': 'images/tommy_hilfiger-shirt.jpeg'}]",
+      "shipping_status": "out for delivery",
+      "state": "wa",
+      "zip_code": "51943"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger shirt"
+      ],
+      "amounts": [
+        69
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_quantity"
+  },
+  "original": [
+    [
+      "agent",
+      "Welcome to AcmeBrands. How may I help?"
+    ],
+    [
+      "customer",
+      "Hi!  I am hoping you can help.  I just ordered something and my email confirmation shows 2 items.  Can you check on the status for me?"
+    ],
+    [
+      "agent",
+      "Sure. Let me look into that."
+    ],
+    [
+      "agent",
+      "May I have your full name or account ID"
+    ],
+    [
+      "customer",
+      "Sure, my name is Albert Sanders"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Albert Sanders."
+    ],
+    [
+      "agent",
+      "Thanks Albert, I have pulled up your account."
+    ],
+    [
+      "agent",
+      "I now need your account ID and order ID"
+    ],
+    [
+      "customer",
+      "Account ID is JFBOWC8NZO"
+    ],
+    [
+      "customer",
+      "Order ID is the 6257267792"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Thanks. I was able to verify your ID. One moment while I check our system."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "It appears to be an error on our end. What is the shipping status?"
+    ],
+    [
+      "customer",
+      "Oh, it says it is Out for Delivery"
+    ],
+    [
+      "action",
+      "Shipping status of Out for Delivery has been noted."
+    ],
+    [
+      "agent",
+      "Ok. Please wait for the item to arrive. Please contact customer support and we will be able to help you."
+    ],
+    [
+      "customer",
+      "Ok, sounds good!   Thank you"
+    ],
+    [
+      "agent",
+      "You're welcome. Anything else I can help with?"
+    ],
+    [
+      "customer",
+      "That's it for today, thanks again"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "welcome to acmebrands. how may i help?",
+      "turn_count": 1,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        86
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi!  i am hoping you can help.  i just ordered something and my email confirmation shows 2 items.  can you check on the status for me?",
+      "turn_count": 2,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure. let me look into that.",
+      "turn_count": 3,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        56
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your full name or account id",
+      "turn_count": 4,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        53
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure, my name is albert sanders",
+      "turn_count": 5,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for albert sanders.",
+      "turn_count": 6,
+      "targets": [
+        "status_quantity",
+        "take_action",
+        "pull-up-account",
+        [
+          "albert sanders"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks albert, i have pulled up your account.",
+      "turn_count": 7,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        73
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i now need your account id and order id",
+      "turn_count": 8,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        10
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id is <account_id>",
+      "turn_count": 9,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id is the <order_id>",
+      "turn_count": 10,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 11,
+      "targets": [
+        "status_quantity",
+        "take_action",
+        "verify-identity",
+        [
+          "albert sanders",
+          "jfbowc8nzo",
+          "6257267792"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks. i was able to verify your id. one moment while i check our system.",
+      "turn_count": 12,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        25
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 13,
+      "targets": [
+        "status_quantity",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it appears to be an error on our end. what is the shipping status?",
+      "turn_count": 14,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        89
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh, it says it is out for delivery",
+      "turn_count": 15,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of out for delivery has been noted.",
+      "turn_count": 16,
+      "targets": [
+        "status_quantity",
+        "take_action",
+        "shipping-status",
+        [
+          "out for delivery"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok. please wait for the item to arrive. please contact customer support and we will be able to help you.",
+      "turn_count": 17,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        47
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok, sounds good!   thank you",
+      "turn_count": 18,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome. anything else i can help with?",
+      "turn_count": 19,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        70
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's it for today, thanks again",
+      "turn_count": 20,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

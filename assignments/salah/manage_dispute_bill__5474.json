@@ -1,0 +1,316 @@
+{
+  "convo_id": 5474,
+  "scenario": {
+    "personal": {
+      "account_id": "smhlfvpnwm",
+      "customer_name": "alessandro phoenix",
+      "member_level": "gold",
+      "phone": "(985) 262-1004"
+    },
+    "order": {
+      "street_address": "8361 primrose ave",
+      "full_address": "8361 primrose ave  brighton, wa 7880",
+      "city": "brighton",
+      "num_products": "1",
+      "order_id": "9544726084",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'jacket', 'amount': 84, 'image_url': 'images/tommy_hilfiger-jacket.jpeg'}]",
+      "state": "wa",
+      "zip_code": "7880"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger jacket"
+      ],
+      "amounts": [
+        84
+      ]
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "manage_dispute_bill"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, how can I help you?"
+    ],
+    [
+      "customer",
+      "I am looking at my bill and I see that I was double charged for my subscription! I really don't want to pay twice for it."
+    ],
+    [
+      "agent",
+      "No problem, can I have your name please? I can definitely help with htat"
+    ],
+    [
+      "agent",
+      "*that"
+    ],
+    [
+      "customer",
+      "Alessandro Phoenix"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Alessandro Phoenix."
+    ],
+    [
+      "agent",
+      "Thanks! May I have your account and order ID please?"
+    ],
+    [
+      "customer",
+      "Yeah, my account ID is SMHLFVPNWM and my order ID is 9544726084."
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Great, thank you, what is your membership level Alessandro?"
+    ],
+    [
+      "customer",
+      "Gold"
+    ],
+    [
+      "action",
+      "Membership level of gold has been noted."
+    ],
+    [
+      "agent",
+      "Excellent—since you're a Gold member, we can certainly take care of any overcharge. Have you already paid the bill yet, and if so, how much were you overbilled for?"
+    ],
+    [
+      "customer",
+      "I'm not sure of the exact amount, actually, and I haven't paid it yet—I just saw the double charge on my bill and didn't want to pay twice."
+    ],
+    [
+      "agent",
+      "Oh, I apologize for the misunderstanding and the confusion on your bill! Since you haven't paid it yet, you won't be charged twice and no refund is needed. Is there anything else I can help you with tonight?"
+    ],
+    [
+      "customer",
+      "That's a relief, thank you! No, that's all I need today."
+    ],
+    [
+      "agent",
+      "Excellent, have a great night! Sorry again about that extra charge!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i am looking at my bill and i see that i was double charged for my subscription! i really don't want to pay twice for it.",
+      "turn_count": 2,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem, can i have your name please? i can definitely help with htat",
+      "turn_count": 3,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "*that",
+      "turn_count": 4,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "alessandro phoenix",
+      "turn_count": 5,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for alessandro phoenix.",
+      "turn_count": 6,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        "pull-up-account",
+        [
+          "alessandro phoenix"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks! may i have your account and order id please?",
+      "turn_count": 7,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yeah, my account id is smhlfvpnwm and my order id is 9544726084.",
+      "turn_count": 8,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 9,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        "verify-identity",
+        [
+          "alessandro phoenix",
+          "smhlfvpnwm",
+          "9544726084"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, thank you, what is your membership level alessandro?",
+      "turn_count": 10,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "gold",
+      "turn_count": 11,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of gold has been noted.",
+      "turn_count": 12,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        "membership",
+        [
+          "gold"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "excellent—since you're a gold member, we can certainly take care of any overcharge. have you already paid the bill yet, and if so, how much were you overbilled for?",
+      "turn_count": 13,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'm not sure of the exact amount, actually, and i haven't paid it yet—i just saw the double charge on my bill and didn't want to pay twice.",
+      "turn_count": 14,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "oh, i apologize for the misunderstanding and the confusion on your bill! since you haven't paid it yet, you won't be charged twice and no refund is needed. is there anything else i can help you with tonight?",
+      "turn_count": 15,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's a relief, thank you! no, that's all i need today.",
+      "turn_count": 16,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "excellent, have a great night! sorry again about that extra charge!",
+      "turn_count": 17,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T21:19:05+00:00"
+}

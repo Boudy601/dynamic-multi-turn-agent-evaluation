@@ -1,0 +1,572 @@
+{
+  "convo_id": 5521,
+  "scenario": {
+    "personal": {
+      "account_id": "ctwihzilef",
+      "customer_name": "crystal minh",
+      "member_level": "bronze",
+      "phone": "(960) 574-8344"
+    },
+    "order": {
+      "street_address": "7798 primrose ave",
+      "full_address": "7798 primrose ave  san lima, tx 64061",
+      "city": "san lima",
+      "num_products": "1",
+      "order_id": "9398799915",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'boots', 'amount': 64, 'image_url': 'images/tommy_hilfiger-boots.jpeg'}]",
+      "shipping_status": "delivered",
+      "state": "tx",
+      "zip_code": "64061"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger boots"
+      ],
+      "amounts": [
+        64
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_delivery_time"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I help you today?"
+    ],
+    [
+      "customer",
+      "Hi. I'm trying to track my order, but the delivery time is not when it should be. Could you check on that for me?"
+    ],
+    [
+      "agent",
+      "Yes I can, give me a moment to find what I need to help you"
+    ],
+    [
+      "customer",
+      "Thanksh"
+    ],
+    [
+      "agent",
+      "Can I have your full name?"
+    ],
+    [
+      "customer",
+      "Yes. My name is Crystal Minh"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Crystal Minh."
+    ],
+    [
+      "agent",
+      "And your account and order ID's/"
+    ],
+    [
+      "customer",
+      "My account ID is CTWIHZILEF and the order ID is 9398799915"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Okay and you're checking because you think the delivery time is incorrect?"
+    ],
+    [
+      "customer",
+      "Yes. It is supposed to be here on the 25th and it is saying that it will not be here until the 27th."
+    ],
+    [
+      "agent",
+      "Okay, just to be 100% sure can I have your username and email?"
+    ],
+    [
+      "customer",
+      "I can give you my phone number if that would help. I do not have a username or email."
+    ],
+    [
+      "agent",
+      "Because, and I'm sorry to be pedantic, that's a delivery date issue, not a delivery time issue."
+    ],
+    [
+      "agent",
+      "Ahhh, are you sure you're having an issue with what day the package is supposed to arrive? And not what time of day?"
+    ],
+    [
+      "customer",
+      "Oh, I understand. I'm sorry. I misread and it was changed back to the 25th, but the time is still incorrect form the original time. It should be earlier in the day."
+    ],
+    [
+      "agent",
+      "Okay, no worries. Let me look into the system. No username or email needed."
+    ],
+    [
+      "customer",
+      "Thank you"
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "Can I ask the shipping status?"
+    ],
+    [
+      "customer",
+      "The address is 7798 Primrose Ave, San Lima, TX 64061"
+    ],
+    [
+      "agent",
+      "No not your address, the shipping status of your order."
+    ],
+    [
+      "customer",
+      "I'm so sorry. It says delivered."
+    ],
+    [
+      "agent",
+      "Well if it's at your house there's really not much we can do to change the time of delivery"
+    ],
+    [
+      "customer",
+      "CAn you tell me why it would be delivered later than stated I don't want to have this issue again"
+    ],
+    [
+      "agent",
+      "The system said that we did everything right on our end, so it may have been an error on your end."
+    ],
+    [
+      "customer",
+      "Okay, I see. Thank you for your time."
+    ],
+    [
+      "agent",
+      "And the package is already at your house so we can't slow it down."
+    ],
+    [
+      "action",
+      "Shipping status of Delivered has been noted."
+    ],
+    [
+      "agent",
+      "Is there anything else I can do for you today?"
+    ],
+    [
+      "customer",
+      "No, that is all. Thanks again"
+    ],
+    [
+      "agent",
+      "Have a nice day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        25
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi. i'm trying to track my order, but the delivery time is not when it should be. could you check on that for me?",
+      "turn_count": 2,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes i can, give me a moment to find what i need to help you",
+      "turn_count": 3,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        34
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanksh",
+      "turn_count": 4,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i have your full name?",
+      "turn_count": 5,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        96
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes. my name is crystal minh",
+      "turn_count": 6,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for crystal minh.",
+      "turn_count": 7,
+      "targets": [
+        "status_delivery_time",
+        "take_action",
+        "pull-up-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and your account and order id's/",
+      "turn_count": 8,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        67
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my account id is <account_id> and the order id is <order_id>",
+      "turn_count": 9,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 10,
+      "targets": [
+        "status_delivery_time",
+        "take_action",
+        "verify-identity",
+        [
+          "crystal minh",
+          "ctwihzilef",
+          "9398799915"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay and you're checking because you think the delivery time is incorrect?",
+      "turn_count": 11,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        6
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes. it is supposed to be here on the 25th and it is saying that it will not be here until the 27th.",
+      "turn_count": 12,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, just to be 100% sure can i have your username and email?",
+      "turn_count": 13,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        75
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i can give you my phone number if that would help. i do not have a username or email.",
+      "turn_count": 14,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "because, and i'm sorry to be pedantic, that's a delivery date issue, not a delivery time issue.",
+      "turn_count": 15,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        41
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ahhh, are you sure you're having an issue with what day the package is supposed to arrive? and not what time of day?",
+      "turn_count": 16,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        0
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh, i understand. i'm sorry. i misread and it was changed back to the 25th, but the time is still incorrect form the original time. it should be earlier in the day.",
+      "turn_count": 17,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, no worries. let me look into the system. no username or email needed.",
+      "turn_count": 18,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        97
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you",
+      "turn_count": 19,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 20,
+      "targets": [
+        "status_delivery_time",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i ask the shipping status?",
+      "turn_count": 21,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        44
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "the address is <street_address>, san lima, tx <zip_code>",
+      "turn_count": 22,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no not your address, the shipping status of your order.",
+      "turn_count": 23,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        98
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'm so sorry. it says delivered.",
+      "turn_count": 24,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "well if it's at your house there's really not much we can do to change the time of delivery",
+      "turn_count": 25,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        9
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can you tell me why it would be delivered later than stated i don't want to have this issue again",
+      "turn_count": 26,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the system said that we did everything right on our end, so it may have been an error on your end.",
+      "turn_count": 27,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        0
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay, i see. thank you for your time.",
+      "turn_count": 28,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and the package is already at your house so we can't slow it down.",
+      "turn_count": 29,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        24
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of delivered has been noted.",
+      "turn_count": 30,
+      "targets": [
+        "status_delivery_time",
+        "take_action",
+        "shipping-status",
+        [
+          "delivered"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can do for you today?",
+      "turn_count": 31,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        82
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that is all. thanks again",
+      "turn_count": 32,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a nice day!",
+      "turn_count": 33,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        0
+      ]
+    }
+  ]
+}

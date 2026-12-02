@@ -1,0 +1,391 @@
+{
+  "convo_id": 9905,
+  "scenario": {
+    "personal": {
+      "account_id": "fpdya2qssl",
+      "customer_name": "norman bouchard",
+      "member_level": "silver",
+      "phone": "(292) 549-3253"
+    },
+    "order": {
+      "street_address": "3692 lexington ave",
+      "full_address": "3692 lexington ave  newark, ny 72530",
+      "city": "newark",
+      "order_id": "2672998893",
+      "state": "ny",
+      "zip_code": "72530"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "manage_extension"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi! How can I help you today?"
+    ],
+    [
+      "customer",
+      "Hi, I'm wondering if I can get an extension on paying my silver status bill because I got laid off last week and don't have the money yet."
+    ],
+    [
+      "agent",
+      "I understand and I'm sorry to hear that. Times are tough right now. I would be happy to help. Can I have your full name, account ID, and order ID, please?"
+    ],
+    [
+      "customer",
+      "Norman Bouchard"
+    ],
+    [
+      "customer",
+      "Account ID: FPDYA2QSSL"
+    ],
+    [
+      "customer",
+      "Order ID: 2672998893"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Norman Bouchard."
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "customer",
+      "I'm a loyal customer for a long time"
+    ],
+    [
+      "agent",
+      "What is your membership level?"
+    ],
+    [
+      "customer",
+      "silver"
+    ],
+    [
+      "agent",
+      "Oh, you already told me that. Sorry!"
+    ],
+    [
+      "action",
+      "Membership level of Silver has been noted."
+    ],
+    [
+      "customer",
+      "it's okay"
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "agent",
+      "Okay, you qualify for an extension. I will go ahead and update your account now."
+    ],
+    [
+      "action",
+      "Account has been updated with extend subscription."
+    ],
+    [
+      "customer",
+      "thank you! how long is my extension for?"
+    ],
+    [
+      "agent",
+      "Okay, it's been successfully extended for a month. If you're still having trouble at that time, please feel free to contact us again."
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "thank you for your help, i'm good. bye now!"
+    ],
+    [
+      "agent",
+      "You're welcome! Have a great day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi! how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i'm wondering if i can get an extension on paying my silver status bill because i got laid off last week and don't have the money yet.",
+      "turn_count": 2,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i understand and i'm sorry to hear that. times are tough right now. i would be happy to help. can i have your full name, account id, and order id, please?",
+      "turn_count": 3,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        74
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "norman bouchard",
+      "turn_count": 4,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: <account_id>",
+      "turn_count": 5,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 6,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for norman bouchard.",
+      "turn_count": 7,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "pull-up-account",
+        [
+          "norman bouchard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 8,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "verify-identity",
+        [
+          "norman bouchard",
+          "fpdya2qssl",
+          "2672998893"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'm a loyal customer for a long time",
+      "turn_count": 9,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your membership level?",
+      "turn_count": 10,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        97
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "silver",
+      "turn_count": 11,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "oh, you already told me that. sorry!",
+      "turn_count": 12,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        19
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of silver has been noted.",
+      "turn_count": 13,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "membership",
+        [
+          "silver"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it's okay",
+      "turn_count": 14,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 15,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, you qualify for an extension. i will go ahead and update your account now.",
+      "turn_count": 16,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        54
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with extend subscription.",
+      "turn_count": 17,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "update-account",
+        [
+          "extend subscription"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you! how long is my extension for?",
+      "turn_count": 18,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, it's been successfully extended for a month. if you're still having trouble at that time, please feel free to contact us again.",
+      "turn_count": 19,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        10
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with today?",
+      "turn_count": 20,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        94
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you for your help, i'm good. bye now!",
+      "turn_count": 21,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome! have a great day.",
+      "turn_count": 22,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        4
+      ]
+    }
+  ]
+}

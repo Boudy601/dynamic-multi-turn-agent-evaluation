@@ -1,0 +1,371 @@
+{
+  "convo_id": 655,
+  "scenario": {
+    "personal": {
+      "customer_name": "david williams",
+      "email": "dw536431@email.com",
+      "member_level": "silver",
+      "password": "eoranvxn",
+      "phone": "(979) 114-7747",
+      "username": "dw536431"
+    },
+    "order": {
+      "street_address": "2747 circle drive",
+      "full_address": "2747 circle drive  newark, ny 4112",
+      "city": "newark",
+      "num_products": "1",
+      "order_id": "4160765001",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'jacket', 'amount': 69, 'image_url': 'images/michael_kors-jacket.jpeg'}]",
+      "state": "ny",
+      "zip_code": "4112"
+    },
+    "product": {
+      "names": [
+        "michael_kors jacket"
+      ],
+      "amounts": [
+        69
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_change_phone"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, what can I do for you?"
+    ],
+    [
+      "customer",
+      "i ordered an item but there seems to be a wrong payment method. Can you help me?"
+    ],
+    [
+      "agent",
+      "Okay, I can help you. Can I have your name and customer ID."
+    ],
+    [
+      "customer",
+      "my name is David Williams and I don't have my customer ID but I have my order number. Will that work?"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Yes, can I have the order number."
+    ],
+    [
+      "customer",
+      "The order number is 4160765001. Thanks!"
+    ],
+    [
+      "customer",
+      "Do you need any other info?"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "Has the item already shipped?"
+    ],
+    [
+      "customer",
+      "Oh, yes it has. I double checked. It seems that all is okay. I just need to change the phone number on my account. It is off by one digit."
+    ],
+    [
+      "agent",
+      "Okay what is you phone number"
+    ],
+    [
+      "customer",
+      "The number now listed is 979-114-7747."
+    ],
+    [
+      "customer",
+      "I need it to be 979-114-7757"
+    ],
+    [
+      "action",
+      "Account has been updated with 979-114-7757."
+    ],
+    [
+      "customer",
+      "Thank you so much! Also, I love the coat!"
+    ],
+    [
+      "agent",
+      "Your phone number has been changed. Is there anything else I can help you with?>"
+    ],
+    [
+      "customer",
+      "No and thank you!"
+    ],
+    [
+      "agent",
+      "Have a good day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, what can i do for you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        83
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i ordered an item but there seems to be a wrong payment method. can you help me?",
+      "turn_count": 2,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i can help you. can i have your name and customer id.",
+      "turn_count": 3,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        77
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my name is david williams and i don't have my customer id but i have my order number. will that work?",
+      "turn_count": 4,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 5,
+      "targets": [
+        "manage_change_phone",
+        "take_action",
+        "verify-identity",
+        [
+          "david williams",
+          "n/a",
+          "4160765001"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes, can i have the order number.",
+      "turn_count": 6,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        32
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "the order number is <order_id>. thanks!",
+      "turn_count": 7,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "do you need any other info?",
+      "turn_count": 8,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 9,
+      "targets": [
+        "manage_change_phone",
+        "take_action",
+        "verify-identity",
+        [
+          "david williams",
+          "n/a",
+          "4160765001"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 11,
+      "targets": [
+        "manage_change_phone",
+        "take_action",
+        "validate-purchase",
+        [
+          "unknown",
+          "unknown",
+          "4160765001"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "has the item already shipped?",
+      "turn_count": 12,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        99
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh, yes it has. i double checked. it seems that all is okay. i just need to change the phone number on my account. it is off by one digit.",
+      "turn_count": 13,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay what is you phone number",
+      "turn_count": 14,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        86
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "the number now listed is 979-114-7747.",
+      "turn_count": 15,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i need it to be 979-114-7757",
+      "turn_count": 16,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with <phone>.",
+      "turn_count": 17,
+      "targets": [
+        "manage_change_phone",
+        "take_action",
+        "update-account",
+        [
+          "979-114-7757"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you so much! also, i love the coat!",
+      "turn_count": 18,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your phone number has been changed. is there anything else i can help you with?>",
+      "turn_count": 19,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        36
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no and thank you!",
+      "turn_count": 20,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a good day.",
+      "turn_count": 21,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        38
+      ]
+    }
+  ]
+}

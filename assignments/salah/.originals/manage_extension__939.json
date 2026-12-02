@@ -1,0 +1,423 @@
+{
+  "convo_id": 939,
+  "scenario": {
+    "personal": {
+      "account_id": "wbtxqnkax9",
+      "customer_name": "sanya afzal",
+      "member_level": "silver",
+      "phone": "(429) 702-2078"
+    },
+    "order": {
+      "street_address": "4403 1st ave",
+      "full_address": "4403 1st ave  baltimore, tx 50140",
+      "city": "baltimore",
+      "order_id": "6362435151",
+      "state": "tx",
+      "zip_code": "50140"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "manage_extension"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi there, how can I help you today?"
+    ],
+    [
+      "customer",
+      "hi, i need to ask for an extension on my premium subscription, i need some time to come up with to pay the bill"
+    ],
+    [
+      "agent",
+      "OKl let me see what I can do. What is your full name please?"
+    ],
+    [
+      "customer",
+      "sanya afzal"
+    ],
+    [
+      "action",
+      "Account has been pulled up for sanya afzal."
+    ],
+    [
+      "agent",
+      "And I need your account ID"
+    ],
+    [
+      "customer",
+      "WBTXQNKAX9"
+    ],
+    [
+      "agent",
+      "Sanya, what level membership do you have?"
+    ],
+    [
+      "customer",
+      "silver"
+    ],
+    [
+      "agent",
+      "do you have an Order ID so that I can verify your identity?"
+    ],
+    [
+      "customer",
+      "yes its 6362435151"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "thanks, that's all fine. I am able to extend you for one day. OK?"
+    ],
+    [
+      "agent",
+      "I mean as long as you are not more than 1 day late"
+    ],
+    [
+      "agent",
+      "When is the due date?"
+    ],
+    [
+      "action",
+      "Membership level of silver has been noted."
+    ],
+    [
+      "customer",
+      "3/30/2020"
+    ],
+    [
+      "agent",
+      "That is fine, thank you"
+    ],
+    [
+      "action",
+      "Account has been updated with extension."
+    ],
+    [
+      "customer",
+      "thank you"
+    ],
+    [
+      "agent",
+      "THank you for calling before it was due!"
+    ],
+    [
+      "agent",
+      "that makes all the difference. Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "you're welcome and no that is all i need for today"
+    ],
+    [
+      "agent",
+      "great. thank you for being a member! Have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi there, how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        74
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i need to ask for an extension on my premium subscription, i need some time to come up with to pay the bill",
+      "turn_count": 2,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okl let me see what i can do. what is your full name please?",
+      "turn_count": 3,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        96
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sanya afzal",
+      "turn_count": 4,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for sanya afzal.",
+      "turn_count": 5,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "pull-up-account",
+        [
+          "sanya afzal"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and i need your account id",
+      "turn_count": 6,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        64
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<account_id>",
+      "turn_count": 7,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sanya, what level membership do you have?",
+      "turn_count": 8,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        85
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "silver",
+      "turn_count": 9,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you have an order id so that i can verify your identity?",
+      "turn_count": 10,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        58
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes its <order_id>",
+      "turn_count": 11,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 12,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "verify-identity",
+        [
+          "sanya afzal",
+          "wbtxqnkax9",
+          "6362435151"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks, that's all fine. i am able to extend you for one day. ok?",
+      "turn_count": 13,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        34
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i mean as long as you are not more than 1 day late",
+      "turn_count": 14,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        47
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "when is the due date?",
+      "turn_count": 15,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        56
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of silver has been noted.",
+      "turn_count": 16,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "membership",
+        [
+          "silver"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "3/30/2020",
+      "turn_count": 17,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "that is fine, thank you",
+      "turn_count": 18,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        38
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with extension.",
+      "turn_count": 19,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "update-account",
+        [
+          "extend subscription"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you",
+      "turn_count": 20,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for calling before it was due!",
+      "turn_count": 21,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        73
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "that makes all the difference. is there anything else i can help you with today?",
+      "turn_count": 22,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        47
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you're welcome and no that is all i need for today",
+      "turn_count": 23,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great. thank you for being a member! have a great day!",
+      "turn_count": 24,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        88
+      ]
+    }
+  ]
+}

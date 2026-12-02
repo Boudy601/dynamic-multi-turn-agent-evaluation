@@ -1,0 +1,352 @@
+{
+  "convo_id": 1254,
+  "scenario": {
+    "personal": {
+      "customer_name": "norman bouchard",
+      "member_level": "silver",
+      "password": "ynkgqurz",
+      "phone": "(825) 464-7992",
+      "pin_number": "495550",
+      "username": "nb676408"
+    },
+    "order": {
+      "street_address": "3029 brushwick dr",
+      "full_address": "3029 brushwick dr  la fayette, mi 36605",
+      "city": "la fayette",
+      "num_products": "1",
+      "order_id": "2365746886",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'shirt', 'amount': 59, 'image_url': 'images/tommy_hilfiger-shirt.jpeg'}]",
+      "state": "mi",
+      "zip_code": "36605"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger shirt"
+      ],
+      "amounts": [
+        59
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_change_name"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello! How may I help you?"
+    ],
+    [
+      "customer",
+      "hi, i would like to change the name on my account be cause i misspelled it when making the account."
+    ],
+    [
+      "agent",
+      "Okay. I can help you with that."
+    ],
+    [
+      "agent",
+      "May I have your full name or account ID?"
+    ],
+    [
+      "customer",
+      "Norman Bouchard"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Norman Bouchard."
+    ],
+    [
+      "action",
+      "A reason of Norman Bouchard has been recorded."
+    ],
+    [
+      "agent",
+      "I need to verify your identity. I need three ways. What would you like to use?"
+    ],
+    [
+      "agent",
+      "zip? Phone? Pin?"
+    ],
+    [
+      "customer",
+      "PIN, 495550"
+    ],
+    [
+      "agent",
+      "I need two more methods to verify your account"
+    ],
+    [
+      "customer",
+      "my phone is 825 464 7992 and the zip is 36605"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Thank you. What do you want your new name to be?"
+    ],
+    [
+      "customer",
+      "Norman Brouchard"
+    ],
+    [
+      "action",
+      "Account has been updated with Norman Brouchard."
+    ],
+    [
+      "agent",
+      "Your account has been updated."
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "thank you for your help, that is all i need"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello! how may i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i would like to change the name on my account be cause i misspelled it when making the account.",
+      "turn_count": 2,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay. i can help you with that.",
+      "turn_count": 3,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your full name or account id?",
+      "turn_count": 4,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "norman bouchard",
+      "turn_count": 5,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for norman bouchard.",
+      "turn_count": 6,
+      "targets": [
+        "manage_change_name",
+        null,
+        "pull-up-account",
+        [
+          "norman bouchard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of norman bouchard has been recorded.",
+      "turn_count": 7,
+      "targets": [
+        "manage_change_name",
+        null,
+        "record-reason",
+        [
+          "norman bouchard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i need to verify your identity. i need three ways. what would you like to use?",
+      "turn_count": 8,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "zip? phone? pin?",
+      "turn_count": 9,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "pin, 495550",
+      "turn_count": 10,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i need two more methods to verify your account",
+      "turn_count": 11,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my phone is 825 464 7992 and the zip is 36605",
+      "turn_count": 12,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 13,
+      "targets": [
+        "manage_change_name",
+        null,
+        "verify-identity",
+        [
+          "495550",
+          "825 464 7992",
+          "36605"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. what do you want your new name to be?",
+      "turn_count": 14,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "norman brouchard",
+      "turn_count": 15,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with norman brouchard.",
+      "turn_count": 16,
+      "targets": [
+        "manage_change_name",
+        null,
+        "update-account",
+        [
+          "norman brouchard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your account has been updated.",
+      "turn_count": 17,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with?",
+      "turn_count": 18,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you for your help, that is all i need",
+      "turn_count": 19,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-02T09:37:38+00:00"
+}

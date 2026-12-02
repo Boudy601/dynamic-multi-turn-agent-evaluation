@@ -1,0 +1,583 @@
+{
+  "convo_id": 238,
+  "scenario": {
+    "personal": {
+      "account_id": "dilzaxelfd",
+      "customer_name": "rodriguez domingo",
+      "member_level": "gold",
+      "order_id": "0750097967",
+      "phone": "(920) 209-3285"
+    },
+    "order": {
+      "street_address": "1510 woodshore st",
+      "full_address": "1510 woodshore st  monterey, ny 72325",
+      "city": "monterey",
+      "num_products": "2",
+      "order_id": "0750097967",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'jacket', 'amount': 69, 'image_url': 'images/tommy_hilfiger-jacket.jpeg'}, {'brand': 'michael_kors', 'product_type': 'boots', 'amount': 64, 'image_url': 'images/michael_kors-boots.jpeg'}]",
+      "shipping_status": "delivered",
+      "state": "ny",
+      "zip_code": "72325"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger jacket",
+        "michael_kors boots"
+      ],
+      "amounts": [
+        69,
+        64
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_cancel"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, my name is James?  Can I have your name?"
+    ],
+    [
+      "customer",
+      "James,"
+    ],
+    [
+      "customer",
+      "I just placed an order and need to see about removing an item"
+    ],
+    [
+      "agent",
+      "I can help with that?  Can I have your full name or username?"
+    ],
+    [
+      "customer",
+      "Rodriguez Domingo"
+    ],
+    [
+      "agent",
+      "I need your account ID and your order ID, Mr. Domingo."
+    ],
+    [
+      "customer",
+      "Account id is DILZAXELFD and order #0750097967 is"
+    ],
+    [
+      "agent",
+      "Okay,  I need the order's shipping status."
+    ],
+    [
+      "customer",
+      "Shipping Status: Delivered"
+    ],
+    [
+      "agent",
+      "And what is your membership level?"
+    ],
+    [
+      "customer",
+      "Member Level: Gold"
+    ],
+    [
+      "agent",
+      "I can offer a refund now."
+    ],
+    [
+      "customer",
+      "That would be great!  How do I send the boots back?"
+    ],
+    [
+      "agent",
+      "You will need to print out a shipping label.  For that,  I'll need your full address."
+    ],
+    [
+      "customer",
+      "Address: 1510 Woodshore St  Monterey, NY 72325"
+    ],
+    [
+      "agent",
+      "And do you want to mail it,  drop it off at a local store,  or drop it off at UPS?"
+    ],
+    [
+      "customer",
+      "I can drop it in the mail"
+    ],
+    [
+      "agent",
+      "And what refund method do you want?"
+    ],
+    [
+      "agent",
+      "We can send you a gift card,  put it on your account,  mail a check,  or refund your credit card?"
+    ],
+    [
+      "customer",
+      "Refund my cc is fine."
+    ],
+    [
+      "agent",
+      "I need to confirm your credit card number and the dollar amount of the item."
+    ],
+    [
+      "customer",
+      "cc#5555 4444 3333 2222"
+    ],
+    [
+      "customer",
+      "and it was for $64"
+    ],
+    [
+      "agent",
+      "Can I help you with anything else?"
+    ],
+    [
+      "customer",
+      "No that is all.  Thank you"
+    ],
+    [
+      "agent",
+      "Have a good day."
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "action",
+      "Shipping status of Delivered has been noted."
+    ],
+    [
+      "action",
+      "Membership level of Gold has been noted."
+    ],
+    [
+      "action",
+      "Details of 1510 Woodshore St Monterey, NY 72325 have been entered."
+    ],
+    [
+      "action",
+      "Order has been updated with Westminster, CA."
+    ],
+    [
+      "action",
+      "Details of direct refund to their credit card have been entered."
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $64."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, my name is james?  can i have your name?",
+      "turn_count": 1,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        94
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "james,",
+      "turn_count": 2,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i just placed an order and need to see about removing an item",
+      "turn_count": 3,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can help with that?  can i have your full name or username?",
+      "turn_count": 4,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        4
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "rodriguez domingo",
+      "turn_count": 5,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i need your account id and your order id, mr. domingo.",
+      "turn_count": 6,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        35
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id is <account_id> and order #<order_id> is",
+      "turn_count": 7,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay,  i need the order's shipping status.",
+      "turn_count": 8,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        83
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "shipping status: delivered",
+      "turn_count": 9,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and what is your membership level?",
+      "turn_count": 10,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        46
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "member level: gold",
+      "turn_count": 11,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can offer a refund now.",
+      "turn_count": 12,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        9
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that would be great!  how do i send the boots back?",
+      "turn_count": 13,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you will need to print out a shipping label.  for that,  i'll need your full address.",
+      "turn_count": 14,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        57
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "address: <street_address>  monterey, ny <zip_code>",
+      "turn_count": 15,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and do you want to mail it,  drop it off at a local store,  or drop it off at ups?",
+      "turn_count": 16,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        61
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i can drop it in the mail",
+      "turn_count": 17,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and what refund method do you want?",
+      "turn_count": 18,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        48
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "we can send you a gift card,  put it on your account,  mail a check,  or refund your credit card?",
+      "turn_count": 19,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        4
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "refund my cc is fine.",
+      "turn_count": 20,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i need to confirm your credit card number and the dollar amount of the item.",
+      "turn_count": 21,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        74
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "cc#5555 4444 3333 2222",
+      "turn_count": 22,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "and it was for $<amount>",
+      "turn_count": 23,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i help you with anything else?",
+      "turn_count": 24,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        97
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that is all.  thank you",
+      "turn_count": 25,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a good day.",
+      "turn_count": 26,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        66
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 29,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "verify-identity",
+        [
+          "rodriguez domingo",
+          "dilzaxelfd",
+          "0750097967"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of delivered has been noted.",
+      "turn_count": 30,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "shipping-status",
+        [
+          "order received"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of gold has been noted.",
+      "turn_count": 31,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "membership",
+        [
+          "guest"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of <street_address> monterey, ny <zip_code> have been entered.",
+      "turn_count": 32,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "enter-details",
+        [
+          "ahmed"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with westminster, ca.",
+      "turn_count": 33,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "update-order",
+        [
+          "change address"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of direct refund to their credit card have been entered.",
+      "turn_count": 34,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "enter-details",
+        [
+          "ahmed"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a refund has been made for the amount of $<amount>.",
+      "turn_count": 35,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "offer-refund",
+        [
+          "99"
+        ],
+        -1
+      ]
+    }
+  ]
+}

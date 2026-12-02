@@ -1,0 +1,415 @@
+{
+  "convo_id": 3049,
+  "scenario": {
+    "personal": {
+      "customer_name": "albert sanders",
+      "email": "as336563@email.com",
+      "member_level": "gold",
+      "password": "0faysfjb",
+      "phone": "(442) 528-2519",
+      "username": "as336563"
+    },
+    "order": {
+      "street_address": "6223 kennedy st",
+      "full_address": "6223 kennedy st  san lima, wa 79527",
+      "city": "san lima",
+      "num_products": "1",
+      "order_id": "5793737315",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'shirt', 'amount': 64, 'image_url': 'images/tommy_hilfiger-shirt.jpeg'}]",
+      "state": "wa",
+      "zip_code": "79527"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger shirt"
+      ],
+      "amounts": [
+        64
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_change_address"
+  },
+  "original": [
+    [
+      "customer",
+      "Hi"
+    ],
+    [
+      "agent",
+      "Hello! Thank you for choosing AcmeBrands. How may I assist you?"
+    ],
+    [
+      "customer",
+      "Hi I’d like to change my address"
+    ],
+    [
+      "agent",
+      "I'll be glad to assist you with that. One moment please!"
+    ],
+    [
+      "agent",
+      "Your full name or account ID?"
+    ],
+    [
+      "customer",
+      "Albert Sanders"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Albert Sanders."
+    ],
+    [
+      "agent",
+      "Your current address, please?"
+    ],
+    [
+      "agent",
+      "The one presently on your account?"
+    ],
+    [
+      "customer",
+      "6223 Kennedy St  San Lima, WA 79527"
+    ],
+    [
+      "action",
+      "A reason of 6223 Kennedy St has been recorded."
+    ],
+    [
+      "agent",
+      "To verify your identity, would you please provide 3 of the following 7 items: zip code, phone number, PIN, username, password, email, or an order ID from a previous purchase?"
+    ],
+    [
+      "customer",
+      "Zip: 79527"
+    ],
+    [
+      "customer",
+      "Email Address: as336563@email.com  Username: as336563"
+    ],
+    [
+      "agent",
+      "Thank you! One moment."
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "And your new address?"
+    ],
+    [
+      "customer",
+      "6233 Kennedy St  San Lima, WA 79527"
+    ],
+    [
+      "action",
+      "Account has been updated with 6233 Kennedy St."
+    ],
+    [
+      "agent",
+      "Great! Your account has been successfully updated."
+    ],
+    [
+      "agent",
+      "Is there anything more I may help you with today?"
+    ],
+    [
+      "customer",
+      "That all thanks"
+    ],
+    [
+      "agent",
+      "Thank you so much for contacting AcmeBrands customer service. Take care!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "hi",
+      "turn_count": 1,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hello! thank you for choosing acmebrands. how may i assist you?",
+      "turn_count": 2,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        65
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi i’d like to change my address",
+      "turn_count": 3,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'll be glad to assist you with that. one moment please!",
+      "turn_count": 4,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        17
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your full name or account id?",
+      "turn_count": 5,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        8
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "albert sanders",
+      "turn_count": 6,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for albert sanders.",
+      "turn_count": 7,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "pull-up-account",
+        [
+          "albert sanders"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your current address, please?",
+      "turn_count": 8,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        37
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the one presently on your account?",
+      "turn_count": 9,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        8
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<street_address>  san lima, wa <zip_code>",
+      "turn_count": 10,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of <street_address> has been recorded.",
+      "turn_count": 11,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "record-reason",
+        [
+          "6223 kennedy st"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "to verify your identity, would you please provide 3 of the following 7 items: zip code, phone number, pin, username, password, email, or an order id from a previous purchase?",
+      "turn_count": 12,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        86
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "zip: <zip_code>",
+      "turn_count": 13,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "email address: <email>  username: <username>",
+      "turn_count": 14,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you! one moment.",
+      "turn_count": 15,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 16,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "verify-identity",
+        [
+          "79527",
+          "as336563@email.com",
+          "as336563"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and your new address?",
+      "turn_count": 17,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        89
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "6233 kennedy st  san lima, wa <zip_code>",
+      "turn_count": 18,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with 6233 kennedy st.",
+      "turn_count": 19,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "update-account",
+        [
+          "6233 kennedy st"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great! your account has been successfully updated.",
+      "turn_count": 20,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything more i may help you with today?",
+      "turn_count": 21,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that all thanks",
+      "turn_count": 22,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you so much for contacting acmebrands customer service. take care!",
+      "turn_count": 23,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        20
+      ]
+    }
+  ]
+}

@@ -1,0 +1,490 @@
+{
+  "convo_id": 413,
+  "scenario": {
+    "personal": {
+      "customer_name": "rodriguez domingo",
+      "email": "rodriguezd956@email.com",
+      "member_level": "silver",
+      "password": "osexzg0g",
+      "username": "rodriguezd956"
+    },
+    "order": {
+      "street_address": "4395 kennedy st",
+      "full_address": "4395 kennedy st  san lima, tx 77357",
+      "city": "san lima",
+      "num_products": "1",
+      "order_id": "6148007936",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'jeans', 'amount': 54, 'image_url': 'images/calvin_klein-jeans.jpeg'}]",
+      "state": "tx",
+      "zip_code": "77357"
+    },
+    "product": {
+      "names": [
+        "calvin_klein jeans"
+      ],
+      "amounts": [
+        54
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_change_address"
+  },
+  "original": [
+    [
+      "customer",
+      "Hi, is anyone there?"
+    ],
+    [
+      "agent",
+      "Hello, what can I help you with?"
+    ],
+    [
+      "customer",
+      "Hi, I need to change the address on my account."
+    ],
+    [
+      "agent",
+      "Okay, can I get your full name or account number?"
+    ],
+    [
+      "customer",
+      "My name is Rodriguez Domingo."
+    ],
+    [
+      "action",
+      "Account has been pulled up for Rodriguez Domingo."
+    ],
+    [
+      "agent",
+      "What is the current address on your account?"
+    ],
+    [
+      "customer",
+      "4395 Kennedy St., San Lima, Texas."
+    ],
+    [
+      "action",
+      "A reason of 4395 Kennedy St., San Lima, Texas. has been recorded."
+    ],
+    [
+      "agent",
+      "Thank you, in order to change the address I need to verify your information. Can you provide your zip code, username, and email address?"
+    ],
+    [
+      "customer",
+      "The ZIP Code is 77357. My email address is Rodriguez956@e-mail.com. I'm not comfortable handing out my user name."
+    ],
+    [
+      "agent",
+      "Okay, I will need your phone number, PIN number, or an Order ID."
+    ],
+    [
+      "customer",
+      "The order number is 614-800-7936."
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Hello, unfortunately I am unable to confirm your account with that information. Can you confirm it is correct or provide additional information for me?"
+    ],
+    [
+      "customer",
+      "OK, I will reluctantly give you my username: rodriguezd956."
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Sorry, it doesn't look like the email address is valid."
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "customer",
+      "Here it is again, rodriguezd956@email.com."
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Okay, that worked! What address do you want on the account?"
+    ],
+    [
+      "customer",
+      "5395 Kennedy St., San Lima, TX 77357"
+    ],
+    [
+      "action",
+      "Account has been updated with 5395 Kennedy St., San Lima, TX 77357."
+    ],
+    [
+      "agent",
+      "I have updated your account with that address. Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "No, thank you."
+    ],
+    [
+      "agent",
+      "Have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "hi, is anyone there?",
+      "turn_count": 1,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hello, what can i help you with?",
+      "turn_count": 2,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        55
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i need to change the address on my account.",
+      "turn_count": 3,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, can i get your full name or account number?",
+      "turn_count": 4,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        21
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my name is rodriguez domingo.",
+      "turn_count": 5,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for rodriguez domingo.",
+      "turn_count": 6,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "pull-up-account",
+        [
+          "rodriguez domingo"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is the current address on your account?",
+      "turn_count": 7,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        39
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<street_address>., san lima, texas.",
+      "turn_count": 8,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of <street_address>., san lima, texas. has been recorded.",
+      "turn_count": 9,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "record-reason",
+        [
+          "4395 kennedy st., san lima, texas"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, in order to change the address i need to verify your information. can you provide your zip code, username, and email address?",
+      "turn_count": 10,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        70
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "the zip code is <zip_code>. my email address is rodriguez956@e-mail.com. i'm not comfortable handing out my user name.",
+      "turn_count": 11,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i will need your phone number, pin number, or an order id.",
+      "turn_count": 12,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        13
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "the order number is 614-800-7936.",
+      "turn_count": 13,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 17,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "verify-identity",
+        [
+          "rodriguez956@e-mail.com",
+          "77357",
+          "614-800-7936"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hello, unfortunately i am unable to confirm your account with that information. can you confirm it is correct or provide additional information for me?",
+      "turn_count": 18,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        35
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok, i will reluctantly give you my username: <username>.",
+      "turn_count": 19,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 20,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "verify-identity",
+        [
+          "rodriguezd956",
+          "77357",
+          "rodriguez956@e-mail.com"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sorry, it doesn't look like the email address is valid.",
+      "turn_count": 21,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        62
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 22,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "verify-identity",
+        [
+          "rodriguez956@e-mail.com",
+          "n/a",
+          "6148007936"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "here it is again, <email>.",
+      "turn_count": 23,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 24,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "verify-identity",
+        [
+          "rodriguezd956@email.com",
+          "rodriguezd956",
+          "77357"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, that worked! what address do you want on the account?",
+      "turn_count": 25,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        53
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "5395 kennedy st., san lima, tx <zip_code>",
+      "turn_count": 26,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with 5395 kennedy st., san lima, tx <zip_code>.",
+      "turn_count": 27,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "update-account",
+        [
+          "5395 kennedy st., san lima, tx 77357"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i have updated your account with that address. is there anything else i can help you with?",
+      "turn_count": 28,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        76
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, thank you.",
+      "turn_count": 29,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great day!",
+      "turn_count": 30,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        73
+      ]
+    }
+  ]
+}

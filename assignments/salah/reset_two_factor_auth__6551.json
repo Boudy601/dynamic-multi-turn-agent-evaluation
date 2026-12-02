@@ -1,0 +1,289 @@
+{
+  "convo_id": 6551,
+  "scenario": {
+    "personal": {
+      "customer_name": "chloe zhang",
+      "member_level": "bronze",
+      "phone": "(094) 856-9032",
+      "security_answer": "livingston"
+    },
+    "order": {
+      "street_address": "5547 woodshore st",
+      "full_address": "5547 woodshore st  brighton, tx 43477",
+      "city": "brighton",
+      "state": "tx",
+      "zip_code": "43477"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "account_access",
+    "subflow": "reset_2fa"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, how can I help you?"
+    ],
+    [
+      "customer",
+      "I would like to check on my order status online but lost the phone that was needed for the two factor authentication"
+    ],
+    [
+      "agent",
+      "Okay, can I have your name please?"
+    ],
+    [
+      "customer",
+      "Chloe Zhang"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Chloe Zhang."
+    ],
+    [
+      "agent",
+      "To reset your two-factor authentication, I will be sending a special code to your email. Could you please provide your email address?"
+    ],
+    [
+      "customer",
+      "I don't remember my email address."
+    ],
+    [
+      "agent",
+      "No problem. I am going to ask you the security question instead: What is your mother's maiden name?"
+    ],
+    [
+      "customer",
+      "Livingston"
+    ],
+    [
+      "action",
+      "Details of livingston have been entered."
+    ],
+    [
+      "agent",
+      "Thank you, I will send the reset code to the email address saved on file. Also, to be safe, you should follow best practices for security—I will send you a link about security best practices now."
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "customer",
+      "Ok. Thank you"
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "That is all."
+    ],
+    [
+      "agent",
+      "Have a nice day"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would like to check on my order status online but lost the phone that was needed for the two factor authentication",
+      "turn_count": 2,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, can i have your name please?",
+      "turn_count": 3,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "chloe zhang",
+      "turn_count": 4,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for chloe zhang.",
+      "turn_count": 5,
+      "targets": [
+        "reset_2fa",
+        null,
+        "pull-up-account",
+        [
+          "chloe zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "to reset your two-factor authentication, i will be sending a special code to your email. could you please provide your email address?",
+      "turn_count": 6,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i don't remember my email address.",
+      "turn_count": 7,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem. i am going to ask you the security question instead: what is your mother's maiden name?",
+      "turn_count": 8,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "livingston",
+      "turn_count": 9,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of livingston have been entered.",
+      "turn_count": 10,
+      "targets": [
+        "reset_2fa",
+        null,
+        "enter-details",
+        [
+          "livingston"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, i will send the reset code to the email address saved on file. also, to be safe, you should follow best practices for security—i will send you a link about security best practices now.",
+      "turn_count": 11,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 12,
+      "targets": [
+        "reset_2fa",
+        null,
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok. thank you",
+      "turn_count": 13,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with?",
+      "turn_count": 14,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that is all.",
+      "turn_count": 15,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a nice day",
+      "turn_count": 16,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T21:06:55+00:00"
+}

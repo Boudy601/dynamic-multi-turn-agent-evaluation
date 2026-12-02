@@ -1,0 +1,383 @@
+{
+  "convo_id": 5669,
+  "scenario": {
+    "personal": {
+      "account_id": "gytxvqrtto",
+      "customer_name": "rodriguez domingo",
+      "member_level": "guest",
+      "phone": "(385) 401-4232"
+    },
+    "order": {
+      "street_address": "3237 2nd ave",
+      "full_address": "3237 2nd ave  jacksonville, ny 34659",
+      "city": "jacksonville",
+      "num_products": "1",
+      "order_id": "8721502142",
+      "products": "[{'brand': 'guess', 'product_type': 'jacket', 'amount': 84, 'image_url': 'images/guess-jacket.jpeg'}]",
+      "shipping_status": "order received",
+      "state": "ny",
+      "zip_code": "34659"
+    },
+    "product": {
+      "names": [
+        "guess jacket"
+      ],
+      "amounts": [
+        84
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_delivery_time"
+  },
+  "original": [
+    [
+      "agent",
+      "how may i help you"
+    ],
+    [
+      "customer",
+      "I wanted to check the status of my order. It looks like the delivery time is wrong."
+    ],
+    [
+      "agent",
+      "i see, so you wish to check your order status today, i can help with that"
+    ],
+    [
+      "customer",
+      "Thank you!"
+    ],
+    [
+      "agent",
+      "first i need your full name to pull up your account"
+    ],
+    [
+      "customer",
+      "My name is Rodriguez Domingo"
+    ],
+    [
+      "agent",
+      "i also need the account and order ids to pull up the shipment"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Rodriguez Domingo."
+    ],
+    [
+      "agent",
+      "thank you, now i just need the account and order id"
+    ],
+    [
+      "customer",
+      "My account ID is GYTXVQRTTO and my order ID is 8721502142"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "thank youo"
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "customer",
+      "You're welcome."
+    ],
+    [
+      "agent",
+      "it looks like this was not a company error on our end, so i'll need to check the order details. do you have the current shipping status?"
+    ],
+    [
+      "customer",
+      "It just says Order Received"
+    ],
+    [
+      "action",
+      "Shipping status of Order Received has been noted."
+    ],
+    [
+      "action",
+      "Order has been updated with change time."
+    ],
+    [
+      "agent",
+      "I have changed your delivery time to the one desired, is there anything else i can assist with today?"
+    ],
+    [
+      "customer",
+      "No, that's all!! Thank you."
+    ],
+    [
+      "agent",
+      "have a nice day"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "how may i help you",
+      "turn_count": 1,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i wanted to check the status of my order. it looks like the delivery time is wrong.",
+      "turn_count": 2,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i see, so you wish to check your order status today, i can help with that",
+      "turn_count": 3,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you!",
+      "turn_count": 4,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "first i need your full name to pull up your account",
+      "turn_count": 5,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my name is rodriguez domingo",
+      "turn_count": 6,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i also need the account and order ids to pull up the shipment",
+      "turn_count": 7,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for rodriguez domingo.",
+      "turn_count": 8,
+      "targets": [
+        "status_delivery_time",
+        null,
+        "pull-up-account",
+        [
+          "rodriguez domingo"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, now i just need the account and order id",
+      "turn_count": 9,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my account id is gytxvqrtto and my order id is 8721502142",
+      "turn_count": 10,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 11,
+      "targets": [
+        "status_delivery_time",
+        null,
+        "verify-identity",
+        [
+          "rodriguez domingo",
+          "gytxvqrtto",
+          "8721502142"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank youo",
+      "turn_count": 12,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 13,
+      "targets": [
+        "status_delivery_time",
+        null,
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you're welcome.",
+      "turn_count": 14,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it looks like this was not a company error on our end, so i'll need to check the order details. do you have the current shipping status?",
+      "turn_count": 15,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it just says order received",
+      "turn_count": 16,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of order received has been noted.",
+      "turn_count": 17,
+      "targets": [
+        "status_delivery_time",
+        null,
+        "shipping-status",
+        [
+          "order received"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with change time.",
+      "turn_count": 18,
+      "targets": [
+        "status_delivery_time",
+        null,
+        "update-order",
+        [
+          "change time"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i have changed your delivery time to the one desired, is there anything else i can assist with today?",
+      "turn_count": 19,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that's all!! thank you.",
+      "turn_count": 20,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a nice day",
+      "turn_count": 21,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T16:06:07+00:00"
+}

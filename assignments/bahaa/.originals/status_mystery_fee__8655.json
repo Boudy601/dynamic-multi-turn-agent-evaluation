@@ -1,0 +1,366 @@
+{
+  "convo_id": 8655,
+  "scenario": {
+    "personal": {
+      "account_id": "blueaqhmuf",
+      "customer_name": "albert sanders",
+      "member_level": "gold",
+      "phone": "(070) 111-5265"
+    },
+    "order": {
+      "street_address": "4957 1st ave",
+      "full_address": "4957 1st ave  monterey, mi 43807",
+      "city": "monterey",
+      "num_products": "1",
+      "order_id": "3151805390",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'boots', 'amount': 59, 'image_url': 'images/calvin_klein-boots.jpeg'}]",
+      "shipping_status": "in transit",
+      "state": "mi",
+      "zip_code": "43807"
+    },
+    "product": {
+      "names": [
+        "calvin_klein boots"
+      ],
+      "amounts": [
+        59
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_mystery_fee"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, what can I do for you/."
+    ],
+    [
+      "customer",
+      "Hi.  My name is Albert Sanders.  My Order ID is 3151805390.  On my last order of these Calvin Klein boots for $59, I noticed an extra fee?"
+    ],
+    [
+      "agent",
+      "Okay let's take this one step at a time."
+    ],
+    [
+      "action",
+      "Account has been pulled up for Albert Sanders."
+    ],
+    [
+      "agent",
+      "Can I have your account ID?"
+    ],
+    [
+      "customer",
+      "My account ID is BLUEAQHMUF."
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Thank you, your account has been verified."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "So just to specify, this is a mystery fee and not an additional item that was added to your order?"
+    ],
+    [
+      "customer",
+      "Correct."
+    ],
+    [
+      "agent",
+      "And can you tell me your membership level?"
+    ],
+    [
+      "customer",
+      "Gold"
+    ],
+    [
+      "agent",
+      "Okay, thank you for being a gold member. This fee was not a mistake but for your loyalty at being a gold member I will remove the fee for you."
+    ],
+    [
+      "action",
+      "Membership level of gold has been noted."
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $59."
+    ],
+    [
+      "customer",
+      "Great thank you!"
+    ],
+    [
+      "agent",
+      "Is there anything else I can do for you?"
+    ],
+    [
+      "customer",
+      "No"
+    ],
+    [
+      "agent",
+      "Have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, what can i do for you/.",
+      "turn_count": 1,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        32
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi.  my name is albert sanders.  my order id is <order_id>.  on my last order of these calvin klein boots for $<amount>, i noticed an extra fee?",
+      "turn_count": 2,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay let's take this one step at a time.",
+      "turn_count": 3,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        55
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for albert sanders.",
+      "turn_count": 4,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "pull-up-account",
+        [
+          "albert sanders"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i have your account id?",
+      "turn_count": 5,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        65
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my account id is <account_id>.",
+      "turn_count": 6,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 7,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "verify-identity",
+        [
+          "albert sanders",
+          "blueaqhmuf",
+          "3151805390"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, your account has been verified.",
+      "turn_count": 8,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        55
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 9,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "so just to specify, this is a mystery fee and not an additional item that was added to your order?",
+      "turn_count": 10,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        15
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "correct.",
+      "turn_count": 11,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and can you tell me your membership level?",
+      "turn_count": 12,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        64
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "gold",
+      "turn_count": 13,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, thank you for being a gold member. this fee was not a mistake but for your loyalty at being a gold member i will remove the fee for you.",
+      "turn_count": 14,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        90
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of gold has been noted.",
+      "turn_count": 15,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "membership",
+        [
+          "gold"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a refund has been made for the amount of $<amount>.",
+      "turn_count": 16,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "offer-refund",
+        [
+          "59"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great thank you!",
+      "turn_count": 17,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can do for you?",
+      "turn_count": 18,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        31
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no",
+      "turn_count": 19,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great day!",
+      "turn_count": 20,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        3
+      ]
+    }
+  ]
+}

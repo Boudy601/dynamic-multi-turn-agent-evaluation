@@ -1,0 +1,366 @@
+{
+  "convo_id": 6244,
+  "scenario": {
+    "personal": {
+      "account_id": "sb3hbqab3j",
+      "customer_name": "crystal minh",
+      "member_level": "guest",
+      "phone": "(609) 640-1504"
+    },
+    "order": {
+      "street_address": "9885 brushwick dr",
+      "full_address": "9885 brushwick dr  baltimore, mi 97337",
+      "city": "baltimore",
+      "num_products": "1",
+      "order_id": "1734808368",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'shirt', 'amount': 59, 'image_url': 'images/tommy_hilfiger-shirt.jpeg'}]",
+      "shipping_status": "order received",
+      "state": "mi",
+      "zip_code": "97337"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger shirt"
+      ],
+      "amounts": [
+        59
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_quantity"
+  },
+  "original": [
+    [
+      "agent",
+      "How can I help you"
+    ],
+    [
+      "customer",
+      "Can you check to see how many items that are coming? I ordered one things, but my email states that I have ordered two."
+    ],
+    [
+      "agent",
+      "Sure, full name please"
+    ],
+    [
+      "customer",
+      "Crystal Minh"
+    ],
+    [
+      "agent",
+      "Also account id and order id"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Crystal Minh."
+    ],
+    [
+      "customer",
+      "My account ID is SB3HBQAB3J and my order ID is 1734808368"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "What is the shipping status?"
+    ],
+    [
+      "customer",
+      "Order received"
+    ],
+    [
+      "action",
+      "Shipping status of Order received has been noted."
+    ],
+    [
+      "agent",
+      "Great I can get that taken off your order right away"
+    ],
+    [
+      "agent",
+      "How much was it?"
+    ],
+    [
+      "customer",
+      "Thank you! $59"
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $59."
+    ],
+    [
+      "agent",
+      "All done"
+    ],
+    [
+      "agent",
+      "Anything else?"
+    ],
+    [
+      "customer",
+      "No, that is it?"
+    ],
+    [
+      "agent",
+      "Have a nice day"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "how can i help you",
+      "turn_count": 1,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        14
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can you check to see how many items that are coming? i ordered one things, but my email states that i have ordered two.",
+      "turn_count": 2,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, full name please",
+      "turn_count": 3,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        99
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "crystal minh",
+      "turn_count": 4,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "also account id and order id",
+      "turn_count": 5,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        24
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for crystal minh.",
+      "turn_count": 6,
+      "targets": [
+        "status_quantity",
+        "take_action",
+        "pull-up-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my account id is <account_id> and my order id is <order_id>",
+      "turn_count": 7,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 8,
+      "targets": [
+        "status_quantity",
+        "take_action",
+        "verify-identity",
+        [
+          "crystal minh",
+          "sb3hbqab3j",
+          "1734808368"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 9,
+      "targets": [
+        "status_quantity",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is the shipping status?",
+      "turn_count": 10,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        14
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order received",
+      "turn_count": 11,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of order received has been noted.",
+      "turn_count": 12,
+      "targets": [
+        "status_quantity",
+        "take_action",
+        "shipping-status",
+        [
+          "order received"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great i can get that taken off your order right away",
+      "turn_count": 13,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        70
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how much was it?",
+      "turn_count": 14,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        25
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you! $<amount>",
+      "turn_count": 15,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a refund has been made for the amount of $<amount>.",
+      "turn_count": 16,
+      "targets": [
+        "status_quantity",
+        "take_action",
+        "offer-refund",
+        [
+          "59"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "all done",
+      "turn_count": 17,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        80
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "anything else?",
+      "turn_count": 18,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        61
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that is it?",
+      "turn_count": 19,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a nice day",
+      "turn_count": 20,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        57
+      ]
+    }
+  ]
+}

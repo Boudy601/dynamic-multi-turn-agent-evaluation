@@ -1,0 +1,426 @@
+{
+  "convo_id": 3742,
+  "scenario": {
+    "personal": {
+      "account_id": "nhvavobb9c",
+      "customer_name": "david williams",
+      "member_level": "guest",
+      "phone": "(301) 094-7162"
+    },
+    "order": {
+      "street_address": "5930 lincoln ave",
+      "full_address": "5930 lincoln ave  raleigh, ca 28095",
+      "city": "raleigh",
+      "num_products": "1",
+      "order_id": "8674893747",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'jeans', 'amount': 79, 'image_url': 'images/tommy_hilfiger-jeans.jpeg'}]",
+      "shipping_status": "in transit",
+      "state": "ca",
+      "zip_code": "28095"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger jeans"
+      ],
+      "amounts": [
+        79
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_upgrade"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how may I help you today?"
+    ],
+    [
+      "customer",
+      "Hi, my name's David Williams.  I placed an order as a guest, but I need it as soon as possible"
+    ],
+    [
+      "customer",
+      "is there still time to upgrade to overnight shipping"
+    ],
+    [
+      "agent",
+      "I see, let's see if there is anything we can do here, one moment."
+    ],
+    [
+      "action",
+      "Account has been pulled up for David Williams."
+    ],
+    [
+      "agent",
+      "I will need to verify your order, so would you mind giving me your account ID and Order ID?"
+    ],
+    [
+      "customer",
+      "NHVAVOBB9C"
+    ],
+    [
+      "customer",
+      "8674893747"
+    ],
+    [
+      "customer",
+      "in that order"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Thank you for that, do you know your shipping status at the moment?"
+    ],
+    [
+      "customer",
+      "It says that it is \"In Transit\""
+    ],
+    [
+      "customer",
+      "does that mean that it's still within your warehouses?"
+    ],
+    [
+      "agent",
+      "That means that it has already shipped and the date can't be changed."
+    ],
+    [
+      "agent",
+      "However"
+    ],
+    [
+      "agent",
+      "It is very likely it will arrive today or tomorrow regardless"
+    ],
+    [
+      "customer",
+      "Okay, well, I suppose a day doesn't make much difference"
+    ],
+    [
+      "agent",
+      "So it is on the next to last step"
+    ],
+    [
+      "customer",
+      "Thanks for all your help"
+    ],
+    [
+      "agent",
+      "The last step would be Out For Delivery."
+    ],
+    [
+      "agent",
+      "I am glad I was able to help, is there anything else I can do for you today?"
+    ],
+    [
+      "customer",
+      "No that was everything.  Thanks"
+    ],
+    [
+      "agent",
+      "Thank you for your business and have a great rest of your day!"
+    ],
+    [
+      "customer",
+      "You too"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        9
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, my name's david williams.  i placed an order as a guest, but i need it as soon as possible",
+      "turn_count": 2,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "is there still time to upgrade to overnight shipping",
+      "turn_count": 3,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i see, let's see if there is anything we can do here, one moment.",
+      "turn_count": 4,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        8
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for david williams.",
+      "turn_count": 5,
+      "targets": [
+        "manage_upgrade",
+        "take_action",
+        "pull-up-account",
+        [
+          "david williams"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i will need to verify your order, so would you mind giving me your account id and order id?",
+      "turn_count": 6,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        76
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<account_id>",
+      "turn_count": 7,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<order_id>",
+      "turn_count": 8,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "in that order",
+      "turn_count": 9,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 10,
+      "targets": [
+        "manage_upgrade",
+        "take_action",
+        "verify-identity",
+        [
+          "david williams",
+          "nhvavobb9c",
+          "8674893747"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for that, do you know your shipping status at the moment?",
+      "turn_count": 11,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it says that it is \"in transit\"",
+      "turn_count": 12,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "does that mean that it's still within your warehouses?",
+      "turn_count": 13,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "that means that it has already shipped and the date can't be changed.",
+      "turn_count": 14,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        96
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "however",
+      "turn_count": 15,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        79
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it is very likely it will arrive today or tomorrow regardless",
+      "turn_count": 16,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        35
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay, well, i suppose a day doesn't make much difference",
+      "turn_count": 17,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "so it is on the next to last step",
+      "turn_count": 18,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        18
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks for all your help",
+      "turn_count": 19,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the last step would be out for delivery.",
+      "turn_count": 20,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        56
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i am glad i was able to help, is there anything else i can do for you today?",
+      "turn_count": 21,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        78
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that was everything.  thanks",
+      "turn_count": 22,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for your business and have a great rest of your day!",
+      "turn_count": 23,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        33
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you too",
+      "turn_count": 24,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

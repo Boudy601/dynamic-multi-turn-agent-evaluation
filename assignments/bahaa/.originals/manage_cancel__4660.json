@@ -1,0 +1,614 @@
+{
+  "convo_id": 4660,
+  "scenario": {
+    "personal": {
+      "account_id": "1hjrh6zwpk",
+      "customer_name": "chloe zhang",
+      "member_level": "gold",
+      "phone": "(894) 924-8177"
+    },
+    "order": {
+      "street_address": "6836 lincoln ave",
+      "full_address": "6836 lincoln ave  monterey, tx 68443",
+      "city": "monterey",
+      "num_products": "2",
+      "order_id": "9867076123",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'shirt', 'amount': 74, 'image_url': 'images/calvin_klein-shirt.jpeg'}, {'brand': 'calvin_klein', 'product_type': 'jeans', 'amount': 64, 'image_url': 'images/calvin_klein-jeans.jpeg'}]",
+      "shipping_status": "out for delivery",
+      "state": "tx",
+      "zip_code": "68443"
+    },
+    "product": {
+      "names": [
+        "calvin_klein shirt",
+        "calvin_klein jeans"
+      ],
+      "amounts": [
+        74,
+        64
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_cancel"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, how can I help you?"
+    ],
+    [
+      "agent",
+      "hello?"
+    ],
+    [
+      "customer",
+      "I need to take an item off my order."
+    ],
+    [
+      "agent",
+      "ok, I can help you with that. Can I have your name please?"
+    ],
+    [
+      "customer",
+      "Chloe Zhang"
+    ],
+    [
+      "agent",
+      "ok, thanks. Can I have your account ID and order ID?"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Chloe Zhang."
+    ],
+    [
+      "agent",
+      "Ms Zhang?"
+    ],
+    [
+      "customer",
+      "account id: 1HJRJ6ZWPK"
+    ],
+    [
+      "customer",
+      "order id 9867076123"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "thanks, can you explain why you need to remove the item?"
+    ],
+    [
+      "customer",
+      "I picked it out for a gift for my husband, but he saw the email confirmation, and doesn't like it."
+    ],
+    [
+      "agent",
+      "so you need to return an item?"
+    ],
+    [
+      "customer",
+      "I would like to remove it from my order. Can I do that?"
+    ],
+    [
+      "agent",
+      "I'll check, can I have your email address and username?"
+    ],
+    [
+      "customer",
+      "I don't know the email, it is my husband's. That's how I ended up in this mess."
+    ],
+    [
+      "agent",
+      "ok"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "Do you have the shipping status?"
+    ],
+    [
+      "customer",
+      "Husband says it shows out for delivery"
+    ],
+    [
+      "agent",
+      "ok, what is your membership level?"
+    ],
+    [
+      "customer",
+      "Gold"
+    ],
+    [
+      "agent",
+      "ok, you'll just need to ship it back to us or you can drop it at a store or a drop off center - what is your preference?"
+    ],
+    [
+      "customer",
+      "I guess I can take it to a store if there is one near me."
+    ],
+    [
+      "agent",
+      "OK, perfect. Can I have your address please to finish this process?"
+    ],
+    [
+      "action",
+      "Membership level of gold has been noted."
+    ],
+    [
+      "customer",
+      "6836 Lincoln Ave  Monterey, TX 68443"
+    ],
+    [
+      "action",
+      "Details of 6836 Lincoln Ave Monterey, TX 68443 have been entered."
+    ],
+    [
+      "action",
+      "Order has been updated with in store."
+    ],
+    [
+      "agent",
+      "All right, you'"
+    ],
+    [
+      "agent",
+      "you're all set, just drop that off at your local store!"
+    ],
+    [
+      "agent",
+      "anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "no that's all I need. Thanks!"
+    ],
+    [
+      "agent",
+      "you're welcome, have a good day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        15
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hello?",
+      "turn_count": 2,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        16
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i need to take an item off my order.",
+      "turn_count": 3,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, i can help you with that. can i have your name please?",
+      "turn_count": 4,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        10
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "chloe zhang",
+      "turn_count": 5,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, thanks. can i have your account id and order id?",
+      "turn_count": 6,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        69
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for chloe zhang.",
+      "turn_count": 7,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "pull-up-account",
+        [
+          "chloe zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ms zhang?",
+      "turn_count": 8,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        83
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: 1hjrj6zwpk",
+      "turn_count": 9,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id <order_id>",
+      "turn_count": 10,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 11,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "validate-purchase",
+        [
+          "chloe zhang",
+          "1hjrj6zwpk",
+          "9867076123"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks, can you explain why you need to remove the item?",
+      "turn_count": 12,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        7
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i picked it out for a gift for my husband, but he saw the email confirmation, and doesn't like it.",
+      "turn_count": 13,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "so you need to return an item?",
+      "turn_count": 14,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        42
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would like to remove it from my order. can i do that?",
+      "turn_count": 15,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'll check, can i have your email address and username?",
+      "turn_count": 16,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        74
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i don't know the email, it is my husband's. that's how i ended up in this mess.",
+      "turn_count": 17,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok",
+      "turn_count": 18,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        21
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 19,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "validate-purchase",
+        [
+          "n/a",
+          "n/a",
+          "9867076123"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you have the shipping status?",
+      "turn_count": 20,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        32
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "husband says it shows out for delivery",
+      "turn_count": 21,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, what is your membership level?",
+      "turn_count": 22,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        70
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "gold",
+      "turn_count": 23,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, you'll just need to ship it back to us or you can drop it at a store or a drop off center - what is your preference?",
+      "turn_count": 24,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        33
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i guess i can take it to a store if there is one near me.",
+      "turn_count": 25,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, perfect. can i have your address please to finish this process?",
+      "turn_count": 26,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        29
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of gold has been noted.",
+      "turn_count": 27,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "membership",
+        [
+          "gold"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<street_address>  monterey, tx <zip_code>",
+      "turn_count": 28,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of <street_address> monterey, tx <zip_code> have been entered.",
+      "turn_count": 29,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "enter-details",
+        [
+          "6836 lincoln ave monterey, tx 68443"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with in store.",
+      "turn_count": 30,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "update-order",
+        [
+          "in store"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "all right, you'",
+      "turn_count": 31,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        39
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're all set, just drop that off at your local store!",
+      "turn_count": 32,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        51
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "anything else i can help you with?",
+      "turn_count": 33,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        70
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that's all i need. thanks!",
+      "turn_count": 34,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome, have a good day!",
+      "turn_count": 35,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        56
+      ]
+    }
+  ]
+}

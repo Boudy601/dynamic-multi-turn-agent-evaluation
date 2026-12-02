@@ -1,0 +1,373 @@
+{
+  "convo_id": 3022,
+  "scenario": {
+    "personal": {
+      "account_id": "8lvspgqss0",
+      "customer_name": "norman bouchard",
+      "member_level": "silver",
+      "phone": "(718) 003-3028"
+    },
+    "order": {
+      "street_address": "4255 brushwick dr",
+      "full_address": "4255 brushwick dr  brighton, ny 95334",
+      "city": "brighton",
+      "order_id": "8471934753",
+      "state": "ny",
+      "zip_code": "95334"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "status_due_amount"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello. How can I help you today?"
+    ],
+    [
+      "customer",
+      "Hi, my name's Norman Bouchard"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Norman Bouchard."
+    ],
+    [
+      "agent",
+      "Hello Norman"
+    ],
+    [
+      "customer",
+      "I signed up for a premium subscription, and I just want to check the status, because I want to keep this subscription"
+    ],
+    [
+      "agent",
+      "Sure. Can I have your Account ID and Order ID?"
+    ],
+    [
+      "customer",
+      "8LVSPGQSS0"
+    ],
+    [
+      "customer",
+      "8471934753"
+    ],
+    [
+      "customer",
+      "in that order"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "customer",
+      "I'm just trying to find out how much is due, so that I can pay it and get this subscription activated"
+    ],
+    [
+      "agent",
+      "It appears it is due today and you owe $14."
+    ],
+    [
+      "agent",
+      "Do you want to make payment now?"
+    ],
+    [
+      "customer",
+      "Yes, that would be great"
+    ],
+    [
+      "action",
+      "Details of 14 have been entered."
+    ],
+    [
+      "agent",
+      "Ill send you a link to your account that you can check later."
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "customer",
+      "Excellent, thank you"
+    ],
+    [
+      "agent",
+      "Anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "No, that's everything.  Thanks for your help"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello. how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        85
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, my name's norman bouchard",
+      "turn_count": 2,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for norman bouchard.",
+      "turn_count": 3,
+      "targets": [
+        "status_due_amount",
+        "take_action",
+        "pull-up-account",
+        [
+          "norman bouchard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hello norman",
+      "turn_count": 4,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        40
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i signed up for a premium subscription, and i just want to check the status, because i want to keep this subscription",
+      "turn_count": 5,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure. can i have your account id and order id?",
+      "turn_count": 6,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        31
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<account_id>",
+      "turn_count": 7,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<order_id>",
+      "turn_count": 8,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "in that order",
+      "turn_count": 9,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 10,
+      "targets": [
+        "status_due_amount",
+        "take_action",
+        "verify-identity",
+        [
+          "norman bouchard",
+          "8lvspgqss0",
+          "8471934753"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 11,
+      "targets": [
+        "status_due_amount",
+        "take_action",
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'm just trying to find out how much is due, so that i can pay it and get this subscription activated",
+      "turn_count": 12,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it appears it is due today and you owe $14.",
+      "turn_count": 13,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        24
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you want to make payment now?",
+      "turn_count": 14,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        57
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes, that would be great",
+      "turn_count": 15,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of 14 have been entered.",
+      "turn_count": 16,
+      "targets": [
+        "status_due_amount",
+        "take_action",
+        "enter-details",
+        [
+          "14"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ill send you a link to your account that you can check later.",
+      "turn_count": 17,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        48
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 18,
+      "targets": [
+        "status_due_amount",
+        "take_action",
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "excellent, thank you",
+      "turn_count": 19,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "anything else i can help you with?",
+      "turn_count": 20,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        29
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that's everything.  thanks for your help",
+      "turn_count": 21,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "convo_id": 7114,
+  "scenario": {
+    "personal": {
+      "account_id": "bugwhx3ebs",
+      "customer_name": "alessandro phoenix",
+      "member_level": "guest",
+      "phone": "(037) 225-2721"
+    },
+    "order": {
+      "street_address": "6635 lincoln ave",
+      "full_address": "6635 lincoln ave  monterey, mi 60359",
+      "city": "monterey",
+      "order_id": "9553621022",
+      "state": "mi",
+      "zip_code": "60359"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "status_due_amount"
+  },
+  "original": [
+    [
+      "customer",
+      "Wanted to know status of subscriptions?"
+    ],
+    [
+      "agent",
+      "sure!"
+    ],
+    [
+      "agent",
+      "may I have your name please?"
+    ],
+    [
+      "customer",
+      "Alessandro Phoenix"
+    ],
+    [
+      "agent",
+      "Thanks, I'll also need your account ID and order ID."
+    ],
+    [
+      "action",
+      "Account has been pulled up for Alessandro Phoenix."
+    ],
+    [
+      "customer",
+      "How much do I owe to keep it active?"
+    ],
+    [
+      "customer",
+      "BUGWHX3EBS"
+    ],
+    [
+      "customer",
+      "Order ID: 9553621022"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "agent",
+      "It looks like $49 was due yesterday. Will you be making that payment or would you like me to process it for you?"
+    ],
+    [
+      "agent",
+      "ok, great, I"
+    ],
+    [
+      "customer",
+      "No I will do it later tonight"
+    ],
+    [
+      "agent",
+      "ok great! I'll send you a link so you can check yourself in the future!"
+    ],
+    [
+      "customer",
+      "Thanks for letting me know"
+    ],
+    [
+      "customer",
+      "Thanks"
+    ],
+    [
+      "agent",
+      "you're welcome, you can just sign into the link with your user name aphonenix1"
+    ],
+    [
+      "agent",
+      "have a great afternoon! thanks for chatting!"
+    ],
+    [
+      "customer",
+      "Ok I will do that"
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "wanted to know status of subscriptions?",
+      "turn_count": 1,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure!",
+      "turn_count": 2,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        88
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your name please?",
+      "turn_count": 3,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        16
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "alessandro phoenix",
+      "turn_count": 4,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks, i'll also need your account id and order id.",
+      "turn_count": 5,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        75
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for alessandro phoenix.",
+      "turn_count": 6,
+      "targets": [
+        "status_due_amount",
+        "take_action",
+        "pull-up-account",
+        [
+          "alessandro phoenix"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "how much do i owe to keep it active?",
+      "turn_count": 7,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<account_id>",
+      "turn_count": 8,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 9,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 10,
+      "targets": [
+        "status_due_amount",
+        "take_action",
+        "verify-identity",
+        [
+          "alessandro phoenix",
+          "bugwhx3ebs",
+          "9553621022"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 11,
+      "targets": [
+        "status_due_amount",
+        "take_action",
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it looks like $49 was due yesterday. will you be making that payment or would you like me to process it for you?",
+      "turn_count": 12,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        4
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, great, i",
+      "turn_count": 13,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        85
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no i will do it later tonight",
+      "turn_count": 14,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok great! i'll send you a link so you can check yourself in the future!",
+      "turn_count": 15,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        30
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks for letting me know",
+      "turn_count": 16,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks",
+      "turn_count": 17,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome, you can just sign into the link with your user name aphonenix1",
+      "turn_count": 18,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        97
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great afternoon! thanks for chatting!",
+      "turn_count": 19,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        28
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok i will do that",
+      "turn_count": 20,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 21,
+      "targets": [
+        "status_due_amount",
+        "take_action",
+        "send-link",
+        [],
+        -1
+      ]
+    }
+  ]
+}

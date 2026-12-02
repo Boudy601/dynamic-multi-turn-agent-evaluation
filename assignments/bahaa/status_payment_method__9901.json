@@ -1,0 +1,368 @@
+{
+  "convo_id": 9901,
+  "scenario": {
+    "personal": {
+      "account_id": "ccgczxm7r8",
+      "customer_name": "sanya afzal",
+      "member_level": "guest",
+      "phone": "(884) 559-1995"
+    },
+    "order": {
+      "street_address": "9596 brushwick dr",
+      "full_address": "9596 brushwick dr  baltimore, tx 75753",
+      "city": "baltimore",
+      "num_products": "1",
+      "order_id": "1969414785",
+      "payment_method": "credit card",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'shirt', 'amount': 74, 'image_url': 'images/michael_kors-shirt.jpeg'}]",
+      "shipping_status": "delivered",
+      "state": "tx",
+      "zip_code": "75753"
+    },
+    "product": {
+      "names": [
+        "michael_kors shirt"
+      ],
+      "amounts": [
+        74
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_payment_method"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I help you today?"
+    ],
+    [
+      "customer",
+      "Hello, I recently checked my order statement for an order that was delivered recently. It says payment method is credit card but I remember paying with Paypal."
+    ],
+    [
+      "agent",
+      "Okay, let me look into this for you."
+    ],
+    [
+      "agent",
+      "Can I have your full name?"
+    ],
+    [
+      "customer",
+      "Sanya Afzal"
+    ],
+    [
+      "agent",
+      "And your account and order ID's?"
+    ],
+    [
+      "customer",
+      "My account ID is CCGCZXM7R8"
+    ],
+    [
+      "customer",
+      "My order id is 1969414785"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Sanya Afzal."
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "And what's the delivery status?"
+    ],
+    [
+      "customer",
+      "Delivered"
+    ],
+    [
+      "action",
+      "Shipping status of Delivered has been noted."
+    ],
+    [
+      "agent",
+      "Okay, since you already have it I can't change the method for this order, but I can update it for future orders. Would you still like me to change your payment method to PayPal?"
+    ],
+    [
+      "customer",
+      "Yes, please update it to PayPal for future orders."
+    ],
+    [
+      "action",
+      "Order payment method has been updated to PayPal."
+    ],
+    [
+      "agent",
+      "I've updated your payment method to PayPal for future orders. Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "Nothing else."
+    ],
+    [
+      "agent",
+      "Then have a nice day!"
+    ],
+    [
+      "customer",
+      "Okay, thank you."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello, i recently checked my order statement for an order that was delivered recently. it says payment method is credit card but i remember paying with paypal.",
+      "turn_count": 2,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, let me look into this for you.",
+      "turn_count": 3,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i have your full name?",
+      "turn_count": 4,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sanya afzal",
+      "turn_count": 5,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and your account and order id's?",
+      "turn_count": 6,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my account id is ccgczxm7r8",
+      "turn_count": 7,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my order id is 1969414785",
+      "turn_count": 8,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for sanya afzal.",
+      "turn_count": 9,
+      "targets": [
+        "status_payment_method",
+        null,
+        "pull-up-account",
+        [
+          "sanya afzal"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 10,
+      "targets": [
+        "status_payment_method",
+        null,
+        "verify-identity",
+        [
+          "sanya afzal",
+          "ccgczxm7r8",
+          "1969414785"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and what's the delivery status?",
+      "turn_count": 11,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "delivered",
+      "turn_count": 12,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of delivered has been noted.",
+      "turn_count": 13,
+      "targets": [
+        "status_payment_method",
+        null,
+        "shipping-status",
+        [
+          "delivered"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, since you already have it i can't change the method for this order, but i can update it for future orders. would you still like me to change your payment method to paypal?",
+      "turn_count": 14,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes, please update it to paypal for future orders.",
+      "turn_count": 15,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order payment method has been updated to paypal.",
+      "turn_count": 16,
+      "targets": [
+        "status_payment_method",
+        null,
+        "update-order",
+        [
+          "paypal"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i've updated your payment method to paypal for future orders. is there anything else i can help you with?",
+      "turn_count": 17,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "nothing else.",
+      "turn_count": 18,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "then have a nice day!",
+      "turn_count": 19,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay, thank you.",
+      "turn_count": 20,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T12:32:35+00:00"
+}

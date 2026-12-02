@@ -1,0 +1,435 @@
+{
+  "convo_id": 1286,
+  "scenario": {
+    "personal": {
+      "account_id": "wx55ftbv60",
+      "customer_name": "chloe zhang",
+      "member_level": "silver",
+      "phone": "(289) 241-1008"
+    },
+    "order": {
+      "street_address": "2808 brushwick dr",
+      "full_address": "2808 brushwick dr  newark, ca 17654",
+      "city": "newark",
+      "order_id": "2506913403",
+      "state": "ca",
+      "zip_code": "17654"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "status_questions"
+  },
+  "original": [
+    [
+      "agent",
+      "Welcome to AcmeBrands. How may I help you?"
+    ],
+    [
+      "customer",
+      "I wanted to know my subscription status??"
+    ],
+    [
+      "agent",
+      "OK. Can I get your full name or account ID?"
+    ],
+    [
+      "customer",
+      "Chloe Zhang"
+    ],
+    [
+      "customer",
+      "Account ID: WX55FTBV60"
+    ],
+    [
+      "action",
+      "Account has been pulled up for WX55FTBV60."
+    ],
+    [
+      "agent",
+      "Could I also get an order ID?"
+    ],
+    [
+      "customer",
+      "It's : 2506913403"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Great! Now I will look up the status."
+    ],
+    [
+      "customer",
+      "Thanks alot"
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "agent",
+      "Your subscription is active with a due date of tomorrow and an amount due of $14."
+    ],
+    [
+      "customer",
+      "Ok perfect. I wil pay the $14 bucks online today"
+    ],
+    [
+      "agent",
+      "OK. I will give you a link to your account so you can do that."
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "customer",
+      "Thanks"
+    ],
+    [
+      "agent",
+      "Do you know your username?"
+    ],
+    [
+      "customer",
+      "No"
+    ],
+    [
+      "customer",
+      "Yes, cwin is my username"
+    ],
+    [
+      "agent",
+      "Great! I will send the link again to be sure."
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "agent",
+      "Is there anything else you need?"
+    ],
+    [
+      "customer",
+      "No"
+    ],
+    [
+      "agent",
+      "OK, Have a nice day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "welcome to acmebrands. how may i help you?",
+      "turn_count": 1,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        88
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i wanted to know my subscription status??",
+      "turn_count": 2,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok. can i get your full name or account id?",
+      "turn_count": 3,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        34
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "chloe zhang",
+      "turn_count": 4,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: <account_id>",
+      "turn_count": 5,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for <account_id>.",
+      "turn_count": 6,
+      "targets": [
+        "status_active",
+        "take_action",
+        "pull-up-account",
+        [
+          "wx55ftbv60"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "could i also get an order id?",
+      "turn_count": 7,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        2
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it's : <order_id>",
+      "turn_count": 8,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 9,
+      "targets": [
+        "status_active",
+        "take_action",
+        "verify-identity",
+        [
+          "chloe zhang",
+          "wx55ftbv60",
+          "2506913403"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great! now i will look up the status.",
+      "turn_count": 10,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        66
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks alot",
+      "turn_count": 11,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 12,
+      "targets": [
+        "status_active",
+        "take_action",
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your subscription is active with a due date of tomorrow and an amount due of $14.",
+      "turn_count": 13,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        58
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok perfect. i wil pay the $14 bucks online today",
+      "turn_count": 14,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok. i will give you a link to your account so you can do that.",
+      "turn_count": 15,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        8
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 16,
+      "targets": [
+        "status_active",
+        "take_action",
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks",
+      "turn_count": 17,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you know your username?",
+      "turn_count": 18,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        78
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no",
+      "turn_count": 19,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes, cwin is my username",
+      "turn_count": 20,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great! i will send the link again to be sure.",
+      "turn_count": 21,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 22,
+      "targets": [
+        "status_active",
+        "take_action",
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else you need?",
+      "turn_count": 23,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        19
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no",
+      "turn_count": 24,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, have a nice day!",
+      "turn_count": 25,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        51
+      ]
+    }
+  ]
+}

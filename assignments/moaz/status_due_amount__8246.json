@@ -1,0 +1,567 @@
+{
+  "convo_id": 8246,
+  "delexed": [
+    {
+      "speaker": "agent",
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ],
+      "text": "hello. how can i help you today?",
+      "turn_count": 1
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "hi, can you please check on my subscription status? i don't want it to end",
+      "turn_count": 2
+    },
+    {
+      "speaker": "agent",
+      "text": "i can check whether your subscription is active and confirm whether any payment is due.",
+      "turn_count": 3,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "i want to pay it if i need to",
+      "turn_count": 4
+    },
+    {
+      "speaker": "agent",
+      "text": "of course, i can help you pay if needed. may i have your full name, please?",
+      "turn_count": 5,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "david williams\\",
+      "turn_count": 6
+    },
+    {
+      "speaker": "action",
+      "targets": [
+        "status_due_amount",
+        "take_action",
+        "pull-up-account",
+        [
+          "david williams"
+        ],
+        -1
+      ],
+      "text": "account has been pulled up for david williams.",
+      "turn_count": 7
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        99
+      ],
+      "text": "can i have your account and order ids please?",
+      "turn_count": 8
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "<account_id> and <order_id>",
+      "turn_count": 9
+    },
+    {
+      "speaker": "action",
+      "targets": [
+        "status_due_amount",
+        "take_action",
+        "verify-identity",
+        [
+          "david williams",
+          "ddnnhklitf",
+          "8815088995"
+        ],
+        -1
+      ],
+      "text": "identity verification in progress ...",
+      "turn_count": 10
+    },
+    {
+      "speaker": "action",
+      "targets": [
+        "status_due_amount",
+        "take_action",
+        "subscription-status",
+        [],
+        -1
+      ],
+      "text": "querying the system for subscription status ...",
+      "turn_count": 11
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        70
+      ],
+      "text": "you owe $20 and it was due yesterday.",
+      "turn_count": 12
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "so i don't have a subscription anymore?",
+      "turn_count": 13
+    },
+    {
+      "speaker": "action",
+      "targets": [
+        "status_due_amount",
+        "take_action",
+        "send-link",
+        [],
+        -1
+      ],
+      "text": "a link will be sent.",
+      "turn_count": 14
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        13
+      ],
+      "text": "you do still have one.",
+      "turn_count": 15
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        48
+      ],
+      "text": "but your bill was due yesterday",
+      "turn_count": 16
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "okay, can i pay it now?",
+      "turn_count": 17
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        81
+      ],
+      "text": "i have sent you a link to help you access your account, on your online account you can access all of the information you are inquiring about today",
+      "turn_count": 18
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        96
+      ],
+      "text": "yes, you can.",
+      "turn_count": 19
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ],
+      "text": "do you have a credit card number you'd like me to use?",
+      "turn_count": 20
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "yes, please thanks",
+      "turn_count": 21
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "it should be on file there",
+      "turn_count": 22
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        68
+      ],
+      "text": "okay",
+      "turn_count": 23
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        48
+      ],
+      "text": "also, do you know your username?",
+      "turn_count": 24
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "no username here...i don't remember it",
+      "turn_count": 25
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ],
+      "text": "for future notice, when logging into your account, your username is dwilliams1",
+      "turn_count": 26
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "cool, thanks",
+      "turn_count": 27
+    },
+    {
+      "speaker": "action",
+      "targets": [
+        "status_due_amount",
+        "take_action",
+        "enter-details",
+        [
+          "20"
+        ],
+        -1
+      ],
+      "text": "details of $20 have been entered.",
+      "turn_count": 28
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with renew subscription.",
+      "turn_count": 29,
+      "targets": [
+        "status_due_amount",
+        "take_action",
+        "update-account",
+        [
+          "renew subscription"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        77
+      ],
+      "text": "okay, i charged $20 to the card on file.",
+      "turn_count": 30
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        75
+      ],
+      "text": "is there anything else i can help you with?",
+      "turn_count": 31
+    },
+    {
+      "speaker": "customer",
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ],
+      "text": "oh god no...thanks",
+      "turn_count": 32
+    },
+    {
+      "speaker": "agent",
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        81
+      ],
+      "text": "you continue to have a pleasant day, sir",
+      "turn_count": 33
+    }
+  ],
+  "original": [
+    [
+      "agent",
+      "Hello. How can I help you today?"
+    ],
+    [
+      "customer",
+      "hi, can you please check on my subscription status? I don't want it to end"
+    ],
+    [
+      "agent",
+      "I can check whether your subscription is active and confirm whether any payment is due."
+    ],
+    [
+      "customer",
+      "I want to pay it if I need to"
+    ],
+    [
+      "agent",
+      "Of course, I can help you pay if needed. May I have your full name, please?"
+    ],
+    [
+      "customer",
+      "David Williams\\"
+    ],
+    [
+      "action",
+      "Account has been pulled up for David Williams."
+    ],
+    [
+      "agent",
+      "Can I have your account and order IDs please?"
+    ],
+    [
+      "customer",
+      "DDNNHKLITF and 8815088995"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "agent",
+      "You owe $20 and it was due yesterday."
+    ],
+    [
+      "customer",
+      "so I don't have a subscription anymore?"
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "agent",
+      "You do still have one."
+    ],
+    [
+      "agent",
+      "But your bill was due yesterday"
+    ],
+    [
+      "customer",
+      "okay, can I pay it now?"
+    ],
+    [
+      "agent",
+      "I have sent you a link to help you access your account, on your online account you can access all of the information you are inquiring about today"
+    ],
+    [
+      "agent",
+      "Yes, you can."
+    ],
+    [
+      "agent",
+      "Do you have a credit card number you'd like me to use?"
+    ],
+    [
+      "customer",
+      "yes, please thanks"
+    ],
+    [
+      "customer",
+      "it should be on file there"
+    ],
+    [
+      "agent",
+      "Okay"
+    ],
+    [
+      "agent",
+      "Also, do you know your username?"
+    ],
+    [
+      "customer",
+      "no username here...I don't remember it"
+    ],
+    [
+      "agent",
+      "For future notice, when logging into your account, your username is dwilliams1"
+    ],
+    [
+      "customer",
+      "cool, thanks"
+    ],
+    [
+      "action",
+      "Details of $20 have been entered."
+    ],
+    [
+      "action",
+      "Account has been updated with renew subscription."
+    ],
+    [
+      "agent",
+      "Okay, I charged $20 to the card on file."
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "oh God no...thanks"
+    ],
+    [
+      "agent",
+      "You continue to have a pleasant day, sir"
+    ]
+  ],
+  "scenario": {
+    "flow": "subscription_inquiry",
+    "order": {
+      "city": "brighton",
+      "full_address": "4298 woodshore st  brighton, wa 18176",
+      "order_id": "8815088995",
+      "state": "wa",
+      "street_address": "4298 woodshore st",
+      "zip_code": "18176"
+    },
+    "personal": {
+      "account_id": "ddnnhklitf",
+      "customer_name": "david williams",
+      "member_level": "bronze",
+      "phone": "(793) 711-0606"
+    },
+    "product": {
+      "amounts": [],
+      "names": []
+    },
+    "subflow": "status_due_amount"
+  }
+}

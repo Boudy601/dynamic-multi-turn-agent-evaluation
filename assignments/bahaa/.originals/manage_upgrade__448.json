@@ -1,0 +1,540 @@
+{
+  "convo_id": 448,
+  "scenario": {
+    "personal": {
+      "account_id": "zgvfcnggdw",
+      "customer_name": "sanya afzal",
+      "member_level": "gold",
+      "phone": "(488) 976-7422"
+    },
+    "order": {
+      "street_address": "1333 brushwick dr",
+      "full_address": "1333 brushwick dr  san mateo, ny 69838",
+      "city": "san mateo",
+      "num_products": "1",
+      "order_id": "5230460272",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'jeans', 'amount': 79, 'image_url': 'images/calvin_klein-jeans.jpeg'}]",
+      "shipping_status": "order received",
+      "state": "ny",
+      "zip_code": "69838"
+    },
+    "product": {
+      "names": [
+        "calvin_klein jeans"
+      ],
+      "amounts": [
+        79
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_upgrade"
+  },
+  "original": [
+    [
+      "agent",
+      "HI, what can I do for you?"
+    ],
+    [
+      "customer",
+      "Hi, I ordered some jeans and I want to change the shipping to overnight. Can you help me?"
+    ],
+    [
+      "agent",
+      "Yes, I can help you with that. Can I please have your full name and account #?"
+    ],
+    [
+      "customer",
+      "My name is Sanya Afzal and my account number is ZGVFCNGGDW"
+    ],
+    [
+      "action",
+      "Account has been pulled up for ."
+    ],
+    [
+      "customer",
+      "Are you still there?"
+    ],
+    [
+      "agent",
+      "Yes, I am still here, I am working to resolve your issue."
+    ],
+    [
+      "customer",
+      "OK thanks"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Do you have an order number?"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "customer",
+      "Yeah, the order id is 230460272"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "Great thank you."
+    ],
+    [
+      "agent",
+      "You would like this delievered tomorrow, correct?"
+    ],
+    [
+      "customer",
+      "Yeah if tomorrow is the fastest. I just want it as soon as possible."
+    ],
+    [
+      "action",
+      "Order has been updated with overnight delivery."
+    ],
+    [
+      "agent",
+      "Your order has been updated to overnight delivery. Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "Can you confirm that's the fastest possible delivery date?"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search timing"
+    ],
+    [
+      "action",
+      "Details of Is overnight delivery the fastest delivery time? have been entered."
+    ],
+    [
+      "action",
+      "Membership level of  has been noted."
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search membership"
+    ],
+    [
+      "action",
+      "Shipping status of  has been noted."
+    ],
+    [
+      "action",
+      "Shipping status of What is the fastest delivery time? has been noted."
+    ],
+    [
+      "agent",
+      "I cannot find that answer."
+    ],
+    [
+      "customer",
+      "No problem. I don't have any other questions, thanks."
+    ],
+    [
+      "agent",
+      "Okay, sorry about that."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, what can i do for you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        9
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i ordered some jeans and i want to change the shipping to overnight. can you help me?",
+      "turn_count": 2,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes, i can help you with that. can i please have your full name and account #?",
+      "turn_count": 3,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        85
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my name is sanya afzal and my account number is <account_id>",
+      "turn_count": 4,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for .",
+      "turn_count": 5,
+      "targets": [
+        "manage_upgrade",
+        "take_action",
+        "pull-up-account",
+        [
+          "sanya afzal"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "are you still there?",
+      "turn_count": 6,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes, i am still here, i am working to resolve your issue.",
+      "turn_count": 7,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        77
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok thanks",
+      "turn_count": 8,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 9,
+      "targets": [
+        "manage_upgrade",
+        "take_action",
+        "verify-identity",
+        [
+          "sanya afzal",
+          "zgvfcnggdw",
+          "5230460272"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you have an order number?",
+      "turn_count": 10,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        73
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 11,
+      "targets": [
+        "manage_upgrade",
+        "take_action",
+        "verify-identity",
+        [
+          "sanya afzal",
+          "zgvfcnggdw",
+          "5230460272"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yeah, the order id is 230460272",
+      "turn_count": 12,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 13,
+      "targets": [
+        "manage_upgrade",
+        "take_action",
+        "validate-purchase",
+        [
+          "sanya afzal",
+          "zgvfcnggdw",
+          "5230460272"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great thank you.",
+      "turn_count": 14,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        48
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you would like this delievered tomorrow, correct?",
+      "turn_count": 15,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        25
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yeah if tomorrow is the fastest. i just want it as soon as possible.",
+      "turn_count": 16,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with overnight delivery.",
+      "turn_count": 17,
+      "targets": [
+        "manage_upgrade",
+        "take_action",
+        "update-order",
+        [
+          "overnight delivery"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your order has been updated to overnight delivery. is there anything else i can help you with?",
+      "turn_count": 18,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        91
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can you confirm that's the fastest possible delivery date?",
+      "turn_count": 19,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 20,
+      "targets": [
+        "manage_upgrade",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search timing",
+      "turn_count": 22,
+      "targets": [
+        "manage_upgrade",
+        "take_action",
+        "search-timing",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of is overnight delivery the fastest delivery time? have been entered.",
+      "turn_count": 23,
+      "targets": [
+        "manage_upgrade",
+        "take_action",
+        "enter-details",
+        [
+          "is overnight delivery the fastest delivery time?"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of  has been noted.",
+      "turn_count": 24,
+      "targets": [
+        "manage_upgrade",
+        "take_action",
+        "membership",
+        [
+          "gold"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 25,
+      "targets": [
+        "manage_upgrade",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search membership",
+      "turn_count": 26,
+      "targets": [
+        "manage_upgrade",
+        "take_action",
+        "search-membership",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of  has been noted.",
+      "turn_count": 27,
+      "targets": [
+        "manage_upgrade",
+        "take_action",
+        "shipping-status",
+        [
+          "order received"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of what is the fastest delivery time? has been noted.",
+      "turn_count": 28,
+      "targets": [
+        "manage_upgrade",
+        "take_action",
+        "shipping-status",
+        [
+          "what is the fastest delivery time?"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i cannot find that answer.",
+      "turn_count": 29,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        80
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no problem. i don't have any other questions, thanks.",
+      "turn_count": 30,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, sorry about that.",
+      "turn_count": 31,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        71
+      ]
+    }
+  ]
+}

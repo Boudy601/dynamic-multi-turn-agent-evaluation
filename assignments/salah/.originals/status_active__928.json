@@ -1,0 +1,709 @@
+{
+  "convo_id": 928,
+  "scenario": {
+    "personal": {
+      "account_id": "xxhngjlt2v",
+      "customer_name": "joseph banter",
+      "member_level": "bronze",
+      "phone": "(929) 731-1590"
+    },
+    "order": {
+      "street_address": "8522 kennedy st",
+      "full_address": "8522 kennedy st  newark, wa 61137",
+      "city": "newark",
+      "order_id": "2810090810",
+      "state": "wa",
+      "zip_code": "61137"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "status_questions"
+  },
+  "original": [
+    [
+      "customer",
+      "Hi. I signed up for a premium subscription. What does it contain?"
+    ],
+    [
+      "agent",
+      "to confirm, you are inquiring on our premium subscription offering?"
+    ],
+    [
+      "customer",
+      "Yes"
+    ],
+    [
+      "agent",
+      "i can help you that today"
+    ],
+    [
+      "agent",
+      "may i get your name please"
+    ],
+    [
+      "customer",
+      "What is the status of my subscription?"
+    ],
+    [
+      "customer",
+      "Joseph Banter"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search membership"
+    ],
+    [
+      "action",
+      "FAQ answer related to membership (question3) was selected."
+    ],
+    [
+      "agent",
+      "your membership benefits include invites to the annual holiday celebration with open bar and free flights to it anywhere within the US, unlimited refunds with full benefit of doubt in transactions, order cancellation at any time, and savings on shipp"
+    ],
+    [
+      "agent",
+      "the status of your subscription i can check for you as well"
+    ],
+    [
+      "agent",
+      "do you wish to check if your subscription is active, or check a bill due date or amount?"
+    ],
+    [
+      "customer",
+      "Check if it's active"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joseph Banter."
+    ],
+    [
+      "agent",
+      "no problem joseph"
+    ],
+    [
+      "agent",
+      "i just need your account id and order id to check the status"
+    ],
+    [
+      "agent",
+      "of your account that is (active/inactive) the account id# and order id # are necessary to facilitate me pulling up the subscription information"
+    ],
+    [
+      "agent",
+      "do you have your account id and order id available to give to me?"
+    ],
+    [
+      "customer",
+      "XXHNGJLT2V is my ID. 2810090810 is my order ID"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "agent",
+      "thank you"
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "agent",
+      "your subscription is active with an amount due of $0, paid yesterday"
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "customer",
+      "Okay. Thank you for that"
+    ],
+    [
+      "agent",
+      "this information is available in the future at the link ive sent"
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "customer",
+      "Okay"
+    ],
+    [
+      "agent",
+      "you will need your username to acess it, do you know your username?"
+    ],
+    [
+      "customer",
+      "I do not"
+    ],
+    [
+      "agent",
+      "it is jbanter1"
+    ],
+    [
+      "customer",
+      "Also, when will I see my payment on my account?"
+    ],
+    [
+      "agent",
+      "you just made payment yesterday"
+    ],
+    [
+      "agent",
+      "there is no balance due"
+    ],
+    [
+      "agent",
+      "is there anything else i can help you with today?"
+    ],
+    [
+      "customer",
+      "When will I see the payment on my account though?"
+    ],
+    [
+      "agent",
+      "i am not sure what you mean, you just made the payment yesterday you should see confirmation of it on the link i sent you, logging in with your username, or did you mean something else?"
+    ],
+    [
+      "customer",
+      "Nevermind then. Thanks for everything"
+    ],
+    [
+      "agent",
+      "if you mean your next payment, you should see it posted on the link provided at the next billing cyclee"
+    ],
+    [
+      "agent",
+      "thank you as well have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "hi. i signed up for a premium subscription. what does it contain?",
+      "turn_count": 1,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "to confirm, you are inquiring on our premium subscription offering?",
+      "turn_count": 2,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        55
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 3,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can help you that today",
+      "turn_count": 4,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        64
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i get your name please",
+      "turn_count": 5,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        13
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "what is the status of my subscription?",
+      "turn_count": 6,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "joseph banter",
+      "turn_count": 7,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 8,
+      "targets": [
+        "status_active",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search membership",
+      "turn_count": 9,
+      "targets": [
+        "status_active",
+        "take_action",
+        "search-membership",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to membership (question3) was selected.",
+      "turn_count": 10,
+      "targets": [
+        "status_active",
+        "take_action",
+        "select-faq",
+        [
+          "membership_3"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your membership benefits include invites to the annual holiday celebration with open bar and free flights to it anywhere within the us, unlimited refunds with full benefit of doubt in transactions, order cancellation at any time, and savings on shipp",
+      "turn_count": 11,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        46
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the status of your subscription i can check for you as well",
+      "turn_count": 12,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        21
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you wish to check if your subscription is active, or check a bill due date or amount?",
+      "turn_count": 13,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        42
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "check if it's active",
+      "turn_count": 14,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joseph banter.",
+      "turn_count": 15,
+      "targets": [
+        "status_active",
+        "take_action",
+        "pull-up-account",
+        [
+          "joseph banter"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem joseph",
+      "turn_count": 16,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        14
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i just need your account id and order id to check the status",
+      "turn_count": 17,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "of your account that is (active/inactive) the account id# and order id # are necessary to facilitate me pulling up the subscription information",
+      "turn_count": 18,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        77
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you have your account id and order id available to give to me?",
+      "turn_count": 19,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        89
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<account_id> is my id. <order_id> is my order id",
+      "turn_count": 20,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 21,
+      "targets": [
+        "status_active",
+        "take_action",
+        "verify-identity",
+        [
+          "joseph banter",
+          "xxhngjlt2v",
+          "2810090810"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 22,
+      "targets": [
+        "status_active",
+        "take_action",
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you",
+      "turn_count": 23,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        12
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 24,
+      "targets": [
+        "status_active",
+        "take_action",
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your subscription is active with an amount due of $0, paid yesterday",
+      "turn_count": 25,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        70
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 26,
+      "targets": [
+        "status_active",
+        "take_action",
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay. thank you for that",
+      "turn_count": 27,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "this information is available in the future at the link ive sent",
+      "turn_count": 28,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        4
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 29,
+      "targets": [
+        "status_active",
+        "take_action",
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay",
+      "turn_count": 30,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you will need your username to acess it, do you know your username?",
+      "turn_count": 31,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        54
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i do not",
+      "turn_count": 32,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it is jbanter1",
+      "turn_count": 33,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        88
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "also, when will i see my payment on my account?",
+      "turn_count": 34,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you just made payment yesterday",
+      "turn_count": 35,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        17
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "there is no balance due",
+      "turn_count": 36,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        82
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with today?",
+      "turn_count": 37,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        38
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "when will i see the payment on my account though?",
+      "turn_count": 38,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i am not sure what you mean, you just made the payment yesterday you should see confirmation of it on the link i sent you, logging in with your username, or did you mean something else?",
+      "turn_count": 39,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        46
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "nevermind then. thanks for everything",
+      "turn_count": 40,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "if you mean your next payment, you should see it posted on the link provided at the next billing cyclee",
+      "turn_count": 41,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        2
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you as well have a great day!",
+      "turn_count": 42,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        92
+      ]
+    }
+  ]
+}

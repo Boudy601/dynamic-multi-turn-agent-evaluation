@@ -1,0 +1,362 @@
+{
+  "convo_id": 10525,
+  "scenario": {
+    "personal": {
+      "account_id": "qcjfrt3ptn",
+      "customer_name": "joseph banter",
+      "member_level": "silver",
+      "phone": "(313) 839-9120"
+    },
+    "order": {
+      "street_address": "6560 lincoln ave",
+      "full_address": "6560 lincoln ave  monterey, wa 90337",
+      "city": "monterey",
+      "num_products": "1",
+      "order_id": "3036850123",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'jeans', 'amount': 99, 'image_url': 'images/tommy_hilfiger-jeans.jpeg'}]",
+      "shipping_status": "in transit",
+      "state": "wa",
+      "zip_code": "90337"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger jeans"
+      ],
+      "amounts": [
+        99
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_quantity"
+  },
+  "original": [
+    [
+      "customer",
+      "Hi, i would like to check the status of my order"
+    ],
+    [
+      "agent",
+      "ok, i can help you with that!"
+    ],
+    [
+      "agent",
+      "what would you like to know about your order?"
+    ],
+    [
+      "customer",
+      "i only ordered one item, but my email confirmation says i ordered two"
+    ],
+    [
+      "agent",
+      "ok, let's start by getting your name or account ID"
+    ],
+    [
+      "customer",
+      "name is Joseph Banter"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joseph Banter."
+    ],
+    [
+      "agent",
+      "Hello Joseph, let me find that order as well"
+    ],
+    [
+      "agent",
+      "can i get your account ID and order ID?"
+    ],
+    [
+      "customer",
+      "the order ID is 3036850123"
+    ],
+    [
+      "customer",
+      "Account ID: QCJFRT3PTN"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "those all seemed to work"
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "looking at the system, i can assure you that you were only charged for one item only and the email was wrong"
+    ],
+    [
+      "customer",
+      "ok, that's a relief!"
+    ],
+    [
+      "agent",
+      "do you have anything else i can help with?"
+    ],
+    [
+      "customer",
+      "that's it"
+    ],
+    [
+      "agent",
+      "great, have a wonderful day then!"
+    ],
+    [
+      "customer",
+      "you too!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "hi, i would like to check the status of my order",
+      "turn_count": 1,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, i can help you with that!",
+      "turn_count": 2,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        36
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what would you like to know about your order?",
+      "turn_count": 3,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        95
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i only ordered one item, but my email confirmation says i ordered two",
+      "turn_count": 4,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, let's start by getting your name or account id",
+      "turn_count": 5,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        20
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "name is joseph banter",
+      "turn_count": 6,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joseph banter.",
+      "turn_count": 7,
+      "targets": [
+        "status_quantity",
+        "take_action",
+        "pull-up-account",
+        [
+          "joseph banter"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hello joseph, let me find that order as well",
+      "turn_count": 8,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        17
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i get your account id and order id?",
+      "turn_count": 9,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        38
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "the order id is <order_id>",
+      "turn_count": 10,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: <account_id>",
+      "turn_count": 11,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 12,
+      "targets": [
+        "status_quantity",
+        "take_action",
+        "verify-identity",
+        [
+          "joseph banter",
+          "qcjfrt3ptn",
+          "3036850123"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "those all seemed to work",
+      "turn_count": 13,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        61
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 14,
+      "targets": [
+        "status_quantity",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "looking at the system, i can assure you that you were only charged for one item only and the email was wrong",
+      "turn_count": 15,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        37
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok, that's a relief!",
+      "turn_count": 16,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you have anything else i can help with?",
+      "turn_count": 17,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        35
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's it",
+      "turn_count": 18,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, have a wonderful day then!",
+      "turn_count": 19,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        27
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you too!",
+      "turn_count": 20,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

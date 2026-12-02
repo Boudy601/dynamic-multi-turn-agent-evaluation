@@ -1,0 +1,521 @@
+{
+  "convo_id": 6214,
+  "scenario": {
+    "personal": {
+      "account_id": "ipz4k0qzc6",
+      "customer_name": "joseph banter",
+      "member_level": "guest",
+      "phone": "(733) 253-0616"
+    },
+    "order": {
+      "street_address": "5054 lexington ave",
+      "full_address": "5054 lexington ave  la fayette, mi 49322",
+      "city": "la fayette",
+      "order_id": "1844264481",
+      "state": "mi",
+      "zip_code": "49322"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "manage_extension"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello! Thank you for contacting us today! How can I help you?"
+    ],
+    [
+      "customer",
+      "I was wondering if there's any way you can extend my premium subscription a little longer"
+    ],
+    [
+      "customer",
+      "I could really use some more time to save the money, but I can't afford to renew the subscription right now"
+    ],
+    [
+      "agent",
+      "Sure. Can I get your name please to pull up your account?"
+    ],
+    [
+      "customer",
+      "Joseph Banter"
+    ],
+    [
+      "agent",
+      "I will also need your Account ID and Order ID please?"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joseph Banter."
+    ],
+    [
+      "customer",
+      "IPZ4K0QZC6"
+    ],
+    [
+      "customer",
+      "1844264481"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Great! Joseph can you tell me what your membership level is?"
+    ],
+    [
+      "customer",
+      "now it's back to guest but it used to be Silver"
+    ],
+    [
+      "agent",
+      "I just want to verify. Your membership is currently Guest?"
+    ],
+    [
+      "customer",
+      "Yes"
+    ],
+    [
+      "action",
+      "Membership level of Guest has been noted."
+    ],
+    [
+      "agent",
+      "Unfortunately because your membership level is only Guest we cannot offer an extension."
+    ],
+    [
+      "agent",
+      "I apologize for that."
+    ],
+    [
+      "customer",
+      "I just need a little more time to get the money together for a premium membership"
+    ],
+    [
+      "customer",
+      "there's nothing you can do?"
+    ],
+    [
+      "agent",
+      "I can have my manager contact you about this if you'd like."
+    ],
+    [
+      "customer",
+      "okay"
+    ],
+    [
+      "agent",
+      "I would just need a phone number where my manager could reach you."
+    ],
+    [
+      "customer",
+      "(733) 253-0616"
+    ],
+    [
+      "action",
+      "Details of (733) 253-0616 have been entered."
+    ],
+    [
+      "agent",
+      "Okay I will make sure to let my manager know to contact you."
+    ],
+    [
+      "action",
+      "The manager has been notified."
+    ],
+    [
+      "customer",
+      "okay thank you!"
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "no, that's it"
+    ],
+    [
+      "agent",
+      "Thank you and have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello! thank you for contacting us today! how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        94
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i was wondering if there's any way you can extend my premium subscription a little longer",
+      "turn_count": 2,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i could really use some more time to save the money, but i can't afford to renew the subscription right now",
+      "turn_count": 3,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure. can i get your name please to pull up your account?",
+      "turn_count": 4,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        58
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "joseph banter",
+      "turn_count": 5,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i will also need your account id and order id please?",
+      "turn_count": 6,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        17
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joseph banter.",
+      "turn_count": 7,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "pull-up-account",
+        [
+          "joseph banter"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<account_id>",
+      "turn_count": 8,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<order_id>",
+      "turn_count": 9,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 10,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "verify-identity",
+        [
+          "joseph banter",
+          "ipz4k0qzc6",
+          "1844264481"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great! joseph can you tell me what your membership level is?",
+      "turn_count": 11,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        5
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "now it's back to guest but it used to be silver",
+      "turn_count": 12,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i just want to verify. your membership is currently guest?",
+      "turn_count": 13,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        87
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 14,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of guest has been noted.",
+      "turn_count": 15,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "membership",
+        [
+          "guest"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "unfortunately because your membership level is only guest we cannot offer an extension.",
+      "turn_count": 16,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        45
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i apologize for that.",
+      "turn_count": 17,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        82
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i just need a little more time to get the money together for a premium membership",
+      "turn_count": 18,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "there's nothing you can do?",
+      "turn_count": 19,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can have my manager contact you about this if you'd like.",
+      "turn_count": 20,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        16
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay",
+      "turn_count": 21,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i would just need a phone number where my manager could reach you.",
+      "turn_count": 22,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        88
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<phone>",
+      "turn_count": 23,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of <phone> have been entered.",
+      "turn_count": 24,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "enter-details",
+        [
+          "(733) 253-0616"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay i will make sure to let my manager know to contact you.",
+      "turn_count": 25,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        72
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "the manager has been notified.",
+      "turn_count": 26,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "notify-team",
+        [
+          "manager"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay thank you!",
+      "turn_count": 27,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with today?",
+      "turn_count": 28,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        17
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that's it",
+      "turn_count": 29,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you and have a great day!",
+      "turn_count": 30,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        15
+      ]
+    }
+  ]
+}

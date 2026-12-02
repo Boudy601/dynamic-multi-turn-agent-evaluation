@@ -1,0 +1,310 @@
+{
+  "convo_id": 1809,
+  "scenario": {
+    "personal": {
+      "account_id": "nfcozlhpqq",
+      "customer_name": "joyce wu",
+      "member_level": "bronze",
+      "phone": "(699) 932-7696"
+    },
+    "order": {
+      "street_address": "5330 kennedy st",
+      "full_address": "5330 kennedy st  jacksonville, wa 30593",
+      "city": "jacksonville",
+      "order_id": "8353197073",
+      "state": "wa",
+      "zip_code": "30593"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "status_due_amount"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, what can I do for you?"
+    ],
+    [
+      "customer",
+      "Hi! I just signed up for premium subscription service. Do I need to spend certain amount of money to keep my subscription?"
+    ],
+    [
+      "agent",
+      "I'd be happy to check your subscription status and any amount due for you! To get started, could you please share your full name or Account ID so I can pull up your account?"
+    ],
+    [
+      "customer",
+      "Sure, my name is Joyce Wu. I mainly want to check how much is due for my subscription right now."
+    ],
+    [
+      "action",
+      "Pulling up account for Joyce Wu..."
+    ],
+    [
+      "agent",
+      "Thanks, Joyce! To verify your identity and look up your order, could you also provide your Account ID and Order ID?"
+    ],
+    [
+      "customer",
+      "Yes, my Account ID is nfcozlhpqq and my Order ID is 8353197073."
+    ],
+    [
+      "action",
+      "Verifying identity and looking up order..."
+    ],
+    [
+      "action",
+      "Checking subscription status..."
+    ],
+    [
+      "agent",
+      "Thank you for verifying that! I checked your subscription status—your account is currently active, and you have an amount due of $20.00, which is due on December 15, 2026."
+    ],
+    [
+      "action",
+      "Sending account login link..."
+    ],
+    [
+      "agent",
+      "I've also sent you an account login link so you can sign into your account and check your subscription details yourself in the future. Just so you have it handy, your username is jwu1."
+    ],
+    [
+      "customer",
+      "Oh, awesome! That's really helpful."
+    ],
+    [
+      "agent",
+      "You're very welcome! Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "That will be all"
+    ],
+    [
+      "agent",
+      "Thanks and have a good day!"
+    ],
+    [
+      "customer",
+      "Thanks. great information!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, what can i do for you?",
+      "turn_count": 1,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi! i just signed up for premium subscription service. do i need to spend certain amount of money to keep my subscription?",
+      "turn_count": 2,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'd be happy to check your subscription status and any amount due for you! to get started, could you please share your full name or account id so i can pull up your account?",
+      "turn_count": 3,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure, my name is joyce wu. i mainly want to check how much is due for my subscription right now.",
+      "turn_count": 4,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "pulling up account for joyce wu...",
+      "turn_count": 5,
+      "targets": [
+        "status_due_amount",
+        null,
+        "pull-up-account",
+        [
+          "joyce wu"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks, joyce! to verify your identity and look up your order, could you also provide your account id and order id?",
+      "turn_count": 6,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes, my account id is nfcozlhpqq and my order id is 8353197073.",
+      "turn_count": 7,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "verifying identity and looking up order...",
+      "turn_count": 8,
+      "targets": [
+        "status_due_amount",
+        null,
+        "verify-identity",
+        [
+          "joyce wu",
+          "nfcozlhpqq",
+          "8353197073"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "checking subscription status...",
+      "turn_count": 9,
+      "targets": [
+        "status_due_amount",
+        null,
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for verifying that! i checked your subscription status—your account is currently active, and you have an amount due of $20.00, which is due on december 15, 2026.",
+      "turn_count": 10,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "sending account login link...",
+      "turn_count": 11,
+      "targets": [
+        "status_due_amount",
+        null,
+        "send-link",
+        [
+          "account login"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i've also sent you an account login link so you can sign into your account and check your subscription details yourself in the future. just so you have it handy, your username is jwu1.",
+      "turn_count": 12,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh, awesome! that's really helpful.",
+      "turn_count": 13,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're very welcome! is there anything else i can help you with today?",
+      "turn_count": 14,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that will be all",
+      "turn_count": 15,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks and have a good day!",
+      "turn_count": 16,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks. great information!",
+      "turn_count": 17,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T21:22:06+00:00"
+}

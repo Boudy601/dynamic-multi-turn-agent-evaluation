@@ -1,0 +1,340 @@
+{
+  "convo_id": 4079,
+  "scenario": {
+    "personal": {
+      "customer_name": "joseph banter",
+      "member_level": "bronze"
+    },
+    "order": {
+      "street_address": "2384 lexington ave",
+      "full_address": "2384 lexington ave  newark, ny 86442",
+      "city": "newark",
+      "num_products": "1",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'boots', 'amount': 89, 'image_url': 'images/tommy_hilfiger-boots.jpeg'}]",
+      "state": "ny",
+      "zip_code": "86442"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger boots"
+      ],
+      "amounts": [
+        89
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_credit_missing"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how may I help you?"
+    ],
+    [
+      "customer",
+      "I think i have some missing credits worth $40 on my account"
+    ],
+    [
+      "customer",
+      "I would like to check on status of my account to make sure everything is right"
+    ],
+    [
+      "agent",
+      "Sure, could I get your full name, please?"
+    ],
+    [
+      "customer",
+      "Joseph Banter"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joseph Banter."
+    ],
+    [
+      "agent",
+      "Thank you, Joseph. Where did the credits originate from?"
+    ],
+    [
+      "customer",
+      "I just heard some news about"
+    ],
+    [
+      "agent",
+      "So, the credits weren't from a refund, promo, or previous purchase?"
+    ],
+    [
+      "customer",
+      "i believe it originate from benefits like expedited shipping and special discounts"
+    ],
+    [
+      "customer",
+      "from premium subscription shopping service"
+    ],
+    [
+      "action",
+      "A reason of promotional package has been recorded."
+    ],
+    [
+      "agent",
+      "Okay, let me just check your account here."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "customer",
+      "Okay"
+    ],
+    [
+      "agent",
+      "On our end, the $40 credit does show up. This sounds like a visual bug on your end caused by our site. It should show up when you log out and back in."
+    ],
+    [
+      "agent",
+      "Is there anything else you needed?"
+    ],
+    [
+      "customer",
+      "Okay thank you for your help , i logged out and back in and i see the credit"
+    ],
+    [
+      "agent",
+      "Have a good day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how may i help you?",
+      "turn_count": 1,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        66
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i think i have some missing credits worth $40 on my account",
+      "turn_count": 2,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would like to check on status of my account to make sure everything is right",
+      "turn_count": 3,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, could i get your full name, please?",
+      "turn_count": 4,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        79
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "joseph banter",
+      "turn_count": 5,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joseph banter.",
+      "turn_count": 6,
+      "targets": [
+        "status_credit_missing",
+        "take_action",
+        "pull-up-account",
+        [
+          "joseph banter"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, joseph. where did the credits originate from?",
+      "turn_count": 7,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        53
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i just heard some news about",
+      "turn_count": 8,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "so, the credits weren't from a refund, promo, or previous purchase?",
+      "turn_count": 9,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        9
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i believe it originate from benefits like expedited shipping and special discounts",
+      "turn_count": 10,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "from premium subscription shopping service",
+      "turn_count": 11,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of promotional package has been recorded.",
+      "turn_count": 12,
+      "targets": [
+        "status_credit_missing",
+        "take_action",
+        "record-reason",
+        [
+          "promotional package"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, let me just check your account here.",
+      "turn_count": 13,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        55
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 14,
+      "targets": [
+        "status_credit_missing",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay",
+      "turn_count": 15,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "on our end, the $40 credit does show up. this sounds like a visual bug on your end caused by our site. it should show up when you log out and back in.",
+      "turn_count": 16,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        82
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else you needed?",
+      "turn_count": 17,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        46
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay thank you for your help , i logged out and back in and i see the credit",
+      "turn_count": 18,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a good day!",
+      "turn_count": 19,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        92
+      ]
+    }
+  ]
+}

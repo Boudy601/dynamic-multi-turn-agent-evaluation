@@ -1,0 +1,391 @@
+{
+  "convo_id": 4548,
+  "scenario": {
+    "personal": {
+      "customer_name": "rodriguez domingo",
+      "member_level": "bronze"
+    },
+    "order": {
+      "street_address": "8956 2nd ave",
+      "full_address": "8956 2nd ave  san mateo, ca 61936",
+      "city": "san mateo",
+      "num_products": "1",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'shirt', 'amount': 84, 'image_url': 'images/calvin_klein-shirt.jpeg'}]",
+      "state": "ca",
+      "zip_code": "61936"
+    },
+    "product": {
+      "names": [
+        "calvin_klein shirt"
+      ],
+      "amounts": [
+        84
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_service_removed"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi! Thanks for contacting Acme support. How can I help you today?"
+    ],
+    [
+      "customer",
+      "It looks like my subscription was removed. I would still like my subscription to be active."
+    ],
+    [
+      "agent",
+      "Sure, I can look into that for you. May I have your full name, please?"
+    ],
+    [
+      "customer",
+      "Rodriguez Domingo"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Rodriguez Domingo."
+    ],
+    [
+      "agent",
+      "How did you find out your subscription was removed?"
+    ],
+    [
+      "customer",
+      "It looked like it was removed on my end."
+    ],
+    [
+      "agent",
+      "Did you get a notice of some sort?"
+    ],
+    [
+      "customer",
+      "No, I didn't."
+    ],
+    [
+      "customer",
+      "Is my subscription still active?"
+    ],
+    [
+      "agent",
+      "Let's check on that for you."
+    ],
+    [
+      "agent",
+      "Before I check the system, did you happen to hear about this from your spouse or in the news by any chance, or did you just notice it on your account?"
+    ],
+    [
+      "customer",
+      "Actually, my spouse mentioned something about plan changes earlier, which made me check my account."
+    ],
+    [
+      "action",
+      "Recorded reason: spouse."
+    ],
+    [
+      "agent",
+      "Got it, thank you. Let me check our system now regarding this problem."
+    ],
+    [
+      "action",
+      "Asked the Oracle if the customer is right. Response: Yes."
+    ],
+    [
+      "action",
+      "Updated account with add service."
+    ],
+    [
+      "agent",
+      "It looks like your subscription was indeed removed by mistake, so I've reinstated the service on your account. Can you see the service properly activated on your account now?"
+    ],
+    [
+      "customer",
+      "Yes, I see it active again now! Thank you so much."
+    ],
+    [
+      "agent",
+      "Wonderful! Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "No, that's all. Thanks again!"
+    ],
+    [
+      "agent",
+      "You're welcome! Have a great day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi! thanks for contacting acme support. how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it looks like my subscription was removed. i would still like my subscription to be active.",
+      "turn_count": 2,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, i can look into that for you. may i have your full name, please?",
+      "turn_count": 3,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "rodriguez domingo",
+      "turn_count": 4,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for rodriguez domingo.",
+      "turn_count": 5,
+      "targets": [
+        "status_service_removed",
+        null,
+        "pull-up-account",
+        [
+          "rodriguez domingo"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how did you find out your subscription was removed?",
+      "turn_count": 6,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it looked like it was removed on my end.",
+      "turn_count": 7,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "did you get a notice of some sort?",
+      "turn_count": 8,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, i didn't.",
+      "turn_count": 9,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "is my subscription still active?",
+      "turn_count": 10,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "let's check on that for you.",
+      "turn_count": 11,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "before i check the system, did you happen to hear about this from your spouse or in the news by any chance, or did you just notice it on your account?",
+      "turn_count": 12,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "actually, my spouse mentioned something about plan changes earlier, which made me check my account.",
+      "turn_count": 13,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "recorded reason: spouse.",
+      "turn_count": 14,
+      "targets": [
+        "status_service_removed",
+        null,
+        "record-reason",
+        [
+          "spouse"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "got it, thank you. let me check our system now regarding this problem.",
+      "turn_count": 15,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "asked the oracle if the customer is right. response: yes.",
+      "turn_count": 16,
+      "targets": [
+        "status_service_removed",
+        null,
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "updated account with add service.",
+      "turn_count": 17,
+      "targets": [
+        "status_service_removed",
+        null,
+        "update-account",
+        [
+          "add service"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it looks like your subscription was indeed removed by mistake, so i've reinstated the service on your account. can you see the service properly activated on your account now?",
+      "turn_count": 18,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes, i see it active again now! thank you so much.",
+      "turn_count": 19,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "wonderful! is there anything else i can help you with today?",
+      "turn_count": 20,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that's all. thanks again!",
+      "turn_count": 21,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome! have a great day.",
+      "turn_count": 22,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-02T09:46:54+00:00"
+}

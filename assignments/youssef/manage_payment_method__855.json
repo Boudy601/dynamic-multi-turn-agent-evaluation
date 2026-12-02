@@ -1,0 +1,333 @@
+{
+  "convo_id": 855,
+  "scenario": {
+    "personal": {
+      "customer_name": "albert sanders",
+      "member_level": "silver"
+    },
+    "order": {
+      "street_address": "5048 primrose ave",
+      "full_address": "5048 primrose ave  brighton, ca 3423",
+      "city": "brighton",
+      "num_products": "1",
+      "order_id": "4556823630",
+      "payment_method": "credit card",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'shirt', 'amount': 79, 'image_url': 'images/calvin_klein-shirt.jpeg'}]",
+      "state": "ca",
+      "zip_code": "3423"
+    },
+    "product": {
+      "names": [
+        "calvin_klein shirt"
+      ],
+      "amounts": [
+        79
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_payment_method"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how may I help you?"
+    ],
+    [
+      "customer",
+      "I would like to change my payment  method on my account because its not showing up correctly"
+    ],
+    [
+      "agent",
+      "okay, can I have your full name?"
+    ],
+    [
+      "customer",
+      "yes its  Albert Sanders"
+    ],
+    [
+      "action",
+      "Account has been pulled up for  Albert Sanders."
+    ],
+    [
+      "agent",
+      "Could you please tell me what your current payment method is? Is it a credit card, debit card, or PayPal?"
+    ],
+    [
+      "customer",
+      "It is a credit card."
+    ],
+    [
+      "action",
+      "Reason has been recorded with credit card."
+    ],
+    [
+      "agent",
+      "Thank you. To verify your identity, could you please provide your zip code, the order ID of a previous purchase, and your email address?"
+    ],
+    [
+      "customer",
+      "Sure, my zip code is 3423, my previous order ID is 4556823630, and my email is albert.sanders@gmail.com."
+    ],
+    [
+      "action",
+      "Identity verification completed for Albert Sanders."
+    ],
+    [
+      "agent",
+      "Thanks for verifying your identity. What new payment method would you like to update your account to—credit card, debit card, or PayPal?"
+    ],
+    [
+      "customer",
+      "I would like to change it to a debit card."
+    ],
+    [
+      "action",
+      "Account has been updated with debit card."
+    ],
+    [
+      "agent",
+      "Everything has been updated in the system to your debit card. Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "No, that will do it. Thank you!"
+    ],
+    [
+      "agent",
+      "Have a nice day."
+    ],
+    [
+      "customer",
+      "You too."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how may i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would like to change my payment  method on my account because its not showing up correctly",
+      "turn_count": 2,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, can i have your full name?",
+      "turn_count": 3,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes its  albert sanders",
+      "turn_count": 4,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for  albert sanders.",
+      "turn_count": 5,
+      "targets": [
+        "manage_payment_method",
+        null,
+        "pull-up-account",
+        [
+          "albert sanders"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "could you please tell me what your current payment method is? is it a credit card, debit card, or paypal?",
+      "turn_count": 6,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it is a credit card.",
+      "turn_count": 7,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "reason has been recorded with credit card.",
+      "turn_count": 8,
+      "targets": [
+        "manage_payment_method",
+        null,
+        "record-reason",
+        [
+          "credit card"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. to verify your identity, could you please provide your zip code, the order id of a previous purchase, and your email address?",
+      "turn_count": 9,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure, my zip code is 3423, my previous order id is 4556823630, and my email is albert.sanders@gmail.com.",
+      "turn_count": 10,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification completed for albert sanders.",
+      "turn_count": 11,
+      "targets": [
+        "manage_payment_method",
+        null,
+        "verify-identity",
+        [
+          "3423",
+          "4556823630",
+          "albert.sanders@gmail.com"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks for verifying your identity. what new payment method would you like to update your account to—credit card, debit card, or paypal?",
+      "turn_count": 12,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would like to change it to a debit card.",
+      "turn_count": 13,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with debit card.",
+      "turn_count": 14,
+      "targets": [
+        "manage_payment_method",
+        null,
+        "update-account",
+        [
+          "debit card"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "everything has been updated in the system to your debit card. is there anything else i can help you with?",
+      "turn_count": 15,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that will do it. thank you!",
+      "turn_count": 16,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a nice day.",
+      "turn_count": 17,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you too.",
+      "turn_count": 18,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-02T09:35:31+00:00"
+}

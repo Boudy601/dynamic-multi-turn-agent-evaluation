@@ -1,0 +1,241 @@
+{
+  "convo_id": 9069,
+  "scenario": {
+    "personal": {
+      "customer_name": "crystal minh",
+      "member_level": "guest",
+      "phone": "(437) 486-6022"
+    },
+    "order": {
+      "street_address": "5099 woodshore st",
+      "full_address": "5099 woodshore st  raleigh, ca 51364",
+      "city": "raleigh",
+      "state": "ca",
+      "zip_code": "51364"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "account_access",
+    "subflow": "recover_username"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how may I help you today?"
+    ],
+    [
+      "customer",
+      "Hey! I forgot my username, can you help me access my account?"
+    ],
+    [
+      "agent",
+      "I can certainly help you recover your username."
+    ],
+    [
+      "agent",
+      "Can you please provide me with your full name, zip code, and phone number?"
+    ],
+    [
+      "customer",
+      "My name is Crystal Minh. My zip code is 51364, my phone number is 437-486-6022"
+    ],
+    [
+      "agent",
+      "Thank you. Please give me a moment."
+    ],
+    [
+      "action",
+      "Account has been pulled up for Crystal Minh."
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Your username is cminh1"
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "Yay! Thanks. That is it."
+    ],
+    [
+      "agent",
+      "You are welcome."
+    ],
+    [
+      "agent",
+      "Thank you. Have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        36
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hey! i forgot my username, can you help me access my account?",
+      "turn_count": 2,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can certainly help you recover your username.",
+      "turn_count": 3,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        30
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can you please provide me with your full name, zip code, and phone number?",
+      "turn_count": 4,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        65
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my name is crystal minh. my zip code is <zip_code>, my phone number is 437-486-6022",
+      "turn_count": 5,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. please give me a moment.",
+      "turn_count": 6,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        86
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for crystal minh.",
+      "turn_count": 7,
+      "targets": [
+        "recover_username",
+        "take_action",
+        "pull-up-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 8,
+      "targets": [
+        "recover_username",
+        "take_action",
+        "verify-identity",
+        [
+          "crystal minh",
+          "51364",
+          "437-486-6022"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your username is cminh1",
+      "turn_count": 9,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        22
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with today?",
+      "turn_count": 10,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        95
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yay! thanks. that is it.",
+      "turn_count": 11,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you are welcome.",
+      "turn_count": 12,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        83
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. have a great day!",
+      "turn_count": 13,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        7
+      ]
+    }
+  ]
+}

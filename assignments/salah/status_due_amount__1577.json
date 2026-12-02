@@ -1,0 +1,313 @@
+{
+  "convo_id": 1577,
+  "scenario": {
+    "personal": {
+      "account_id": "s2rp3oiec2",
+      "customer_name": "david williams",
+      "member_level": "guest",
+      "phone": "(975) 381-0354"
+    },
+    "order": {
+      "street_address": "3976 2nd ave",
+      "full_address": "3976 2nd ave  baltimore, ny 87629",
+      "city": "baltimore",
+      "order_id": "7478328959",
+      "state": "ny",
+      "zip_code": "87629"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "status_due_amount"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello :) How can I help you?"
+    ],
+    [
+      "customer",
+      "Hello. I want to check the status of my subscription please. I don't want to lose it."
+    ],
+    [
+      "agent",
+      "Ok, no problem. May I please have your name, account ID number, and order ID number?"
+    ],
+    [
+      "customer",
+      "David Williams, Account ID: S2RP3OIEC2, Order ID: 7478328959"
+    ],
+    [
+      "agent",
+      "Thanks! One moment please."
+    ],
+    [
+      "action",
+      "Account has been pulled up for David Williams."
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "agent",
+      "It looks like your subscription is still active! You do have a $14 payment due in three days if you want to keep it active though."
+    ],
+    [
+      "customer",
+      "Oh great! Yes I will pay that please."
+    ],
+    [
+      "action",
+      "Entering payment detail of $14."
+    ],
+    [
+      "agent",
+      "I've processed that $14 payment for you! I can also send you a link for signing into your account so that you're able to look this information up yourself in the future. Do you know your username, or would you like me to share it?"
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "customer",
+      "Excellent, could you remind me of my username please?"
+    ],
+    [
+      "agent",
+      "Of course! Your username is dwilliams1, and you can use that with the account login link I just sent to sign in anytime. Can I help you with anything else?"
+    ],
+    [
+      "customer",
+      "That will be it. Thanks and have a great day!"
+    ],
+    [
+      "agent",
+      "Thanks, you too!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello :) how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello. i want to check the status of my subscription please. i don't want to lose it.",
+      "turn_count": 2,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, no problem. may i please have your name, account id number, and order id number?",
+      "turn_count": 3,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "david williams, account id: s2rp3oiec2, order id: 7478328959",
+      "turn_count": 4,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks! one moment please.",
+      "turn_count": 5,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for david williams.",
+      "turn_count": 6,
+      "targets": [
+        "status_due_amount",
+        null,
+        "pull-up-account",
+        [
+          "david williams",
+          "s2rp3oiec2"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 7,
+      "targets": [
+        "status_due_amount",
+        null,
+        "verify-identity",
+        [
+          "david williams",
+          "s2rp3oiec2",
+          "7478328959"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 8,
+      "targets": [
+        "status_due_amount",
+        null,
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it looks like your subscription is still active! you do have a $14 payment due in three days if you want to keep it active though.",
+      "turn_count": 9,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh great! yes i will pay that please.",
+      "turn_count": 10,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "entering payment detail of $14.",
+      "turn_count": 11,
+      "targets": [
+        "status_due_amount",
+        null,
+        "enter-detail",
+        [
+          "$14"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i've processed that $14 payment for you! i can also send you a link for signing into your account so that you're able to look this information up yourself in the future. do you know your username, or would you like me to share it?",
+      "turn_count": 12,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 13,
+      "targets": [
+        "status_due_amount",
+        null,
+        "send-link",
+        [
+          "account login"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "excellent, could you remind me of my username please?",
+      "turn_count": 14,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "of course! your username is dwilliams1, and you can use that with the account login link i just sent to sign in anytime. can i help you with anything else?",
+      "turn_count": 15,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that will be it. thanks and have a great day!",
+      "turn_count": 16,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks, you too!",
+      "turn_count": 17,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T18:21:08+00:00"
+}

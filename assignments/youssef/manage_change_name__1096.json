@@ -1,0 +1,541 @@
+{
+  "convo_id": 1096,
+  "scenario": {
+    "personal": {
+      "customer_name": "joyce wu",
+      "email": "jwu50112@email.com",
+      "member_level": "guest",
+      "pin_number": "694644",
+      "username": "jwu50112"
+    },
+    "order": {
+      "street_address": "4754 2nd ave",
+      "full_address": "4754 2nd ave  raleigh, tx 79126",
+      "city": "raleigh",
+      "num_products": "1",
+      "products": "[{'brand': 'guess', 'product_type': 'boots', 'amount': 54, 'image_url': 'images/guess-boots.jpeg'}]",
+      "state": "tx",
+      "zip_code": "79126"
+    },
+    "product": {
+      "names": [
+        "guess boots"
+      ],
+      "amounts": [
+        54
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_change_name"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, thanks for contacting us.  How can I help you today?"
+    ],
+    [
+      "customer",
+      "Good afternoon. I need to make changes to my account information, The name has a spelling error."
+    ],
+    [
+      "agent",
+      "Oh, I'm sorry to hear about that, but we can clear that up"
+    ],
+    [
+      "customer",
+      "Thanks"
+    ],
+    [
+      "agent",
+      "May I ask your name to begin with, but since there might be some confusion regarding our files, can I also ask for your account ID?"
+    ],
+    [
+      "customer",
+      "My name is Joyce Wu and I don't see my account ID. Is my usename the same thing?"
+    ],
+    [
+      "agent",
+      "No, your username would be something different, but I think I can access your account using just your name.  One moment, please."
+    ],
+    [
+      "customer",
+      "Thanks"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joyce Wu."
+    ],
+    [
+      "agent",
+      "Thanks, Ms. Wu, I have accessed your account now"
+    ],
+    [
+      "agent",
+      "So, you have a spelling error on your account.  Can you give me the name as it is currently written, with the error?"
+    ],
+    [
+      "customer",
+      "Joyce Woo"
+    ],
+    [
+      "action",
+      "A reason of Joyce Woo has been recorded."
+    ],
+    [
+      "agent",
+      "Ah, I'm sorry we mixed that up.  It must be irritating"
+    ],
+    [
+      "agent",
+      "I also need to ask some other details, just to be able to fully verify your identity for our purposes"
+    ],
+    [
+      "customer",
+      "IT is fine. I just don't want it to cause an issue with billing"
+    ],
+    [
+      "customer",
+      "Okay"
+    ],
+    [
+      "agent",
+      "Can you provide with any three of the following pieces of info, please:"
+    ],
+    [
+      "agent",
+      "zip code, phone number, PIN, username, password, email address, or the order ID of any previous purchase"
+    ],
+    [
+      "customer",
+      "Sure. My PIN is 694644, zip is 79126, and user name is jwu50112"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Excellent, thank you."
+    ],
+    [
+      "agent",
+      "and you gave me your name earlier, so I'll just go ahead an update your account name to Joyce Wu, if that's okay?"
+    ],
+    [
+      "customer",
+      "Sounds good"
+    ],
+    [
+      "action",
+      "Account has been updated with Joyce Wu."
+    ],
+    [
+      "agent",
+      "Okay, Ms. Wu, your account has been updated"
+    ],
+    [
+      "agent",
+      "You should see the proper spelling on all correspondence from now on, and you won't need to worry about any billing issues"
+    ],
+    [
+      "customer",
+      "Great! Thank you"
+    ],
+    [
+      "agent",
+      "Thank you for contacting us.  May I help you with anything else this afternoon?"
+    ],
+    [
+      "customer",
+      "Nope. That is all. Thanks!"
+    ],
+    [
+      "agent",
+      "You're very welcome, and have a great day"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, thanks for contacting us.  how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        15
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "good afternoon. i need to make changes to my account information, the name has a spelling error.",
+      "turn_count": 2,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "oh, i'm sorry to hear about that, but we can clear that up",
+      "turn_count": 3,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        2
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks",
+      "turn_count": 4,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i ask your name to begin with, but since there might be some confusion regarding our files, can i also ask for your account id?",
+      "turn_count": 5,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        78
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my name is joyce wu and i don't see my account id. is my usename the same thing?",
+      "turn_count": 6,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no, your username would be something different, but i think i can access your account using just your name.  one moment, please.",
+      "turn_count": 7,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        34
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks",
+      "turn_count": 8,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joyce wu.",
+      "turn_count": 9,
+      "targets": [
+        "manage_change_name",
+        "take_action",
+        "pull-up-account",
+        [
+          "joyce wu"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks, ms. wu, i have accessed your account now",
+      "turn_count": 10,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        58
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "so, you have a spelling error on your account.  can you give me the name as it is currently written, with the error?",
+      "turn_count": 11,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        82
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "joyce woo",
+      "turn_count": 12,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of joyce woo has been recorded.",
+      "turn_count": 13,
+      "targets": [
+        "manage_change_name",
+        "take_action",
+        "record-reason",
+        [
+          "joyce woo"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ah, i'm sorry we mixed that up.  it must be irritating",
+      "turn_count": 14,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        4
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i also need to ask some other details, just to be able to fully verify your identity for our purposes",
+      "turn_count": 15,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        4
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it is fine. i just don't want it to cause an issue with billing",
+      "turn_count": 16,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay",
+      "turn_count": 17,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can you provide with any three of the following pieces of info, please:",
+      "turn_count": 18,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        89
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "zip code, phone number, pin, username, password, email address, or the order id of any previous purchase",
+      "turn_count": 19,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        32
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure. my pin is <pin_number>, zip is <zip_code>, and user name is <username>",
+      "turn_count": 20,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 21,
+      "targets": [
+        "manage_change_name",
+        "take_action",
+        "verify-identity",
+        [
+          "jwu50112",
+          "79126",
+          "694644"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "excellent, thank you.",
+      "turn_count": 22,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        55
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and you gave me your name earlier, so i'll just go ahead an update your account name to joyce wu, if that's okay?",
+      "turn_count": 23,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        16
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sounds good",
+      "turn_count": 24,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with joyce wu.",
+      "turn_count": 25,
+      "targets": [
+        "manage_change_name",
+        "take_action",
+        "update-account",
+        [
+          "joyce wu"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, ms. wu, your account has been updated",
+      "turn_count": 26,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        63
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you should see the proper spelling on all correspondence from now on, and you won't need to worry about any billing issues",
+      "turn_count": 27,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        65
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great! thank you",
+      "turn_count": 28,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for contacting us.  may i help you with anything else this afternoon?",
+      "turn_count": 29,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        99
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "nope. that is all. thanks!",
+      "turn_count": 30,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're very welcome, and have a great day",
+      "turn_count": 31,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        10
+      ]
+    }
+  ]
+}

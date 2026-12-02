@@ -1,0 +1,478 @@
+{
+  "convo_id": 9428,
+  "scenario": {
+    "personal": {
+      "account_id": "9wfdfmz6zt",
+      "customer_name": "albert sanders",
+      "member_level": "bronze",
+      "phone": "(907) 283-4207"
+    },
+    "order": {
+      "street_address": "7790 circle drive",
+      "full_address": "7790 circle drive  san lima, tx 24105",
+      "city": "san lima",
+      "num_products": "1",
+      "order_id": "8727833598",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'jacket', 'amount': 79, 'image_url': 'images/calvin_klein-jacket.jpeg'}]",
+      "shipping_status": "delivered",
+      "state": "tx",
+      "zip_code": "24105"
+    },
+    "product": {
+      "names": [
+        "calvin_klein jacket"
+      ],
+      "amounts": [
+        79
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_create"
+  },
+  "original": [
+    [
+      "agent",
+      "Thank you for contacting Acme Brands! How can I help you today?"
+    ],
+    [
+      "customer",
+      "Hello I just submit my order but I forgot to add a jacket in my cart. Can you help me?"
+    ],
+    [
+      "agent",
+      "Yes, I can help you with that. Can I have your name and account ID please?"
+    ],
+    [
+      "customer",
+      "Albert Sanders"
+    ],
+    [
+      "customer",
+      "Account ID: 9WFDFMZ6ZT"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Albert Sanders."
+    ],
+    [
+      "agent",
+      "Thank you. Which order ID is this for?"
+    ],
+    [
+      "customer",
+      "A CK jacket"
+    ],
+    [
+      "customer",
+      "I need to add a Tommy Hilfigir jacket as well"
+    ],
+    [
+      "agent",
+      "What is the Order ID number?"
+    ],
+    [
+      "customer",
+      "8727833598"
+    ],
+    [
+      "customer",
+      "Sorry... I need to add the CK jacket not the tommy"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Okay and what is the shipping status of the order?"
+    ],
+    [
+      "customer",
+      "it is delivered"
+    ],
+    [
+      "customer",
+      "but I haven't received it yet"
+    ],
+    [
+      "action",
+      "Shipping status of Delivered has been noted."
+    ],
+    [
+      "agent",
+      "It's probably about to arrive. What is your membership level with us?"
+    ],
+    [
+      "customer",
+      "Bronze"
+    ],
+    [
+      "action",
+      "Membership level of Bronze has been noted."
+    ],
+    [
+      "agent",
+      "Unfortunately, since the order has already shipped and has a status of delivered, I'm unable to add to your existing order. You would need to place a new order for the jacket."
+    ],
+    [
+      "customer",
+      "Oh ok then"
+    ],
+    [
+      "customer",
+      "I will"
+    ],
+    [
+      "agent",
+      "Is there anything else that I can help you with>"
+    ],
+    [
+      "customer",
+      "Thank you for your information"
+    ],
+    [
+      "customer",
+      "That's all for now"
+    ],
+    [
+      "agent",
+      "You're welcome. I hope you have a nice day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "thank you for contacting acme brands! how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        95
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello i just submit my order but i forgot to add a jacket in my cart. can you help me?",
+      "turn_count": 2,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes, i can help you with that. can i have your name and account id please?",
+      "turn_count": 3,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        25
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "albert sanders",
+      "turn_count": 4,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: <account_id>",
+      "turn_count": 5,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for albert sanders.",
+      "turn_count": 6,
+      "targets": [
+        "manage_create",
+        "take_action",
+        "pull-up-account",
+        [
+          "albert sanders"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. which order id is this for?",
+      "turn_count": 7,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        88
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "a ck jacket",
+      "turn_count": 8,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i need to add a tommy hilfigir jacket as well",
+      "turn_count": 9,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is the order id number?",
+      "turn_count": 10,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        42
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<order_id>",
+      "turn_count": 11,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sorry... i need to add the ck jacket not the tommy",
+      "turn_count": 12,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 13,
+      "targets": [
+        "manage_create",
+        "take_action",
+        "verify-identity",
+        [
+          "albert sanders",
+          "9wfdfmz6zt",
+          "8727833598"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay and what is the shipping status of the order?",
+      "turn_count": 14,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        99
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it is delivered",
+      "turn_count": 15,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "but i haven't received it yet",
+      "turn_count": 16,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of delivered has been noted.",
+      "turn_count": 17,
+      "targets": [
+        "manage_create",
+        "take_action",
+        "shipping-status",
+        [
+          "delivered"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it's probably about to arrive. what is your membership level with us?",
+      "turn_count": 18,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        66
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "bronze",
+      "turn_count": 19,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of bronze has been noted.",
+      "turn_count": 20,
+      "targets": [
+        "manage_create",
+        "take_action",
+        "membership",
+        [
+          "bronze"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "unfortunately, since the order has already shipped and has a status of delivered, i'm unable to add to your existing order. you would need to place a new order for the jacket.",
+      "turn_count": 21,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        69
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh ok then",
+      "turn_count": 22,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i will",
+      "turn_count": 23,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else that i can help you with>",
+      "turn_count": 24,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        78
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you for your information",
+      "turn_count": 25,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's all for now",
+      "turn_count": 26,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome. i hope you have a nice day.",
+      "turn_count": 27,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        72
+      ]
+    }
+  ]
+}

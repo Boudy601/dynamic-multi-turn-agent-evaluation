@@ -1,0 +1,319 @@
+{
+  "convo_id": 6038,
+  "scenario": {
+    "personal": {
+      "account_id": "kzlwmoujea",
+      "customer_name": "david williams",
+      "member_level": "guest",
+      "phone": "(499) 014-0898"
+    },
+    "order": {
+      "street_address": "6762 primrose ave",
+      "full_address": "6762 primrose ave  baltimore, ca 91249",
+      "city": "baltimore",
+      "num_products": "2",
+      "order_id": "9499232275",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'boots', 'amount': 69, 'image_url': 'images/calvin_klein-boots.jpeg'}, {'brand': 'michael_kors', 'product_type': 'jeans', 'amount': 49, 'image_url': 'images/michael_kors-jeans.jpeg'}]",
+      "shipping_status": "in transit",
+      "state": "ca",
+      "zip_code": "91249"
+    },
+    "product": {
+      "names": [
+        "calvin_klein boots",
+        "michael_kors jeans"
+      ],
+      "amounts": [
+        69,
+        49
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_cancel"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, how can I help you?"
+    ],
+    [
+      "customer",
+      "Hi!   I need ot remove an item from my last order please"
+    ],
+    [
+      "agent",
+      "May I have your full name or account ID?"
+    ],
+    [
+      "customer",
+      "Sure, its KZLWMOUJEA"
+    ],
+    [
+      "action",
+      "Account has been pulled up for  KZLWMOUJEA."
+    ],
+    [
+      "agent",
+      "Thank you. To verify your identity and look up your order, could you also provide your full name and order ID?"
+    ],
+    [
+      "customer",
+      "Sure, my name is David Williams and the order ID is 9499232275"
+    ],
+    [
+      "action",
+      "Identity has been verified for David Williams."
+    ],
+    [
+      "agent",
+      "What is the shipping status of the order?"
+    ],
+    [
+      "customer",
+      "Umm, i'll check"
+    ],
+    [
+      "customer",
+      "It says In Transit"
+    ],
+    [
+      "action",
+      "Shipping status of in transit has been noted."
+    ],
+    [
+      "agent",
+      "Got it. Since the order is already in transit, could you please tell me your membership level?"
+    ],
+    [
+      "customer",
+      "I'm a Guest customer."
+    ],
+    [
+      "agent",
+      "Because you are a Guest customer and the item is already in transit, you will need to wait until the item arrives and then call back to customer support to start the return process."
+    ],
+    [
+      "customer",
+      "Okay, I understand. Thank you for letting me know!"
+    ],
+    [
+      "agent",
+      "You're welcome! Have a great day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi!   i need ot remove an item from my last order please",
+      "turn_count": 2,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your full name or account id?",
+      "turn_count": 3,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure, its kzlwmoujea",
+      "turn_count": 4,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for  kzlwmoujea.",
+      "turn_count": 5,
+      "targets": [
+        "manage_cancel",
+        null,
+        "pull-up-account",
+        [
+          "kzlwmoujea"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. to verify your identity and look up your order, could you also provide your full name and order id?",
+      "turn_count": 6,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure, my name is david williams and the order id is 9499232275",
+      "turn_count": 7,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity has been verified for david williams.",
+      "turn_count": 8,
+      "targets": [
+        "manage_cancel",
+        null,
+        "verify-identity",
+        [
+          "david williams",
+          "kzlwmoujea",
+          "9499232275"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is the shipping status of the order?",
+      "turn_count": 9,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "umm, i'll check",
+      "turn_count": 10,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it says in transit",
+      "turn_count": 11,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of in transit has been noted.",
+      "turn_count": 12,
+      "targets": [
+        "manage_cancel",
+        null,
+        "shipping-status",
+        [
+          "in transit"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "got it. since the order is already in transit, could you please tell me your membership level?",
+      "turn_count": 13,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'm a guest customer.",
+      "turn_count": 14,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "because you are a guest customer and the item is already in transit, you will need to wait until the item arrives and then call back to customer support to start the return process.",
+      "turn_count": 15,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay, i understand. thank you for letting me know!",
+      "turn_count": 16,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome! have a great day.",
+      "turn_count": 17,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T16:58:17+00:00"
+}

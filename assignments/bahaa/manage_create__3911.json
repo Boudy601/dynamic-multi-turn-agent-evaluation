@@ -1,0 +1,383 @@
+{
+  "convo_id": 3911,
+  "scenario": {
+    "personal": {
+      "account_id": "mb7iumzjkw",
+      "customer_name": "alessandro phoenix",
+      "member_level": "bronze",
+      "phone": "(071) 884-7412"
+    },
+    "order": {
+      "street_address": "1364 circle drive",
+      "full_address": "1364 circle drive  jacksonville, wa 94992",
+      "city": "jacksonville",
+      "num_products": "1",
+      "order_id": "1487597424",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'shirt', 'amount': 79, 'image_url': 'images/tommy_hilfiger-shirt.jpeg'}]",
+      "shipping_status": "order received",
+      "state": "wa",
+      "zip_code": "94992"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger shirt"
+      ],
+      "amounts": [
+        79
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_create"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi! Thanks for contacting Acme support. How can I help you today?"
+    ],
+    [
+      "customer",
+      "Hi, I want to add an item to my order, I forgot to add it to my cart earlier."
+    ],
+    [
+      "customer",
+      "My order was recieved though...what should I do?"
+    ],
+    [
+      "agent",
+      "Okay, I can help with that. May I have your full name?"
+    ],
+    [
+      "customer",
+      "Alessandro Phoenix"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Alessandro Phoenix."
+    ],
+    [
+      "agent",
+      "I need to look up your order."
+    ],
+    [
+      "agent",
+      "I'll need you r Account ID and your Order ID."
+    ],
+    [
+      "customer",
+      "Account ID: MB7IUMZJKW"
+    ],
+    [
+      "customer",
+      "Order ID: 1487597424"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "And you said that you already received the item. What was the shipping status?"
+    ],
+    [
+      "customer",
+      "Order received"
+    ],
+    [
+      "customer",
+      "Should I just place a separate order?"
+    ],
+    [
+      "action",
+      "Shipping status of Order received has been noted."
+    ],
+    [
+      "agent",
+      "Actually, since the status is 'Order received', your order hasn't shipped yet, so I can add the item directly to it for you! What item would you like to add?"
+    ],
+    [
+      "customer",
+      "Oh, awesome! I'd like to add a Tommy Hilfiger shirt."
+    ],
+    [
+      "action",
+      "Added Tommy Hilfiger shirt to the order."
+    ],
+    [
+      "agent",
+      "All set! I've added the Tommy Hilfiger shirt to your order. Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "No, I'm good, thanks for the help. Goodbye!"
+    ],
+    [
+      "agent",
+      "Have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi! thanks for contacting acme support. how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i want to add an item to my order, i forgot to add it to my cart earlier.",
+      "turn_count": 2,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my order was recieved though...what should i do?",
+      "turn_count": 3,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i can help with that. may i have your full name?",
+      "turn_count": 4,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "alessandro phoenix",
+      "turn_count": 5,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for alessandro phoenix.",
+      "turn_count": 6,
+      "targets": [
+        "manage_create",
+        null,
+        "pull-up-account",
+        [
+          "alessandro phoenix"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i need to look up your order.",
+      "turn_count": 7,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'll need you r account id and your order id.",
+      "turn_count": 8,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: mb7iumzjkw",
+      "turn_count": 9,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: 1487597424",
+      "turn_count": 10,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 11,
+      "targets": [
+        "manage_create",
+        null,
+        "verify-identity",
+        [
+          "alessandro phoenix",
+          "mb7iumzjkw",
+          "1487597424"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and you said that you already received the item. what was the shipping status?",
+      "turn_count": 12,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order received",
+      "turn_count": 13,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "should i just place a separate order?",
+      "turn_count": 14,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of order received has been noted.",
+      "turn_count": 15,
+      "targets": [
+        "manage_create",
+        null,
+        "shipping-status",
+        [
+          "order received"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "actually, since the status is 'order received', your order hasn't shipped yet, so i can add the item directly to it for you! what item would you like to add?",
+      "turn_count": 16,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh, awesome! i'd like to add a tommy hilfiger shirt.",
+      "turn_count": 17,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "added tommy hilfiger shirt to the order.",
+      "turn_count": 18,
+      "targets": [
+        "manage_create",
+        null,
+        "make-purchase",
+        [
+          "tommy hilfiger shirt"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "all set! i've added the tommy hilfiger shirt to your order. is there anything else i can help you with today?",
+      "turn_count": 19,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, i'm good, thanks for the help. goodbye!",
+      "turn_count": 20,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great day!",
+      "turn_count": 21,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-11-28T16:09:32+00:00"
+}

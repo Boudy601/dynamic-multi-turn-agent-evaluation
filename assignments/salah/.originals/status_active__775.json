@@ -1,0 +1,383 @@
+{
+  "convo_id": 775,
+  "scenario": {
+    "personal": {
+      "account_id": "k96wgj8ogp",
+      "customer_name": "crystal minh",
+      "member_level": "gold",
+      "phone": "(358) 390-7297"
+    },
+    "order": {
+      "street_address": "3252 woodshore st",
+      "full_address": "3252 woodshore st  raleigh, ca 97292",
+      "city": "raleigh",
+      "order_id": "1832508644",
+      "state": "ca",
+      "zip_code": "97292"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "status_questions"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, what can I do for you?"
+    ],
+    [
+      "customer",
+      "hi there"
+    ],
+    [
+      "agent",
+      "How can I help you?"
+    ],
+    [
+      "customer",
+      "i wanted to see if my premium subscription is active"
+    ],
+    [
+      "customer",
+      "sorry, the premium subscription shopping service"
+    ],
+    [
+      "customer",
+      "just wanted to make sure it's active before i make any purchases"
+    ],
+    [
+      "agent",
+      "Ok sure. What's your name?"
+    ],
+    [
+      "customer",
+      "Crystal Minh"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Crystal Minh."
+    ],
+    [
+      "agent",
+      "Thanks. What's your account ID?"
+    ],
+    [
+      "customer",
+      "K96WGJ8OGP"
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "agent",
+      "Great, thank you. Your subscription is indeed active."
+    ],
+    [
+      "agent",
+      "You do have an amount coming due tomorrow of $49"
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "customer",
+      "that's the payment for the subscription then?"
+    ],
+    [
+      "agent",
+      "Yes, for the subscription"
+    ],
+    [
+      "agent",
+      "For today you are good!"
+    ],
+    [
+      "customer",
+      "oh great, thanks!"
+    ],
+    [
+      "agent",
+      "Great. Anything else I can help with?"
+    ],
+    [
+      "customer",
+      "that's it, thanks again"
+    ],
+    [
+      "agent",
+      "Have a nice day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, what can i do for you?",
+      "turn_count": 1,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        97
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi there",
+      "turn_count": 2,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how can i help you?",
+      "turn_count": 3,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        50
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i wanted to see if my premium subscription is active",
+      "turn_count": 4,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sorry, the premium subscription shopping service",
+      "turn_count": 5,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "just wanted to make sure it's active before i make any purchases",
+      "turn_count": 6,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok sure. what's your name?",
+      "turn_count": 7,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        43
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "crystal minh",
+      "turn_count": 8,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for crystal minh.",
+      "turn_count": 9,
+      "targets": [
+        "status_active",
+        "take_action",
+        "pull-up-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks. what's your account id?",
+      "turn_count": 10,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        88
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<account_id>",
+      "turn_count": 11,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 12,
+      "targets": [
+        "status_active",
+        "take_action",
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, thank you. your subscription is indeed active.",
+      "turn_count": 13,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        42
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you do have an amount coming due tomorrow of $49",
+      "turn_count": 14,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        79
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 15,
+      "targets": [
+        "status_active",
+        "take_action",
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's the payment for the subscription then?",
+      "turn_count": 16,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes, for the subscription",
+      "turn_count": 17,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        6
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "for today you are good!",
+      "turn_count": 18,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        78
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh great, thanks!",
+      "turn_count": 19,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great. anything else i can help with?",
+      "turn_count": 20,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        12
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's it, thanks again",
+      "turn_count": 21,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a nice day.",
+      "turn_count": 22,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        78
+      ]
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+{
+  "convo_id": 9509,
+  "scenario": {
+    "personal": {
+      "account_id": "abj9ttqgtf",
+      "customer_name": "norman bouchard",
+      "member_level": "bronze",
+      "phone": "(101) 444-1263"
+    },
+    "order": {
+      "street_address": "1639 brushwick dr",
+      "full_address": "1639 brushwick dr  jacksonville, ny 92686",
+      "city": "jacksonville",
+      "num_products": "2",
+      "order_id": "0114845171",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'shirt', 'amount': 49, 'image_url': 'images/michael_kors-shirt.jpeg'}, {'brand': 'guess', 'product_type': 'boots', 'amount': 84, 'image_url': 'images/guess-boots.jpeg'}]",
+      "shipping_status": "delivered",
+      "state": "ny",
+      "zip_code": "92686"
+    },
+    "product": {
+      "names": [
+        "michael_kors shirt",
+        "guess boots"
+      ],
+      "amounts": [
+        49,
+        84
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_cancel"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how may I help you today?"
+    ],
+    [
+      "customer",
+      "I ordered the wrong size for my second item"
+    ],
+    [
+      "customer",
+      "I had just added it to the cart because I was thinking about it but did not want to actually make the purchase of it."
+    ],
+    [
+      "customer",
+      "the item id like removed was the guess boots"
+    ],
+    [
+      "agent",
+      "Well I can certainly help you with that. Have you already received the item or did you just place the order?"
+    ],
+    [
+      "customer",
+      "Yes it was delivered"
+    ],
+    [
+      "agent",
+      "Sure thing, I can help you get that returned. Can you give me your account ID?"
+    ],
+    [
+      "customer",
+      "ABJ9TTQGTF"
+    ],
+    [
+      "action",
+      "Account has been pulled up for ABJ9TTQGTF."
+    ],
+    [
+      "agent",
+      "Thank you, and can you also give me your full name and order ID so I can get that order verified?"
+    ],
+    [
+      "customer",
+      "Norman Bouchard, and 0114845171 is my order id"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "action",
+      "Shipping status recorded as Delivered."
+    ],
+    [
+      "agent",
+      "Great, thank you very much. Since the order has already been delivered, could you tell me your membership level?"
+    ],
+    [
+      "customer",
+      "Bronze"
+    ],
+    [
+      "action",
+      "Checked membership privileges for bronze level."
+    ],
+    [
+      "agent",
+      "Thank you! Since you are a Bronze member, I can offer you a refund immediately. Since the item has already arrived, please call back to customer support to get the shipping label for the return. How much did the Guess boots cost?"
+    ],
+    [
+      "customer",
+      "They were $84"
+    ],
+    [
+      "action",
+      "Refund of $84 has been offered."
+    ],
+    [
+      "agent",
+      "Alright, I have processed your $84 refund for the Guess boots. Is there anything else you need help with?"
+    ],
+    [
+      "customer",
+      "that was everything thanks"
+    ],
+    [
+      "agent",
+      "Great, enjoy the rest of your day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i ordered the wrong size for my second item",
+      "turn_count": 2,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i had just added it to the cart because i was thinking about it but did not want to actually make the purchase of it.",
+      "turn_count": 3,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "the item id like removed was the guess boots",
+      "turn_count": 4,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "well i can certainly help you with that. have you already received the item or did you just place the order?",
+      "turn_count": 5,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes it was delivered",
+      "turn_count": 6,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure thing, i can help you get that returned. can you give me your account id?",
+      "turn_count": 7,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "abj9ttqgtf",
+      "turn_count": 8,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for abj9ttqgtf.",
+      "turn_count": 9,
+      "targets": [
+        "manage_cancel",
+        null,
+        "pull-up-account",
+        [
+          "abj9ttqgtf"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, and can you also give me your full name and order id so i can get that order verified?",
+      "turn_count": 10,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "norman bouchard, and 0114845171 is my order id",
+      "turn_count": 11,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 12,
+      "targets": [
+        "manage_cancel",
+        null,
+        "verify-identity",
+        [
+          "norman bouchard",
+          "abj9ttqgtf",
+          "0114845171"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status recorded as delivered.",
+      "turn_count": 13,
+      "targets": [
+        "manage_cancel",
+        null,
+        "shipping-status",
+        [
+          "Delivered"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, thank you very much. since the order has already been delivered, could you tell me your membership level?",
+      "turn_count": 14,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "bronze",
+      "turn_count": 15,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "checked membership privileges for bronze level.",
+      "turn_count": 16,
+      "targets": [
+        "manage_cancel",
+        null,
+        "membership-privileges",
+        [
+          "bronze"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you! since you are a bronze member, i can offer you a refund immediately. since the item has already arrived, please call back to customer support to get the shipping label for the return. how much did the guess boots cost?",
+      "turn_count": 17,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "they were $84",
+      "turn_count": 18,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "refund of $84 has been offered.",
+      "turn_count": 19,
+      "targets": [
+        "manage_cancel",
+        null,
+        "offer-refund",
+        [
+          "84"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright, i have processed your $84 refund for the guess boots. is there anything else you need help with?",
+      "turn_count": 20,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that was everything thanks",
+      "turn_count": 21,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, enjoy the rest of your day!",
+      "turn_count": 22,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-11-30T21:13:00+00:00"
+}

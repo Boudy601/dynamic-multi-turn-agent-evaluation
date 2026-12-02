@@ -1,0 +1,283 @@
+{
+  "convo_id": 485,
+  "scenario": {
+    "personal": {
+      "customer_name": "crystal minh",
+      "member_level": "silver",
+      "password": "r5wumwrv",
+      "username": "cm392259"
+    },
+    "order": {
+      "street_address": "5113 1st ave",
+      "full_address": "5113 1st ave  newark, ca 894",
+      "city": "newark",
+      "num_products": "1",
+      "order_id": "1612571565",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'jacket', 'amount': 59, 'image_url': 'images/calvin_klein-jacket.jpeg'}]",
+      "state": "ca",
+      "zip_code": "894"
+    },
+    "product": {
+      "names": [
+        "calvin_klein jacket"
+      ],
+      "amounts": [
+        59
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_change_name"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how may I help you today?"
+    ],
+    [
+      "customer",
+      "hello, I have an issue with my account"
+    ],
+    [
+      "customer",
+      "The name on the account is spelled incorrectly, and I would like to have that fixed."
+    ],
+    [
+      "agent",
+      "Okay, can I have your full name or your account ID?"
+    ],
+    [
+      "customer",
+      "My full name is Crystal Minh, username cm392259"
+    ],
+    [
+      "action",
+      "Account has been pulled up for ."
+    ],
+    [
+      "action",
+      "Account has been pulled up for Crystal Minh."
+    ],
+    [
+      "agent",
+      "Okay, I will update the spelling of the name to 'Crystal Minh'. Is that correct?"
+    ],
+    [
+      "customer",
+      "Yes it is. Thank you."
+    ],
+    [
+      "action",
+      "A reason of  has been recorded."
+    ],
+    [
+      "action",
+      "Account has been updated with Crystal Minh."
+    ],
+    [
+      "agent",
+      "The name in your account has been updated in the system."
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "That is all. Thank you for your help."
+    ],
+    [
+      "agent",
+      "Your welcome."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        2
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello, i have an issue with my account",
+      "turn_count": 2,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "the name on the account is spelled incorrectly, and i would like to have that fixed.",
+      "turn_count": 3,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, can i have your full name or your account id?",
+      "turn_count": 4,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        59
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my full name is crystal minh, username <username>",
+      "turn_count": 5,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for .",
+      "turn_count": 6,
+      "targets": [
+        "manage_change_name",
+        "take_action",
+        "pull-up-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for crystal minh.",
+      "turn_count": 7,
+      "targets": [
+        "manage_change_name",
+        "take_action",
+        "pull-up-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i will update the spelling of the name to 'crystal minh'. is that correct?",
+      "turn_count": 8,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        51
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes it is. thank you.",
+      "turn_count": 9,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of  has been recorded.",
+      "turn_count": 10,
+      "targets": [
+        "manage_change_name",
+        "take_action",
+        "record-reason",
+        [
+          ""
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with crystal minh.",
+      "turn_count": 11,
+      "targets": [
+        "manage_change_name",
+        "take_action",
+        "update-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the name in your account has been updated in the system.",
+      "turn_count": 12,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        0
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with?",
+      "turn_count": 13,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        29
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that is all. thank you for your help.",
+      "turn_count": 14,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your welcome.",
+      "turn_count": 15,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        50
+      ]
+    }
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "convo_id": 1532,
+  "scenario": {
+    "personal": {
+      "customer_name": "albert sanders",
+      "email": "alberts6@email.com",
+      "member_level": "guest",
+      "phone": "(644) 146-8247",
+      "username": "alberts6"
+    },
+    "order": {
+      "street_address": "9575 1st ave",
+      "full_address": "9575 1st ave  san lima, ca 44029",
+      "city": "san lima",
+      "num_products": "1",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'jacket', 'amount': 54, 'image_url': 'images/calvin_klein-jacket.jpeg'}]",
+      "state": "ca",
+      "zip_code": "44029"
+    },
+    "product": {
+      "names": [
+        "calvin_klein jacket"
+      ],
+      "amounts": [
+        54
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_change_address"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I help you?"
+    ],
+    [
+      "customer",
+      "hello I need to see about changing the address on my account"
+    ],
+    [
+      "agent",
+      "Sure, I can help you with that. First, what is the name on the account?"
+    ],
+    [
+      "customer",
+      "Albert Sanders"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Albert Sanders."
+    ],
+    [
+      "agent",
+      "Great. For verification, what is the current address as listed on your account?"
+    ],
+    [
+      "customer",
+      "9575 1st Ave San Lima CA 44029"
+    ],
+    [
+      "action",
+      "A reason of 9575 1st Ave has been recorded."
+    ],
+    [
+      "agent",
+      "Alright, next I need to verify your identity. For this, I need a few pieces of information. Please give me the email address tied to the account along with the telephone number on the account, if possible."
+    ],
+    [
+      "customer",
+      "email is alberts6@email.com"
+    ],
+    [
+      "customer",
+      "telephone is (644) 146-8247"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Thank you Mr. Sanders. What is your new address?"
+    ],
+    [
+      "agent",
+      "Hello?"
+    ],
+    [
+      "customer",
+      "correct address is 9576 1st Ave  San Lima, CA 44029"
+    ],
+    [
+      "action",
+      "Account has been updated with 9576 1st Ave."
+    ],
+    [
+      "agent",
+      "Alright, I have got that updated for you. Is there anything else I can do for you today?"
+    ],
+    [
+      "customer",
+      "no that's all for today"
+    ],
+    [
+      "agent",
+      "Great. Have a good day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        44
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello i need to see about changing the address on my account",
+      "turn_count": 2,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, i can help you with that. first, what is the name on the account?",
+      "turn_count": 3,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        57
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "albert sanders",
+      "turn_count": 4,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for albert sanders.",
+      "turn_count": 5,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "pull-up-account",
+        [
+          "albert sanders"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great. for verification, what is the current address as listed on your account?",
+      "turn_count": 6,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        95
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<street_address> san lima ca <zip_code>",
+      "turn_count": 7,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of <street_address> has been recorded.",
+      "turn_count": 8,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "record-reason",
+        [
+          "9575 1st ave"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright, next i need to verify your identity. for this, i need a few pieces of information. please give me the email address tied to the account along with the telephone number on the account, if possible.",
+      "turn_count": 9,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        34
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "email is <email>",
+      "turn_count": 10,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "telephone is <phone>",
+      "turn_count": 11,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 12,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "verify-identity",
+        [
+          "44029",
+          "alberts6@email.com",
+          "6441468247"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you mr. sanders. what is your new address?",
+      "turn_count": 13,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        85
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hello?",
+      "turn_count": 14,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        55
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "correct address is 9576 1st ave  san lima, ca <zip_code>",
+      "turn_count": 15,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with 9576 1st ave.",
+      "turn_count": 16,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "update-account",
+        [
+          "9576 1st ave"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright, i have got that updated for you. is there anything else i can do for you today?",
+      "turn_count": 17,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        13
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that's all for today",
+      "turn_count": 18,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great. have a good day.",
+      "turn_count": 19,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        86
+      ]
+    }
+  ]
+}

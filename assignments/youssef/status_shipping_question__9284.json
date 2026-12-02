@@ -1,0 +1,291 @@
+{
+  "convo_id": 9284,
+  "scenario": {
+    "personal": {
+      "customer_name": "joyce wu",
+      "member_level": "silver"
+    },
+    "order": {
+      "street_address": "5151 primrose ave",
+      "full_address": "5151 primrose ave  san lima, ca 27891",
+      "city": "san lima",
+      "num_products": "1",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'jacket', 'amount': 69, 'image_url': 'images/calvin_klein-jacket.jpeg'}]",
+      "state": "ca",
+      "zip_code": "27891"
+    },
+    "product": {
+      "names": [
+        "calvin_klein jacket"
+      ],
+      "amounts": [
+        69
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_shipping_question"
+  },
+  "original": [
+    [
+      "agent",
+      "hello, how can  i help you?"
+    ],
+    [
+      "customer",
+      "Hi! I have a question about my account. I recently joined your service but I can't seem to find out if my account has international shipping. Can you help me with that?"
+    ],
+    [
+      "agent",
+      "I will be happy to help you with that."
+    ],
+    [
+      "agent",
+      "Can I get your name"
+    ],
+    [
+      "customer",
+      "Sure. It is Joyce Wu."
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joyce Wu."
+    ],
+    [
+      "agent",
+      "Okay, I found your account."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "It does say free international shipping is available to you."
+    ],
+    [
+      "customer",
+      "Oh great!"
+    ],
+    [
+      "agent",
+      "I will send a link just in case you have any further questions about what your subscription offers."
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "agent",
+      "www.AcmeBrands.com/faq/subscription"
+    ],
+    [
+      "customer",
+      "Great. Thank you so much! That's all I needed today."
+    ],
+    [
+      "agent",
+      "Do you need anymore help?"
+    ],
+    [
+      "agent",
+      "Okay have a great day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can  i help you?",
+      "turn_count": 1,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi! i have a question about my account. i recently joined your service but i can't seem to find out if my account has international shipping. can you help me with that?",
+      "turn_count": 2,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i will be happy to help you with that.",
+      "turn_count": 3,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i get your name",
+      "turn_count": 4,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure. it is joyce wu.",
+      "turn_count": 5,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joyce wu.",
+      "turn_count": 6,
+      "targets": [
+        "status_shipping_question",
+        null,
+        "pull-up-account",
+        [
+          "joyce wu"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i found your account.",
+      "turn_count": 7,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 8,
+      "targets": [
+        "status_shipping_question",
+        null,
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it does say free international shipping is available to you.",
+      "turn_count": 9,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh great!",
+      "turn_count": 10,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i will send a link just in case you have any further questions about what your subscription offers.",
+      "turn_count": 11,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 12,
+      "targets": [
+        "status_shipping_question",
+        null,
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "www.acmebrands.com/faq/subscription",
+      "turn_count": 13,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great. thank you so much! that's all i needed today.",
+      "turn_count": 14,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you need anymore help?",
+      "turn_count": 15,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay have a great day.",
+      "turn_count": 16,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-02T10:30:12+00:00"
+}

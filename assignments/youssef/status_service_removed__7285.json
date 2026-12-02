@@ -1,0 +1,420 @@
+{
+  "convo_id": 7285,
+  "scenario": {
+    "personal": {
+      "customer_name": "sanya afzal",
+      "member_level": "silver"
+    },
+    "order": {
+      "street_address": "6171 woodshore st",
+      "full_address": "6171 woodshore st  san lima, ca 85191",
+      "city": "san lima",
+      "num_products": "1",
+      "products": "[{'brand': 'guess', 'product_type': 'shirt', 'amount': 49, 'image_url': 'images/guess-shirt.jpeg'}]",
+      "state": "ca",
+      "zip_code": "85191"
+    },
+    "product": {
+      "names": [
+        "guess shirt"
+      ],
+      "amounts": [
+        49
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_service_removed"
+  },
+  "original": [
+    [
+      "agent",
+      "Thank you for contacting Acme.  How may I help you today?"
+    ],
+    [
+      "customer",
+      "Hi my name is sanya and it seems like somehow my subscription was removed and I am all sad about it can you help"
+    ],
+    [
+      "agent",
+      "Okay, Sanya, let me see if we can get to the bottom of this"
+    ],
+    [
+      "customer",
+      "Thanks for your help what do you need from me?"
+    ],
+    [
+      "agent",
+      "Pardon my presumption, but I believe we may have talked in the past.  Is this Ms Afzal?"
+    ],
+    [
+      "customer",
+      "Yes It is how cool is this you where so nice last time"
+    ],
+    [
+      "agent",
+      "Glad to hear it, and I hope I can sort this out as well"
+    ],
+    [
+      "customer",
+      "I am sure you can so are a very helpful agent."
+    ],
+    [
+      "agent",
+      "So how did you hear about this service being removed from your account?"
+    ],
+    [
+      "customer",
+      "I received an email about it where it told me to check the status of my account"
+    ],
+    [
+      "agent",
+      "I see.  I'll check with our system to see if that email was legitimate.  Hopefully it wasn't someone trying to pull a scam"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Sanya Afzal."
+    ],
+    [
+      "action",
+      "A reason of email has been recorded."
+    ],
+    [
+      "customer",
+      "oh dear I did not even think of that there is just to many bad people around anymore"
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "Indeed, and I'm sorry to say that this email was not actually sent by any of us at Acme"
+    ],
+    [
+      "customer",
+      "well at least I did not give them any info, so all is well, that is good to know"
+    ],
+    [
+      "agent",
+      "But the good news is, that means that your account is still in great shape"
+    ],
+    [
+      "customer",
+      "wonderful thanks for checking"
+    ],
+    [
+      "agent",
+      "Yes, I was just about to say so.  I'm very glad that you brought this to our attention first"
+    ],
+    [
+      "agent",
+      "Is there anything else that I can help you with while we're here?"
+    ],
+    [
+      "customer",
+      "again thanks for you help, no all is well have a great day and hope to talk to you someday again"
+    ],
+    [
+      "agent",
+      "Likewise.  Have a great day, Ms Afzal"
+    ],
+    [
+      "customer",
+      "bye"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "thank you for contacting acme.  how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        78
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi my name is sanya and it seems like somehow my subscription was removed and i am all sad about it can you help",
+      "turn_count": 2,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, sanya, let me see if we can get to the bottom of this",
+      "turn_count": 3,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        96
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks for your help what do you need from me?",
+      "turn_count": 4,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "pardon my presumption, but i believe we may have talked in the past.  is this ms afzal?",
+      "turn_count": 5,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        13
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes it is how cool is this you where so nice last time",
+      "turn_count": 6,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "glad to hear it, and i hope i can sort this out as well",
+      "turn_count": 7,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        74
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i am sure you can so are a very helpful agent.",
+      "turn_count": 8,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "so how did you hear about this service being removed from your account?",
+      "turn_count": 9,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        19
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i received an email about it where it told me to check the status of my account",
+      "turn_count": 10,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i see.  i'll check with our system to see if that email was legitimate.  hopefully it wasn't someone trying to pull a scam",
+      "turn_count": 11,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        52
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for sanya afzal.",
+      "turn_count": 12,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "pull-up-account",
+        [
+          "sanya afzal"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of email has been recorded.",
+      "turn_count": 13,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "record-reason",
+        [
+          "email"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh dear i did not even think of that there is just to many bad people around anymore",
+      "turn_count": 14,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 15,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "indeed, and i'm sorry to say that this email was not actually sent by any of us at acme",
+      "turn_count": 16,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        49
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "well at least i did not give them any info, so all is well, that is good to know",
+      "turn_count": 17,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "but the good news is, that means that your account is still in great shape",
+      "turn_count": 18,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "wonderful thanks for checking",
+      "turn_count": 19,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes, i was just about to say so.  i'm very glad that you brought this to our attention first",
+      "turn_count": 20,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        6
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else that i can help you with while we're here?",
+      "turn_count": 21,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        21
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "again thanks for you help, no all is well have a great day and hope to talk to you someday again",
+      "turn_count": 22,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "likewise.  have a great day, ms afzal",
+      "turn_count": 23,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        85
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "bye",
+      "turn_count": 24,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

@@ -1,0 +1,476 @@
+{
+  "convo_id": 9986,
+  "scenario": {
+    "personal": {
+      "account_id": "vafpnfthzr",
+      "customer_name": "alessandro phoenix",
+      "member_level": "bronze",
+      "phone": "(884) 912-2282"
+    },
+    "order": {
+      "street_address": "8323 kennedy st",
+      "full_address": "8323 kennedy st  san lima, tx 48601",
+      "city": "san lima",
+      "num_products": "1",
+      "order_id": "0304901831",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'jacket', 'amount': 54, 'image_url': 'images/michael_kors-jacket.jpeg'}]",
+      "shipping_status": "in transit",
+      "state": "tx",
+      "zip_code": "48601"
+    },
+    "product": {
+      "names": [
+        "michael_kors jacket"
+      ],
+      "amounts": [
+        54
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_create"
+  },
+  "original": [
+    [
+      "customer",
+      "I wanna add an item to my bill"
+    ],
+    [
+      "agent",
+      "really"
+    ],
+    [
+      "agent",
+      "we don't often hear that?"
+    ],
+    [
+      "agent",
+      "what's up?"
+    ],
+    [
+      "customer",
+      "Michael Kors jacket"
+    ],
+    [
+      "customer",
+      "I forgot to add it earlier"
+    ],
+    [
+      "agent",
+      "I see. You have an existing order?"
+    ],
+    [
+      "agent",
+      "gotcha"
+    ],
+    [
+      "customer",
+      "yes"
+    ],
+    [
+      "agent",
+      "what's your name?"
+    ],
+    [
+      "agent",
+      "I also need your account & order ID"
+    ],
+    [
+      "customer",
+      "Name: Alessandro Phoenix"
+    ],
+    [
+      "customer",
+      "Account ID: VAFPNFTHZR"
+    ],
+    [
+      "action",
+      "Account has been pulled up for  Alessandro Phoenix."
+    ],
+    [
+      "customer",
+      "Order ID: 0304901831"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "and the shipping status?"
+    ],
+    [
+      "customer",
+      "in transit"
+    ],
+    [
+      "action",
+      "Shipping status of in transit has been noted."
+    ],
+    [
+      "agent",
+      "I am afraid it is too late then. what level of membership do you hold?"
+    ],
+    [
+      "customer",
+      "Bronze"
+    ],
+    [
+      "agent",
+      "yes, I am afraid that I would have to turn back time to add anything to that order. So sorry."
+    ],
+    [
+      "customer",
+      "Okay then"
+    ],
+    [
+      "agent",
+      "Is there anything else I can do for you?"
+    ],
+    [
+      "customer",
+      "no"
+    ],
+    [
+      "agent",
+      " Don't forget, as a bronze member you do get cheaper shipping"
+    ],
+    [
+      "agent",
+      "OK> Have a good day, sorry I couldn't do more!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "i wanna add an item to my bill",
+      "turn_count": 1,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "really",
+      "turn_count": 2,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        69
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "we don't often hear that?",
+      "turn_count": 3,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        92
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what's up?",
+      "turn_count": 4,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        91
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "michael kors jacket",
+      "turn_count": 5,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i forgot to add it earlier",
+      "turn_count": 6,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i see. you have an existing order?",
+      "turn_count": 7,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        25
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "gotcha",
+      "turn_count": 8,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        15
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 9,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what's your name?",
+      "turn_count": 10,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        65
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i also need your account & order id",
+      "turn_count": 11,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        32
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "name: alessandro phoenix",
+      "turn_count": 12,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: <account_id>",
+      "turn_count": 13,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for  alessandro phoenix.",
+      "turn_count": 14,
+      "targets": [
+        "manage_create",
+        "take_action",
+        "pull-up-account",
+        [
+          "alessandro phoenix"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 15,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 16,
+      "targets": [
+        "manage_create",
+        "take_action",
+        "verify-identity",
+        [
+          "alessandro phoenix",
+          "vafpnfthzr",
+          "0304901831"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and the shipping status?",
+      "turn_count": 17,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        26
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "in transit",
+      "turn_count": 18,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of in transit has been noted.",
+      "turn_count": 19,
+      "targets": [
+        "manage_create",
+        "take_action",
+        "shipping-status",
+        [
+          "in transit"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i am afraid it is too late then. what level of membership do you hold?",
+      "turn_count": 20,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        8
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "bronze",
+      "turn_count": 21,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes, i am afraid that i would have to turn back time to add anything to that order. so sorry.",
+      "turn_count": 22,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        47
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay then",
+      "turn_count": 23,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can do for you?",
+      "turn_count": 24,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        5
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no",
+      "turn_count": 25,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": " don't forget, as a bronze member you do get cheaper shipping",
+      "turn_count": 26,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        56
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok> have a good day, sorry i couldn't do more!",
+      "turn_count": 27,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        91
+      ]
+    }
+  ]
+}

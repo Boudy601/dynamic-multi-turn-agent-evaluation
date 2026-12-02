@@ -1,0 +1,414 @@
+{
+  "convo_id": 111,
+  "scenario": {
+    "personal": {
+      "customer_name": "alessandro phoenix",
+      "email": "ap028425@email.com",
+      "member_level": "silver",
+      "order_id": "any",
+      "phone": "(751) 395-4762",
+      "username": "ap028425"
+    },
+    "order": {
+      "street_address": "8845 kennedy st",
+      "full_address": "8845 kennedy st  newark, ca 94435",
+      "city": "newark",
+      "num_products": "1",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'jeans', 'amount': 59, 'image_url': 'images/calvin_klein-jeans.jpeg'}]",
+      "state": "ca",
+      "zip_code": "94435"
+    },
+    "product": {
+      "names": [
+        "calvin_klein jeans"
+      ],
+      "amounts": [
+        59
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_change_phone"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how may I help you today?"
+    ],
+    [
+      "customer",
+      "Hi! I would like to change my phone number on my account. It's off by one digit."
+    ],
+    [
+      "agent",
+      "Sure, let me get right on that for you.  May I ask who am I speaking with today?"
+    ],
+    [
+      "customer",
+      "Thanks! My name is Alessandro Phoenix."
+    ],
+    [
+      "agent",
+      "May I have the phone number that you currently have listed?"
+    ],
+    [
+      "customer",
+      "My correct phone number is (751) 395-4762. The one I have listed is (751) 394-4762, just need to change the 4 to a 5."
+    ],
+    [
+      "agent",
+      "Thanks, so much.  And if you don't mind, I need to verify your identity with 3 things."
+    ],
+    [
+      "agent",
+      "First, may I have your zip code?"
+    ],
+    [
+      "customer",
+      "Sure! Zip code is 94435."
+    ],
+    [
+      "agent",
+      "Thanks.  Second, may I have your user name?"
+    ],
+    [
+      "customer",
+      "My username is ap028425."
+    ],
+    [
+      "agent",
+      "Great.  Last, may I have your email address?"
+    ],
+    [
+      "customer",
+      "Email address would be ap028425@email.com."
+    ],
+    [
+      "agent",
+      "Great, you're all verified.  I'm changing this for you right now."
+    ],
+    [
+      "customer",
+      "Thanks so much for your help! I really appreciate it."
+    ],
+    [
+      "agent",
+      "Okay, your phone number has been updated."
+    ],
+    [
+      "agent",
+      "Is there anything else I can assist with your today?"
+    ],
+    [
+      "customer",
+      "That's all I need at the moment. Thanks again!"
+    ],
+    [
+      "agent",
+      "You're welcome, have a wonderful rest of the day."
+    ],
+    [
+      "action",
+      "Account has been pulled up for Alessandro Phoenix.."
+    ],
+    [
+      "action",
+      "A reason of (751) 395-4762 has been recorded."
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "action",
+      "Account has been updated with (751) 395-4762."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        4
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi! i would like to change my phone number on my account. it's off by one digit.",
+      "turn_count": 2,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, let me get right on that for you.  may i ask who am i speaking with today?",
+      "turn_count": 3,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        62
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks! my name is alessandro phoenix.",
+      "turn_count": 4,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have the phone number that you currently have listed?",
+      "turn_count": 5,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        32
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my correct phone number is <phone>. the one i have listed is (751) 394-4762, just need to change the 4 to a 5.",
+      "turn_count": 6,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks, so much.  and if you don't mind, i need to verify your identity with 3 things.",
+      "turn_count": 7,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        42
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "first, may i have your zip code?",
+      "turn_count": 8,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        78
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure! zip code is <zip_code>.",
+      "turn_count": 9,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks.  second, may i have your user name?",
+      "turn_count": 10,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        47
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my username is <username>.",
+      "turn_count": 11,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great.  last, may i have your email address?",
+      "turn_count": 12,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        85
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "email address would be <email>.",
+      "turn_count": 13,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, you're all verified.  i'm changing this for you right now.",
+      "turn_count": 14,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        46
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks so much for your help! i really appreciate it.",
+      "turn_count": 15,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, your phone number has been updated.",
+      "turn_count": 16,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        2
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can assist with your today?",
+      "turn_count": 17,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        68
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's all i need at the moment. thanks again!",
+      "turn_count": 18,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome, have a wonderful rest of the day.",
+      "turn_count": 19,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        32
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for alessandro phoenix..",
+      "turn_count": 20,
+      "targets": [
+        "manage_change_phone",
+        "take_action",
+        "pull-up-account",
+        [
+          "david williams"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of <phone> has been recorded.",
+      "turn_count": 21,
+      "targets": [
+        "manage_change_phone",
+        "take_action",
+        "record-reason",
+        [
+          "5 days"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 24,
+      "targets": [
+        "manage_change_phone",
+        "take_action",
+        "verify-identity",
+        [
+          "alessandro phoenix",
+          "n/a",
+          "n/a"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with <phone>.",
+      "turn_count": 25,
+      "targets": [
+        "manage_change_phone",
+        "take_action",
+        "update-account",
+        [
+          "alessandro phoenix"
+        ],
+        -1
+      ]
+    }
+  ]
+}

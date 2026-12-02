@@ -1,0 +1,464 @@
+{
+  "convo_id": 1067,
+  "scenario": {
+    "personal": {
+      "account_id": "h4yvj4qpqc",
+      "customer_name": "joyce wu",
+      "member_level": "guest",
+      "phone": "(848) 694-8322"
+    },
+    "order": {
+      "street_address": "3104 1st ave",
+      "full_address": "3104 1st ave  raleigh, ca 72284",
+      "city": "raleigh",
+      "num_products": "1",
+      "order_id": "6429286405",
+      "products": "[{'brand': 'guess', 'product_type': 'shirt', 'amount': 74, 'image_url': 'images/guess-shirt.jpeg'}]",
+      "shipping_status": "delivered",
+      "state": "ca",
+      "zip_code": "72284"
+    },
+    "product": {
+      "names": [
+        "guess shirt"
+      ],
+      "amounts": [
+        74
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_delivery_time"
+  },
+  "original": [
+    [
+      "customer",
+      "Hi. I needed some help. I want to check the status of my order. I need the delivery time changed."
+    ],
+    [
+      "customer",
+      "The order statement says delivered, but it is not here."
+    ],
+    [
+      "customer",
+      "Hello?"
+    ],
+    [
+      "agent",
+      "Sorry"
+    ],
+    [
+      "agent",
+      "Give me a moment and I can pull up what I need to help you with your issue"
+    ],
+    [
+      "agent",
+      "As you said the order says delivered but it hasn't arrived yes?"
+    ],
+    [
+      "customer",
+      "Yes"
+    ],
+    [
+      "agent",
+      "So first I'm going to have to ask for your full name, if you don't mind"
+    ],
+    [
+      "customer",
+      "Joyce Wu"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joyce Wu."
+    ],
+    [
+      "agent",
+      "Okay so now I need your account ID and Order ID to make sure I can get the specific order"
+    ],
+    [
+      "customer",
+      "Account ID : H4YVJ4QPQC"
+    ],
+    [
+      "customer",
+      "Order ID: 6429286405"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "One moment please"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Are you sure that the account and order ID's are correct?"
+    ],
+    [
+      "customer",
+      "Yes."
+    ],
+    [
+      "customer",
+      "I am not a member. I am a guest."
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joyce Wu."
+    ],
+    [
+      "agent",
+      "Well I'm sorry to say this but there's an issue with our system right now, and it seems we can't pull up orders."
+    ],
+    [
+      "customer",
+      "Okay. Well that is all I really needed help with."
+    ],
+    [
+      "agent",
+      "So I can't help you with this at the moment, but hopefully when things are back online it will go smoothly for you"
+    ],
+    [
+      "customer",
+      "Okay, thank you"
+    ],
+    [
+      "agent",
+      "Have a wonderful day otherwise!"
+    ],
+    [
+      "customer",
+      "You as well"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "hi. i needed some help. i want to check the status of my order. i need the delivery time changed.",
+      "turn_count": 1,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "the order statement says delivered, but it is not here.",
+      "turn_count": 2,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello?",
+      "turn_count": 3,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sorry",
+      "turn_count": 4,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        32
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "give me a moment and i can pull up what i need to help you with your issue",
+      "turn_count": 5,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        90
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "as you said the order says delivered but it hasn't arrived yes?",
+      "turn_count": 6,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 7,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "so first i'm going to have to ask for your full name, if you don't mind",
+      "turn_count": 8,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        96
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "joyce wu",
+      "turn_count": 9,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joyce wu.",
+      "turn_count": 10,
+      "targets": [
+        "status_delivery_time",
+        "take_action",
+        "pull-up-account",
+        [
+          "joyce wu"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay so now i need your account id and order id to make sure i can get the specific order",
+      "turn_count": 11,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        77
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id : <account_id>",
+      "turn_count": 12,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 13,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 16,
+      "targets": [
+        "status_delivery_time",
+        "take_action",
+        "verify-identity",
+        [
+          "joyce wu",
+          "6429286405",
+          "h4yvj4qpqc"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "one moment please",
+      "turn_count": 17,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        40
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 18,
+      "targets": [
+        "status_delivery_time",
+        "take_action",
+        "verify-identity",
+        [
+          "joyce wu",
+          "h4yvj4qpqc",
+          "6429286405"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "are you sure that the account and order id's are correct?",
+      "turn_count": 19,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        26
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes.",
+      "turn_count": 20,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i am not a member. i am a guest.",
+      "turn_count": 21,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joyce wu.",
+      "turn_count": 22,
+      "targets": [
+        "status_delivery_time",
+        "take_action",
+        "pull-up-account",
+        [
+          "joyce wu"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "well i'm sorry to say this but there's an issue with our system right now, and it seems we can't pull up orders.",
+      "turn_count": 23,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        32
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay. well that is all i really needed help with.",
+      "turn_count": 24,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "so i can't help you with this at the moment, but hopefully when things are back online it will go smoothly for you",
+      "turn_count": 25,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        42
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay, thank you",
+      "turn_count": 26,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a wonderful day otherwise!",
+      "turn_count": 27,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        75
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you as well",
+      "turn_count": 28,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

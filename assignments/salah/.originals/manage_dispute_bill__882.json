@@ -1,0 +1,509 @@
+{
+  "convo_id": 882,
+  "scenario": {
+    "personal": {
+      "account_id": "rqt400rthi",
+      "customer_name": "chloe zhang",
+      "member_level": "gold",
+      "phone": "(190) 765-6664"
+    },
+    "order": {
+      "street_address": "9409 1st ave",
+      "full_address": "9409 1st ave  newark, ny 88744",
+      "city": "newark",
+      "num_products": "1",
+      "order_id": "5487184494",
+      "products": "[{'brand': 'guess', 'product_type': 'shirt', 'amount': 64, 'image_url': 'images/guess-shirt.jpeg'}]",
+      "state": "ny",
+      "zip_code": "88744"
+    },
+    "product": {
+      "names": [
+        "guess shirt"
+      ],
+      "amounts": [
+        64
+      ]
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "manage_dispute_bill"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello"
+    ],
+    [
+      "agent",
+      "How can I help you?"
+    ],
+    [
+      "customer",
+      "Hi, I placed an order to buy a shirt but I was charged twice. I want my money returned"
+    ],
+    [
+      "agent",
+      "I will be glad to help you with that."
+    ],
+    [
+      "agent",
+      "Could I have your full name or account id?"
+    ],
+    [
+      "customer",
+      "Name: Chloe Zhang"
+    ],
+    [
+      "customer",
+      "Account ID: RQT400RTHI"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Chloe Zhang."
+    ],
+    [
+      "agent",
+      "Could I have your user name, email, and order id"
+    ],
+    [
+      "customer",
+      "The order id is 5487184494"
+    ],
+    [
+      "customer",
+      "Product: Shirt Amount: $64"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "Ok, how would you like your refund"
+    ],
+    [
+      "agent",
+      "Gift card, added to your account, paper check, or refund to credit card?"
+    ],
+    [
+      "customer",
+      "I would prefer a refund to my credit card"
+    ],
+    [
+      "customer",
+      "Hello"
+    ],
+    [
+      "customer",
+      "Are you there?"
+    ],
+    [
+      "agent",
+      "Yes"
+    ],
+    [
+      "agent",
+      "It will just be a minute."
+    ],
+    [
+      "action",
+      "Details of RQT400RTHI have been entered."
+    ],
+    [
+      "customer",
+      "okay"
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $64."
+    ],
+    [
+      "agent",
+      "A refund has been made back to the credit card on file."
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "That would be all for today. Thanks for the help"
+    ],
+    [
+      "agent",
+      "You are welcome"
+    ],
+    [
+      "agent",
+      "Have a good day"
+    ],
+    [
+      "agent",
+      "Goodbye"
+    ],
+    [
+      "customer",
+      "Bye"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello",
+      "turn_count": 1,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        46
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how can i help you?",
+      "turn_count": 2,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        19
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i placed an order to buy a shirt but i was charged twice. i want my money returned",
+      "turn_count": 3,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i will be glad to help you with that.",
+      "turn_count": 4,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "could i have your full name or account id?",
+      "turn_count": 5,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        59
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "name: chloe zhang",
+      "turn_count": 6,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: <account_id>",
+      "turn_count": 7,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for chloe zhang.",
+      "turn_count": 8,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "pull-up-account",
+        [
+          "chloe zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "could i have your user name, email, and order id",
+      "turn_count": 9,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        25
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "the order id is <order_id>",
+      "turn_count": 10,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "product: shirt amount: $<amount>",
+      "turn_count": 11,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 12,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "validate-purchase",
+        [
+          "n/a",
+          "n/a",
+          "5487184494"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, how would you like your refund",
+      "turn_count": 13,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        46
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "gift card, added to your account, paper check, or refund to credit card?",
+      "turn_count": 14,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        84
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would prefer a refund to my credit card",
+      "turn_count": 15,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello",
+      "turn_count": 16,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "are you there?",
+      "turn_count": 17,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes",
+      "turn_count": 18,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        5
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it will just be a minute.",
+      "turn_count": 19,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        12
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of <account_id> have been entered.",
+      "turn_count": 20,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "enter-details",
+        [
+          "rqt400rthi"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay",
+      "turn_count": 21,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a refund has been made for the amount of $<amount>.",
+      "turn_count": 22,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "offer-refund",
+        [
+          "64"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "a refund has been made back to the credit card on file.",
+      "turn_count": 23,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with?",
+      "turn_count": 24,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        16
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that would be all for today. thanks for the help",
+      "turn_count": 25,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you are welcome",
+      "turn_count": 26,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        32
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a good day",
+      "turn_count": 27,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        50
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "goodbye",
+      "turn_count": 28,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        91
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "bye",
+      "turn_count": 29,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

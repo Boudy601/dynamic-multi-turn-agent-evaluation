@@ -1,0 +1,453 @@
+{
+  "convo_id": 7118,
+  "scenario": {
+    "personal": {
+      "account_id": "tfxlcpjay3",
+      "customer_name": "david williams",
+      "member_level": "gold",
+      "phone": "(407) 107-3789"
+    },
+    "order": {
+      "street_address": "6757 brushwick dr",
+      "full_address": "6757 brushwick dr  san mateo, tx 69064",
+      "city": "san mateo",
+      "order_id": "7603750508",
+      "state": "tx",
+      "zip_code": "69064"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "manage_pay_bill"
+  },
+  "original": [
+    [
+      "agent",
+      "Thank you for contacting AcmeBrands! How can I help you today?"
+    ],
+    [
+      "customer",
+      "Hi"
+    ],
+    [
+      "agent",
+      "Hello."
+    ],
+    [
+      "customer",
+      "I have a premium subscription which I would like to remain active"
+    ],
+    [
+      "agent",
+      "Okay, I can help you with that. Do you just need to pay your subscription bill today?"
+    ],
+    [
+      "customer",
+      "yes please"
+    ],
+    [
+      "agent",
+      "Can you provide me with your name, account ID and recent order ID to pull up your account please?"
+    ],
+    [
+      "customer",
+      "David Williams"
+    ],
+    [
+      "customer",
+      "Account ID: TFXLCPJAY3"
+    ],
+    [
+      "customer",
+      "my recent order ID"
+    ],
+    [
+      "customer",
+      "7603750508"
+    ],
+    [
+      "action",
+      "Account has been pulled up for David Williams."
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Thank you. Our standard subscription is $99 per year. How much would you like to pay today?"
+    ],
+    [
+      "customer",
+      "Would like the annual fee"
+    ],
+    [
+      "agent",
+      "Okay. Do you have a credit card number?"
+    ],
+    [
+      "customer",
+      "Yes I do"
+    ],
+    [
+      "agent",
+      "If you provide me with the number I can apply the renewal to that card, unless you would like me to apply it to the credit card on your account."
+    ],
+    [
+      "customer",
+      "I would prefer the later."
+    ],
+    [
+      "action",
+      "Account has been updated with renew subscription."
+    ],
+    [
+      "agent",
+      "No problem. I've renewed your subscription for the full annual amount of $99 to the credit card we have on file."
+    ],
+    [
+      "customer",
+      "Thanks."
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "No thats all"
+    ],
+    [
+      "agent",
+      "You're welcome. Enjoy the rest of your day!"
+    ],
+    [
+      "customer",
+      "And you too"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "thank you for contacting acmebrands! how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        54
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi",
+      "turn_count": 2,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hello.",
+      "turn_count": 3,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        94
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i have a premium subscription which i would like to remain active",
+      "turn_count": 4,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i can help you with that. do you just need to pay your subscription bill today?",
+      "turn_count": 5,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        8
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes please",
+      "turn_count": 6,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can you provide me with your name, account id and recent order id to pull up your account please?",
+      "turn_count": 7,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        65
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "david williams",
+      "turn_count": 8,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: <account_id>",
+      "turn_count": 9,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my recent order id",
+      "turn_count": 10,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<order_id>",
+      "turn_count": 11,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for david williams.",
+      "turn_count": 12,
+      "targets": [
+        "manage_pay_bill",
+        "take_action",
+        "pull-up-account",
+        [
+          "david williams"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 13,
+      "targets": [
+        "manage_pay_bill",
+        "take_action",
+        "verify-identity",
+        [
+          "david williams",
+          "tfxlcpjay3",
+          "7603750508"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. our standard subscription is $99 per year. how much would you like to pay today?",
+      "turn_count": 14,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        52
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "would like the annual fee",
+      "turn_count": 15,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay. do you have a credit card number?",
+      "turn_count": 16,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes i do",
+      "turn_count": 17,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "if you provide me with the number i can apply the renewal to that card, unless you would like me to apply it to the credit card on your account.",
+      "turn_count": 18,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        2
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would prefer the later.",
+      "turn_count": 19,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with renew subscription.",
+      "turn_count": 20,
+      "targets": [
+        "manage_pay_bill",
+        "take_action",
+        "update-account",
+        [
+          "renew subscription"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem. i've renewed your subscription for the full annual amount of $99 to the credit card we have on file.",
+      "turn_count": 21,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        83
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks.",
+      "turn_count": 22,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with?",
+      "turn_count": 23,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        49
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no thats all",
+      "turn_count": 24,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome. enjoy the rest of your day!",
+      "turn_count": 25,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        49
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "and you too",
+      "turn_count": 26,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

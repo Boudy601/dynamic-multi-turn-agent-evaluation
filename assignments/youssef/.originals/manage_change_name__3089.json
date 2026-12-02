@@ -1,0 +1,316 @@
+{
+  "convo_id": 3089,
+  "scenario": {
+    "personal": {
+      "customer_name": "albert sanders",
+      "member_level": "guest",
+      "password": "7jyb2rn7",
+      "username": "albertsanders017"
+    },
+    "order": {
+      "street_address": "5691 primrose ave",
+      "full_address": "5691 primrose ave  la fayette, wa 11569",
+      "city": "la fayette",
+      "num_products": "1",
+      "products": "[{'brand': 'guess', 'product_type': 'shirt', 'amount': 64, 'image_url': 'images/guess-shirt.jpeg'}]",
+      "state": "wa",
+      "zip_code": "11569"
+    },
+    "product": {
+      "names": [
+        "guess shirt"
+      ],
+      "amounts": [
+        64
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_change_name"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi! How may I help you?"
+    ],
+    [
+      "customer",
+      "Hi.  My name is Albert Sanderson.  I would like to change the name on my account because there is a spelling error.  On the account I am incorrectly listed as \"Albert Sanders.\""
+    ],
+    [
+      "action",
+      "Account has been pulled up for Albert Sanders."
+    ],
+    [
+      "action",
+      "A reason of Albert Sanderson has been recorded."
+    ],
+    [
+      "agent",
+      "Alright! Let's verify that, may I have 3 pieces of information?"
+    ],
+    [
+      "agent",
+      "Zip Code, Phone number and Email?"
+    ],
+    [
+      "customer",
+      "zip code is 11569. I do not have the other information."
+    ],
+    [
+      "customer",
+      "my username is albertsanders017 if that helps."
+    ],
+    [
+      "agent",
+      "Order ID?"
+    ],
+    [
+      "customer",
+      "I do not have that."
+    ],
+    [
+      "agent",
+      "A password?"
+    ],
+    [
+      "customer",
+      "my password is 7jyb2rN7."
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "action",
+      "Account has been updated with  Albert Sanderson."
+    ],
+    [
+      "agent",
+      "The account has had it's name changed. Anything else today?"
+    ],
+    [
+      "customer",
+      "That's it for today.  Thank you."
+    ],
+    [
+      "agent",
+      "Have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi! how may i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        24
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi.  my name is albert sanderson.  i would like to change the name on my account because there is a spelling error.  on the account i am incorrectly listed as \"albert sanders.\"",
+      "turn_count": 2,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for albert sanders.",
+      "turn_count": 3,
+      "targets": [
+        "manage_change_name",
+        "take_action",
+        "pull-up-account",
+        [
+          "albert sanders"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of albert sanderson has been recorded.",
+      "turn_count": 4,
+      "targets": [
+        "manage_change_name",
+        "take_action",
+        "record-reason",
+        [
+          "albert sanderson"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright! let's verify that, may i have 3 pieces of information?",
+      "turn_count": 5,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        82
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "zip code, phone number and email?",
+      "turn_count": 6,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        61
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "zip code is <zip_code>. i do not have the other information.",
+      "turn_count": 7,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my username is <username> if that helps.",
+      "turn_count": 8,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "order id?",
+      "turn_count": 9,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        20
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i do not have that.",
+      "turn_count": 10,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "a password?",
+      "turn_count": 11,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        14
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my password is 7jyb2rn7.",
+      "turn_count": 12,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 13,
+      "targets": [
+        "manage_change_name",
+        "take_action",
+        "verify-identity",
+        [
+          "11569",
+          "albertsanders017",
+          "7jyb2rn7"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with  albert sanderson.",
+      "turn_count": 14,
+      "targets": [
+        "manage_change_name",
+        "take_action",
+        "update-account",
+        [
+          "albert sanderson"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the account has had it's name changed. anything else today?",
+      "turn_count": 15,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        0
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's it for today.  thank you.",
+      "turn_count": 16,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great day!",
+      "turn_count": 17,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        78
+      ]
+    }
+  ]
+}

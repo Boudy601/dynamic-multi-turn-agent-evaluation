@@ -1,0 +1,377 @@
+{
+  "convo_id": 180,
+  "scenario": {
+    "personal": {
+      "account_id": "pr9xrh6nxo",
+      "customer_name": "albert sanders",
+      "member_level": "bronze",
+      "order_id": "any",
+      "phone": "(288) 207-5468"
+    },
+    "order": {
+      "street_address": "2009 2nd ave",
+      "full_address": "2009 2nd ave  baltimore, mi 22210",
+      "city": "baltimore",
+      "state": "mi",
+      "zip_code": "22210"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "status_questions"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I help you?"
+    ],
+    [
+      "customer",
+      "hello"
+    ],
+    [
+      "customer",
+      "yes i wanted to get the status on my subscription"
+    ],
+    [
+      "customer",
+      "Yes can you please tell me the status of my subscription, please"
+    ],
+    [
+      "agent",
+      "Sure, can I please have your full name, account ID and Order ID?"
+    ],
+    [
+      "customer",
+      "Yes, My name is Albert Sanders my account number is PR9XRH6NXO and i don't have the order ID"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Albert Sanders."
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "agent",
+      "Mr. Sanders, your subscription is active and $49 is due tomorrow."
+    ],
+    [
+      "customer",
+      "okay i would like to go ahead an pay that to day"
+    ],
+    [
+      "agent",
+      "Okay, would you like to pay with a credit card?"
+    ],
+    [
+      "customer",
+      "yes please"
+    ],
+    [
+      "agent",
+      "Can I please have your credit card number?"
+    ],
+    [
+      "customer",
+      "1356 2467 0987 5678"
+    ],
+    [
+      "action",
+      "Details of $49 payment have been entered."
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "agent",
+      "Your payment of $49 has been processed and your account is renewed. Here is a link for signing into your account so you can look up your status yourself in the future. Also, just to make sure you have it, your username is asanders1."
+    ],
+    [
+      "customer",
+      "okay thank you so much!"
+    ],
+    [
+      "agent",
+      "You're welcome. Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "no that will be all"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello",
+      "turn_count": 2,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes i wanted to get the status on my subscription",
+      "turn_count": 3,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes can you please tell me the status of my subscription, please",
+      "turn_count": 4,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, can i please have your full name, account id and order id?",
+      "turn_count": 5,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes, my name is albert sanders my account number is pr9xrh6nxo and i don't have the order id",
+      "turn_count": 6,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for albert sanders.",
+      "turn_count": 7,
+      "targets": [
+        "status_questions",
+        null,
+        "pull-up-account",
+        [
+          "albert sanders",
+          "pr9xrh6nxo"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 8,
+      "targets": [
+        "status_questions",
+        null,
+        "verify-identity",
+        [
+          "albert sanders",
+          "pr9xrh6nxo",
+          "n/a"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 9,
+      "targets": [
+        "status_questions",
+        null,
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "mr. sanders, your subscription is active and $49 is due tomorrow.",
+      "turn_count": 10,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay i would like to go ahead an pay that to day",
+      "turn_count": 11,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, would you like to pay with a credit card?",
+      "turn_count": 12,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes please",
+      "turn_count": 13,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i please have your credit card number?",
+      "turn_count": 14,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "1356 2467 0987 5678",
+      "turn_count": 15,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of $49 payment have been entered.",
+      "turn_count": 16,
+      "targets": [
+        "status_questions",
+        null,
+        "enter-details",
+        [
+          "$49"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 17,
+      "targets": [
+        "status_questions",
+        null,
+        "send-link",
+        [
+          "account login"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your payment of $49 has been processed and your account is renewed. here is a link for signing into your account so you can look up your status yourself in the future. also, just to make sure you have it, your username is asanders1.",
+      "turn_count": 18,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay thank you so much!",
+      "turn_count": 19,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome. is there anything else i can help you with?",
+      "turn_count": 20,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that will be all",
+      "turn_count": 21,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T17:53:52+00:00"
+}

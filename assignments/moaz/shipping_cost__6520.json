@@ -1,0 +1,401 @@
+{
+  "convo_id": 6520,
+  "scenario": {
+    "personal": {
+      "account_id": "t8mj3vuhrr",
+      "customer_name": "chloe zhang",
+      "email": "cz672738@email.com",
+      "member_level": "guest",
+      "phone": "(795) 590-1545",
+      "username": "cz672738"
+    },
+    "order": {
+      "street_address": "0190 kennedy st",
+      "full_address": "0190 kennedy st  newark, tx 61152",
+      "city": "newark",
+      "num_products": "1",
+      "order_id": "3857823395",
+      "products": "[{'brand': 'guess', 'product_type': 'jeans', 'amount': 89, 'image_url': 'images/guess-jeans.jpeg'}]",
+      "purchase_date": "2019-10-10",
+      "shipping_status": "delivered",
+      "state": "tx",
+      "zip_code": "61152"
+    },
+    "product": {
+      "names": [
+        "guess jeans"
+      ],
+      "amounts": [
+        89
+      ]
+    },
+    "flow": "shipping_issue",
+    "subflow": "cost"
+  },
+  "original": [
+    [
+      "agent",
+      "Welcome to AcmeBrands. How may I help?"
+    ],
+    [
+      "customer",
+      "It looks like my shipping fee is higher than it should be, and I want to check on that."
+    ],
+    [
+      "agent",
+      "OK. Let me help."
+    ],
+    [
+      "customer",
+      "Thank you."
+    ],
+    [
+      "agent",
+      "What did you want to do about the shipping fee?"
+    ],
+    [
+      "customer",
+      "I'd like a refund. I didn't want or get overnight shipping, but I was charged for it."
+    ],
+    [
+      "agent",
+      "OK."
+    ],
+    [
+      "customer",
+      "Thank you."
+    ],
+    [
+      "agent",
+      "May I have your full name or account ID"
+    ],
+    [
+      "customer",
+      "My name is Chloe Zhang, and my account ID is T8MJ3VUHRR"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Chloe Zhang."
+    ],
+    [
+      "agent",
+      "Thanks, I have pulled up your account"
+    ],
+    [
+      "agent",
+      "May I have your username, email address, and order ID"
+    ],
+    [
+      "customer",
+      "My username is cz672738, email is cz672738@email.com, and order ID is 3857823395"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "Purchase validated"
+    ],
+    [
+      "agent",
+      "What is the shipping status?"
+    ],
+    [
+      "customer",
+      "It's already been delivered."
+    ],
+    [
+      "action",
+      "Shipping status of Delivered has been noted."
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $8."
+    ],
+    [
+      "agent",
+      "I have gone and credited you the shipping fee. Anything else I can help with?"
+    ],
+    [
+      "customer",
+      "That was all, thank you!!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "welcome to acmebrands. how may i help?",
+      "turn_count": 1,
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        22
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it looks like my shipping fee is higher than it should be, and i want to check on that.",
+      "turn_count": 2,
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok. let me help.",
+      "turn_count": 3,
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        2
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you.",
+      "turn_count": 4,
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what did you want to do about the shipping fee?",
+      "turn_count": 5,
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        49
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'd like a refund. i didn't want or get overnight shipping, but i was charged for it.",
+      "turn_count": 6,
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok.",
+      "turn_count": 7,
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        17
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you.",
+      "turn_count": 8,
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your full name or account id",
+      "turn_count": 9,
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        99
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my name is chloe zhang, and my account id is <account_id>",
+      "turn_count": 10,
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for chloe zhang.",
+      "turn_count": 11,
+      "targets": [
+        "cost",
+        "take_action",
+        "pull-up-account",
+        [
+          "chloe zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks, i have pulled up your account",
+      "turn_count": 12,
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        87
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your username, email address, and order id",
+      "turn_count": 13,
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        5
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my username is <username>, email is <email>, and order id is <order_id>",
+      "turn_count": 14,
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 15,
+      "targets": [
+        "cost",
+        "take_action",
+        "validate-purchase",
+        [
+          "cz672738",
+          "cz672738@email.com",
+          "3857823395"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "purchase validated",
+      "turn_count": 16,
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        62
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is the shipping status?",
+      "turn_count": 17,
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        38
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it's already been delivered.",
+      "turn_count": 18,
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of delivered has been noted.",
+      "turn_count": 19,
+      "targets": [
+        "cost",
+        "take_action",
+        "shipping-status",
+        [
+          "delivered"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a refund has been made for the amount of $8.",
+      "turn_count": 20,
+      "targets": [
+        "cost",
+        "take_action",
+        "offer-refund",
+        [
+          "8"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i have gone and credited you the shipping fee. anything else i can help with?",
+      "turn_count": 21,
+      "targets": [
+        "cost",
+        "retrieve_utterance",
+        null,
+        [],
+        31
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that was all, thank you!!",
+      "turn_count": 22,
+      "targets": [
+        "cost",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

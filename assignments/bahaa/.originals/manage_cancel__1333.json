@@ -1,0 +1,514 @@
+{
+  "convo_id": 1333,
+  "scenario": {
+    "personal": {
+      "account_id": "9siu07hmo7",
+      "customer_name": "norman bouchard",
+      "member_level": "gold",
+      "phone": "(150) 411-5214"
+    },
+    "order": {
+      "street_address": "7621 primrose ave",
+      "full_address": "7621 primrose ave  newark, mi 47683",
+      "city": "newark",
+      "num_products": "2",
+      "order_id": "6416384753",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'jacket', 'amount': 84, 'image_url': 'images/calvin_klein-jacket.jpeg'}, {'brand': 'tommy_hilfiger', 'product_type': 'jacket', 'amount': 69, 'image_url': 'images/tommy_hilfiger-jacket.jpeg'}]",
+      "shipping_status": "out for delivery",
+      "state": "mi",
+      "zip_code": "47683"
+    },
+    "product": {
+      "names": [
+        "calvin_klein jacket",
+        "tommy_hilfiger jacket"
+      ],
+      "amounts": [
+        84,
+        69
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_cancel"
+  },
+  "original": [
+    [
+      "customer",
+      "Hi, I need to cancel part of my order"
+    ],
+    [
+      "agent",
+      "Okay, I'd be glad to help. Can I have your name and account number?"
+    ],
+    [
+      "customer",
+      "Norman Bouchard"
+    ],
+    [
+      "customer",
+      " 9SIU07HMO7"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Norman Bouchard."
+    ],
+    [
+      "agent",
+      "Thank you Mr. Bouchard. Can I have your username, email address and order number?"
+    ],
+    [
+      "customer",
+      "Order ID: 6416384753"
+    ],
+    [
+      "customer",
+      "i don't know my username"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "No problem, I was able to successfully locate your account. Did the order already ship?"
+    ],
+    [
+      "customer",
+      "i'm not sure"
+    ],
+    [
+      "customer",
+      "yes, i think so"
+    ],
+    [
+      "action",
+      "Shipping status of 6416384753 has been noted."
+    ],
+    [
+      "customer",
+      "my spouse said there's no way he's wearing anything made by someone named Tommy so I need to cancel that product"
+    ],
+    [
+      "customer",
+      "you still there?"
+    ],
+    [
+      "agent",
+      "I understand."
+    ],
+    [
+      "agent",
+      "What is your membership level?"
+    ],
+    [
+      "customer",
+      "Gold"
+    ],
+    [
+      "action",
+      "Membership level of gold has been noted."
+    ],
+    [
+      "agent",
+      "Okay, which item would you like to return?"
+    ],
+    [
+      "customer",
+      "the Tommy jacket"
+    ],
+    [
+      "agent",
+      "Okay, and how much was it?"
+    ],
+    [
+      "customer",
+      "$69"
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $$69."
+    ],
+    [
+      "customer",
+      "awesome"
+    ],
+    [
+      "agent",
+      "Okay, I've refunded the amount. Please call us back for a return shipping label when you receive your order."
+    ],
+    [
+      "customer",
+      "can do. thank you"
+    ],
+    [
+      "agent",
+      "You're welcome. Is there anything else?"
+    ],
+    [
+      "customer",
+      "no, i'm set."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "hi, i need to cancel part of my order",
+      "turn_count": 1,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i'd be glad to help. can i have your name and account number?",
+      "turn_count": 2,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        36
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "norman bouchard",
+      "turn_count": 3,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": " <account_id>",
+      "turn_count": 4,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for norman bouchard.",
+      "turn_count": 5,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "pull-up-account",
+        [
+          "norman bouchard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you mr. bouchard. can i have your username, email address and order number?",
+      "turn_count": 6,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        15
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 7,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i don't know my username",
+      "turn_count": 8,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 9,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "verify-identity",
+        [
+          "norman bouchard",
+          "9siu07hmo7",
+          "6416384753"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem, i was able to successfully locate your account. did the order already ship?",
+      "turn_count": 10,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        39
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'm not sure",
+      "turn_count": 11,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes, i think so",
+      "turn_count": 12,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of <order_id> has been noted.",
+      "turn_count": 13,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "shipping-status",
+        [
+          "6416384753"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my spouse said there's no way he's wearing anything made by someone named tommy so i need to cancel that product",
+      "turn_count": 14,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you still there?",
+      "turn_count": 15,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i understand.",
+      "turn_count": 16,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        0
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your membership level?",
+      "turn_count": 17,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        27
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "gold",
+      "turn_count": 18,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of gold has been noted.",
+      "turn_count": 19,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "membership",
+        [
+          "gold"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, which item would you like to return?",
+      "turn_count": 20,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        24
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "the tommy jacket",
+      "turn_count": 21,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, and how much was it?",
+      "turn_count": 22,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        8
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "$<amount>",
+      "turn_count": 23,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a refund has been made for the amount of $$<amount>.",
+      "turn_count": 24,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "offer-refund",
+        [
+          "69"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "awesome",
+      "turn_count": 25,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i've refunded the amount. please call us back for a return shipping label when you receive your order.",
+      "turn_count": 26,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        82
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can do. thank you",
+      "turn_count": 27,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome. is there anything else?",
+      "turn_count": 28,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        61
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, i'm set.",
+      "turn_count": 29,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

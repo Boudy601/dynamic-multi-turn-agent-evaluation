@@ -1,0 +1,395 @@
+{
+  "convo_id": 2601,
+  "scenario": {
+    "personal": {
+      "customer_name": "alessandro phoenix",
+      "member_level": "guest",
+      "phone": "(556) 957-8462",
+      "username": "ap081673"
+    },
+    "order": {
+      "street_address": "9317 primrose ave",
+      "full_address": "9317 primrose ave  monterey, ca 33474",
+      "city": "monterey",
+      "num_products": "1",
+      "payment_method": "paypal",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'shirt', 'amount': 84, 'image_url': 'images/michael_kors-shirt.jpeg'}]",
+      "state": "ca",
+      "zip_code": "33474"
+    },
+    "product": {
+      "names": [
+        "michael_kors shirt"
+      ],
+      "amounts": [
+        84
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_payment_method"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, how can I help you"
+    ],
+    [
+      "customer",
+      "Hello"
+    ],
+    [
+      "customer",
+      "I want to change the primary payment method for the account because it is not showing up correctly."
+    ],
+    [
+      "agent",
+      "Okay, sure can I have your name"
+    ],
+    [
+      "agent",
+      "Are you still there?"
+    ],
+    [
+      "customer",
+      "Name: Alessandro Phoenix"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Alessandro Phoenix."
+    ],
+    [
+      "agent",
+      "What is the current payment method you are using?"
+    ],
+    [
+      "customer",
+      "PayPal"
+    ],
+    [
+      "agent",
+      "Okay, I just need to verfiy your idenity. Can you tell me the zip code, telephone nu,ber, and email address for the account."
+    ],
+    [
+      "customer",
+      "Zip code: 33474"
+    ],
+    [
+      "customer",
+      "Phone Number: (556) 957-8462"
+    ],
+    [
+      "customer",
+      "email address: ap081673@email.com"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "And what payment method would you like to change it to?"
+    ],
+    [
+      "customer",
+      "Credit card"
+    ],
+    [
+      "agent",
+      "Okay can i have the number please"
+    ],
+    [
+      "customer",
+      "3489 3920 5884 9243"
+    ],
+    [
+      "action",
+      "Account has been updated with Credit Card 3489392058849243."
+    ],
+    [
+      "agent",
+      "You account has been update with the current payment method, is there anything else I can do for you?"
+    ],
+    [
+      "customer",
+      "No but thank you"
+    ],
+    [
+      "agent",
+      "Thanks for being a customer!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, how can i help you",
+      "turn_count": 1,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello",
+      "turn_count": 2,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i want to change the primary payment method for the account because it is not showing up correctly.",
+      "turn_count": 3,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, sure can i have your name",
+      "turn_count": 4,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        71
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "are you still there?",
+      "turn_count": 5,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        40
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "name: alessandro phoenix",
+      "turn_count": 6,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for alessandro phoenix.",
+      "turn_count": 7,
+      "targets": [
+        "manage_payment_method",
+        "take_action",
+        "pull-up-account",
+        [
+          "alessandro phoenix"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is the current payment method you are using?",
+      "turn_count": 8,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        33
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "paypal",
+      "turn_count": 9,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i just need to verfiy your idenity. can you tell me the zip code, telephone nu,ber, and email address for the account.",
+      "turn_count": 10,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        26
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "zip code: <zip_code>",
+      "turn_count": 11,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "phone number: <phone>",
+      "turn_count": 12,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "email address: <username>@email.com",
+      "turn_count": 13,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 14,
+      "targets": [
+        "manage_payment_method",
+        "take_action",
+        "verify-identity",
+        [
+          "3474",
+          "556-957-8462",
+          "ap081673@email.com"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and what payment method would you like to change it to?",
+      "turn_count": 15,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        92
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "credit card",
+      "turn_count": 16,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay can i have the number please",
+      "turn_count": 17,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        17
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "3489 3920 58<amount> 9243",
+      "turn_count": 18,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with credit card 3489392058<amount>9243.",
+      "turn_count": 19,
+      "targets": [
+        "manage_payment_method",
+        "take_action",
+        "update-account",
+        [
+          "credit card 3489392058849243"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you account has been update with the current payment method, is there anything else i can do for you?",
+      "turn_count": 20,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        7
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no but thank you",
+      "turn_count": 21,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks for being a customer!",
+      "turn_count": 22,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        62
+      ]
+    }
+  ]
+}

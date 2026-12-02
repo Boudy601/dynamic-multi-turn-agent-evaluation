@@ -1,0 +1,366 @@
+{
+  "convo_id": 1493,
+  "scenario": {
+    "personal": {
+      "customer_name": "rodriguez domingo",
+      "member_level": "silver",
+      "password": "1wjaroeo"
+    },
+    "order": {
+      "street_address": "6947 kennedy st",
+      "full_address": "6947 kennedy st  newark, tx 54538",
+      "city": "newark",
+      "num_products": "1",
+      "order_id": "9837118835",
+      "payment_method": "paypal",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'jacket', 'amount': 94, 'image_url': 'images/michael_kors-jacket.jpeg'}]",
+      "state": "tx",
+      "zip_code": "54538"
+    },
+    "product": {
+      "names": [
+        "michael_kors jacket"
+      ],
+      "amounts": [
+        94
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_payment_method"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how may I help you today?"
+    ],
+    [
+      "customer",
+      "Hi, I need to change my payment stuff. When I enter my credit card in, it's not showing up in the usual box."
+    ],
+    [
+      "customer",
+      "Can I just give you a different credit card number?"
+    ],
+    [
+      "agent",
+      "What error message do you get when you put in your credit card number?"
+    ],
+    [
+      "customer",
+      "I can't even remember, I think I know what the issue is. I had an expired card. I have a completely different one, can I just use that?"
+    ],
+    [
+      "agent",
+      "I can certainly help you update the payment method on your account. First, could you please share your full name or Account ID so I can pull up your account?"
+    ],
+    [
+      "customer",
+      "Sure, my full name is Rodriguez Domingo."
+    ],
+    [
+      "action",
+      "Pulled up account for Rodriguez Domingo."
+    ],
+    [
+      "agent",
+      "Thank you. To change your payment method, could you confirm what your current payment method on file is—credit card, debit card, or PayPal?"
+    ],
+    [
+      "customer",
+      "My current payment method on file is PayPal."
+    ],
+    [
+      "action",
+      "Recorded reason with current payment method: paypal."
+    ],
+    [
+      "agent",
+      "Got it. Next, I need to verify your identity. Could you please provide any three of the following: your zip code, telephone number, PIN number, username, password, email address, or the Order ID of a previous purchase?"
+    ],
+    [
+      "customer",
+      "Sure. My zip code is 54538, my password is 1wjaroeo, and my previous Order ID is 9837118835."
+    ],
+    [
+      "action",
+      "Verified identity for Rodriguez Domingo."
+    ],
+    [
+      "agent",
+      "Thank you for verifying your identity. Which new payment method would you like to update your account to—credit card, debit card, or PayPal?"
+    ],
+    [
+      "customer",
+      "I'd like to update it to a credit card."
+    ],
+    [
+      "action",
+      "Updated account payment method to credit card."
+    ],
+    [
+      "agent",
+      "Everything has been updated in the system so your account is now set to credit card. Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "Ok, thanks, I'm good, goodbye."
+    ],
+    [
+      "agent",
+      "Thank you. Have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i need to change my payment stuff. when i enter my credit card in, it's not showing up in the usual box.",
+      "turn_count": 2,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can i just give you a different credit card number?",
+      "turn_count": 3,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what error message do you get when you put in your credit card number?",
+      "turn_count": 4,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i can't even remember, i think i know what the issue is. i had an expired card. i have a completely different one, can i just use that?",
+      "turn_count": 5,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can certainly help you update the payment method on your account. first, could you please share your full name or account id so i can pull up your account?",
+      "turn_count": 6,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure, my full name is rodriguez domingo.",
+      "turn_count": 7,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "pulled up account for rodriguez domingo.",
+      "turn_count": 8,
+      "targets": [
+        "manage_payment_method",
+        null,
+        "pull-up-account",
+        [
+          "rodriguez domingo"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. to change your payment method, could you confirm what your current payment method on file is—credit card, debit card, or paypal?",
+      "turn_count": 9,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my current payment method on file is paypal.",
+      "turn_count": 10,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "recorded reason with current payment method: paypal.",
+      "turn_count": 11,
+      "targets": [
+        "manage_payment_method",
+        null,
+        "record-reason",
+        [
+          "paypal"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "got it. next, i need to verify your identity. could you please provide any three of the following: your zip code, telephone number, pin number, username, password, email address, or the order id of a previous purchase?",
+      "turn_count": 12,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure. my zip code is 54538, my password is 1wjaroeo, and my previous order id is 9837118835.",
+      "turn_count": 13,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "verified identity for rodriguez domingo.",
+      "turn_count": 14,
+      "targets": [
+        "manage_payment_method",
+        null,
+        "verify-identity",
+        [
+          "54538",
+          "1wjaroeo",
+          "9837118835"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for verifying your identity. which new payment method would you like to update your account to—credit card, debit card, or paypal?",
+      "turn_count": 15,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'd like to update it to a credit card.",
+      "turn_count": 16,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "updated account payment method to credit card.",
+      "turn_count": 17,
+      "targets": [
+        "manage_payment_method",
+        null,
+        "update-account",
+        [
+          "credit card"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "everything has been updated in the system so your account is now set to credit card. is there anything else i can help you with today?",
+      "turn_count": 18,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok, thanks, i'm good, goodbye.",
+      "turn_count": 19,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. have a great day!",
+      "turn_count": 20,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-02T10:28:29+00:00"
+}

@@ -1,0 +1,336 @@
+{
+  "convo_id": 3184,
+  "scenario": {
+    "personal": {
+      "customer_name": "david williams",
+      "member_level": "bronze",
+      "phone": "(529) 351-6152",
+      "pin_number": "111496"
+    },
+    "order": {
+      "street_address": "0896 circle drive",
+      "full_address": "0896 circle drive  brighton, tx 85144",
+      "city": "brighton",
+      "state": "tx",
+      "zip_code": "85144"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "account_access",
+    "subflow": "reset_2fa"
+  },
+  "original": [
+    [
+      "customer",
+      "So, I lost my phone and now I can't get into my account because I had enabled 2 factor auth. What should I do?"
+    ],
+    [
+      "customer",
+      "Hello, is anyone there?"
+    ],
+    [
+      "agent",
+      "Yes, I am sorry"
+    ],
+    [
+      "agent",
+      "I can help you with that, can I have your name please"
+    ],
+    [
+      "customer",
+      "Ah, hi!"
+    ],
+    [
+      "customer",
+      "Sure, I'm David Williams"
+    ],
+    [
+      "action",
+      "Account has been pulled up for David Williams."
+    ],
+    [
+      "agent",
+      "Can I have your email address"
+    ],
+    [
+      "customer",
+      "I don't seem to have that written down right now, is there anything else I can give you?"
+    ],
+    [
+      "agent",
+      "Do you have your pin number?"
+    ],
+    [
+      "customer",
+      "Oh, yes, I have that it's 111496"
+    ],
+    [
+      "agent",
+      "What is your mother's maiden name?"
+    ],
+    [
+      "customer",
+      "Uh, I'm not sure what I gave you, maybe Jones"
+    ],
+    [
+      "action",
+      "Details of Jones have been entered."
+    ],
+    [
+      "agent",
+      "I will send a reset code to the email on file."
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "agent",
+      "Is there anything else I can do for you?"
+    ],
+    [
+      "customer",
+      "No, that is everything, thanks!"
+    ],
+    [
+      "agent",
+      "Have a nice daty"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "so, i lost my phone and now i can't get into my account because i had enabled 2 factor auth. what should i do?",
+      "turn_count": 1,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello, is anyone there?",
+      "turn_count": 2,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes, i am sorry",
+      "turn_count": 3,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        37
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can help you with that, can i have your name please",
+      "turn_count": 4,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        17
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ah, hi!",
+      "turn_count": 5,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure, i'm david williams",
+      "turn_count": 6,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for david williams.",
+      "turn_count": 7,
+      "targets": [
+        "reset_2fa",
+        "take_action",
+        "pull-up-account",
+        [
+          "david williams"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i have your email address",
+      "turn_count": 8,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        94
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i don't seem to have that written down right now, is there anything else i can give you?",
+      "turn_count": 9,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you have your pin number?",
+      "turn_count": 10,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        85
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh, yes, i have that it's <pin_number>",
+      "turn_count": 11,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your mother's maiden name?",
+      "turn_count": 12,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        92
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "uh, i'm not sure what i gave you, maybe jones",
+      "turn_count": 13,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of jones have been entered.",
+      "turn_count": 14,
+      "targets": [
+        "reset_2fa",
+        "take_action",
+        "enter-details",
+        [
+          "jones"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i will send a reset code to the email on file.",
+      "turn_count": 15,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        5
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 16,
+      "targets": [
+        "reset_2fa",
+        "take_action",
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can do for you?",
+      "turn_count": 17,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        39
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that is everything, thanks!",
+      "turn_count": 18,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a nice daty",
+      "turn_count": 19,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        85
+      ]
+    }
+  ]
+}

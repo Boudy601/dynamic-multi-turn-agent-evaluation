@@ -1,0 +1,399 @@
+{
+  "convo_id": 3107,
+  "scenario": {
+    "personal": {
+      "customer_name": "norman bouchard",
+      "email": "nb608477@email.com",
+      "member_level": "gold",
+      "password": "ictfavkg",
+      "pin_number": "710475",
+      "username": "nb608477"
+    },
+    "order": {
+      "street_address": "4830 brushwick dr",
+      "full_address": "4830 brushwick dr  newark, mi 10965",
+      "city": "newark",
+      "num_products": "1",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'jacket', 'amount': 94, 'image_url': 'images/calvin_klein-jacket.jpeg'}]",
+      "state": "mi",
+      "zip_code": "10965"
+    },
+    "product": {
+      "names": [
+        "calvin_klein jacket"
+      ],
+      "amounts": [
+        94
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_change_name"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello! Thank you for choosing AcmeBrands. How may I assist you?"
+    ],
+    [
+      "customer",
+      "Hi! My name is Norman Bouchard and I want to change the name on the account because it is currently spelled incorrectly!"
+    ],
+    [
+      "agent",
+      "Sure thing Norman, glad to assist you. One moment!"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Norman Bouchard."
+    ],
+    [
+      "agent",
+      "What is the current, incorrect spelling on the account?"
+    ],
+    [
+      "customer",
+      "So on my end, I see my last name being spelled with a double A. My last name only has one A as in Bouchard."
+    ],
+    [
+      "customer",
+      "Could you maybe just remove the extra A? I'd greatly appreciate it!"
+    ],
+    [
+      "agent",
+      "Sure thing! So it's presently misspelled as Norman Bouchaard?"
+    ],
+    [
+      "customer",
+      "Yes!"
+    ],
+    [
+      "action",
+      "A reason of Norman Bouchaard has been recorded."
+    ],
+    [
+      "agent",
+      "May I ask you to provide some information to verify your identity, please? I'll need any 3 of the following: Zip Code, Phone Number, PIN, Username, Password, Email Address, or the Order ID of a previous purchase."
+    ],
+    [
+      "customer",
+      "Yes of course. My Address is 4830 Brushwick Dr Newark, MI with a Zip Code of 10965. The email associated with my account is nb608477@email.com."
+    ],
+    [
+      "agent",
+      "Great! I just need one more piece of verifying information, please."
+    ],
+    [
+      "customer",
+      "Oh ok. My username is nb608477."
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Perfect. And to confirm, the correct spelling of your name is Norman Bouchard?"
+    ],
+    [
+      "customer",
+      "Yes that is correct!"
+    ],
+    [
+      "customer",
+      "Thanks!"
+    ],
+    [
+      "action",
+      "Account has been updated with Norman Bouchard."
+    ],
+    [
+      "agent",
+      "All set! Is there anything more I may help you with today?"
+    ],
+    [
+      "customer",
+      "No that's all I need help with! Thank you so much for your help!"
+    ],
+    [
+      "agent",
+      "Thank you so much for contacting AcmeBrands customer service. Take care!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello! thank you for choosing acmebrands. how may i assist you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi! my name is norman bouchard and i want to change the name on the account because it is currently spelled incorrectly!",
+      "turn_count": 2,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure thing norman, glad to assist you. one moment!",
+      "turn_count": 3,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for norman bouchard.",
+      "turn_count": 4,
+      "targets": [
+        "manage_change_name",
+        null,
+        "pull-up-account",
+        [
+          "norman bouchard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is the current, incorrect spelling on the account?",
+      "turn_count": 5,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "so on my end, i see my last name being spelled with a double a. my last name only has one a as in bouchard.",
+      "turn_count": 6,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "could you maybe just remove the extra a? i'd greatly appreciate it!",
+      "turn_count": 7,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure thing! so it's presently misspelled as norman bouchaard?",
+      "turn_count": 8,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes!",
+      "turn_count": 9,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of norman bouchaard has been recorded.",
+      "turn_count": 10,
+      "targets": [
+        "manage_change_name",
+        null,
+        "record-reason",
+        [
+          "norman bouchaard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i ask you to provide some information to verify your identity, please? i'll need any 3 of the following: zip code, phone number, pin, username, password, email address, or the order id of a previous purchase.",
+      "turn_count": 11,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes of course. my address is 4830 brushwick dr newark, mi with a zip code of 10965. the email associated with my account is nb608477@email.com.",
+      "turn_count": 12,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great! i just need one more piece of verifying information, please.",
+      "turn_count": 13,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh ok. my username is nb608477.",
+      "turn_count": 14,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 15,
+      "targets": [
+        "manage_change_name",
+        null,
+        "verify-identity",
+        [
+          "10965",
+          "nb608477@email.com",
+          "nb608477"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "perfect. and to confirm, the correct spelling of your name is norman bouchard?",
+      "turn_count": 16,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes that is correct!",
+      "turn_count": 17,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks!",
+      "turn_count": 18,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with norman bouchard.",
+      "turn_count": 19,
+      "targets": [
+        "manage_change_name",
+        null,
+        "update-account",
+        [
+          "norman bouchard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "all set! is there anything more i may help you with today?",
+      "turn_count": 20,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that's all i need help with! thank you so much for your help!",
+      "turn_count": 21,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you so much for contacting acmebrands customer service. take care!",
+      "turn_count": 22,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-02T09:43:33+00:00"
+}

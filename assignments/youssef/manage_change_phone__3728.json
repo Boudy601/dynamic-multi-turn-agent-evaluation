@@ -1,0 +1,400 @@
+{
+  "convo_id": 3728,
+  "scenario": {
+    "personal": {
+      "customer_name": "chloe zhang",
+      "email": "chloez08@email.com",
+      "member_level": "gold",
+      "password": "asco6yxp",
+      "phone": "(009) 546-4058",
+      "pin_number": "282653",
+      "username": "chloez08"
+    },
+    "order": {
+      "street_address": "9158 2nd ave",
+      "full_address": "9158 2nd ave  san lima, ca 72806",
+      "city": "san lima",
+      "num_products": "1",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'jacket', 'amount': 74, 'image_url': 'images/michael_kors-jacket.jpeg'}]",
+      "state": "ca",
+      "zip_code": "72806"
+    },
+    "product": {
+      "names": [
+        "michael_kors jacket"
+      ],
+      "amounts": [
+        74
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_change_phone"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, how can I assist you today?"
+    ],
+    [
+      "customer",
+      "Hello I think the phone number on my account is incorrect"
+    ],
+    [
+      "agent",
+      "Okay, what's your full name?"
+    ],
+    [
+      "customer",
+      "Chloe Zhang"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Chloe Zhang."
+    ],
+    [
+      "agent",
+      "To change the phone number, can you provide your current phone number in (XXX) XXX-XXXX format?"
+    ],
+    [
+      "customer",
+      "(009) 546-4058"
+    ],
+    [
+      "action",
+      "Reason has been recorded for (009) 546-4058."
+    ],
+    [
+      "agent",
+      "Thank you. To verify your identity, can you provide three of the following: your username, zip code, email address, PIN number, password, or an order ID from a previous purchase?"
+    ],
+    [
+      "customer",
+      "I don't have an order ID, but my username is chloez08 and my zip code is 72806"
+    ],
+    [
+      "agent",
+      "Can I also have your email address?"
+    ],
+    [
+      "customer",
+      "chloez08@email.com"
+    ],
+    [
+      "action",
+      "Identity has been verified."
+    ],
+    [
+      "agent",
+      "Okay, I've verified your identity. What is the new phone number you would like on your account? Please provide it in (XXX) XXX-XXXX format."
+    ],
+    [
+      "customer",
+      "(415) 890-1234"
+    ],
+    [
+      "action",
+      "Account has been updated with phone number (415) 890-1234."
+    ],
+    [
+      "agent",
+      "Okay, everything has been updated in the system."
+    ],
+    [
+      "customer",
+      "ok thank you"
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "nope, that is all I needed"
+    ],
+    [
+      "customer",
+      "thanks"
+    ],
+    [
+      "agent",
+      "You're welcome, have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, how can i assist you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello i think the phone number on my account is incorrect",
+      "turn_count": 2,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, what's your full name?",
+      "turn_count": 3,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "chloe zhang",
+      "turn_count": 4,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for chloe zhang.",
+      "turn_count": 5,
+      "targets": [
+        "manage_change_phone",
+        null,
+        "pull-up-account",
+        [
+          "chloe zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "to change the phone number, can you provide your current phone number in (xxx) xxx-xxxx format?",
+      "turn_count": 6,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "(009) 546-4058",
+      "turn_count": 7,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "reason has been recorded for (009) 546-4058.",
+      "turn_count": 8,
+      "targets": [
+        "manage_change_phone",
+        null,
+        "record-reason",
+        [
+          "(009) 546-4058"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. to verify your identity, can you provide three of the following: your username, zip code, email address, pin number, password, or an order id from a previous purchase?",
+      "turn_count": 9,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i don't have an order id, but my username is chloez08 and my zip code is 72806",
+      "turn_count": 10,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i also have your email address?",
+      "turn_count": 11,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "chloez08@email.com",
+      "turn_count": 12,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity has been verified.",
+      "turn_count": 13,
+      "targets": [
+        "manage_change_phone",
+        null,
+        "verify-identity",
+        [
+          "72806",
+          "chloez08",
+          "chloez08@email.com"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i've verified your identity. what is the new phone number you would like on your account? please provide it in (xxx) xxx-xxxx format.",
+      "turn_count": 14,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "(415) 890-1234",
+      "turn_count": 15,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with phone number (415) 890-1234.",
+      "turn_count": 16,
+      "targets": [
+        "manage_change_phone",
+        null,
+        "update-account",
+        [
+          "(415) 890-1234"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, everything has been updated in the system.",
+      "turn_count": 17,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok thank you",
+      "turn_count": 18,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with?",
+      "turn_count": 19,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "nope, that is all i needed",
+      "turn_count": 20,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks",
+      "turn_count": 21,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome, have a great day!",
+      "turn_count": 22,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-02T10:08:12+00:00"
+}

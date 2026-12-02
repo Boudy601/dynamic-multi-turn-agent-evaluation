@@ -1,0 +1,462 @@
+{
+  "convo_id": 10567,
+  "scenario": {
+    "personal": {
+      "account_id": "njyc4jf719",
+      "customer_name": "sanya afzal",
+      "member_level": "gold",
+      "phone": "(659) 416-1084"
+    },
+    "order": {
+      "street_address": "4045 woodshore st",
+      "full_address": "4045 woodshore st  newark, ca 29495",
+      "city": "newark",
+      "num_products": "1",
+      "order_id": "4187748569",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'shirt', 'amount': 59, 'image_url': 'images/calvin_klein-shirt.jpeg'}]",
+      "state": "ca",
+      "zip_code": "29495"
+    },
+    "product": {
+      "names": [
+        "calvin_klein shirt"
+      ],
+      "amounts": [
+        59
+      ]
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "manage_dispute_bill"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, how may I help you today?"
+    ],
+    [
+      "customer",
+      "Hi, I have a premium subscription question"
+    ],
+    [
+      "agent",
+      "Ok, what is your question?"
+    ],
+    [
+      "customer",
+      "I got charged twice for my subscription, what is going on?"
+    ],
+    [
+      "agent",
+      "Sure, can I get your full name to get started?"
+    ],
+    [
+      "customer",
+      "Sanya Afzal"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Sanya Afzal."
+    ],
+    [
+      "agent",
+      "Hi Sanya, I will also need your account iD and an order ID"
+    ],
+    [
+      "customer",
+      "Account ID: NJYC4JF719"
+    ],
+    [
+      "customer",
+      "Order ID: 4187748569"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Great, that worked out nicely"
+    ],
+    [
+      "agent",
+      "So what member level are you? This changes what I can do"
+    ],
+    [
+      "customer",
+      "Gold"
+    ],
+    [
+      "action",
+      "Membership privileges checked for Gold."
+    ],
+    [
+      "agent",
+      "OK, that should make things easier"
+    ],
+    [
+      "agent",
+      "and how much is your overcharge for?"
+    ],
+    [
+      "customer",
+      "Not sure, it was just charged twice"
+    ],
+    [
+      "agent",
+      "OK, the normal amount is $99"
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $99."
+    ],
+    [
+      "customer",
+      "Oh great!  Is that all?"
+    ],
+    [
+      "agent",
+      "Yes, as a gold customer we generally just give gold members what they want. Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "wonderful, that's it then"
+    ],
+    [
+      "agent",
+      "ok, thank you for shopping at AcmeBrands"
+    ],
+    [
+      "agent",
+      "I'm glad I could help you today"
+    ],
+    [
+      "customer",
+      "Yes, thank you"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i have a premium subscription question",
+      "turn_count": 2,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, what is your question?",
+      "turn_count": 3,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i got charged twice for my subscription, what is going on?",
+      "turn_count": 4,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, can i get your full name to get started?",
+      "turn_count": 5,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sanya afzal",
+      "turn_count": 6,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for sanya afzal.",
+      "turn_count": 7,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        "pull-up-account",
+        [
+          "sanya afzal"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hi sanya, i will also need your account id and an order id",
+      "turn_count": 8,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: njyc4jf719",
+      "turn_count": 9,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: 4187748569",
+      "turn_count": 10,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 11,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        "verify-identity",
+        [
+          "sanya afzal",
+          "njyc4jf719",
+          "4187748569"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, that worked out nicely",
+      "turn_count": 12,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "so what member level are you? this changes what i can do",
+      "turn_count": 13,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "gold",
+      "turn_count": 14,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership privileges checked for gold.",
+      "turn_count": 15,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        "membership-privileges",
+        [
+          "gold"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, that should make things easier",
+      "turn_count": 16,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and how much is your overcharge for?",
+      "turn_count": 17,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "not sure, it was just charged twice",
+      "turn_count": 18,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, the normal amount is $99",
+      "turn_count": 19,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a refund has been made for the amount of $99.",
+      "turn_count": 20,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        "offer-refund",
+        [
+          "99"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh great!  is that all?",
+      "turn_count": 21,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes, as a gold customer we generally just give gold members what they want. is there anything else i can help you with today?",
+      "turn_count": 22,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "wonderful, that's it then",
+      "turn_count": 23,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, thank you for shopping at acmebrands",
+      "turn_count": 24,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'm glad i could help you today",
+      "turn_count": 25,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes, thank you",
+      "turn_count": 26,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T20:24:30+00:00"
+}

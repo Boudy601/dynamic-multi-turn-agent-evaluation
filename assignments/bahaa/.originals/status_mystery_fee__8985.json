@@ -1,0 +1,380 @@
+{
+  "convo_id": 8985,
+  "scenario": {
+    "personal": {
+      "account_id": "qsivpo9mfo",
+      "customer_name": "david williams",
+      "member_level": "bronze",
+      "phone": "(079) 581-1287"
+    },
+    "order": {
+      "street_address": "1779 woodshore st",
+      "full_address": "1779 woodshore st  jacksonville, ca 25136",
+      "city": "jacksonville",
+      "num_products": "1",
+      "order_id": "8058366065",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'jeans', 'amount': 99, 'image_url': 'images/tommy_hilfiger-jeans.jpeg'}]",
+      "shipping_status": "delivered",
+      "state": "ca",
+      "zip_code": "25136"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger jeans"
+      ],
+      "amounts": [
+        99
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_mystery_fee"
+  },
+  "original": [
+    [
+      "agent",
+      "How can I help you?"
+    ],
+    [
+      "customer",
+      "Hello, I want to check a status of my order - it seems like there was a random extra fee added without an explanation."
+    ],
+    [
+      "agent",
+      "Sorry about that, can I have your name to pull up your account?"
+    ],
+    [
+      "customer",
+      "My name is David Williams"
+    ],
+    [
+      "action",
+      "Account has been pulled up for David Williams."
+    ],
+    [
+      "agent",
+      "To verify your identity, can I have your account and order ID?"
+    ],
+    [
+      "customer",
+      "My account ID is QSIVPO9MFO. My order ID is 8058366065"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "Thanks, I was able to verify your identity. Can I have your membership level?"
+    ],
+    [
+      "customer",
+      "I am bronze level"
+    ],
+    [
+      "action",
+      "Membership level of bronze has been noted."
+    ],
+    [
+      "agent",
+      "Mr. Williams, our system is showing you made an error. I apologize but I'm able to make any changes."
+    ],
+    [
+      "customer",
+      "What error was on my part?"
+    ],
+    [
+      "agent",
+      "The extra fee. Do you know what this fee was for and how much?"
+    ],
+    [
+      "customer",
+      "The fee was $10. Like I said, there was no explanation for it, that's why I'm reaching out."
+    ],
+    [
+      "agent",
+      "Yes, I understand. At the bronze level there isn't anything I can do to remove this fee."
+    ],
+    [
+      "customer",
+      "Okay."
+    ],
+    [
+      "agent",
+      "Is there anything else?"
+    ],
+    [
+      "customer",
+      "No, that's it. Just for future reference they should explain why they charge people random fees."
+    ],
+    [
+      "agent",
+      "Sorry about that, wish I could do more. Have a good day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        25
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello, i want to check a status of my order - it seems like there was a random extra fee added without an explanation.",
+      "turn_count": 2,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sorry about that, can i have your name to pull up your account?",
+      "turn_count": 3,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        11
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my name is david williams",
+      "turn_count": 4,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for david williams.",
+      "turn_count": 5,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "pull-up-account",
+        [
+          "david williams"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "to verify your identity, can i have your account and order id?",
+      "turn_count": 6,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        59
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my account id is <account_id>. my order id is <order_id>",
+      "turn_count": 7,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 8,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "verify-identity",
+        [
+          "david williams",
+          "qsivpo9mfo",
+          "8058366065"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 9,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks, i was able to verify your identity. can i have your membership level?",
+      "turn_count": 10,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        35
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i am bronze level",
+      "turn_count": 11,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of bronze has been noted.",
+      "turn_count": 12,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "membership",
+        [
+          "bronze"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "mr. williams, our system is showing you made an error. i apologize but i'm able to make any changes.",
+      "turn_count": 13,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "what error was on my part?",
+      "turn_count": 14,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the extra fee. do you know what this fee was for and how much?",
+      "turn_count": 15,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        48
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "the fee was $10. like i said, there was no explanation for it, that's why i'm reaching out.",
+      "turn_count": 16,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes, i understand. at the bronze level there isn't anything i can do to remove this fee.",
+      "turn_count": 17,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        20
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay.",
+      "turn_count": 18,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else?",
+      "turn_count": 19,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        95
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that's it. just for future reference they should explain why they charge people random fees.",
+      "turn_count": 20,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sorry about that, wish i could do more. have a good day.",
+      "turn_count": 21,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        37
+      ]
+    }
+  ]
+}

@@ -1,0 +1,416 @@
+{
+  "convo_id": 7994,
+  "scenario": {
+    "personal": {
+      "account_id": "ym5kt82phi",
+      "customer_name": "rodriguez domingo",
+      "member_level": "silver",
+      "phone": "(160) 781-3926"
+    },
+    "order": {
+      "street_address": "1743 circle drive",
+      "full_address": "1743 circle drive  newark, tx 4904",
+      "city": "newark",
+      "num_products": "1",
+      "order_id": "3234772200",
+      "payment_method": "credit card",
+      "products": "[{'brand': 'guess', 'product_type': 'jeans', 'amount': 84, 'image_url': 'images/guess-jeans.jpeg'}]",
+      "shipping_status": "delivered",
+      "state": "tx",
+      "zip_code": "4904"
+    },
+    "product": {
+      "names": [
+        "guess jeans"
+      ],
+      "amounts": [
+        84
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_payment_method"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi! How can I help you today?"
+    ],
+    [
+      "customer",
+      "would like to check the status of my order since the payment method seems to be wrong"
+    ],
+    [
+      "agent",
+      "I see, what is your full name or account ID?"
+    ],
+    [
+      "customer",
+      "Rodriguez Domingo. YM5KT82PHI"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Rodriguez Domingo."
+    ],
+    [
+      "agent",
+      "Great, what is the order ID?"
+    ],
+    [
+      "customer",
+      "3234772200"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Has the item shipped? What's the status?"
+    ],
+    [
+      "customer",
+      "delivered"
+    ],
+    [
+      "action",
+      "Shipping status has been recorded as delivered."
+    ],
+    [
+      "agent",
+      "Unfortunately, since it is already delivered, this payment change only applies to future orders. Would you still like to change the payment method?"
+    ],
+    [
+      "customer",
+      "ok"
+    ],
+    [
+      "agent",
+      "So, what is the payment method you want it changed to?"
+    ],
+    [
+      "customer",
+      "to the one on my account"
+    ],
+    [
+      "agent",
+      "Valid options are debit, credit, or paypal."
+    ],
+    [
+      "customer",
+      "can the one on my account be used? if not i would use credit"
+    ],
+    [
+      "agent",
+      "Unfortunately I can't see what is there already, but I will change it to credit."
+    ],
+    [
+      "customer",
+      "ok"
+    ],
+    [
+      "action",
+      "Order has been updated with credit card."
+    ],
+    [
+      "agent",
+      "All done! Is there anything else I can do for you today?"
+    ],
+    [
+      "customer",
+      "that is all"
+    ],
+    [
+      "agent",
+      "Great, have a good day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi! how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "would like to check the status of my order since the payment method seems to be wrong",
+      "turn_count": 2,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i see, what is your full name or account id?",
+      "turn_count": 3,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "rodriguez domingo. ym5kt82phi",
+      "turn_count": 4,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for rodriguez domingo.",
+      "turn_count": 5,
+      "targets": [
+        "status_payment_method",
+        null,
+        "pull-up-account",
+        [
+          "rodriguez domingo"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, what is the order id?",
+      "turn_count": 6,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "3234772200",
+      "turn_count": 7,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 8,
+      "targets": [
+        "status_payment_method",
+        null,
+        "verify-identity",
+        [
+          "rodriguez domingo",
+          "ym5kt82phi",
+          "3234772200"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "has the item shipped? what's the status?",
+      "turn_count": 9,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "delivered",
+      "turn_count": 10,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status has been recorded as delivered.",
+      "turn_count": 11,
+      "targets": [
+        "status_payment_method",
+        null,
+        "shipping-status",
+        [
+          "delivered"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "unfortunately, since it is already delivered, this payment change only applies to future orders. would you still like to change the payment method?",
+      "turn_count": 12,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok",
+      "turn_count": 13,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "so, what is the payment method you want it changed to?",
+      "turn_count": 14,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "to the one on my account",
+      "turn_count": 15,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "valid options are debit, credit, or paypal.",
+      "turn_count": 16,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can the one on my account be used? if not i would use credit",
+      "turn_count": 17,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "unfortunately i can't see what is there already, but i will change it to credit.",
+      "turn_count": 18,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok",
+      "turn_count": 19,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with credit card.",
+      "turn_count": 20,
+      "targets": [
+        "status_payment_method",
+        null,
+        "update-order",
+        [
+          "credit card"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "all done! is there anything else i can do for you today?",
+      "turn_count": 21,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that is all",
+      "turn_count": 22,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, have a good day!",
+      "turn_count": 23,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T16:01:30+00:00"
+}

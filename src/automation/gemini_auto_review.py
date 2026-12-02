@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Automate SOP review and repair using Gemini Web via Botasaurus."""
+"""Automate SOP review and repair using Gemini Web or Muse Web via Botasaurus."""
 
 from __future__ import annotations
 
@@ -20,9 +20,13 @@ from typing import Any, Mapping, Sequence
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
+SUPPORTED_BACKENDS = ("gemini", "muse")
+DEFAULT_BACKEND = "gemini"
 DEFAULT_SERVER_URL = "http://127.0.0.1:8000"
 DEFAULT_GEMINI_URL = "https://gemini.google.com/app"
+DEFAULT_MUSE_URL = "https://muse.ai/thread/new"
 DEFAULT_PROFILE = "gemini_reviewer"
+DEFAULT_MUSE_PROFILE = "muse_reviewer"
 DEFAULT_MODEL_NAME = "Neon"
 DEFAULT_THINKING_EFFORT = "Low"
 DEFAULT_AUTO_ADD_COUNT = 5
@@ -227,14 +231,14 @@ def extract_summary_reason(raw_text: str) -> str:
 
 
 def parse_gemini_response(
-    raw_text: str, code_blocks: Sequence[str] = ()
+    raw_text: str, code_blocks: Sequence[str] = (), model_label: str = "Gemini"
 ) -> ParsedResponse:
     messages = extract_corrected_messages(raw_text, code_blocks)
     summary = extract_summary_reason(raw_text)
 
     if messages is not None:
         if not summary:
-            summary = "Edited by Gemini due to SOP violation."
+            summary = f"Edited by {model_label} due to SOP violation."
         return ParsedResponse(
             outcome="edited",
             summary=summary,
@@ -262,6 +266,9 @@ def parse_gemini_response(
         messages=None,
         raw_text=raw_text,
     )
+
+
+parse_model_response = parse_gemini_response
 
 
 class ReviewServerClient:
@@ -338,19 +345,39 @@ class ReviewServerClient:
         return self._request_json("/api/review", body)
 
 
-_FIND_INPUT_JS = """
-const selectors = [
+_INPUT_SELECTORS_JS = """
+const _inputSelectors = [
   'rich-textarea div[contenteditable="true"]',
   'div.ql-editor[contenteditable="true"]',
+  'div[data-lexical-editor="true"][contenteditable="true"]',
   'div[contenteditable="true"][role="textbox"]',
+  'div[contenteditable="true"]',
   'textarea[aria-label*="prompt" i]',
+  'textarea[aria-label*="message" i]',
+  'textarea[placeholder]',
   'textarea'
 ];
-for (const sel of selectors) {
-  const el = document.querySelector(sel);
-  if (el && el.offsetParent !== null) return true;
-}
-return false;
+const _isInputVisible = el => {
+  if (!el || !el.isConnected) return false;
+  const style = window.getComputedStyle(el);
+  if (style.display === 'none' || style.visibility === 'hidden') return false;
+  const rect = el.getBoundingClientRect();
+  return rect.width > 0 && rect.height > 0;
+};
+const _findVisibleInput = () => {
+  for (const sel of _inputSelectors) {
+    for (const el of document.querySelectorAll(sel)) {
+      if (_isInputVisible(el) && !el.disabled && el.getAttribute('aria-disabled') !== 'true') {
+        return el;
+      }
+    }
+  }
+  return null;
+};
+"""
+
+_FIND_INPUT_JS = _INPUT_SELECTORS_JS + """
+return Boolean(_findVisibleInput());
 """
 
 _NEEDS_SIGNIN_JS = """
@@ -364,28 +391,25 @@ const signIn = Array.from(document.querySelectorAll('a, button')).find(el => {
 return Boolean(signIn);
 """
 
-_SET_PROMPT_JS = """
+_SET_PROMPT_JS = _INPUT_SELECTORS_JS + """
 const bytes = Uint8Array.from(atob(args.b64), c => c.charCodeAt(0));
 const promptText = new TextDecoder('utf-8').decode(bytes);
-const selectors = [
-  'rich-textarea div[contenteditable="true"]',
-  'div.ql-editor[contenteditable="true"]',
-  'div[contenteditable="true"][role="textbox"]',
-  'textarea[aria-label*="prompt" i]',
-  'textarea'
-];
-let el = null;
-for (const sel of selectors) {
-  const cand = document.querySelector(sel);
-  if (cand && cand.offsetParent !== null) { el = cand; break; }
-}
+const el = _findVisibleInput();
 if (!el) return { ok: false, error: 'Prompt input element not found' };
 el.focus();
 if (el.tagName === 'TEXTAREA' || el.tagName === 'INPUT') {
-  el.value = promptText;
-  el.dispatchEvent(new Event('input', { bubbles: true }));
+  const proto = el.tagName === 'TEXTAREA'
+    ? window.HTMLTextAreaElement.prototype
+    : window.HTMLInputElement.prototype;
+  const nativeSetter = Object.getOwnPropertyDescriptor(proto, 'value')?.set;
+  if (nativeSetter) {
+    nativeSetter.call(el, promptText);
+  } else {
+    el.value = promptText;
+  }
+  el.dispatchEvent(new InputEvent('input', { bubbles: true, inputType: 'insertText', data: promptText }));
   el.dispatchEvent(new Event('change', { bubbles: true }));
-  return { ok: true, method: 'value' };
+  return { ok: true, method: nativeSetter ? 'nativeSetter' : 'value' };
 }
 try {
   const range = document.createRange();
@@ -394,8 +418,21 @@ try {
   sel.removeAllRanges();
   sel.addRange(range);
   const inserted = document.execCommand('insertText', false, promptText);
-  if (inserted && (el.innerText || '').trim().length > 0) {
+  if (inserted && (el.innerText || el.textContent || '').trim().length > 0) {
     return { ok: true, method: 'execCommand' };
+  }
+} catch (_) {}
+try {
+  const dt = new DataTransfer();
+  dt.setData('text/plain', promptText);
+  const pasteEvt = new ClipboardEvent('paste', {
+    bubbles: true,
+    cancelable: true,
+    clipboardData: dt
+  });
+  el.dispatchEvent(pasteEvt);
+  if ((el.innerText || el.textContent || '').trim().length > 0) {
+    return { ok: true, method: 'pasteEvent' };
   }
 } catch (_) {}
 el.textContent = promptText;
@@ -403,24 +440,13 @@ el.dispatchEvent(new InputEvent('input', { bubbles: true, inputType: 'insertText
 return { ok: true, method: 'textContent' };
 """
 
-_HAS_INPUT_TEXT_JS = """
-const selectors = [
-  'rich-textarea div[contenteditable="true"]',
-  'div.ql-editor[contenteditable="true"]',
-  'div[contenteditable="true"][role="textbox"]',
-  'textarea[aria-label*="prompt" i]',
-  'textarea'
-];
-for (const sel of selectors) {
-  const el = document.querySelector(sel);
-  if (el && el.offsetParent !== null) {
-    const val = (el.tagName === 'TEXTAREA' || el.tagName === 'INPUT')
-      ? (el.value || '')
-      : (el.innerText || el.textContent || '');
-    return val.trim().length > 0;
-  }
-}
-return false;
+_HAS_INPUT_TEXT_JS = _INPUT_SELECTORS_JS + """
+const el = _findVisibleInput();
+if (!el) return false;
+const val = (el.tagName === 'TEXTAREA' || el.tagName === 'INPUT')
+  ? (el.value || '')
+  : (el.innerText || el.textContent || '');
+return val.trim().length > 0;
 """
 
 _IS_CLEAN_NEW_CHAT_JS = """
@@ -757,6 +783,604 @@ return true;
 """
 
 
+_MUSE_SHARED_JS = _INPUT_SELECTORS_JS + """
+const _isVis = el => {
+  if (!el || !el.isConnected) return false;
+  const style = window.getComputedStyle(el);
+  if (style.display === 'none' || style.visibility === 'hidden' || style.opacity === '0') {
+    return false;
+  }
+  const rect = el.getBoundingClientRect();
+  return rect.width > 0 && rect.height > 0;
+};
+const _isInDomBox = el => {
+  if (!el || !el.isConnected) return false;
+  const style = window.getComputedStyle(el);
+  if (style.display === 'none' || style.visibility === 'hidden') return false;
+  const rect = el.getBoundingClientRect();
+  return rect.width > 0 && rect.height > 0;
+};
+const _isEnabledBtn = el => {
+  if (!el || !_isVis(el)) return false;
+  if (el.disabled || el.getAttribute('aria-disabled') === 'true') return false;
+  return true;
+};
+const _triggerReactClick = el => {
+  if (!el) return;
+  for (const type of ['pointerdown', 'mousedown', 'mouseup', 'click']) {
+    el.dispatchEvent(new MouseEvent(type, { bubbles: true, cancelable: true, view: window }));
+  }
+};
+const _findSideChatsHeading = () => {
+  const candidates = Array.from(document.querySelectorAll('div, span, p, h1, h2, h3, h4, label, button')).filter(el => {
+    if (!_isVis(el)) return false;
+    const t = (el.innerText || '').trim().toLowerCase();
+    return t === 'side chats';
+  });
+  // Prefer the deepest element whose own text is "Side chats"
+  return candidates.find(el => !candidates.some(other => other !== el && el.contains(other))) || null;
+};
+const _findMuseComposerRoot = input => {
+  if (!input) return null;
+  const form = input.closest('form');
+  if (form) return form;
+  let cur = input.parentElement;
+  for (let i = 0; i < 4 && cur && cur !== document.body; i++) {
+    const txt = (cur.innerText || '');
+    if (txt.includes('Check this chat against the attached SOP')) break;
+    if (cur.querySelector('button')) return cur;
+    cur = cur.parentElement;
+  }
+  return input.parentElement;
+};
+const _findMuseMainRoot = (input, composerRoot) => {
+  const main = document.querySelector('main');
+  if (main && _isVis(main)) return main;
+  let cur = (composerRoot || input || document.body);
+  while (cur && cur.parentElement && cur.parentElement !== document.body) {
+    const p = cur.parentElement;
+    const pTxt = (p.innerText || '');
+    if (p.querySelector('nav, aside') || pTxt.includes('Side chats')) {
+      return cur;
+    }
+    cur = p;
+  }
+  return document.body;
+};
+const _findMusePromptEl = (mainRoot, composerRoot, promptPrefix, promptTail) => {
+  if (!promptPrefix) return null;
+  const all = Array.from(mainRoot.querySelectorAll('div, p, span, article, section, pre')).filter(el => {
+    if (!_isVis(el)) return false;
+    if (el.closest('nav, aside, form, textarea, [contenteditable="true"]')) return false;
+    if (composerRoot && (composerRoot.contains(el) || el.contains(composerRoot))) return false;
+    const t = (el.innerText || '').trim();
+    return t.includes(promptPrefix);
+  });
+  if (!all.length) return null;
+  const withTail = promptTail ? all.filter(el => (el.innerText || '').includes(promptTail)) : [];
+  const pool = withTail.length ? withTail : all;
+  return pool.find(el => !pool.some(other => other !== el && el.contains(other))) || pool[pool.length - 1];
+};
+const _extractMuseResponseState = (promptPrefix, promptTail) => {
+  const explicitSelectors = [
+    '[data-message-author-role="assistant"]',
+    '[data-message-author-role="model"]',
+    '[data-testid*="assistant" i]',
+    '[data-testid*="bot-message" i]',
+    '[data-testid*="agent-message" i]',
+    '[data-testid*="ai-message" i]',
+    '[data-testid*="model-response" i]',
+    'model-response'
+  ];
+  for (const sel of explicitSelectors) {
+    const found = Array.from(document.querySelectorAll(sel)).filter(_isVis);
+    if (found.length) {
+      const last = found[found.length - 1];
+      const clone = last.cloneNode(true);
+      clone.querySelectorAll('button, [role="button"]').forEach(n => n.remove());
+      const rawText = (clone.innerText || '').trim();
+      const codeBlocks = Array.from(last.querySelectorAll('pre code, code-block pre, code-block code, pre')).map(
+        n => (n.innerText || '').trim()
+      ).filter(Boolean);
+      return { count: found.length, rawText, codeBlocks };
+    }
+  }
+
+  const input = _findVisibleInput();
+  const composerRoot = _findMuseComposerRoot(input);
+  const mainRoot = _findMuseMainRoot(input, composerRoot);
+  const promptEl = _findMusePromptEl(mainRoot, composerRoot, promptPrefix, promptTail);
+
+  if (promptEl) {
+    // Walk up from promptEl until we find sibling turn blocks after the user turn
+    let cur = promptEl;
+    let responseEls = [];
+    while (cur && cur.parentElement && cur.parentElement !== document.body) {
+      const parent = cur.parentElement;
+      if (composerRoot && parent.contains(composerRoot)) break;
+      const children = Array.from(parent.children);
+      const idx = children.indexOf(cur);
+      const after = children.slice(idx + 1).filter(el => {
+        if (!_isVis(el)) return false;
+        if (composerRoot && (composerRoot.contains(el) || el.contains(composerRoot))) return false;
+        if (el.tagName === 'BUTTON' || el.getAttribute('role') === 'button') return false;
+        const clone = el.cloneNode(true);
+        clone.querySelectorAll('button, [role="button"]').forEach(n => n.remove());
+        const txt = (clone.innerText || '').trim();
+        if (!txt) return false;
+        const lower = txt.toLowerCase();
+        if (['copy', 'edit', 'retry', 'regenerate', 'you'].includes(lower)) return false;
+        if (/^\\d{1,2}:\\d{2}(\\s*[ap]m)?$/i.test(txt)) return false;
+        return true;
+      });
+      if (after.length) {
+        responseEls = after;
+        break;
+      }
+      if (parent === mainRoot) break;
+      cur = parent;
+    }
+
+    if (responseEls.length) {
+      const texts = [];
+      const codeBlocks = [];
+      for (const node of responseEls) {
+        const clone = node.cloneNode(true);
+        clone.querySelectorAll('button, [role="button"]').forEach(n => n.remove());
+        const t = (clone.innerText || '').trim();
+        if (t) texts.push(t);
+        node.querySelectorAll('pre code, code-block pre, code-block code, pre').forEach(cb => {
+          const ct = (cb.innerText || '').trim();
+          if (ct) codeBlocks.push(ct);
+        });
+      }
+      const rawText = texts.join('\\n\\n').trim();
+      if (rawText) {
+        return { count: responseEls.length, rawText, codeBlocks };
+      }
+    }
+
+    // Fallback: slice mainRoot text after the user prompt tail/prefix
+    const mainClone = mainRoot.cloneNode(true);
+    mainClone.querySelectorAll('nav, aside, form, textarea, [contenteditable="true"], button, [role="button"]').forEach(n => n.remove());
+    const fullMainText = (mainClone.innerText || '').trim();
+    const anchor = (promptTail && fullMainText.includes(promptTail)) ? promptTail : promptPrefix;
+    const pos = anchor ? fullMainText.lastIndexOf(anchor) : -1;
+    if (pos !== -1) {
+      const afterText = fullMainText.slice(pos + anchor.length).trim();
+      if (afterText) {
+        const codeBlocks = Array.from(mainRoot.querySelectorAll('pre code, code-block pre, code-block code, pre'))
+          .filter(cb => {
+            if (!_isVis(cb)) return false;
+            if (composerRoot && composerRoot.contains(cb)) return false;
+            return Boolean(promptEl.compareDocumentPosition(cb) & Node.DOCUMENT_POSITION_FOLLOWING);
+          })
+          .map(cb => (cb.innerText || '').trim())
+          .filter(Boolean);
+        return { count: 1, rawText: afterText, codeBlocks };
+      }
+    }
+    return { count: 0, rawText: '', codeBlocks: [] };
+  }
+
+  return { count: 0, rawText: '', codeBlocks: [] };
+};
+"""
+
+_MUSE_NEEDS_SIGNIN_JS = _MUSE_SHARED_JS + """
+const url = (window.location.href || '').toLowerCase();
+if (
+  url.includes('facebook.com') ||
+  url.includes('auth.meta.com') ||
+  url.includes('oauth') ||
+  url.includes('checkpoint') ||
+  url.includes('/login') ||
+  url.includes('/signin')
+) {
+  return true;
+}
+if (_findVisibleInput()) return false;
+const authBtn = Array.from(document.querySelectorAll('a, button, [role="button"]')).find(el => {
+  if (!_isVis(el)) return false;
+  const t = (el.innerText || el.getAttribute('aria-label') || '').trim().toLowerCase();
+  return (
+    t === 'log in' ||
+    t === 'login' ||
+    t === 'sign in' ||
+    t.includes('continue with facebook') ||
+    t.includes('continue with meta') ||
+    t.includes('continue with instagram') ||
+    t.includes('log in with') ||
+    t.includes('sign in to')
+  );
+});
+return Boolean(authBtn);
+"""
+
+_MUSE_IS_CLEAN_NEW_CHAT_JS = _MUSE_SHARED_JS + """
+const dialog = document.querySelector('[role="dialog"]');
+if (dialog && _isVis(dialog)) return false;
+const path = (window.location.pathname || '').replace(/\\/+$/, '');
+if (path && path !== '/thread/new') {
+  return false;
+}
+return Boolean(_findVisibleInput());
+"""
+
+_MUSE_CLICK_NEW_CHAT_JS = _MUSE_SHARED_JS + """
+// 1. Direct link to /thread/new
+const threadNew = Array.from(document.querySelectorAll('a[href="/thread/new"], a[href*="/thread/new"]')).find(_isEnabledBtn);
+if (threadNew) {
+  threadNew.click();
+  return '__CLICKED__';
+}
+
+// 2. Click the "+" button next to "Side chats" (never the big Main chat icon)
+const heading = _findSideChatsHeading();
+if (heading) {
+  let row = heading.parentElement;
+  for (let depth = 0; depth < 3 && row; depth++) {
+    const btns = Array.from(row.querySelectorAll('button, a, [role="button"]')).filter(el => {
+      if (!_isEnabledBtn(el)) return false;
+      if (el === heading || el.contains(heading)) return false;
+      const t = (el.innerText || '').trim();
+      const label = (el.getAttribute('aria-label') || el.getAttribute('title') || '').toLowerCase();
+      if (label.includes('main chat')) return false;
+      return t === '+' || t === '' || label.includes('new') || label.includes('side chat') || label.includes('add');
+    });
+    if (btns.length) {
+      btns[0].click();
+      return '__CLICKED__';
+    }
+    row = row.parentElement;
+  }
+}
+
+// 3. Explicit side-chat / thread new buttons (avoid Main chat a[href="/"])
+const selectors = [
+  'button[aria-label*="New side chat" i]',
+  'button[aria-label*="Side chat" i]',
+  'button[aria-label*="New thread" i]',
+  'button[data-testid*="new-thread" i]',
+  'button[data-testid*="side-chat" i]'
+];
+for (const sel of selectors) {
+  const matches = Array.from(document.querySelectorAll(sel));
+  const el = matches.find(_isEnabledBtn);
+  if (el) {
+    if (matches.length === 1) return sel;
+    el.click();
+    return '__CLICKED__';
+  }
+}
+return null;
+"""
+
+_MUSE_FIND_SEND_SELECTOR_JS = _MUSE_SHARED_JS + """
+const isRealSendButton = el => {
+  if (!_isEnabledBtn(el)) return false;
+  const label = (
+    (el.getAttribute('aria-label') || '') + ' ' +
+    (el.getAttribute('title') || '') + ' ' +
+    (el.getAttribute('data-testid') || '') + ' ' +
+    (el.innerText || '')
+  ).toLowerCase();
+  const skip = ['feedback', 'help', 'share', 'attach', 'upload', 'file', 'image', 'photo', 'mic', 'voice', 'audio', 'record', 'stop', 'cancel', 'menu', 'close', 'settings', 'new chat', 'new task', 'main chat', 'side chat'];
+  if (skip.some(w => label.includes(w))) return false;
+  return true;
+};
+const selectors = [
+  'button[data-testid*="send" i]',
+  'button[aria-label="Send message" i]',
+  'button[aria-label="Send" i]',
+  'button[aria-label*="Send" i]',
+  'button[aria-label*="Submit" i]',
+  'button[type="submit"]'
+];
+for (const sel of selectors) {
+  const matches = Array.from(document.querySelectorAll(sel)).filter(isRealSendButton);
+  if (matches.length === 1) return sel;
+}
+return null;
+"""
+
+_MUSE_CLICK_SEND_JS = _MUSE_SHARED_JS + """
+const isRealSendButton = el => {
+  if (!_isEnabledBtn(el)) return false;
+  const label = (
+    (el.getAttribute('aria-label') || '') + ' ' +
+    (el.getAttribute('title') || '') + ' ' +
+    (el.getAttribute('data-testid') || '') + ' ' +
+    (el.innerText || '')
+  ).toLowerCase();
+  const skip = ['feedback', 'help', 'share', 'attach', 'upload', 'file', 'image', 'photo', 'mic', 'voice', 'audio', 'record', 'stop', 'cancel', 'menu', 'close', 'settings', 'new chat', 'new task', 'main chat', 'side chat'];
+  if (skip.some(w => label.includes(w))) return false;
+  return true;
+};
+const selectors = [
+  'button[data-testid*="send" i]',
+  'button[aria-label="Send message" i]',
+  'button[aria-label="Send" i]',
+  'button[aria-label*="Send" i]',
+  'button[aria-label*="Submit" i]',
+  'button[type="submit"]',
+  '[role="button"][aria-label*="Send" i]'
+];
+for (const sel of selectors) {
+  for (const el of document.querySelectorAll(sel)) {
+    if (isRealSendButton(el)) {
+      el.click();
+      return true;
+    }
+  }
+}
+const input = _findVisibleInput();
+if (input) {
+  let container = input.closest('form') || input.parentElement;
+  for (let depth = 0; depth < 4 && container; depth++) {
+    const btns = Array.from(container.querySelectorAll('button, [role="button"]')).filter(isRealSendButton);
+    if (btns.length) {
+      btns[btns.length - 1].click();
+      return true;
+    }
+    container = container.parentElement;
+  }
+}
+return false;
+"""
+
+_SUBMIT_ENTER_JS = _INPUT_SELECTORS_JS + """
+const el = _findVisibleInput();
+if (!el) return false;
+el.focus();
+for (const type of ['keydown', 'keypress', 'keyup']) {
+  el.dispatchEvent(new KeyboardEvent(type, {
+    key: 'Enter',
+    code: 'Enter',
+    keyCode: 13,
+    which: 13,
+    bubbles: true,
+    cancelable: true
+  }));
+}
+return true;
+"""
+
+_MUSE_RESPONSE_STATE_JS = _MUSE_SHARED_JS + """
+const _decodeB64 = b64 => {
+  if (!b64) return '';
+  const bytes = Uint8Array.from(atob(String(b64)), c => c.charCodeAt(0));
+  return new TextDecoder('utf-8').decode(bytes);
+};
+const promptPrefix = args ? (_decodeB64(args.prefixB64) || String(args.promptPrefix || '')) : '';
+const promptTail = args ? (_decodeB64(args.tailB64) || String(args.promptTail || '')) : '';
+const extracted = _extractMuseResponseState(promptPrefix, promptTail);
+
+const input = _findVisibleInput();
+const composerRoot = _findMuseComposerRoot(input);
+const mainRoot = _findMuseMainRoot(input, composerRoot);
+const searchRoot = composerRoot || mainRoot || document;
+
+const stopBtn = Array.from(searchRoot.querySelectorAll(
+  'button[aria-label*="Stop" i], button[aria-label*="Cancel" i], button[data-testid*="stop" i], [role="button"][aria-label*="Stop" i]'
+)).find(_isVis) || Array.from((mainRoot || document).querySelectorAll('button')).find(el => {
+  if (!_isVis(el)) return false;
+  const t = (el.innerText || '').trim().toLowerCase();
+  return t === 'stop' || t === 'stop generating' || t === 'stop responding';
+});
+
+return {
+  count: extracted.count,
+  isGenerating: Boolean(stopBtn),
+  rawText: extracted.rawText,
+  codeBlocks: extracted.codeBlocks
+};
+"""
+
+_MUSE_OPEN_CHAT_MENU_JS = _MUSE_SHARED_JS + """
+const path = (window.location.pathname || '').replace(/\\/+$/, '');
+const parts = path.split('/').filter(Boolean);
+const slug = parts.length ? parts[parts.length - 1] : '';
+if (!slug || slug === 'new') {
+  return { opened: false, reason: 'not_in_saved_thread' };
+}
+
+// 1. Check main/top header area (never sidebar search "...") for thread options or delete button
+const input = _findVisibleInput();
+const mainRoot = _findMuseMainRoot(input, _findMuseComposerRoot(input));
+if (mainRoot && mainRoot !== document.body) {
+  const topBtn = Array.from(mainRoot.querySelectorAll('button, [role="button"]')).find(el => {
+    if (!_isEnabledBtn(el)) return false;
+    const rect = el.getBoundingClientRect();
+    if (rect.top > 140) return false;
+    const label = (
+      (el.getAttribute('aria-label') || '') + ' ' +
+      (el.getAttribute('title') || '') + ' ' +
+      (el.getAttribute('data-testid') || '') + ' ' +
+      (el.innerText || '')
+    ).toLowerCase();
+    return (
+      label.includes('delete') ||
+      label.includes('more') ||
+      label.includes('options') ||
+      label.includes('thread') ||
+      label.trim() === '...' ||
+      label.trim() === '⋯'
+    );
+  });
+  if (topBtn) {
+    const label = (topBtn.getAttribute('aria-label') || topBtn.innerText || '').toLowerCase();
+    _triggerReactClick(topBtn);
+    return { opened: true, source: 'top', directDelete: label.includes('delete') };
+  }
+}
+
+// 2. Find the active side chat in the sidebar by URL slug, aria-current, or top item under "Side chats"
+let activeItem = Array.from(document.querySelectorAll('a[href]')).find(a => {
+  if (!_isVis(a)) return false;
+  const href = a.getAttribute('href') || '';
+  return href.includes('/thread/' + slug) || href.endsWith('/' + slug);
+});
+if (!activeItem) {
+  activeItem = document.querySelector('a[aria-current="page"], [aria-current="page"], [aria-selected="true"]');
+}
+if (!activeItem) {
+  const heading = _findSideChatsHeading();
+  if (heading) {
+    let sec = heading.parentElement;
+    for (let depth = 0; depth < 3 && sec; depth++) {
+      const items = Array.from(sec.querySelectorAll('a, li, [role="listitem"], [role="button"], button')).filter(el => {
+        if (!_isVis(el)) return false;
+        if (el === heading || el.contains(heading) || heading.contains(el)) return false;
+        if (!(heading.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING)) return false;
+        const t = (el.innerText || '').trim();
+        return t.length > 2 && t !== '+';
+      });
+      if (items.length) {
+        activeItem = items[0];
+        break;
+      }
+      sec = sec.parentElement;
+    }
+  }
+}
+if (activeItem) {
+  let row = activeItem;
+  for (let depth = 0; depth < 3 && row; depth++) {
+    for (const evt of ['pointerenter', 'pointerover', 'mouseenter', 'mouseover']) {
+      row.dispatchEvent(new MouseEvent(evt, { bubbles: true }));
+    }
+    const btns = Array.from(row.querySelectorAll('button, [role="button"]')).filter(el => {
+      if (!_isInDomBox(el)) return false;
+      if (el.disabled || el.getAttribute('aria-disabled') === 'true') return false;
+      if (el === activeItem) return false;
+      const t = (el.innerText || '').trim();
+      return t.length <= 4; // icon-only or "..." / "x" action button, not another thread title
+    });
+    if (btns.length) {
+      const btn = btns.find(b => {
+        const l = ((b.getAttribute('aria-label') || '') + ' ' + (b.innerText || '')).toLowerCase();
+        return l.includes('delete') || l.includes('more') || l.includes('option') || l.includes('menu');
+      }) || btns[btns.length - 1];
+      const label = ((btn.getAttribute('aria-label') || '') + ' ' + (btn.innerText || '')).toLowerCase();
+      _triggerReactClick(btn);
+      return { opened: true, source: 'sidebar', directDelete: label.includes('delete') };
+    }
+    row = row.parentElement;
+  }
+}
+return { opened: false, reason: 'no_menu_button' };
+"""
+
+_MUSE_CLICK_DELETE_MENU_ITEM_JS = _MUSE_SHARED_JS + """
+const items = Array.from(document.querySelectorAll(
+  '[role="menuitem"], [role="menu"] button, [data-radix-popper-content-wrapper] button, [data-radix-popper-content-wrapper] [role="menuitem"], button'
+)).filter(_isVis);
+const del = items.find(el => {
+  const t = (el.innerText || el.getAttribute('aria-label') || '').trim().toLowerCase();
+  return t === 'delete' || t.startsWith('delete ') || t.includes('delete chat') || t.includes('delete thread') || t.includes('delete task') || t === 'remove';
+});
+if (!del) return false;
+_triggerReactClick(del);
+return true;
+"""
+
+_MUSE_CONFIRM_DELETE_DIALOG_JS = _MUSE_SHARED_JS + """
+const dialog = document.querySelector('[role="dialog"], [role="alertdialog"]');
+if (!dialog || !_isVis(dialog)) return false;
+const confirmBtn = Array.from(dialog.querySelectorAll('button')).find(btn => {
+  if (!_isEnabledBtn(btn)) return false;
+  const t = (btn.innerText || btn.getAttribute('aria-label') || '').trim().toLowerCase();
+  return t === 'delete' || t === 'confirm' || t === 'remove' || t.includes('delete');
+});
+if (!confirmBtn) return false;
+_triggerReactClick(confirmBtn);
+return true;
+"""
+
+
+@dataclass(frozen=True)
+class BackendConfig:
+    """Backend-specific URL, defaults, and DOM automation scripts."""
+
+    name: str
+    display_name: str
+    url: str
+    default_profile: str
+    default_model: str
+    default_thinking: str
+    supports_model_picker: bool
+    allow_enter_submit: bool
+    signin_prompt: str
+    needs_signin_js: str
+    is_clean_new_chat_js: str
+    click_new_chat_js: str
+    find_send_selector_js: str
+    click_send_js: str
+    response_state_js: str
+    open_chat_menu_js: str
+    click_delete_menu_item_js: str
+    confirm_delete_dialog_js: str
+
+
+def get_backend_config(
+    backend: str,
+    url_override: str | None = None,
+) -> BackendConfig:
+    normalized = backend.strip().casefold()
+    if normalized == "gemini":
+        return BackendConfig(
+            name="gemini",
+            display_name="Gemini",
+            url=url_override or DEFAULT_GEMINI_URL,
+            default_profile=DEFAULT_PROFILE,
+            default_model=DEFAULT_MODEL_NAME,
+            default_thinking=DEFAULT_THINKING_EFFORT,
+            supports_model_picker=True,
+            allow_enter_submit=False,
+            signin_prompt=(
+                "Please sign into your Google account in the opened Chrome window and open Gemini, "
+                "then press Enter here..."
+            ),
+            needs_signin_js=_NEEDS_SIGNIN_JS,
+            is_clean_new_chat_js=_IS_CLEAN_NEW_CHAT_JS,
+            click_new_chat_js=_CLICK_NEW_CHAT_JS,
+            find_send_selector_js=_FIND_SEND_SELECTOR_JS,
+            click_send_js=_CLICK_SEND_JS,
+            response_state_js=_RESPONSE_STATE_JS,
+            open_chat_menu_js=_OPEN_CHAT_MENU_JS,
+            click_delete_menu_item_js=_CLICK_DELETE_MENU_ITEM_JS,
+            confirm_delete_dialog_js=_CONFIRM_DELETE_DIALOG_JS,
+        )
+    if normalized == "muse":
+        return BackendConfig(
+            name="muse",
+            display_name="Muse",
+            url=url_override or DEFAULT_MUSE_URL,
+            default_profile=DEFAULT_MUSE_PROFILE,
+            default_model="",
+            default_thinking="",
+            supports_model_picker=False,
+            allow_enter_submit=True,
+            signin_prompt=(
+                "Please sign into Muse (muse.ai) in the opened Chrome window and ensure the chat input "
+                "is visible, then press Enter here..."
+            ),
+            needs_signin_js=_MUSE_NEEDS_SIGNIN_JS,
+            is_clean_new_chat_js=_MUSE_IS_CLEAN_NEW_CHAT_JS,
+            click_new_chat_js=_MUSE_CLICK_NEW_CHAT_JS,
+            find_send_selector_js=_MUSE_FIND_SEND_SELECTOR_JS,
+            click_send_js=_MUSE_CLICK_SEND_JS,
+            response_state_js=_MUSE_RESPONSE_STATE_JS,
+            open_chat_menu_js=_MUSE_OPEN_CHAT_MENU_JS,
+            click_delete_menu_item_js=_MUSE_CLICK_DELETE_MENU_ITEM_JS,
+            confirm_delete_dialog_js=_MUSE_CONFIRM_DELETE_DIALOG_JS,
+        )
+    raise AutomationError(
+        f"Unsupported backend '{backend}'. Choose from: {', '.join(SUPPORTED_BACKENDS)}."
+    )
+
+
 def load_cookies_file(path: Path) -> list[dict[str, Any]]:
     try:
         raw = json.loads(path.read_text(encoding="utf-8"))
@@ -793,9 +1417,9 @@ def human_click_selector(driver: Any, selector: str | None) -> bool:
     return True
 
 
-def ensure_gemini_ready(
+def ensure_backend_ready(
     driver: Any,
-    gemini_url: str,
+    backend_config: BackendConfig,
     model_name: str,
     thinking_effort: str,
     confirm_model: bool,
@@ -805,50 +1429,61 @@ def ensure_gemini_ready(
 ) -> None:
     if is_first_chat:
         if cookies:
-            driver.google_get("https://gemini.google.com/")
+            driver.google_get(backend_config.url)
             driver.add_cookies([dict(c) for c in cookies])
-            driver.get_via_this_page(gemini_url)
+            driver.get_via_this_page(backend_config.url)
         else:
-            driver.google_get(gemini_url)
+            driver.google_get(backend_config.url)
     else:
         settled_clean = False
         if already_on_new_chat:
             for _ in range(8):
-                if driver.run_js(_IS_CLEAN_NEW_CHAT_JS):
+                if driver.run_js(backend_config.is_clean_new_chat_js):
                     settled_clean = True
                     break
                 time.sleep(0.5)
         if not settled_clean:
-            new_chat_sel = driver.run_js(_CLICK_NEW_CHAT_JS)
+            new_chat_sel = driver.run_js(backend_config.click_new_chat_js)
             if new_chat_sel == "__CLICKED__":
                 pass
             elif not human_click_selector(driver, new_chat_sel):
-                driver.get_via_this_page(gemini_url)
+                driver.get_via_this_page(backend_config.url)
             for _ in range(12):
-                if driver.run_js(_IS_CLEAN_NEW_CHAT_JS):
+                if driver.run_js(backend_config.is_clean_new_chat_js):
                     break
                 time.sleep(0.5)
 
     driver.short_random_sleep()
     for _ in range(16):
-        if driver.run_js(_NEEDS_SIGNIN_JS):
+        if driver.run_js(backend_config.needs_signin_js):
             break
         if driver.run_js(_FIND_INPUT_JS):
             break
         time.sleep(0.5)
 
-    if driver.run_js(_NEEDS_SIGNIN_JS) or not driver.run_js(_FIND_INPUT_JS):
-        driver.prompt(
-            "Please sign into your Google account in the opened Chrome window and open Gemini, then press Enter here..."
-        )
+    if driver.run_js(backend_config.needs_signin_js) or not driver.run_js(_FIND_INPUT_JS):
+        driver.prompt(backend_config.signin_prompt)
         for _ in range(20):
-            if not driver.run_js(_NEEDS_SIGNIN_JS) and driver.run_js(_FIND_INPUT_JS):
+            if not driver.run_js(backend_config.needs_signin_js) and driver.run_js(_FIND_INPUT_JS):
                 break
             time.sleep(0.5)
         if not driver.run_js(_FIND_INPUT_JS):
-            raise AutomationError("Gemini prompt input did not become ready.")
+            raise AutomationError(
+                f"{backend_config.display_name} prompt input did not become ready."
+            )
 
-    if model_name and is_first_chat:
+    if is_first_chat and not driver.run_js(backend_config.is_clean_new_chat_js):
+        new_chat_sel = driver.run_js(backend_config.click_new_chat_js)
+        if new_chat_sel == "__CLICKED__":
+            pass
+        elif not human_click_selector(driver, new_chat_sel):
+            driver.get_via_this_page(backend_config.url)
+        for _ in range(12):
+            if driver.run_js(backend_config.is_clean_new_chat_js):
+                break
+            time.sleep(0.5)
+
+    if backend_config.supports_model_picker and model_name and is_first_chat:
         res = driver.run_js(
             _SELECT_MODEL_JS,
             {"model": model_name, "thinking": thinking_effort},
@@ -881,37 +1516,80 @@ def ensure_gemini_ready(
             )
 
 
+def ensure_gemini_ready(
+    driver: Any,
+    gemini_url: str,
+    model_name: str,
+    thinking_effort: str,
+    confirm_model: bool,
+    is_first_chat: bool,
+    already_on_new_chat: bool = False,
+    cookies: Sequence[Mapping[str, Any]] = (),
+) -> None:
+    ensure_backend_ready(
+        driver=driver,
+        backend_config=get_backend_config("gemini", url_override=gemini_url),
+        model_name=model_name,
+        thinking_effort=thinking_effort,
+        confirm_model=confirm_model,
+        is_first_chat=is_first_chat,
+        already_on_new_chat=already_on_new_chat,
+        cookies=cookies,
+    )
+
+
 def submit_and_wait_response(
-    driver: Any, prompt_text: str, timeout_seconds: int
+    driver: Any,
+    prompt_text: str,
+    timeout_seconds: int,
+    backend_config: BackendConfig | None = None,
 ) -> tuple[str, list[str]]:
-    before = driver.run_js(_RESPONSE_STATE_JS) or {"count": 0}
+    cfg = backend_config or get_backend_config("gemini")
+    prompt_prefix = prompt_text[:80].strip()
+    non_empty_lines = [ln.strip() for ln in prompt_text.splitlines() if ln.strip()]
+    prompt_tail = non_empty_lines[-1][-80:].strip() if non_empty_lines else ""
+    state_args: dict[str, str] | None = None
+    if cfg.name == "muse":
+        state_args = {
+            "prefixB64": base64.b64encode(prompt_prefix.encode("utf-8")).decode("ascii"),
+            "tailB64": base64.b64encode(prompt_tail.encode("utf-8")).decode("ascii"),
+        }
+
+    def read_response_state() -> dict[str, Any]:
+        if state_args is None:
+            return driver.run_js(cfg.response_state_js) or {}
+        return driver.run_js(cfg.response_state_js, state_args) or {}
+
+    before = read_response_state() or {"count": 0}
     initial_count = int(before.get("count", 0))
 
     prompt_b64 = base64.b64encode(prompt_text.encode("utf-8")).decode("ascii")
     inject_res = driver.run_js(_SET_PROMPT_JS, {"b64": prompt_b64})
     if not (inject_res or {}).get("ok"):
-        raise AutomationError(f"Failed to set prompt in Gemini: {inject_res}")
+        raise AutomationError(f"Failed to set prompt in {cfg.display_name}: {inject_res}")
 
     time.sleep(random.uniform(1.0, 2.2))
     # Re-verify prompt wasn't cleared by a delayed route transition after chat deletion
     if not driver.run_js(_HAS_INPUT_TEXT_JS):
-        before = driver.run_js(_RESPONSE_STATE_JS) or {"count": 0}
+        before = read_response_state() or {"count": 0}
         initial_count = int(before.get("count", 0))
         inject_res = driver.run_js(_SET_PROMPT_JS, {"b64": prompt_b64})
         if not (inject_res or {}).get("ok"):
-            raise AutomationError(f"Failed to re-set prompt in Gemini: {inject_res}")
+            raise AutomationError(f"Failed to re-set prompt in {cfg.display_name}: {inject_res}")
         time.sleep(0.8)
 
-    send_sel = driver.run_js(_FIND_SEND_SELECTOR_JS)
-    clicked = human_click_selector(driver, send_sel) or bool(driver.run_js(_CLICK_SEND_JS))
+    send_sel = driver.run_js(cfg.find_send_selector_js)
+    clicked = human_click_selector(driver, send_sel) or bool(driver.run_js(cfg.click_send_js))
+    if not clicked and cfg.allow_enter_submit:
+        clicked = bool(driver.run_js(_SUBMIT_ENTER_JS))
     if not clicked:
-        raise AutomationError("Could not find or click Gemini Send button.")
+        raise AutomationError(f"Could not find or click {cfg.display_name} Send button.")
 
     # Confirm the click actually submitted the prompt instead of hanging silently until timeout
     submitted = False
     for attempt in range(8):
         time.sleep(0.5)
-        state = driver.run_js(_RESPONSE_STATE_JS) or {}
+        state = read_response_state()
         if (
             not driver.run_js(_HAS_INPUT_TEXT_JS)
             or bool(state.get("isGenerating", False))
@@ -920,25 +1598,34 @@ def submit_and_wait_response(
             submitted = True
             break
         if attempt == 3:
-            driver.run_js(_CLICK_SEND_JS)
+            if not driver.run_js(cfg.click_send_js) and cfg.allow_enter_submit:
+                driver.run_js(_SUBMIT_ENTER_JS)
     if not submitted:
-        raise AutomationError("Gemini Send button click did not submit the prompt.")
-    print("  Prompt submitted; waiting for Gemini response...")
+        raise AutomationError(f"{cfg.display_name} Send action did not submit the prompt.")
+    print(f"  Prompt submitted; waiting for {cfg.display_name} response...")
 
     deadline = time.monotonic() + timeout_seconds
     stable_ticks = 0
     last_text = ""
     last_blocks: list[str] = []
+    last_state: dict[str, Any] = {}
 
     while time.monotonic() < deadline:
-        time.sleep(1.5)
-        state = driver.run_js(_RESPONSE_STATE_JS) or {}
+        time.sleep(1.0)
+        state = read_response_state()
+        last_state = state
         count = int(state.get("count", 0))
         is_generating = bool(state.get("isGenerating", False))
         raw_text = str(state.get("rawText", "")).strip()
         code_blocks = list(state.get("codeBlocks") or [])
 
         if count <= initial_count or not raw_text:
+            stable_ticks = 0
+            continue
+        if prompt_prefix and (
+            raw_text.startswith(prompt_prefix)
+            or (prompt_prefix in raw_text and "User Scenario:" in raw_text)
+        ):
             stable_ticks = 0
             continue
 
@@ -955,42 +1642,144 @@ def submit_and_wait_response(
             last_text = raw_text
             last_blocks = code_blocks
 
-        if stable_ticks >= 2:
+        needed_ticks = (
+            2
+            if len(raw_text) >= 25 or "no major sop violations" in raw_text.casefold()
+            else 4
+        )
+        if stable_ticks >= needed_ticks:
             return last_text, last_blocks
 
     raise AutomationError(
-        f"Timed out after {timeout_seconds}s waiting for Gemini response."
+        f"Timed out after {timeout_seconds}s waiting for {cfg.display_name} response "
+        f"(initial_count={initial_count}, count={last_state.get('count')}, "
+        f"isGenerating={last_state.get('isGenerating')}, textLen={len(str(last_state.get('rawText', '')))})."
     )
 
 
-def delete_current_gemini_chat(driver: Any) -> bool:
-    """Best-effort delete of the active Gemini conversation from the sidebar."""
-    opened = driver.run_js(_OPEN_CHAT_MENU_JS) or {}
+def delete_current_chat(driver: Any, backend_config: BackendConfig | None = None) -> bool:
+    """Best-effort delete of the active conversation from the sidebar or top bar."""
+    cfg = backend_config or get_backend_config("gemini")
+    opened = driver.run_js(cfg.open_chat_menu_js) or {}
     if opened.get("sidebarToggled"):
         time.sleep(0.5)
-        opened = driver.run_js(_OPEN_CHAT_MENU_JS) or {}
+        opened = driver.run_js(cfg.open_chat_menu_js) or {}
     if not opened.get("opened"):
         return False
 
-    time.sleep(0.4)
-    if not driver.run_js(_CLICK_DELETE_MENU_ITEM_JS):
-        return False
+    if not opened.get("directDelete"):
+        time.sleep(0.4)
+        if not driver.run_js(cfg.click_delete_menu_item_js):
+            return False
 
     confirmed = False
     for _ in range(8):
         time.sleep(0.3)
-        if driver.run_js(_CONFIRM_DELETE_DIALOG_JS):
+        if driver.run_js(cfg.confirm_delete_dialog_js):
             confirmed = True
             break
+        if driver.run_js(cfg.is_clean_new_chat_js):
+            return True
     if not confirmed:
         return False
 
-    # Wait for Gemini to finish deleting and settle onto a clean /app new-chat view
+    # Wait for the app to finish deleting and settle onto a clean new-chat view
     for _ in range(16):
         time.sleep(0.5)
-        if driver.run_js(_IS_CLEAN_NEW_CHAT_JS):
+        if driver.run_js(cfg.is_clean_new_chat_js):
             return True
     return False
+
+
+def delete_current_gemini_chat(driver: Any) -> bool:
+    return delete_current_chat(driver, get_backend_config("gemini"))
+
+
+def resolve_browser_options(
+    profile: str, use_chrome_profile: str | None
+) -> tuple[str, list[str] | None]:
+    if not use_chrome_profile:
+        return profile, None
+    local_app_data = os.environ.get("LOCALAPPDATA")
+    if not local_app_data:
+        raise AutomationError("LOCALAPPDATA is not set; cannot locate Chrome User Data.")
+    chrome_user_data = Path(local_app_data) / "Google" / "Chrome" / "User Data"
+    if not chrome_user_data.exists():
+        raise AutomationError(f"Chrome User Data directory not found: {chrome_user_data}")
+    print(
+        f"Using system Chrome profile '{use_chrome_profile}' at {chrome_user_data}. "
+        "(Close existing Chrome windows first if Chrome fails to attach.)"
+    )
+    return str(chrome_user_data), [f"--profile-directory={use_chrome_profile}"]
+
+
+def resolve_runtime_settings(
+    args: argparse.Namespace,
+) -> tuple[BackendConfig, str, str, str]:
+    raw_backend = getattr(args, "backend", None)
+    raw_model = getattr(args, "model", None)
+    if raw_backend is None:
+        if isinstance(raw_model, str) and raw_model.strip().casefold() == "muse":
+            backend_name = "muse"
+            raw_model = ""
+        else:
+            backend_name = DEFAULT_BACKEND
+    else:
+        backend_name = str(raw_backend).strip().casefold()
+
+    url_override: str | None = getattr(args, "url", None)
+    if not url_override:
+        if backend_name == "muse":
+            url_override = getattr(args, "muse_url", None)
+        elif backend_name == "gemini":
+            url_override = getattr(args, "gemini_url", None)
+
+    backend_config = get_backend_config(backend_name, url_override=url_override)
+    profile = getattr(args, "profile", None) or backend_config.default_profile
+    model_name = (
+        raw_model if raw_model is not None else backend_config.default_model
+    )
+    raw_thinking = getattr(args, "thinking", None)
+    thinking_effort = (
+        raw_thinking if raw_thinking is not None else backend_config.default_thinking
+    )
+    return backend_config, profile, model_name, thinking_effort
+
+
+def run_single_chat_review(
+    driver: Any,
+    chat: Mapping[str, Any],
+    backend_config: BackendConfig,
+    model_name: str,
+    thinking_effort: str,
+    timeout_seconds: int,
+    confirm_model: bool,
+    is_first_chat: bool,
+    already_on_new_chat: bool = False,
+    cookies: Sequence[Mapping[str, Any]] = (),
+) -> ParsedResponse:
+    prompt_text = build_evaluation_prompt(chat)
+    ensure_backend_ready(
+        driver=driver,
+        backend_config=backend_config,
+        model_name=model_name,
+        thinking_effort=thinking_effort,
+        confirm_model=confirm_model,
+        is_first_chat=is_first_chat,
+        already_on_new_chat=already_on_new_chat,
+        cookies=cookies,
+    )
+    raw_text, code_blocks = submit_and_wait_response(
+        driver,
+        prompt_text,
+        timeout_seconds,
+        backend_config=backend_config,
+    )
+    return parse_model_response(
+        raw_text,
+        code_blocks,
+        model_label=backend_config.display_name,
+    )
 
 
 def run_batch(args: argparse.Namespace) -> int:
@@ -1002,6 +1791,8 @@ def run_batch(args: argparse.Namespace) -> int:
             file=sys.stderr,
         )
         return 2
+
+    backend_config, profile, model_name, thinking_effort = resolve_runtime_settings(args)
 
     client = ReviewServerClient(args.server_url)
     if args.add_count is not None:
@@ -1059,24 +1850,11 @@ def run_batch(args: argparse.Namespace) -> int:
 
     print(
         f"Processing {len(queue)} chat(s) for '{args.reviewer}' "
-        f"(model='{args.model}', thinking='{args.thinking}', dry_run={args.dry_run})."
+        f"(backend='{backend_config.name}', url='{backend_config.url}', "
+        f"model='{model_name}', thinking='{thinking_effort}', dry_run={args.dry_run})."
     )
 
-    browser_profile: str = args.profile
-    browser_args: list[str] | None = None
-    if args.use_chrome_profile:
-        local_app_data = os.environ.get("LOCALAPPDATA")
-        if not local_app_data:
-            raise AutomationError("LOCALAPPDATA is not set; cannot locate Chrome User Data.")
-        chrome_user_data = Path(local_app_data) / "Google" / "Chrome" / "User Data"
-        if not chrome_user_data.exists():
-            raise AutomationError(f"Chrome User Data directory not found: {chrome_user_data}")
-        browser_profile = str(chrome_user_data)
-        browser_args = [f"--profile-directory={args.use_chrome_profile}"]
-        print(
-            f"Using system Chrome profile '{args.use_chrome_profile}' at {chrome_user_data}. "
-            "(Close existing Chrome windows first if Chrome fails to attach.)"
-        )
+    browser_profile, browser_args = resolve_browser_options(profile, args.use_chrome_profile)
 
     imported_cookies: list[dict[str, Any]] = (
         load_cookies_file(args.cookies_file) if args.cookies_file else []
@@ -1100,24 +1878,21 @@ def run_batch(args: argparse.Namespace) -> int:
             chat_id = str(chat["chat_id"])
             sop_name = str(chat.get("sop_name", chat.get("sop_id", "")))
             print(f"\n[{idx}/{len(chat_items)}] Reviewing {sop_name} (ID {chat_id})...")
-            prompt_text = build_evaluation_prompt(chat)
 
             try:
-                ensure_gemini_ready(
-                    driver,
-                    args.gemini_url,
-                    args.model,
-                    args.thinking,
+                parsed = run_single_chat_review(
+                    driver=driver,
+                    chat=chat,
+                    backend_config=backend_config,
+                    model_name=model_name,
+                    thinking_effort=thinking_effort,
+                    timeout_seconds=args.timeout,
                     confirm_model=(idx == 1 and not args.no_model_prompt),
                     is_first_chat=(idx == 1),
                     already_on_new_chat=just_deleted,
                     cookies=imported_cookies if idx == 1 else (),
                 )
                 just_deleted = False
-                raw_text, code_blocks = submit_and_wait_response(
-                    driver, prompt_text, args.timeout
-                )
-                parsed = parse_gemini_response(raw_text, code_blocks)
             except Exception as exc:  # noqa: BLE001
                 just_deleted = False
                 stats["failed"] += 1
@@ -1153,15 +1928,15 @@ def run_batch(args: argparse.Namespace) -> int:
                 )
 
             if (
-                not args.keep_gemini_chats
+                not args.keep_chats
                 and parsed.outcome in {"no_error", "edited"}
             ):
-                if delete_current_gemini_chat(driver):
+                if delete_current_chat(driver, backend_config):
                     just_deleted = True
-                    print("  Deleted Gemini chat from history.")
+                    print(f"  Deleted {backend_config.display_name} chat from history.")
                 else:
                     print(
-                        "  Warning: could not auto-delete Gemini chat from sidebar.",
+                        f"  Warning: could not auto-delete {backend_config.display_name} chat from sidebar.",
                         file=sys.stderr,
                     )
             if idx < len(chat_items):
@@ -1174,12 +1949,34 @@ def run_batch(args: argparse.Namespace) -> int:
     return 0
 
 
-def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--reviewer", required=True, help="Reviewer name (e.g. bahaa)")
-    parser.add_argument("--server-url", default=DEFAULT_SERVER_URL)
-    parser.add_argument("--gemini-url", default=DEFAULT_GEMINI_URL)
-    parser.add_argument("--profile", default=DEFAULT_PROFILE)
+def add_common_browser_args(parser: argparse.ArgumentParser) -> None:
+    """Register shared backend and browser CLI options."""
+    parser.add_argument(
+        "--backend",
+        choices=SUPPORTED_BACKENDS,
+        default=None,
+        help="Web AI backend to automate: 'gemini' (default) or 'muse' (muse.ai)",
+    )
+    parser.add_argument(
+        "--url",
+        default=None,
+        help="Override target web URL for the selected backend",
+    )
+    parser.add_argument(
+        "--gemini-url",
+        default=None,
+        help=f"Gemini URL override (default: {DEFAULT_GEMINI_URL})",
+    )
+    parser.add_argument(
+        "--muse-url",
+        default=None,
+        help=f"Muse URL override (default: {DEFAULT_MUSE_URL})",
+    )
+    parser.add_argument(
+        "--profile",
+        default=None,
+        help=f"Persistent Botasaurus profile name (default: '{DEFAULT_PROFILE}' for gemini, '{DEFAULT_MUSE_PROFILE}' for muse)",
+    )
     parser.add_argument(
         "--use-chrome-profile",
         nargs="?",
@@ -1195,14 +1992,30 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--model",
-        default=DEFAULT_MODEL_NAME,
-        help="Gemini model name to select (e.g. Neon, Hydrogen, Pro; default: Neon)",
+        default=None,
+        help="Model name to select (Gemini default: Neon; pass 'muse' or use --backend muse for Muse)",
     )
     parser.add_argument(
         "--thinking",
-        default=DEFAULT_THINKING_EFFORT,
-        help="Thinking effort level to select (e.g. Low, Medium, High, or '' to leave unchanged; default: Low)",
+        default=None,
+        help="Thinking effort level to select (Gemini default: Low; '' to leave unchanged)",
     )
+    parser.add_argument("--timeout", type=int, default=180, help="Seconds to wait per response")
+    parser.add_argument("--no-model-prompt", action="store_true", help="Do not pause if model picker isn't matched")
+    parser.add_argument(
+        "--keep-chats",
+        "--keep-gemini-chats",
+        dest="keep_chats",
+        action="store_true",
+        help="Keep web conversations in history instead of deleting them after saving",
+    )
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--reviewer", required=True, help="Reviewer name (e.g. bahaa)")
+    parser.add_argument("--server-url", default=DEFAULT_SERVER_URL)
+    add_common_browser_args(parser)
     parser.add_argument(
         "--add-count",
         type=int,
@@ -1212,14 +2025,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--limit", type=int, default=None, help="Max chats to process")
     parser.add_argument("--chat-id", default=None, help="Process only one chat ID")
     parser.add_argument("--include-error", action="store_true", help="Also process chats marked error")
-    parser.add_argument("--timeout", type=int, default=180, help="Seconds to wait per Gemini response")
-    parser.add_argument("--no-model-prompt", action="store_true", help="Do not pause if model picker isn't matched")
-    parser.add_argument(
-        "--keep-gemini-chats",
-        action="store_true",
-        help="Keep Gemini web conversations in history instead of deleting them after saving",
-    )
-    parser.add_argument("--dry-run", action="store_true", help="Run Gemini & log without updating server")
+    parser.add_argument("--dry-run", action="store_true", help="Run AI review & log without updating server")
     return parser.parse_args()
 
 

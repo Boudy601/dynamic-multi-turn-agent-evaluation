@@ -1,0 +1,462 @@
+{
+  "convo_id": 4092,
+  "scenario": {
+    "personal": {
+      "account_id": "59st3paz4r",
+      "customer_name": "albert sanders",
+      "member_level": "gold",
+      "phone": "(802) 778-4632"
+    },
+    "order": {
+      "street_address": "3595 brushwick dr",
+      "full_address": "3595 brushwick dr  monterey, mi 37662",
+      "city": "monterey",
+      "num_products": "1",
+      "order_id": "0223485086",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'jacket', 'amount': 94, 'image_url': 'images/tommy_hilfiger-jacket.jpeg'}]",
+      "shipping_status": "in transit",
+      "state": "mi",
+      "zip_code": "37662"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger jacket"
+      ],
+      "amounts": [
+        94
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_mystery_fee"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I help you today?"
+    ],
+    [
+      "customer",
+      "I have an extra $50 fee on my order and I am trying to figure out what it's for."
+    ],
+    [
+      "agent",
+      "I can look in to this for you. Can I get your full name or account ID?"
+    ],
+    [
+      "customer",
+      "Albert Sanders"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Albert Sanders."
+    ],
+    [
+      "agent",
+      "Thanks Albert. I'm just pulling up your account. Just to verify, you had a $50 charge and you don't know what it is for?"
+    ],
+    [
+      "customer",
+      "Correct"
+    ],
+    [
+      "agent",
+      "Alright, can I also get your account ID and Order ID?"
+    ],
+    [
+      "customer",
+      "Account ID: 59ST3PAZ4R"
+    ],
+    [
+      "customer",
+      "Order ID: 0223485086"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Thanks Albert. Just give me a moment while I look and see what this fee was."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "Albert what is your membership level?"
+    ],
+    [
+      "customer",
+      "Gold"
+    ],
+    [
+      "action",
+      "Membership level of Gold has been noted."
+    ],
+    [
+      "agent",
+      "We really value our gold members and I am just going to go ahead and remove this fee for you."
+    ],
+    [
+      "customer",
+      "Thank you.  I would appreciate it"
+    ],
+    [
+      "agent",
+      "You said it was $50?"
+    ],
+    [
+      "customer",
+      "yes"
+    ],
+    [
+      "action",
+      "Order has been updated with $50."
+    ],
+    [
+      "agent",
+      "Alright, I have removed that and I am really sorry about it!"
+    ],
+    [
+      "customer",
+      "Thank you!"
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "Nope that is all"
+    ],
+    [
+      "agent",
+      "Have a great day, Albert!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        62
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i have an extra $50 fee on my order and i am trying to figure out what it's for.",
+      "turn_count": 2,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can look in to this for you. can i get your full name or account id?",
+      "turn_count": 3,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        59
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "albert sanders",
+      "turn_count": 4,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for albert sanders.",
+      "turn_count": 5,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "pull-up-account",
+        [
+          "albert sanders"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks albert. i'm just pulling up your account. just to verify, you had a $50 charge and you don't know what it is for?",
+      "turn_count": 6,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        79
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "correct",
+      "turn_count": 7,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright, can i also get your account id and order id?",
+      "turn_count": 8,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        10
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: <account_id>",
+      "turn_count": 9,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 10,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 11,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "verify-identity",
+        [
+          "albert sanders",
+          "59st3paz4r",
+          "0223485086"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks albert. just give me a moment while i look and see what this fee was.",
+      "turn_count": 12,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        73
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 13,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "albert what is your membership level?",
+      "turn_count": 14,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        19
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "gold",
+      "turn_count": 15,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of gold has been noted.",
+      "turn_count": 16,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "membership",
+        [
+          "gold"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "we really value our gold members and i am just going to go ahead and remove this fee for you.",
+      "turn_count": 17,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        45
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you.  i would appreciate it",
+      "turn_count": 18,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you said it was $50?",
+      "turn_count": 19,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        18
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 20,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with $50.",
+      "turn_count": 21,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "update-order",
+        [
+          "50"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright, i have removed that and i am really sorry about it!",
+      "turn_count": 22,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        28
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you!",
+      "turn_count": 23,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with today?",
+      "turn_count": 24,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        20
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "nope that is all",
+      "turn_count": 25,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great day, albert!",
+      "turn_count": 26,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        86
+      ]
+    }
+  ]
+}

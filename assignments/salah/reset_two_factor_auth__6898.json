@@ -1,0 +1,241 @@
+{
+  "convo_id": 6898,
+  "scenario": {
+    "personal": {
+      "customer_name": "david williams",
+      "email": "davidw44@email.com",
+      "member_level": "bronze",
+      "phone": "(396) 089-2178",
+      "username": "davidw44"
+    },
+    "order": {
+      "street_address": "4231 brushwick dr",
+      "full_address": "4231 brushwick dr  baltimore, tx 95359",
+      "city": "baltimore",
+      "state": "tx",
+      "zip_code": "95359"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "account_access",
+    "subflow": "reset_2fa"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I help you today?"
+    ],
+    [
+      "customer",
+      "I lost my phone with 2 factor authentication"
+    ],
+    [
+      "customer",
+      "so I can't log in"
+    ],
+    [
+      "customer",
+      "My name is David Williams"
+    ],
+    [
+      "agent",
+      "Okay let me help you with that."
+    ],
+    [
+      "action",
+      "Account has been pulled up for David Williams."
+    ],
+    [
+      "agent",
+      "Can I have your email?"
+    ],
+    [
+      "customer",
+      "Email Address: davidw44@email.com"
+    ],
+    [
+      "action",
+      "Details of davidw44@email.com have been entered."
+    ],
+    [
+      "agent",
+      "Okay, a reset code will be sent to your email. On top of that I'm sending you some safety information just for future reference."
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "customer",
+      "Thank you that's all I needed!  Have a nice day!"
+    ],
+    [
+      "agent",
+      "Then have a nice day as well!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        21
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i lost my phone with 2 factor authentication",
+      "turn_count": 2,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "so i can't log in",
+      "turn_count": 3,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my name is david williams",
+      "turn_count": 4,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay let me help you with that.",
+      "turn_count": 5,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        51
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for david williams.",
+      "turn_count": 6,
+      "targets": [
+        "reset_2fa",
+        "take_action",
+        "pull-up-account",
+        [
+          "david williams"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i have your email?",
+      "turn_count": 7,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        36
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "email address: <email>",
+      "turn_count": 8,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of <email> have been entered.",
+      "turn_count": 9,
+      "targets": [
+        "reset_2fa",
+        "take_action",
+        "enter-details",
+        [
+          "davidw44@email.com"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, a reset code will be sent to your email. on top of that i'm sending you some safety information just for future reference.",
+      "turn_count": 10,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        31
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 11,
+      "targets": [
+        "reset_2fa",
+        "take_action",
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you that's all i needed!  have a nice day!",
+      "turn_count": 12,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "then have a nice day as well!",
+      "turn_count": 13,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        49
+      ]
+    }
+  ]
+}

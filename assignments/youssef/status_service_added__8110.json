@@ -1,0 +1,297 @@
+{
+  "convo_id": 8110,
+  "scenario": {
+    "personal": {
+      "customer_name": "joyce wu",
+      "member_level": "silver"
+    },
+    "order": {
+      "street_address": "7918 2nd ave",
+      "full_address": "7918 2nd ave  jacksonville, wa 53472",
+      "city": "jacksonville",
+      "num_products": "1",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'shirt', 'amount': 59, 'image_url': 'images/calvin_klein-shirt.jpeg'}]",
+      "state": "wa",
+      "zip_code": "53472"
+    },
+    "product": {
+      "names": [
+        "calvin_klein shirt"
+      ],
+      "amounts": [
+        59
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_service_added"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, there.  How may I help you?"
+    ],
+    [
+      "customer",
+      "A subscription has been added to my account that I didn't want."
+    ],
+    [
+      "agent",
+      "Okay, I can look into that for you.  May I have your name please?"
+    ],
+    [
+      "customer",
+      "Joyce Wu"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joyce Wu."
+    ],
+    [
+      "agent",
+      "Thank you. How did you hear about this extra service being added to your account?"
+    ],
+    [
+      "customer",
+      "I received an email about it."
+    ],
+    [
+      "action",
+      "Reason recorded: email"
+    ],
+    [
+      "agent",
+      "Got it, thank you. Let me check my system about this problem."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "action",
+      "Account updated: remove service"
+    ],
+    [
+      "agent",
+      "It looks like that was a legitimate error on our end. I have removed the extra service from your account."
+    ],
+    [
+      "action",
+      "Refund of $40 offered."
+    ],
+    [
+      "agent",
+      "I can also offer you a $40 refund for the trouble. Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "No, that's all. Thank you!"
+    ],
+    [
+      "agent",
+      "Have a good day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, there.  how may i help you?",
+      "turn_count": 1,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "a subscription has been added to my account that i didn't want.",
+      "turn_count": 2,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i can look into that for you.  may i have your name please?",
+      "turn_count": 3,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "joyce wu",
+      "turn_count": 4,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joyce wu.",
+      "turn_count": 5,
+      "targets": [
+        "status_service_added",
+        null,
+        "pull-up-account",
+        [
+          "joyce wu"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. how did you hear about this extra service being added to your account?",
+      "turn_count": 6,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i received an email about it.",
+      "turn_count": 7,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "reason recorded: email",
+      "turn_count": 8,
+      "targets": [
+        "status_service_added",
+        null,
+        "record-reason",
+        [
+          "email"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "got it, thank you. let me check my system about this problem.",
+      "turn_count": 9,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 10,
+      "targets": [
+        "status_service_added",
+        null,
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account updated: remove service",
+      "turn_count": 11,
+      "targets": [
+        "status_service_added",
+        null,
+        "update-account",
+        [
+          "remove service"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it looks like that was a legitimate error on our end. i have removed the extra service from your account.",
+      "turn_count": 12,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "refund of $40 offered.",
+      "turn_count": 13,
+      "targets": [
+        "status_service_added",
+        null,
+        "offer-refund",
+        [
+          "40"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can also offer you a $40 refund for the trouble. is there anything else i can help you with today?",
+      "turn_count": 14,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that's all. thank you!",
+      "turn_count": 15,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a good day.",
+      "turn_count": 16,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-02T10:05:30+00:00"
+}

@@ -1,0 +1,250 @@
+{
+  "convo_id": 6897,
+  "scenario": {
+    "personal": {
+      "account_id": "i8uggjyl1s",
+      "customer_name": "crystal minh",
+      "member_level": "bronze",
+      "phone": "(044) 871-1163"
+    },
+    "order": {
+      "street_address": "9718 kennedy st",
+      "full_address": "9718 kennedy st  san lima, ca 63155",
+      "city": "san lima",
+      "num_products": "1",
+      "order_id": "3428899607",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'shirt', 'amount': 49, 'image_url': 'images/calvin_klein-shirt.jpeg'}]",
+      "shipping_status": "in transit",
+      "state": "ca",
+      "zip_code": "63155"
+    },
+    "product": {
+      "names": [
+        "calvin_klein shirt"
+      ],
+      "amounts": [
+        49
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_quantity"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi! How can I help you today?"
+    ],
+    [
+      "customer",
+      "Hi.  My name is Crystal Minh.  My Order ID is 342889607.   I ordered this Calvin Klein shirt for $49,  but my email confirmation says I ordered two of them.  I only ordered one.  Can you fix this?"
+    ],
+    [
+      "agent",
+      "Sure, I can help you with that. Give me a moment to pull your account up."
+    ],
+    [
+      "agent",
+      "Can I have your account ID as well?"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Crystal Minh."
+    ],
+    [
+      "customer",
+      "Sure.  My account ID is I8UGGJYL1S."
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "Okay, I have checked our end of the system and it looks like the quantity is only one. So the email was inaccurate. I'm so sorry for the confusion!"
+    ],
+    [
+      "customer",
+      "Ok great.  Thank you for checking."
+    ],
+    [
+      "agent",
+      "You're very welcome! Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "That is all for today."
+    ],
+    [
+      "agent",
+      "Okay, have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi! how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        70
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi.  my name is crystal minh.  my order id is 342889607.   i ordered this calvin klein shirt for $<amount>,  but my email confirmation says i ordered two of them.  i only ordered one.  can you fix this?",
+      "turn_count": 2,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, i can help you with that. give me a moment to pull your account up.",
+      "turn_count": 3,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        53
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i have your account id as well?",
+      "turn_count": 4,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        14
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for crystal minh.",
+      "turn_count": 5,
+      "targets": [
+        "status_quantity",
+        "take_action",
+        "pull-up-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure.  my account id is <account_id>.",
+      "turn_count": 6,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 7,
+      "targets": [
+        "status_quantity",
+        "take_action",
+        "verify-identity",
+        [
+          "crystal minh",
+          "i8uggjyl1s",
+          "342889607"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 8,
+      "targets": [
+        "status_quantity",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i have checked our end of the system and it looks like the quantity is only one. so the email was inaccurate. i'm so sorry for the confusion!",
+      "turn_count": 9,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        34
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok great.  thank you for checking.",
+      "turn_count": 10,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're very welcome! is there anything else i can help you with today?",
+      "turn_count": 11,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        15
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that is all for today.",
+      "turn_count": 12,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, have a great day!",
+      "turn_count": 13,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        63
+      ]
+    }
+  ]
+}

@@ -1,0 +1,441 @@
+{
+  "convo_id": 1472,
+  "scenario": {
+    "personal": {
+      "customer_name": "alessandro phoenix",
+      "email": "alessandrophoenix153@email.com",
+      "member_level": "guest",
+      "username": "alessandrophoenix153"
+    },
+    "order": {
+      "street_address": "5891 primrose ave",
+      "full_address": "5891 primrose ave  baltimore, mi 45370",
+      "city": "baltimore",
+      "num_products": "1",
+      "order_id": "7279486355",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'boots', 'amount': 64, 'image_url': 'images/michael_kors-boots.jpeg'}]",
+      "state": "mi",
+      "zip_code": "45370"
+    },
+    "product": {
+      "names": [
+        "michael_kors boots"
+      ],
+      "amounts": [
+        64
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_change_name"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I help you?"
+    ],
+    [
+      "customer",
+      "I want to change the name on my account becuase it is spelled incorrectly"
+    ],
+    [
+      "agent",
+      "Sorry to hear that, I'd be glad to help. Can I please have your name and account number?"
+    ],
+    [
+      "customer",
+      "Alessandro Phoenix"
+    ],
+    [
+      "customer",
+      "i don't know my account number."
+    ],
+    [
+      "action",
+      "Account has been pulled up for Alessandro Phoenix."
+    ],
+    [
+      "agent",
+      "Mr. Phoenix, can you please verify your zip code?"
+    ],
+    [
+      "customer",
+      "45370"
+    ],
+    [
+      "agent",
+      "Thanks, and what is your phone number?"
+    ],
+    [
+      "customer",
+      "Dont know it sorry"
+    ],
+    [
+      "agent",
+      "I need to verify your identity, do you know your email address?"
+    ],
+    [
+      "customer",
+      "alessandrophoenix153@email.com"
+    ],
+    [
+      "agent",
+      "Thanks, and what is your PIN?"
+    ],
+    [
+      "action",
+      "A reason of Alessandro Phoenix has been recorded."
+    ],
+    [
+      "agent",
+      "Are you still with me?"
+    ],
+    [
+      "customer",
+      "im here.i dont know my pin. why do i need all of this just to update my name?"
+    ],
+    [
+      "agent",
+      "Mr. Phoenix it is for your own security. Do you know your username?"
+    ],
+    [
+      "customer",
+      "alessandrophoenix153"
+    ],
+    [
+      "agent",
+      "Thanks, so much. Is Alessandro Phoenix the correct spelling?"
+    ],
+    [
+      "customer",
+      "yes"
+    ],
+    [
+      "agent",
+      "What is the incorrect spelling on your account?"
+    ],
+    [
+      "agent",
+      "Are you still with me?"
+    ],
+    [
+      "action",
+      "Account has been updated with Alessandro Phoenix."
+    ],
+    [
+      "agent",
+      "I've updated your account. Is there anything else?"
+    ],
+    [
+      "customer",
+      "NOPE, THANK YOU"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        30
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i want to change the name on my account becuase it is spelled incorrectly",
+      "turn_count": 2,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sorry to hear that, i'd be glad to help. can i please have your name and account number?",
+      "turn_count": 3,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        43
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "alessandro phoenix",
+      "turn_count": 4,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i don't know my account number.",
+      "turn_count": 5,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for alessandro phoenix.",
+      "turn_count": 6,
+      "targets": [
+        "manage_change_name",
+        "take_action",
+        "pull-up-account",
+        [
+          "alessandro phoenix"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "mr. phoenix, can you please verify your zip code?",
+      "turn_count": 7,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        25
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<zip_code>",
+      "turn_count": 8,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks, and what is your phone number?",
+      "turn_count": 9,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        50
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "dont know it sorry",
+      "turn_count": 10,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i need to verify your identity, do you know your email address?",
+      "turn_count": 11,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        96
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<email>",
+      "turn_count": 12,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks, and what is your pin?",
+      "turn_count": 13,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        35
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of alessandro phoenix has been recorded.",
+      "turn_count": 14,
+      "targets": [
+        "manage_change_name",
+        "take_action",
+        "record-reason",
+        [
+          "alessandro phoenix"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "are you still with me?",
+      "turn_count": 15,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        38
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "im here.i dont know my pin. why do i need all of this just to update my name?",
+      "turn_count": 16,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "mr. phoenix it is for your own security. do you know your username?",
+      "turn_count": 17,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        97
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<username>",
+      "turn_count": 18,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks, so much. is alessandro phoenix the correct spelling?",
+      "turn_count": 19,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        27
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 20,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is the incorrect spelling on your account?",
+      "turn_count": 21,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        59
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "are you still with me?",
+      "turn_count": 22,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        45
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with alessandro phoenix.",
+      "turn_count": 23,
+      "targets": [
+        "manage_change_name",
+        "take_action",
+        "update-account",
+        [
+          "alessandro phoenix"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i've updated your account. is there anything else?",
+      "turn_count": 24,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        26
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "nope, thank you",
+      "turn_count": 25,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

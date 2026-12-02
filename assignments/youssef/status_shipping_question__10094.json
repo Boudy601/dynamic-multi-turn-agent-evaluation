@@ -1,0 +1,453 @@
+{
+  "convo_id": 10094,
+  "scenario": {
+    "personal": {
+      "customer_name": "albert sanders",
+      "member_level": "guest"
+    },
+    "order": {
+      "street_address": "2766 lexington ave",
+      "full_address": "2766 lexington ave  baltimore, mi 58811",
+      "city": "baltimore",
+      "num_products": "1",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'boots', 'amount': 54, 'image_url': 'images/calvin_klein-boots.jpeg'}]",
+      "state": "mi",
+      "zip_code": "58811"
+    },
+    "product": {
+      "names": [
+        "calvin_klein boots"
+      ],
+      "amounts": [
+        54
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_shipping_question"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello how can I help you today?"
+    ],
+    [
+      "customer",
+      "Hi, I have a question regarding shipping"
+    ],
+    [
+      "agent",
+      "Alright, what were you needing to know about shipping?"
+    ],
+    [
+      "customer",
+      "I ordered a pair of boots, what is the current status of the order?"
+    ],
+    [
+      "agent",
+      "Do you believe there is a problem with the delivery time?"
+    ],
+    [
+      "customer",
+      "Sorry, I have not ordered them yet. I thought I did it, but I just remembered that I was waiting to know my status account beforehand"
+    ],
+    [
+      "agent",
+      "I'm not sure I understand what your are wanting. Did you have questions about your subscription?"
+    ],
+    [
+      "customer",
+      "Yes, that is it!"
+    ],
+    [
+      "agent",
+      "Can I get your full name or Account ID?"
+    ],
+    [
+      "customer",
+      "Albert Sanders"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Albert Sanders."
+    ],
+    [
+      "customer",
+      "That's all I can see in my profile"
+    ],
+    [
+      "agent",
+      "That's completely fine, your full name is all I need! I have your account pulled up, and I can see your membership status is currently set as a guest."
+    ],
+    [
+      "customer",
+      "Oh okay, good to know. With a guest account, do I get free international shipping or shipping out of the country on the boots I want to order?"
+    ],
+    [
+      "agent",
+      "Let me look into our membership benefits and international shipping policies for you."
+    ],
+    [
+      "action",
+      "System Action: search membership"
+    ],
+    [
+      "action",
+      "System Action: search policy"
+    ],
+    [
+      "action",
+      "System Action: search pricing"
+    ],
+    [
+      "action",
+      "FAQ answer related to pricing (question3) was selected."
+    ],
+    [
+      "agent",
+      "We do not currently ship internationally at all—we only ship to the continental US, regardless of membership status."
+    ],
+    [
+      "customer",
+      "Not even paying a shipping fee?"
+    ],
+    [
+      "agent",
+      "No, we don't ship outside the continental US even with a fee. If you'd like to review our subscription and shipping details, you can check them here: www.AcmeBrands.com/faq/subscription"
+    ],
+    [
+      "customer",
+      "Ok, the good thing is that I do not buy the boots then! Thanks for your attention"
+    ],
+    [
+      "agent",
+      "You're welcome! Was there anything else you needed tonight?"
+    ],
+    [
+      "customer",
+      "No, that's it"
+    ],
+    [
+      "agent",
+      "Thanks, have a good evening."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i have a question regarding shipping",
+      "turn_count": 2,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright, what were you needing to know about shipping?",
+      "turn_count": 3,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i ordered a pair of boots, what is the current status of the order?",
+      "turn_count": 4,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you believe there is a problem with the delivery time?",
+      "turn_count": 5,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sorry, i have not ordered them yet. i thought i did it, but i just remembered that i was waiting to know my status account beforehand",
+      "turn_count": 6,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'm not sure i understand what your are wanting. did you have questions about your subscription?",
+      "turn_count": 7,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes, that is it!",
+      "turn_count": 8,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i get your full name or account id?",
+      "turn_count": 9,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "albert sanders",
+      "turn_count": 10,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for albert sanders.",
+      "turn_count": 11,
+      "targets": [
+        "status_shipping_question",
+        null,
+        "pull-up-account",
+        [
+          "albert sanders"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's all i can see in my profile",
+      "turn_count": 12,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "that's completely fine, your full name is all i need! i have your account pulled up, and i can see your membership status is currently set as a guest.",
+      "turn_count": 13,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh okay, good to know. with a guest account, do i get free international shipping or shipping out of the country on the boots i want to order?",
+      "turn_count": 14,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "let me look into our membership benefits and international shipping policies for you.",
+      "turn_count": 15,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search membership",
+      "turn_count": 16,
+      "targets": [
+        "status_shipping_question",
+        null,
+        "search-membership",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search policy",
+      "turn_count": 17,
+      "targets": [
+        "status_shipping_question",
+        null,
+        "search-policy",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search pricing",
+      "turn_count": 18,
+      "targets": [
+        "status_shipping_question",
+        null,
+        "search-pricing",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to pricing (question3) was selected.",
+      "turn_count": 19,
+      "targets": [
+        "status_shipping_question",
+        null,
+        "select-faq",
+        [
+          "pricing_3"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "we do not currently ship internationally at all—we only ship to the continental us, regardless of membership status.",
+      "turn_count": 20,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "not even paying a shipping fee?",
+      "turn_count": 21,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no, we don't ship outside the continental us even with a fee. if you'd like to review our subscription and shipping details, you can check them here: www.acmebrands.com/faq/subscription",
+      "turn_count": 22,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok, the good thing is that i do not buy the boots then! thanks for your attention",
+      "turn_count": 23,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome! was there anything else you needed tonight?",
+      "turn_count": 24,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that's it",
+      "turn_count": 25,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks, have a good evening.",
+      "turn_count": 26,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-02T09:58:17+00:00"
+}

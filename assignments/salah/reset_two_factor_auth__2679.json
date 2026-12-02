@@ -1,0 +1,208 @@
+{
+  "convo_id": 2679,
+  "scenario": {
+    "personal": {
+      "customer_name": "alessandro phoenix",
+      "member_level": "guest",
+      "phone": "(110) 526-1042",
+      "pin_number": "252323"
+    },
+    "order": {
+      "street_address": "9156 1st ave",
+      "full_address": "9156 1st ave  la fayette, mi 82328",
+      "city": "la fayette",
+      "state": "mi",
+      "zip_code": "82328"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "account_access",
+    "subflow": "reset_2fa"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, How can I help you today?"
+    ],
+    [
+      "customer",
+      "Hi, how are you? I am having trouble accessing my account. I lost the phone to do the two factor authentication."
+    ],
+    [
+      "agent",
+      "I'm good, thanks! I can help you with that. Can I please have your full name, email address, and pin number?"
+    ],
+    [
+      "customer",
+      "ok it's allesandro phoenix, my email address is aphoenix@email.com and my pin number is 252323"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Allesandro Phoenix."
+    ],
+    [
+      "agent",
+      "Ok, one moment please."
+    ],
+    [
+      "action",
+      "Details of aphoenix@email.com have been entered."
+    ],
+    [
+      "agent",
+      "I sent an email with a reset code to you. I'll also send you a link with information about how to keep your account secure. Is there anything else I can help you with today?"
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "customer",
+      "no that will do!"
+    ],
+    [
+      "agent",
+      "Great, you have a nice day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        17
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, how are you? i am having trouble accessing my account. i lost the phone to do the two factor authentication.",
+      "turn_count": 2,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'm good, thanks! i can help you with that. can i please have your full name, email address, and pin number?",
+      "turn_count": 3,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        68
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok it's allesandro phoenix, my email address is aphoenix@email.com and my pin number is <pin_number>",
+      "turn_count": 4,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for allesandro phoenix.",
+      "turn_count": 5,
+      "targets": [
+        "reset_2fa",
+        "take_action",
+        "pull-up-account",
+        [
+          "alessandro phoenix"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, one moment please.",
+      "turn_count": 6,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        8
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of aphoenix@email.com have been entered.",
+      "turn_count": 7,
+      "targets": [
+        "reset_2fa",
+        "take_action",
+        "enter-details",
+        [
+          "aphoenix@email.com"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i sent an email with a reset code to you. i'll also send you a link with information about how to keep your account secure. is there anything else i can help you with today?",
+      "turn_count": 8,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        25
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 9,
+      "targets": [
+        "reset_2fa",
+        "take_action",
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that will do!",
+      "turn_count": 10,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, you have a nice day!",
+      "turn_count": 11,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        67
+      ]
+    }
+  ]
+}

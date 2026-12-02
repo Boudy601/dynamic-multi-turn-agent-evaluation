@@ -1,0 +1,311 @@
+{
+  "convo_id": 6884,
+  "scenario": {
+    "personal": {
+      "account_id": "liefiyp0gj",
+      "customer_name": "rodriguez domingo",
+      "member_level": "guest",
+      "phone": "(723) 973-3388"
+    },
+    "order": {
+      "street_address": "3738 kennedy st",
+      "full_address": "3738 kennedy st  san lima, wa 21765",
+      "city": "san lima",
+      "order_id": "2244890081",
+      "state": "wa",
+      "zip_code": "21765"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "manage_pay_bill"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, and thanks for contacting us today! What can I do for you?"
+    ],
+    [
+      "customer",
+      "yes i would like to pay my subscription fee, please"
+    ],
+    [
+      "agent",
+      "Sure! What is your full name, please?"
+    ],
+    [
+      "customer",
+      "Rodriguez Domingo"
+    ],
+    [
+      "agent",
+      "Thank you, Rodriguez. And what is your account ID and order ID?"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Rodriguez Domingo."
+    ],
+    [
+      "customer",
+      "My account id is LIEFIYP0GJ and my order id is 2244890081"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Got it, thank you!"
+    ],
+    [
+      "agent",
+      "What is the amount that you would like to pay today?"
+    ],
+    [
+      "customer",
+      "I would like to pay the full amount $99 with the card i already have on file"
+    ],
+    [
+      "agent",
+      "Sounds good, I'll process that for you right away!"
+    ],
+    [
+      "action",
+      "Details of 99 have been entered."
+    ],
+    [
+      "action",
+      "Account has been updated with renew subscription."
+    ],
+    [
+      "agent",
+      "You're all set, Rodriguez! Can I help you with anything else today?"
+    ],
+    [
+      "customer",
+      "great think you for your time and help. That will be all"
+    ],
+    [
+      "agent",
+      "You're welcome, have a wonderful day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, and thanks for contacting us today! what can i do for you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        72
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes i would like to pay my subscription fee, please",
+      "turn_count": 2,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure! what is your full name, please?",
+      "turn_count": 3,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        12
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "rodriguez domingo",
+      "turn_count": 4,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, rodriguez. and what is your account id and order id?",
+      "turn_count": 5,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        76
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for rodriguez domingo.",
+      "turn_count": 6,
+      "targets": [
+        "manage_pay_bill",
+        "take_action",
+        "pull-up-account",
+        [
+          "rodriguez domingo"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my account id is <account_id> and my order id is <order_id>",
+      "turn_count": 7,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 8,
+      "targets": [
+        "manage_pay_bill",
+        "take_action",
+        "verify-identity",
+        [
+          "rodriguez domingo",
+          "liefiyp0gj",
+          "2244890081"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "got it, thank you!",
+      "turn_count": 9,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        7
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is the amount that you would like to pay today?",
+      "turn_count": 10,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        26
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would like to pay the full amount $99 with the card i already have on file",
+      "turn_count": 11,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sounds good, i'll process that for you right away!",
+      "turn_count": 12,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        94
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of 99 have been entered.",
+      "turn_count": 13,
+      "targets": [
+        "manage_pay_bill",
+        "take_action",
+        "enter-details",
+        [
+          "99"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with renew subscription.",
+      "turn_count": 14,
+      "targets": [
+        "manage_pay_bill",
+        "take_action",
+        "update-account",
+        [
+          "renew subscription"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're all set, rodriguez! can i help you with anything else today?",
+      "turn_count": 15,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        92
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great think you for your time and help. that will be all",
+      "turn_count": 16,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome, have a wonderful day!",
+      "turn_count": 17,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        54
+      ]
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "convo_id": 126,
+  "scenario": {
+    "personal": {
+      "customer_name": "joyce wu",
+      "member_level": "guest",
+      "order_id": "any"
+    },
+    "order": {
+      "street_address": "7855 woodshore st",
+      "full_address": "7855 woodshore st  baltimore, mi 16639",
+      "city": "baltimore",
+      "num_products": "1",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'boots', 'amount': 69, 'image_url': 'images/tommy_hilfiger-boots.jpeg'}]",
+      "state": "mi",
+      "zip_code": "16639"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger boots"
+      ],
+      "amounts": [
+        69
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_change_name"
+  },
+  "original": [
+    [
+      "customer",
+      "Hi there, I need some help with my order."
+    ],
+    [
+      "customer",
+      "I made an order for tommy hilfiger boots."
+    ],
+    [
+      "customer",
+      "But I accidentally entered the wrong name, so I need to change it."
+    ],
+    [
+      "agent",
+      "Good Morning! I would be happy to help you get that name updated. Could you please provide your current full name or Account ID so I can pull up your account?"
+    ],
+    [
+      "customer",
+      "Sure, the current full name on the account is Joyce Wu. I bought these boots as a birthday gift for my daughter next week, so I want to make sure the name is fixed."
+    ],
+    [
+      "action",
+      "Pulling up account for Joyce Wu..."
+    ],
+    [
+      "action",
+      "Recording reason for name change with current full name Joyce Wu..."
+    ],
+    [
+      "agent",
+      "That sounds like a wonderful birthday gift! Before I can make changes to the account, I just need to verify your identity. Could you please provide three of the following: your zip code, email address, order ID of a previous purchase, telephone number, PIN, username, or password?"
+    ],
+    [
+      "customer",
+      "Of course. My zip code is 16639, my email address is jwu297@mail.com, and my order ID is 1091187."
+    ],
+    [
+      "action",
+      "Verifying identity for Joyce Wu..."
+    ],
+    [
+      "agent",
+      "Thank you for verifying your identity! What new full name would you like to have on the account?"
+    ],
+    [
+      "customer",
+      "I need it changed to Joanne Wu, please."
+    ],
+    [
+      "action",
+      "Updating account name to Joanne Wu..."
+    ],
+    [
+      "agent",
+      "Everything has been updated in the system to Joanne Wu. Thank you for your patience! Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "No, that's everything I needed. Thank you so much for your help!"
+    ],
+    [
+      "agent",
+      "Thank you for your business and have a great day!"
+    ],
+    [
+      "customer",
+      "Thank you as well, and I hope your day goes well!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "hi there, i need some help with my order.",
+      "turn_count": 1,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i made an order for tommy hilfiger boots.",
+      "turn_count": 2,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "but i accidentally entered the wrong name, so i need to change it.",
+      "turn_count": 3,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "good morning! i would be happy to help you get that name updated. could you please provide your current full name or account id so i can pull up your account?",
+      "turn_count": 4,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure, the current full name on the account is joyce wu. i bought these boots as a birthday gift for my daughter next week, so i want to make sure the name is fixed.",
+      "turn_count": 5,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "pulling up account for joyce wu...",
+      "turn_count": 6,
+      "targets": [
+        "manage_change_name",
+        null,
+        "pull-up-account",
+        [
+          "Joyce Wu"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "recording reason for name change with current full name joyce wu...",
+      "turn_count": 7,
+      "targets": [
+        "manage_change_name",
+        null,
+        "record-reason",
+        [
+          "Joyce Wu"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "that sounds like a wonderful birthday gift! before i can make changes to the account, i just need to verify your identity. could you please provide three of the following: your zip code, email address, order id of a previous purchase, telephone number, pin, username, or password?",
+      "turn_count": 8,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "of course. my zip code is 16639, my email address is jwu297@mail.com, and my order id is 1091187.",
+      "turn_count": 9,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "verifying identity for joyce wu...",
+      "turn_count": 10,
+      "targets": [
+        "manage_change_name",
+        null,
+        "verify-identity",
+        [
+          "16639",
+          "jwu297@mail.com",
+          "1091187"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for verifying your identity! what new full name would you like to have on the account?",
+      "turn_count": 11,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i need it changed to joanne wu, please.",
+      "turn_count": 12,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "updating account name to joanne wu...",
+      "turn_count": 13,
+      "targets": [
+        "manage_change_name",
+        null,
+        "update-account",
+        [
+          "Joanne Wu"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "everything has been updated in the system to joanne wu. thank you for your patience! is there anything else i can help you with today?",
+      "turn_count": 14,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that's everything i needed. thank you so much for your help!",
+      "turn_count": 15,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for your business and have a great day!",
+      "turn_count": 16,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you as well, and i hope your day goes well!",
+      "turn_count": 17,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-02T09:34:02+00:00"
+}

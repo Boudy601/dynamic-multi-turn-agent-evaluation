@@ -1,0 +1,559 @@
+{
+  "convo_id": 1393,
+  "scenario": {
+    "personal": {
+      "customer_name": "sanya afzal",
+      "email": "sa373955@email.com",
+      "member_level": "bronze",
+      "phone": "(038) 362-0744",
+      "pin_number": "288492",
+      "username": "sa373955"
+    },
+    "order": {
+      "street_address": "3270 2nd ave",
+      "full_address": "3270 2nd ave  san mateo, wa 77175",
+      "city": "san mateo",
+      "num_products": "1",
+      "products": "[{'brand': 'guess', 'product_type': 'boots', 'amount': 64, 'image_url': 'images/guess-boots.jpeg'}]",
+      "state": "wa",
+      "zip_code": "77175"
+    },
+    "product": {
+      "names": [
+        "guess boots"
+      ],
+      "amounts": [
+        64
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_change_phone"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, how can I help you today?"
+    ],
+    [
+      "customer",
+      "I wanted to change the phone number on my account because it's wrong"
+    ],
+    [
+      "agent",
+      "Ok, I can help you with that"
+    ],
+    [
+      "customer",
+      "The number at the end is off by one."
+    ],
+    [
+      "agent",
+      "Ok so you just need to change your phone number in your account, correct?"
+    ],
+    [
+      "customer",
+      "Yes"
+    ],
+    [
+      "agent",
+      "Ok, one moment please"
+    ],
+    [
+      "customer",
+      "Okay thanks"
+    ],
+    [
+      "agent",
+      "Your welcome, can I get your full name or Account Id please?"
+    ],
+    [
+      "customer",
+      "Sanya Afzal"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Sanya Afzal."
+    ],
+    [
+      "agent",
+      "Can I have the current phone number listed on your account please?"
+    ],
+    [
+      "customer",
+      "(038) 362-0744"
+    ],
+    [
+      "action",
+      "A reason of (038) 362-0744 has been recorded."
+    ],
+    [
+      "agent",
+      "Next, I just need to validate your identity with 3 pieces of information"
+    ],
+    [
+      "customer",
+      "Okay what do you need"
+    ],
+    [
+      "agent",
+      "They can be: zipcode, telephone number, PIN, Username, password, email or Order ID"
+    ],
+    [
+      "customer",
+      "Zip is 77175"
+    ],
+    [
+      "customer",
+      "Email  is sa373955@email.com"
+    ],
+    [
+      "customer",
+      "Pin is 288492"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Ok great!"
+    ],
+    [
+      "agent",
+      "What is the new phone number you would like placed on the account?"
+    ],
+    [
+      "customer",
+      "(038) 362-0745"
+    ],
+    [
+      "action",
+      "Account has been updated with (038) 362-0745."
+    ],
+    [
+      "agent",
+      "Ok your number has been updated in the system"
+    ],
+    [
+      "customer",
+      "Thanks a lot"
+    ],
+    [
+      "agent",
+      "Everything should be correct now. Your welcome"
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "No, that'll be it. Thanks again"
+    ],
+    [
+      "agent",
+      "Your welcome, Have a great day"
+    ],
+    [
+      "agent",
+      "Goodbye"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i wanted to change the phone number on my account because it's wrong",
+      "turn_count": 2,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, i can help you with that",
+      "turn_count": 3,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "the number at the end is off by one.",
+      "turn_count": 4,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok so you just need to change your phone number in your account, correct?",
+      "turn_count": 5,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 6,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, one moment please",
+      "turn_count": 7,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay thanks",
+      "turn_count": 8,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your welcome, can i get your full name or account id please?",
+      "turn_count": 9,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sanya afzal",
+      "turn_count": 10,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for sanya afzal.",
+      "turn_count": 11,
+      "targets": [
+        "manage_change_phone",
+        null,
+        "pull-up-account",
+        [
+          "sanya afzal"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i have the current phone number listed on your account please?",
+      "turn_count": 12,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "(038) 362-0744",
+      "turn_count": 13,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of (038) 362-0744 has been recorded.",
+      "turn_count": 14,
+      "targets": [
+        "manage_change_phone",
+        null,
+        "record-reason",
+        [
+          "(038) 362-0744"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "next, i just need to validate your identity with 3 pieces of information",
+      "turn_count": 15,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay what do you need",
+      "turn_count": 16,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "they can be: zipcode, telephone number, pin, username, password, email or order id",
+      "turn_count": 17,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "zip is 77175",
+      "turn_count": 18,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "email  is sa373955@email.com",
+      "turn_count": 19,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "pin is 288492",
+      "turn_count": 20,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 21,
+      "targets": [
+        "manage_change_phone",
+        null,
+        "verify-identity",
+        [
+          "77175",
+          "sa373955@email.com",
+          "288492"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok great!",
+      "turn_count": 22,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is the new phone number you would like placed on the account?",
+      "turn_count": 23,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "(038) 362-0745",
+      "turn_count": 24,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with (038) 362-0745.",
+      "turn_count": 25,
+      "targets": [
+        "manage_change_phone",
+        null,
+        "update-account",
+        [
+          "(038) 362-0745"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok your number has been updated in the system",
+      "turn_count": 26,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks a lot",
+      "turn_count": 27,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "everything should be correct now. your welcome",
+      "turn_count": 28,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with today?",
+      "turn_count": 29,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that'll be it. thanks again",
+      "turn_count": 30,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your welcome, have a great day",
+      "turn_count": 31,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "goodbye",
+      "turn_count": 32,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-02T09:57:32+00:00"
+}

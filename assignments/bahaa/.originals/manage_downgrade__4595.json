@@ -1,0 +1,314 @@
+{
+  "convo_id": 4595,
+  "scenario": {
+    "personal": {
+      "account_id": "ubnt0btuei",
+      "customer_name": "joseph banter",
+      "member_level": "bronze",
+      "phone": "(816) 610-3622"
+    },
+    "order": {
+      "street_address": "3742 2nd ave",
+      "full_address": "3742 2nd ave  la fayette, tx 6266",
+      "city": "la fayette",
+      "num_products": "1",
+      "order_id": "9609870855",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'jacket', 'amount': 64, 'image_url': 'images/michael_kors-jacket.jpeg'}]",
+      "shipping_status": "delivered",
+      "state": "tx",
+      "zip_code": "6266"
+    },
+    "product": {
+      "names": [
+        "michael_kors jacket"
+      ],
+      "amounts": [
+        64
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_downgrade"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi! how can I help you today?"
+    ],
+    [
+      "customer",
+      "I would like to change my shipping method to next week. I don't want to pay for expedited shipping."
+    ],
+    [
+      "agent",
+      "Okay, I can help you with that. Can I have your full name, account ID, and order ID please?"
+    ],
+    [
+      "customer",
+      "Joseph Banter"
+    ],
+    [
+      "customer",
+      "Account ID: UBNT0BTUEI"
+    ],
+    [
+      "customer",
+      "Order ID: 9609870855"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joseph Banter."
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Thank you, Joseph. What does the shipping status say on your order?"
+    ],
+    [
+      "customer",
+      "delivered"
+    ],
+    [
+      "agent",
+      "Okay and what is your membership level?"
+    ],
+    [
+      "customer",
+      "bronze"
+    ],
+    [
+      "agent",
+      "Okay, since the item has already been delivered, we cannot update the method. However, since you are one of our valued members, I will be happy to apply a credit for the cost of shipping to your account. Would that suffice?"
+    ],
+    [
+      "customer",
+      "That would be great! Thank you!"
+    ],
+    [
+      "agent",
+      "You're very welcome! Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "No, that is all."
+    ],
+    [
+      "agent",
+      "Okay, have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi! how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        85
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would like to change my shipping method to next week. i don't want to pay for expedited shipping.",
+      "turn_count": 2,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i can help you with that. can i have your full name, account id, and order id please?",
+      "turn_count": 3,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        67
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "joseph banter",
+      "turn_count": 4,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: <account_id>",
+      "turn_count": 5,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 6,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joseph banter.",
+      "turn_count": 7,
+      "targets": [
+        "manage_downgrade",
+        "take_action",
+        "pull-up-account",
+        [
+          "joseph banter"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 8,
+      "targets": [
+        "manage_downgrade",
+        "take_action",
+        "verify-identity",
+        [
+          "joseph banter",
+          "ubnt0btuei",
+          "9609870855"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, joseph. what does the shipping status say on your order?",
+      "turn_count": 9,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        91
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "delivered",
+      "turn_count": 10,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay and what is your membership level?",
+      "turn_count": 11,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        7
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "bronze",
+      "turn_count": 12,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, since the item has already been delivered, we cannot update the method. however, since you are one of our valued members, i will be happy to apply a credit for the cost of shipping to your account. would that suffice?",
+      "turn_count": 13,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        38
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that would be great! thank you!",
+      "turn_count": 14,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're very welcome! is there anything else i can help you with today?",
+      "turn_count": 15,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        86
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that is all.",
+      "turn_count": 16,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, have a great day!",
+      "turn_count": 17,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        47
+      ]
+    }
+  ]
+}

@@ -1,0 +1,562 @@
+{
+  "convo_id": 1095,
+  "scenario": {
+    "personal": {
+      "account_id": "krqmsnndhh",
+      "customer_name": "chloe zhang",
+      "member_level": "silver",
+      "phone": "(545) 462-8169"
+    },
+    "order": {
+      "street_address": "1126 circle drive",
+      "full_address": "1126 circle drive  newark, tx 31069",
+      "city": "newark",
+      "num_products": "1",
+      "order_id": "8293978178",
+      "products": "[{'brand': 'guess', 'product_type': 'jeans', 'amount': 84, 'image_url': 'images/guess-jeans.jpeg'}]",
+      "shipping_status": "order received",
+      "state": "tx",
+      "zip_code": "31069"
+    },
+    "product": {
+      "names": [
+        "guess jeans"
+      ],
+      "amounts": [
+        84
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_downgrade"
+  },
+  "original": [
+    [
+      "agent",
+      "how can i help you today?"
+    ],
+    [
+      "customer",
+      "I would like to move my shipping to next week"
+    ],
+    [
+      "agent",
+      "if i understand correctly, you wish to change your shipping date on an order you placed?"
+    ],
+    [
+      "customer",
+      "yes i would like to get it delivered next week, not this week"
+    ],
+    [
+      "agent",
+      "is this a downgrade from a higher cost shipping option? or just rescheduling?"
+    ],
+    [
+      "agent",
+      "either way I can help, i just need your full name and account id to pull up your account first"
+    ],
+    [
+      "customer",
+      "I'm trying to avoid the shipping fee"
+    ],
+    [
+      "agent",
+      "understood, I will get the shipment moved to next week for you"
+    ],
+    [
+      "customer",
+      "Chloe Zhang, Account ID: KRQMSNNDHH"
+    ],
+    [
+      "action",
+      "Account has been pulled up for chloe zhang."
+    ],
+    [
+      "agent",
+      "Thank you I have your account pulled up here, can you please provide the order id# so i can check the order?"
+    ],
+    [
+      "customer",
+      "Order ID: 8293978178"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "thank you, and what is the current shipping status of your order?"
+    ],
+    [
+      "customer",
+      "Order Received"
+    ],
+    [
+      "agent",
+      "thank you, one moment please"
+    ],
+    [
+      "customer",
+      "but i haven't got anything"
+    ],
+    [
+      "action",
+      "Shipping status of order recieved has been noted."
+    ],
+    [
+      "agent",
+      "understood, that simply means we have recieved your order, but not yet shipped it"
+    ],
+    [
+      "customer",
+      "oh ok"
+    ],
+    [
+      "agent",
+      "do you happen to know your memebership status?"
+    ],
+    [
+      "agent",
+      "(bronze, silver, gold)"
+    ],
+    [
+      "action",
+      "Membership level of  has been noted."
+    ],
+    [
+      "customer",
+      "silver"
+    ],
+    [
+      "action",
+      "Membership level of silver has been noted."
+    ],
+    [
+      "agent",
+      "Ok thank you, we can delay the shipment for you no problem, as it has not yet shipped"
+    ],
+    [
+      "action",
+      "Order has been updated with next week."
+    ],
+    [
+      "customer",
+      "okay thank you"
+    ],
+    [
+      "agent",
+      "Ok, i have changed your shipment to be sent next week"
+    ],
+    [
+      "agent",
+      "is there anything else i can help you with"
+    ],
+    [
+      "customer",
+      "not that will be all"
+    ],
+    [
+      "agent",
+      "thank you, and have a nice day"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        80
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would like to move my shipping to next week",
+      "turn_count": 2,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "if i understand correctly, you wish to change your shipping date on an order you placed?",
+      "turn_count": 3,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        94
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes i would like to get it delivered next week, not this week",
+      "turn_count": 4,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is this a downgrade from a higher cost shipping option? or just rescheduling?",
+      "turn_count": 5,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        47
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "either way i can help, i just need your full name and account id to pull up your account first",
+      "turn_count": 6,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        5
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'm trying to avoid the shipping fee",
+      "turn_count": 7,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "understood, i will get the shipment moved to next week for you",
+      "turn_count": 8,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        83
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "chloe zhang, account id: <account_id>",
+      "turn_count": 9,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for chloe zhang.",
+      "turn_count": 10,
+      "targets": [
+        "manage_downgrade",
+        "take_action",
+        "pull-up-account",
+        [
+          "chloe zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you i have your account pulled up here, can you please provide the order id# so i can check the order?",
+      "turn_count": 11,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        79
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 12,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 13,
+      "targets": [
+        "manage_downgrade",
+        "take_action",
+        "verify-identity",
+        [
+          "chloe zhang",
+          "krqmsnndhh",
+          "8293978178"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, and what is the current shipping status of your order?",
+      "turn_count": 14,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        71
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order received",
+      "turn_count": 15,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, one moment please",
+      "turn_count": 16,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        98
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "but i haven't got anything",
+      "turn_count": 17,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of order recieved has been noted.",
+      "turn_count": 18,
+      "targets": [
+        "manage_downgrade",
+        "take_action",
+        "shipping-status",
+        [
+          "order recieved"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "understood, that simply means we have recieved your order, but not yet shipped it",
+      "turn_count": 19,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        28
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh ok",
+      "turn_count": 20,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you happen to know your memebership status?",
+      "turn_count": 21,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        57
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "(bronze, silver, gold)",
+      "turn_count": 22,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        14
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of  has been noted.",
+      "turn_count": 23,
+      "targets": [
+        "manage_downgrade",
+        "take_action",
+        "membership",
+        [
+          "silver"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "silver",
+      "turn_count": 24,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of silver has been noted.",
+      "turn_count": 25,
+      "targets": [
+        "manage_downgrade",
+        "take_action",
+        "membership",
+        [
+          "silver"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok thank you, we can delay the shipment for you no problem, as it has not yet shipped",
+      "turn_count": 26,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        89
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with next week.",
+      "turn_count": 27,
+      "targets": [
+        "manage_downgrade",
+        "take_action",
+        "update-order",
+        [
+          "next week"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay thank you",
+      "turn_count": 28,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, i have changed your shipment to be sent next week",
+      "turn_count": 29,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        61
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with",
+      "turn_count": 30,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        87
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "not that will be all",
+      "turn_count": 31,
+      "targets": [
+        "manage_downgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, and have a nice day",
+      "turn_count": 32,
+      "targets": [
+        "manage_downgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        46
+      ]
+    }
+  ]
+}

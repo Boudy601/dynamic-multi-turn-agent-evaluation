@@ -1,0 +1,582 @@
+{
+  "convo_id": 2685,
+  "scenario": {
+    "personal": {
+      "account_id": "r2thecbvcp",
+      "customer_name": "rodriguez domingo",
+      "member_level": "gold",
+      "phone": "(712) 867-4110"
+    },
+    "order": {
+      "street_address": "8394 brushwick dr",
+      "full_address": "8394 brushwick dr  baltimore, ca 44912",
+      "city": "baltimore",
+      "num_products": "2",
+      "order_id": "7947261363",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'boots', 'amount': 89, 'image_url': 'images/michael_kors-boots.jpeg'}, {'brand': 'michael_kors', 'product_type': 'jacket', 'amount': 94, 'image_url': 'images/michael_kors-jacket.jpeg'}]",
+      "shipping_status": "delivered",
+      "state": "ca",
+      "zip_code": "44912"
+    },
+    "product": {
+      "names": [
+        "michael_kors boots",
+        "michael_kors jacket"
+      ],
+      "amounts": [
+        89,
+        94
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_cancel"
+  },
+  "original": [
+    [
+      "agent",
+      "Thank you for contacting Acme brand. May I have your name please?"
+    ],
+    [
+      "customer",
+      "Hi, it is Rodriguez Domingo"
+    ],
+    [
+      "agent",
+      "Thank you. How can I help you today Rodriguez?"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Rodriguez Domingo."
+    ],
+    [
+      "customer",
+      "I accidently added an item to my cart and checked out with it in it"
+    ],
+    [
+      "customer",
+      "So I need to return the coat"
+    ],
+    [
+      "agent",
+      "I will be happy to help with that. What is your account ID and Order ID?"
+    ],
+    [
+      "customer",
+      "R2THECBVCP"
+    ],
+    [
+      "customer",
+      "7947261363"
+    ],
+    [
+      "agent",
+      "Thank you. Can i please have your username and email address?"
+    ],
+    [
+      "customer",
+      "I'm not sure which was used for those"
+    ],
+    [
+      "agent",
+      "ok so then first i will need to figure that one out"
+    ],
+    [
+      "agent",
+      "i need your zip code and phone number please"
+    ],
+    [
+      "customer",
+      "it is 44912"
+    ],
+    [
+      "customer",
+      "712-867-4110"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "what is your email address?"
+    ],
+    [
+      "customer",
+      "I said I didn't have that, my wife places the orders"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "Ok, how do you want your refund?"
+    ],
+    [
+      "agent",
+      "Do you want a gift card, store credit, or a check ?"
+    ],
+    [
+      "customer",
+      "check please"
+    ],
+    [
+      "action",
+      "A reason of paper check has been recorded."
+    ],
+    [
+      "agent",
+      "ok can i have your address please so i can mail this to you?"
+    ],
+    [
+      "customer",
+      "yes, it is 8394 Brushwick Dr, Baltimore, CA 4491"
+    ],
+    [
+      "customer",
+      "44912"
+    ],
+    [
+      "action",
+      "Details of 8394 Brushwick Dr, Baltimore, CA 44912 have been entered."
+    ],
+    [
+      "agent",
+      "how much do you need refunded?"
+    ],
+    [
+      "customer",
+      "the jacket was 94"
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $94."
+    ],
+    [
+      "agent",
+      "Alright, you will receive a check in the mail. Is there anything else I can do for you today?"
+    ],
+    [
+      "customer",
+      "that is it"
+    ],
+    [
+      "agent",
+      "thank you! have a great day"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "thank you for contacting acme brand. may i have your name please?",
+      "turn_count": 1,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        89
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, it is rodriguez domingo",
+      "turn_count": 2,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. how can i help you today rodriguez?",
+      "turn_count": 3,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        31
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for rodriguez domingo.",
+      "turn_count": 4,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "pull-up-account",
+        [
+          "rodriguez domingo"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i accidently added an item to my cart and checked out with it in it",
+      "turn_count": 5,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "so i need to return the coat",
+      "turn_count": 6,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i will be happy to help with that. what is your account id and order id?",
+      "turn_count": 7,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        23
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<account_id>",
+      "turn_count": 8,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<order_id>",
+      "turn_count": 9,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. can i please have your username and email address?",
+      "turn_count": 10,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        64
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'm not sure which was used for those",
+      "turn_count": 11,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok so then first i will need to figure that one out",
+      "turn_count": 12,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        62
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i need your zip code and phone number please",
+      "turn_count": 13,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        82
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it is <zip_code>",
+      "turn_count": 14,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "712-867-4110",
+      "turn_count": 15,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 16,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "verify-identity",
+        [
+          "rodriguez domingo",
+          "44912",
+          "7128674110"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your email address?",
+      "turn_count": 17,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        12
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i said i didn't have that, my wife places the orders",
+      "turn_count": 18,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 20,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "validate-purchase",
+        [
+          "username",
+          "email",
+          "7947261363"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, how do you want your refund?",
+      "turn_count": 21,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        90
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you want a gift card, store credit, or a check ?",
+      "turn_count": 22,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        15
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "check please",
+      "turn_count": 23,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of paper check has been recorded.",
+      "turn_count": 24,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "record-reason",
+        [
+          "paper check"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok can i have your address please so i can mail this to you?",
+      "turn_count": 25,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        14
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes, it is <street_address>, baltimore, ca 4491",
+      "turn_count": 26,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<zip_code>",
+      "turn_count": 27,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of <street_address>, baltimore, ca <zip_code> have been entered.",
+      "turn_count": 28,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "enter-details",
+        [
+          "8394 brushwick dr, baltimore, ca 44912"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how much do you need refunded?",
+      "turn_count": 29,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        10
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "the jacket was <amount>",
+      "turn_count": 30,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a refund has been made for the amount of $<amount>.",
+      "turn_count": 31,
+      "targets": [
+        "manage_cancel",
+        "take_action",
+        "offer-refund",
+        [
+          "94"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright, you will receive a check in the mail. is there anything else i can do for you today?",
+      "turn_count": 32,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        56
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that is it",
+      "turn_count": 33,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you! have a great day",
+      "turn_count": 34,
+      "targets": [
+        "manage_cancel",
+        "retrieve_utterance",
+        null,
+        [],
+        34
+      ]
+    }
+  ]
+}

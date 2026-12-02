@@ -1,0 +1,483 @@
+{
+  "convo_id": 1254,
+  "scenario": {
+    "personal": {
+      "customer_name": "norman bouchard",
+      "member_level": "silver",
+      "password": "ynkgqurz",
+      "phone": "(825) 464-7992",
+      "pin_number": "495550",
+      "username": "nb676408"
+    },
+    "order": {
+      "street_address": "3029 brushwick dr",
+      "full_address": "3029 brushwick dr  la fayette, mi 36605",
+      "city": "la fayette",
+      "num_products": "1",
+      "order_id": "2365746886",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'shirt', 'amount': 59, 'image_url': 'images/tommy_hilfiger-shirt.jpeg'}]",
+      "state": "mi",
+      "zip_code": "36605"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger shirt"
+      ],
+      "amounts": [
+        59
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_change_name"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello! How may I help you?"
+    ],
+    [
+      "customer",
+      "hi, i would like to change the name on my account be cause i misspelled it when making the account."
+    ],
+    [
+      "agent",
+      "Okay. I can help you with that."
+    ],
+    [
+      "agent",
+      "May I have your full name or account ID?"
+    ],
+    [
+      "customer",
+      "Norman Bouchard"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Norman Bouchard."
+    ],
+    [
+      "action",
+      "A reason of Norman Bouchard has been recorded."
+    ],
+    [
+      "agent",
+      "I need to verify your identity. I need three ways. What would you like to use?"
+    ],
+    [
+      "agent",
+      "zip? Phone? Pin?"
+    ],
+    [
+      "customer",
+      "PIN, 495550"
+    ],
+    [
+      "agent",
+      "I need two more methods to verify your account"
+    ],
+    [
+      "customer",
+      "my phone is 825 464 7992 and the zip is 36605"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "I am unable to verify your zip."
+    ],
+    [
+      "agent",
+      "Did you type it correct?"
+    ],
+    [
+      "customer",
+      "it is 36605"
+    ],
+    [
+      "agent",
+      "Do you have any other way to verify you?"
+    ],
+    [
+      "agent",
+      "username? Password? Email address?"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "customer",
+      "the user name is nb676408 the password is YnKGQUrZ"
+    ],
+    [
+      "agent",
+      "Please hold. There is an error in the system. Your information is correct."
+    ],
+    [
+      "agent",
+      "What do you want your new name to be?"
+    ],
+    [
+      "customer",
+      "Norman Brouchard"
+    ],
+    [
+      "action",
+      "Account has been updated with Norman Brouchard."
+    ],
+    [
+      "agent",
+      "Your account has been updated."
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "thank you for your help, that is all i need"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello! how may i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        35
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i would like to change the name on my account be cause i misspelled it when making the account.",
+      "turn_count": 2,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay. i can help you with that.",
+      "turn_count": 3,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        2
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your full name or account id?",
+      "turn_count": 4,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        37
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "norman bouchard",
+      "turn_count": 5,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for norman bouchard.",
+      "turn_count": 6,
+      "targets": [
+        "manage_change_name",
+        "take_action",
+        "pull-up-account",
+        [
+          "norman bouchard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of norman bouchard has been recorded.",
+      "turn_count": 7,
+      "targets": [
+        "manage_change_name",
+        "take_action",
+        "record-reason",
+        [
+          "norman bouchard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i need to verify your identity. i need three ways. what would you like to use?",
+      "turn_count": 8,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        58
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "zip? phone? pin?",
+      "turn_count": 9,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        62
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "pin, <pin_number>",
+      "turn_count": 10,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i need two more methods to verify your account",
+      "turn_count": 11,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        99
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my phone is 825 464 7992 and the zip is <zip_code>",
+      "turn_count": 12,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 14,
+      "targets": [
+        "manage_change_name",
+        "take_action",
+        "verify-identity",
+        [
+          "495550",
+          "825 464 7992",
+          "36605"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i am unable to verify your zip.",
+      "turn_count": 15,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        23
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "did you type it correct?",
+      "turn_count": 16,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        94
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it is <zip_code>",
+      "turn_count": 17,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you have any other way to verify you?",
+      "turn_count": 18,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        24
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "username? password? email address?",
+      "turn_count": 19,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        79
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 20,
+      "targets": [
+        "manage_change_name",
+        "take_action",
+        "verify-identity",
+        [
+          "495550",
+          "36605",
+          "825 464 7992"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "the user name is <username> the password is ynkgqurz",
+      "turn_count": 21,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "please hold. there is an error in the system. your information is correct.",
+      "turn_count": 22,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        25
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what do you want your new name to be?",
+      "turn_count": 23,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        77
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "norman brouchard",
+      "turn_count": 24,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with norman brouchard.",
+      "turn_count": 25,
+      "targets": [
+        "manage_change_name",
+        "take_action",
+        "update-account",
+        [
+          "norman bouchard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your account has been updated.",
+      "turn_count": 26,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        37
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with?",
+      "turn_count": 27,
+      "targets": [
+        "manage_change_name",
+        "retrieve_utterance",
+        null,
+        [],
+        91
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you for your help, that is all i need",
+      "turn_count": 28,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

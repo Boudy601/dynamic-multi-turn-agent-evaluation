@@ -1,0 +1,515 @@
+{
+  "convo_id": 1227,
+  "scenario": {
+    "personal": {
+      "account_id": "znmhqsnr5a",
+      "customer_name": "rodriguez domingo",
+      "member_level": "guest",
+      "phone": "(056) 586-9932"
+    },
+    "order": {
+      "street_address": "7823 woodshore st",
+      "full_address": "7823 woodshore st  san lima, mi 38439",
+      "city": "san lima",
+      "order_id": "6784055291",
+      "state": "mi",
+      "zip_code": "38439"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "status_questions"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello! How may I help you?"
+    ],
+    [
+      "customer",
+      "I have a question about the status of my subscription. I want to know if it's active."
+    ],
+    [
+      "agent",
+      "Okay. I can help you with that."
+    ],
+    [
+      "customer",
+      "ok"
+    ],
+    [
+      "customer",
+      "hello?"
+    ],
+    [
+      "agent",
+      "Hello"
+    ],
+    [
+      "agent",
+      "I am sorry. My system lagged."
+    ],
+    [
+      "agent",
+      "May I have your first and last name or account ID?"
+    ],
+    [
+      "customer",
+      "Rodriguez Domingo"
+    ],
+    [
+      "customer",
+      "Account ID: ZNMHQSNR5A"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Rodriguez Domingo."
+    ],
+    [
+      "agent",
+      "Thank you!"
+    ],
+    [
+      "agent",
+      "May I have your order iD too?"
+    ],
+    [
+      "customer",
+      "Order ID: 6784055291"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "agent",
+      "You subscription is still active."
+    ],
+    [
+      "agent",
+      "It is due tomorrow."
+    ],
+    [
+      "customer",
+      "When will this be reflected in my account?"
+    ],
+    [
+      "agent",
+      "Tomorrow."
+    ],
+    [
+      "agent",
+      "I will send you a link so you can access this information yourself."
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "customer",
+      "Nice"
+    ],
+    [
+      "agent",
+      "Do you know your username to log in?"
+    ],
+    [
+      "customer",
+      "Well it isn't listed here so I guess no"
+    ],
+    [
+      "agent",
+      "rdomingo1"
+    ],
+    [
+      "customer",
+      "Thank you"
+    ],
+    [
+      "agent",
+      "Do you need anything else?"
+    ],
+    [
+      "customer",
+      "That'll do it"
+    ],
+    [
+      "customer",
+      "Thanks again."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello! how may i help you?",
+      "turn_count": 1,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        58
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i have a question about the status of my subscription. i want to know if it's active.",
+      "turn_count": 2,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay. i can help you with that.",
+      "turn_count": 3,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        44
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok",
+      "turn_count": 4,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello?",
+      "turn_count": 5,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hello",
+      "turn_count": 6,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        23
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i am sorry. my system lagged.",
+      "turn_count": 7,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        41
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your first and last name or account id?",
+      "turn_count": 8,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        63
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "rodriguez domingo",
+      "turn_count": 9,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: <account_id>",
+      "turn_count": 10,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for rodriguez domingo.",
+      "turn_count": 11,
+      "targets": [
+        "status_active",
+        "take_action",
+        "pull-up-account",
+        [
+          "rodriguez domingo"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you!",
+      "turn_count": 12,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        94
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your order id too?",
+      "turn_count": 13,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        2
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 14,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 15,
+      "targets": [
+        "status_active",
+        "take_action",
+        "verify-identity",
+        [
+          "rodriguez domingo",
+          "znmhqsnr5a",
+          "6784055291"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 16,
+      "targets": [
+        "status_active",
+        "take_action",
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you subscription is still active.",
+      "turn_count": 17,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        44
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it is due tomorrow.",
+      "turn_count": 18,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        13
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "when will this be reflected in my account?",
+      "turn_count": 19,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "tomorrow.",
+      "turn_count": 20,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        5
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i will send you a link so you can access this information yourself.",
+      "turn_count": 21,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        77
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 22,
+      "targets": [
+        "status_active",
+        "take_action",
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "nice",
+      "turn_count": 23,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you know your username to log in?",
+      "turn_count": 24,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        79
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "well it isn't listed here so i guess no",
+      "turn_count": 25,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "rdomingo1",
+      "turn_count": 26,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        6
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you",
+      "turn_count": 27,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you need anything else?",
+      "turn_count": 28,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        29
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that'll do it",
+      "turn_count": 29,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks again.",
+      "turn_count": 30,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

@@ -1,0 +1,332 @@
+{
+  "convo_id": 1324,
+  "scenario": {
+    "personal": {
+      "account_id": "cw3fss2luy",
+      "customer_name": "norman bouchard",
+      "member_level": "guest",
+      "phone": "(669) 536-8303"
+    },
+    "order": {
+      "street_address": "8120 primrose ave",
+      "full_address": "8120 primrose ave  la fayette, ca 17700",
+      "city": "la fayette",
+      "num_products": "1",
+      "order_id": "9621926017",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'shirt', 'amount': 94, 'image_url': 'images/calvin_klein-shirt.jpeg'}]",
+      "shipping_status": "in transit",
+      "state": "ca",
+      "zip_code": "17700"
+    },
+    "product": {
+      "names": [
+        "calvin_klein shirt"
+      ],
+      "amounts": [
+        94
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_create"
+  },
+  "original": [
+    [
+      "agent",
+      "hello, how can i help you?"
+    ],
+    [
+      "customer",
+      "Hi i want to add a new item to my order because i forgot to add it before."
+    ],
+    [
+      "agent",
+      "Have you already placed your order?"
+    ],
+    [
+      "customer",
+      "yes, order id 9621926017"
+    ],
+    [
+      "agent",
+      "I will be happy to help you, can I get your name or account id."
+    ],
+    [
+      "customer",
+      "Name: Norman Bouchard"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Norman Bouchard."
+    ],
+    [
+      "agent",
+      "Great, found you. Now may i get your account id. I need to verify identity"
+    ],
+    [
+      "customer",
+      "CW3FSS2LUY"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Great everything looks good! Now has the order shipped yet?"
+    ],
+    [
+      "customer",
+      "yes its in transit"
+    ],
+    [
+      "agent",
+      "unfortunately we will be unable to update this order. However there are others things they may be able to be done. What membership level are you?"
+    ],
+    [
+      "action",
+      "Shipping status of in transit has been noted."
+    ],
+    [
+      "customer",
+      "Guest"
+    ],
+    [
+      "agent",
+      "I apologize, we will be unable to do anything in that regard. You will need to start a new order. Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "no that is all"
+    ],
+    [
+      "agent",
+      "Have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        95
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi i want to add a new item to my order because i forgot to add it before.",
+      "turn_count": 2,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have you already placed your order?",
+      "turn_count": 3,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        66
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes, order id <order_id>",
+      "turn_count": 4,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i will be happy to help you, can i get your name or account id.",
+      "turn_count": 5,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        66
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "name: norman bouchard",
+      "turn_count": 6,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for norman bouchard.",
+      "turn_count": 7,
+      "targets": [
+        "manage_create",
+        "take_action",
+        "pull-up-account",
+        [
+          "norman bouchard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, found you. now may i get your account id. i need to verify identity",
+      "turn_count": 8,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<account_id>",
+      "turn_count": 9,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 10,
+      "targets": [
+        "manage_create",
+        "take_action",
+        "verify-identity",
+        [
+          "norman bouchard",
+          "cw3fss2luy",
+          "9621926017"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great everything looks good! now has the order shipped yet?",
+      "turn_count": 11,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        49
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes its in transit",
+      "turn_count": 12,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "unfortunately we will be unable to update this order. however there are others things they may be able to be done. what membership level are you?",
+      "turn_count": 13,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        22
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of in transit has been noted.",
+      "turn_count": 14,
+      "targets": [
+        "manage_create",
+        "take_action",
+        "shipping-status",
+        [
+          "in transit"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "guest",
+      "turn_count": 15,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i apologize, we will be unable to do anything in that regard. you will need to start a new order. is there anything else i can help you with?",
+      "turn_count": 16,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        98
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that is all",
+      "turn_count": 17,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great day!",
+      "turn_count": 18,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        59
+      ]
+    }
+  ]
+}

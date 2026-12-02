@@ -1,0 +1,366 @@
+{
+  "convo_id": 3000,
+  "scenario": {
+    "personal": {
+      "customer_name": "chloe zhang",
+      "email": "chloez51@email.com",
+      "member_level": "bronze",
+      "password": "hdvou05s",
+      "username": "chloez51"
+    },
+    "order": {
+      "street_address": "3424 brushwick dr",
+      "full_address": "3424 brushwick dr  jacksonville, tx 44441",
+      "city": "jacksonville",
+      "num_products": "1",
+      "order_id": "3022077451",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'boots', 'amount': 89, 'image_url': 'images/tommy_hilfiger-boots.jpeg'}]",
+      "state": "tx",
+      "zip_code": "44441"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger boots"
+      ],
+      "amounts": [
+        89
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_change_address"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, How can I help you today?"
+    ],
+    [
+      "customer",
+      "Hi my name is Chloe Zhang"
+    ],
+    [
+      "customer",
+      "I want to change my address please."
+    ],
+    [
+      "action",
+      "Account has been pulled up for Chloe Zhang."
+    ],
+    [
+      "customer",
+      "It is currently 3424 Brushwick Dr"
+    ],
+    [
+      "customer",
+      "But it is supposed to be 3425"
+    ],
+    [
+      "agent",
+      "No problem! I will need a few items to help verify your identity. Can I have your zip code, telephone number, and pin number please?"
+    ],
+    [
+      "action",
+      "A reason of 3424 Brushwick Dr has been recorded."
+    ],
+    [
+      "customer",
+      "zip 44441"
+    ],
+    [
+      "customer",
+      "I don't know either of the rest"
+    ],
+    [
+      "customer",
+      "I have an email though chloez51@email.com"
+    ],
+    [
+      "agent",
+      "That's okay, do you have a username or order ID number?"
+    ],
+    [
+      "customer",
+      "3022077451 order ID"
+    ],
+    [
+      "customer",
+      "user: chloez51"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Great thank you. One moment while I update the address for you!"
+    ],
+    [
+      "action",
+      "Account has been updated with 3425 Brushwick Drive."
+    ],
+    [
+      "agent",
+      "I've updated your account, is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "nope! that is all"
+    ],
+    [
+      "agent",
+      "You have a nice day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        76
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi my name is chloe zhang",
+      "turn_count": 2,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i want to change my address please.",
+      "turn_count": 3,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for chloe zhang.",
+      "turn_count": 4,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "pull-up-account",
+        [
+          "chloe zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it is currently <street_address>",
+      "turn_count": 5,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "but it is supposed to be 3425",
+      "turn_count": 6,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem! i will need a few items to help verify your identity. can i have your zip code, telephone number, and pin number please?",
+      "turn_count": 7,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        2
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of <street_address> has been recorded.",
+      "turn_count": 8,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "record-reason",
+        [
+          "3424 brushwick dr"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "zip <zip_code>",
+      "turn_count": 9,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i don't know either of the rest",
+      "turn_count": 10,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i have an email though <email>",
+      "turn_count": 11,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "that's okay, do you have a username or order id number?",
+      "turn_count": 12,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        73
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<order_id> order id",
+      "turn_count": 13,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "user: <username>",
+      "turn_count": 14,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 15,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "verify-identity",
+        [
+          "44441",
+          "chloez51@email.com",
+          "3022077451"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great thank you. one moment while i update the address for you!",
+      "turn_count": 16,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        87
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with 3425 brushwick drive.",
+      "turn_count": 17,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "update-account",
+        [
+          "3425 brushwick drive"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i've updated your account, is there anything else i can help you with today?",
+      "turn_count": 18,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        43
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "nope! that is all",
+      "turn_count": 19,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you have a nice day!",
+      "turn_count": 20,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        2
+      ]
+    }
+  ]
+}

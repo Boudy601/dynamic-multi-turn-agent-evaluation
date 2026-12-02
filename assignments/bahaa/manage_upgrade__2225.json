@@ -1,0 +1,412 @@
+{
+  "convo_id": 2225,
+  "scenario": {
+    "personal": {
+      "account_id": "n5gmoy6xgp",
+      "customer_name": "joyce wu",
+      "member_level": "guest",
+      "phone": "(695) 073-1945"
+    },
+    "order": {
+      "street_address": "3629 primrose ave",
+      "full_address": "3629 primrose ave  baltimore, ny 48630",
+      "city": "baltimore",
+      "num_products": "1",
+      "order_id": "5690179231",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'jeans', 'amount': 54, 'image_url': 'images/tommy_hilfiger-jeans.jpeg'}]",
+      "shipping_status": "out for delivery",
+      "state": "ny",
+      "zip_code": "48630"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger jeans"
+      ],
+      "amounts": [
+        54
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_upgrade"
+  },
+  "original": [
+    [
+      "customer",
+      "hello"
+    ],
+    [
+      "agent",
+      "Hello, How can I help you today?"
+    ],
+    [
+      "customer",
+      "can I append overnight shipping to an order I just made"
+    ],
+    [
+      "customer",
+      "need it asap and mistakenly did not choose overnight"
+    ],
+    [
+      "agent",
+      "Just so I understand correctly you just placed an order and wish to upgrade to overnight?"
+    ],
+    [
+      "customer",
+      "that's correct"
+    ],
+    [
+      "agent",
+      "All right. Let's see what we can do for you."
+    ],
+    [
+      "agent",
+      "Can I confirm your Full name and Account ID?"
+    ],
+    [
+      "customer",
+      "joyce Wu"
+    ],
+    [
+      "customer",
+      "n5gmoy6xgp"
+    ],
+    [
+      "action",
+      "Account has been pulled up for joyce Wu."
+    ],
+    [
+      "agent",
+      "great and what is the order ID?"
+    ],
+    [
+      "customer",
+      "my jeans I just ordered say 5690179231"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "All right and what is the shipping status?"
+    ],
+    [
+      "customer",
+      "says out for delivery"
+    ],
+    [
+      "action",
+      "Shipping status of Out for Delivery has been noted."
+    ],
+    [
+      "agent",
+      "Unfortunately it looks like the shipping carrier is already in possession of the order, and therefore we cannot upgrade the shipping on this order. However, an out of delivery status means the package is likely to be delivered today or tomorrow regar"
+    ],
+    [
+      "agent",
+      "regardless, at no additional cost*"
+    ],
+    [
+      "agent",
+      "Is there anything else I can do for you today?"
+    ],
+    [
+      "customer",
+      "ohhh well in that case it should be in time anyway then"
+    ],
+    [
+      "customer",
+      "no thats all just wondered what could be done there"
+    ],
+    [
+      "agent",
+      "Great. Well thank you for giving me the opportunity to help you and have a wonderful day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "hello",
+      "turn_count": 1,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you today?",
+      "turn_count": 2,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        6
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can i append overnight shipping to an order i just made",
+      "turn_count": 3,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "need it asap and mistakenly did not choose overnight",
+      "turn_count": 4,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "just so i understand correctly you just placed an order and wish to upgrade to overnight?",
+      "turn_count": 5,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        15
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's correct",
+      "turn_count": 6,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "all right. let's see what we can do for you.",
+      "turn_count": 7,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        92
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i confirm your full name and account id?",
+      "turn_count": 8,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        44
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "joyce wu",
+      "turn_count": 9,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<account_id>",
+      "turn_count": 10,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joyce wu.",
+      "turn_count": 11,
+      "targets": [
+        "manage_upgrade",
+        "take_action",
+        "pull-up-account",
+        [
+          "joyce wu"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great and what is the order id?",
+      "turn_count": 12,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        47
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my jeans i just ordered say <order_id>",
+      "turn_count": 13,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 14,
+      "targets": [
+        "manage_upgrade",
+        "take_action",
+        "verify-identity",
+        [
+          "joyce wu",
+          "n5gmoy6xgp",
+          "5690179231"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "all right and what is the shipping status?",
+      "turn_count": 15,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        45
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "says out for delivery",
+      "turn_count": 16,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of out for delivery has been noted.",
+      "turn_count": 17,
+      "targets": [
+        "manage_upgrade",
+        "take_action",
+        "shipping-status",
+        [
+          "out for delivery"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "unfortunately it looks like the shipping carrier is already in possession of the order, and therefore we cannot upgrade the shipping on this order. however, an out of delivery status means the package is likely to be delivered today or tomorrow regar",
+      "turn_count": 18,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        35
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "regardless, at no additional cost*",
+      "turn_count": 19,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        92
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can do for you today?",
+      "turn_count": 20,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        71
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ohhh well in that case it should be in time anyway then",
+      "turn_count": 21,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no thats all just wondered what could be done there",
+      "turn_count": 22,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great. well thank you for giving me the opportunity to help you and have a wonderful day.",
+      "turn_count": 23,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        82
+      ]
+    }
+  ]
+}

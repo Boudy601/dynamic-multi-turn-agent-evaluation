@@ -1,0 +1,372 @@
+{
+  "convo_id": 6691,
+  "scenario": {
+    "personal": {
+      "customer_name": "chloe zhang",
+      "member_level": "silver"
+    },
+    "order": {
+      "street_address": "2604 lexington ave",
+      "full_address": "2604 lexington ave  brighton, ny 14084",
+      "city": "brighton",
+      "num_products": "1",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'jacket', 'amount': 69, 'image_url': 'images/tommy_hilfiger-jacket.jpeg'}]",
+      "state": "ny",
+      "zip_code": "14084"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger jacket"
+      ],
+      "amounts": [
+        69
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_credit_missing"
+  },
+  "original": [
+    [
+      "agent",
+      "welcome, how can i help you?"
+    ],
+    [
+      "customer",
+      "I have a question about my subscription account."
+    ],
+    [
+      "agent",
+      "let me look that up for you, what would you like to know?"
+    ],
+    [
+      "customer",
+      "I think my account may be missing a $40 credit."
+    ],
+    [
+      "agent",
+      "what is your name please?"
+    ],
+    [
+      "customer",
+      "Chloe Zhang"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Chloe Zhang."
+    ],
+    [
+      "agent",
+      "what was the credit issued for?"
+    ],
+    [
+      "customer",
+      "A promotional package that I purchased"
+    ],
+    [
+      "agent",
+      "I see."
+    ],
+    [
+      "agent",
+      "let me check our system"
+    ],
+    [
+      "action",
+      "A reason of promotional package has been recorded."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "yes, indeed, this looks like something I can fix for you"
+    ],
+    [
+      "customer",
+      "Great"
+    ],
+    [
+      "action",
+      "A promo code has been created."
+    ],
+    [
+      "agent",
+      "Here is a promo code for $40 - ECOPF"
+    ],
+    [
+      "agent",
+      "so sorry for the error"
+    ],
+    [
+      "agent",
+      "Is there anything else today?"
+    ],
+    [
+      "customer",
+      "That's it.  Thank you very much."
+    ],
+    [
+      "agent",
+      "have a good one!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "welcome, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        78
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i have a question about my subscription account.",
+      "turn_count": 2,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "let me look that up for you, what would you like to know?",
+      "turn_count": 3,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        51
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i think my account may be missing a $40 credit.",
+      "turn_count": 4,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your name please?",
+      "turn_count": 5,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        49
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "chloe zhang",
+      "turn_count": 6,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for chloe zhang.",
+      "turn_count": 7,
+      "targets": [
+        "status_credit_missing",
+        "take_action",
+        "pull-up-account",
+        [
+          "chloe zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what was the credit issued for?",
+      "turn_count": 8,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        30
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "a promotional package that i purchased",
+      "turn_count": 9,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i see.",
+      "turn_count": 10,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        44
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "let me check our system",
+      "turn_count": 11,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        47
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of promotional package has been recorded.",
+      "turn_count": 12,
+      "targets": [
+        "status_credit_missing",
+        "take_action",
+        "record-reason",
+        [
+          "promotional package"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 13,
+      "targets": [
+        "status_credit_missing",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes, indeed, this looks like something i can fix for you",
+      "turn_count": 14,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        36
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great",
+      "turn_count": 15,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a promo code has been created.",
+      "turn_count": 16,
+      "targets": [
+        "status_credit_missing",
+        "take_action",
+        "promo-code",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "here is a promo code for $40 - ecopf",
+      "turn_count": 17,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        34
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "so sorry for the error",
+      "turn_count": 18,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        0
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else today?",
+      "turn_count": 19,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        56
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's it.  thank you very much.",
+      "turn_count": 20,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a good one!",
+      "turn_count": 21,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        12
+      ]
+    }
+  ]
+}

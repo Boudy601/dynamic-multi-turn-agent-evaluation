@@ -1,0 +1,258 @@
+{
+  "convo_id": 661,
+  "scenario": {
+    "personal": {
+      "customer_name": "chloe zhang",
+      "email": "czhang77@email.com",
+      "member_level": "silver",
+      "phone": "(429) 780-1078",
+      "username": "czhang77"
+    },
+    "order": {
+      "street_address": "5739 kennedy st",
+      "full_address": "5739 kennedy st  brighton, mi 89906",
+      "city": "brighton",
+      "state": "mi",
+      "zip_code": "89906"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "account_access",
+    "subflow": "reset_2fa"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi! Thank you for contacting us today"
+    ],
+    [
+      "agent",
+      "How can I help you?"
+    ],
+    [
+      "customer",
+      "Hello. My name is Chloe Zhang, and I need help resetting my two-factor authentication."
+    ],
+    [
+      "action",
+      "Account has been pulled up for Chloe Zhang."
+    ],
+    [
+      "agent",
+      "Thank you for that information Chloe. To reset your two-factor authentication, I will be sending a special code to your email."
+    ],
+    [
+      "agent",
+      "Could you please confirm your email address so I can email you the reset code?"
+    ],
+    [
+      "customer",
+      "Sure, it is czhang77@email.com."
+    ],
+    [
+      "action",
+      "Entering email details for reset code."
+    ],
+    [
+      "agent",
+      "Great, I have sent the reset code to your email address. Also, to be safe, you should follow best practices for security—I will send you a link about security best practices now."
+    ],
+    [
+      "action",
+      "Sending security best practices link."
+    ],
+    [
+      "customer",
+      "Wow. That helps a lot. Thank you."
+    ],
+    [
+      "agent",
+      "You're Welcome! Anything else I can assist with today"
+    ],
+    [
+      "customer",
+      "Not today thanks."
+    ],
+    [
+      "agent",
+      "Have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi! thank you for contacting us today",
+      "turn_count": 1,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how can i help you?",
+      "turn_count": 2,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello. my name is chloe zhang, and i need help resetting my two-factor authentication.",
+      "turn_count": 3,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for chloe zhang.",
+      "turn_count": 4,
+      "targets": [
+        "reset_2fa",
+        null,
+        "pull-up-account",
+        [
+          "chloe zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for that information chloe. to reset your two-factor authentication, i will be sending a special code to your email.",
+      "turn_count": 5,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "could you please confirm your email address so i can email you the reset code?",
+      "turn_count": 6,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure, it is czhang77@email.com.",
+      "turn_count": 7,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "entering email details for reset code.",
+      "turn_count": 8,
+      "targets": [
+        "reset_2fa",
+        null,
+        "enter-details",
+        [
+          "czhang77@email.com"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, i have sent the reset code to your email address. also, to be safe, you should follow best practices for security—i will send you a link about security best practices now.",
+      "turn_count": 9,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "sending security best practices link.",
+      "turn_count": 10,
+      "targets": [
+        "reset_2fa",
+        null,
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "wow. that helps a lot. thank you.",
+      "turn_count": 11,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome! anything else i can assist with today",
+      "turn_count": 12,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "not today thanks.",
+      "turn_count": 13,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great day!",
+      "turn_count": 14,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T18:12:25+00:00"
+}

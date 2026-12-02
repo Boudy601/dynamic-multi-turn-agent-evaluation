@@ -1,0 +1,370 @@
+{
+  "convo_id": 4548,
+  "scenario": {
+    "personal": {
+      "customer_name": "rodriguez domingo",
+      "member_level": "bronze"
+    },
+    "order": {
+      "street_address": "8956 2nd ave",
+      "full_address": "8956 2nd ave  san mateo, ca 61936",
+      "city": "san mateo",
+      "num_products": "1",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'shirt', 'amount': 84, 'image_url': 'images/calvin_klein-shirt.jpeg'}]",
+      "state": "ca",
+      "zip_code": "61936"
+    },
+    "product": {
+      "names": [
+        "calvin_klein shirt"
+      ],
+      "amounts": [
+        84
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_service_removed"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi! Thanks for contacting Acme support. How can I help you today?"
+    ],
+    [
+      "customer",
+      "It looks like my subscription was removed. I would still like my subscription to be active."
+    ],
+    [
+      "agent",
+      "Sure, I can look into that for you. May I have your full name, please?"
+    ],
+    [
+      "customer",
+      "Rodriguez Domingo"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Rodriguez Domingo."
+    ],
+    [
+      "agent",
+      "How did you find out your subscription was removed?"
+    ],
+    [
+      "customer",
+      "It looked like it was removed on my end."
+    ],
+    [
+      "agent",
+      "Did you get a notice of some sort?"
+    ],
+    [
+      "customer",
+      "No, I didn't."
+    ],
+    [
+      "customer",
+      "Is my subscription still active?"
+    ],
+    [
+      "agent",
+      "Let's check on that for you."
+    ],
+    [
+      "agent",
+      "Can I get your Account ID and Order ID?"
+    ],
+    [
+      "customer",
+      "I don't have my account ID handy."
+    ],
+    [
+      "customer",
+      "What about my address?"
+    ],
+    [
+      "agent",
+      "What makes you think your subscription was removed?"
+    ],
+    [
+      "customer",
+      "I thought it was. Am I wrong?"
+    ],
+    [
+      "agent",
+      "I need your account ID to look that up."
+    ],
+    [
+      "customer",
+      "I don't have it."
+    ],
+    [
+      "customer",
+      "I have my address."
+    ],
+    [
+      "customer",
+      "Should I make up a number at this point?"
+    ],
+    [
+      "agent",
+      "One moment please."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi! thanks for contacting acme support. how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        10
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it looks like my subscription was removed. i would still like my subscription to be active.",
+      "turn_count": 2,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, i can look into that for you. may i have your full name, please?",
+      "turn_count": 3,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        74
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "rodriguez domingo",
+      "turn_count": 4,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for rodriguez domingo.",
+      "turn_count": 5,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "pull-up-account",
+        [
+          "rodriguez domingo"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how did you find out your subscription was removed?",
+      "turn_count": 6,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it looked like it was removed on my end.",
+      "turn_count": 7,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "did you get a notice of some sort?",
+      "turn_count": 8,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        78
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, i didn't.",
+      "turn_count": 9,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "is my subscription still active?",
+      "turn_count": 10,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "let's check on that for you.",
+      "turn_count": 11,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        22
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i get your account id and order id?",
+      "turn_count": 12,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        17
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i don't have my account id handy.",
+      "turn_count": 13,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "what about my address?",
+      "turn_count": 14,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what makes you think your subscription was removed?",
+      "turn_count": 15,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        51
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i thought it was. am i wrong?",
+      "turn_count": 16,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i need your account id to look that up.",
+      "turn_count": 17,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        18
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i don't have it.",
+      "turn_count": 18,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i have my address.",
+      "turn_count": 19,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "should i make up a number at this point?",
+      "turn_count": 20,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "one moment please.",
+      "turn_count": 21,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        24
+      ]
+    }
+  ]
+}

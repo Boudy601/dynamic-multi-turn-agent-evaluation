@@ -1,0 +1,493 @@
+{
+  "convo_id": 1045,
+  "scenario": {
+    "personal": {
+      "customer_name": "crystal minh",
+      "email": "cm648512@email.com",
+      "member_level": "gold",
+      "username": "cm648512"
+    },
+    "order": {
+      "street_address": "3800 primrose ave",
+      "full_address": "3800 primrose ave  newark, ca 91175",
+      "city": "newark",
+      "num_products": "1",
+      "payment_method": "paypal",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'boots', 'amount': 79, 'image_url': 'images/michael_kors-boots.jpeg'}]",
+      "state": "ca",
+      "zip_code": "91175"
+    },
+    "product": {
+      "names": [
+        "michael_kors boots"
+      ],
+      "amounts": [
+        79
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_payment_method"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, this is AcmeBrands customer service. How may I help you?"
+    ],
+    [
+      "customer",
+      "Hi"
+    ],
+    [
+      "customer",
+      "I'd like to change my primary payment method for my account"
+    ],
+    [
+      "customer",
+      "it isn't showing up correctly. Can you help me?"
+    ],
+    [
+      "agent",
+      "Sure, may I have your full name or your account iD?"
+    ],
+    [
+      "customer",
+      "ok"
+    ],
+    [
+      "customer",
+      " Crystal Minh"
+    ],
+    [
+      "customer",
+      "anything else?"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Crystal Minh."
+    ],
+    [
+      "agent",
+      "What is your current payment method (credit card/debit card/paypal)?"
+    ],
+    [
+      "customer",
+      "hm"
+    ],
+    [
+      "customer",
+      "It's by paypal"
+    ],
+    [
+      "action",
+      "A reason of paypal has been recorded."
+    ],
+    [
+      "agent",
+      "I will also need some extra information to verify your identity."
+    ],
+    [
+      "customer",
+      "ok"
+    ],
+    [
+      "agent",
+      "I will need 3 of the following: Zip Code / Telephone number / PIN / Username / Password / Email Address/ Order ID of previous purchase"
+    ],
+    [
+      "customer",
+      "ooooook"
+    ],
+    [
+      "customer",
+      "username cm648512"
+    ],
+    [
+      "customer",
+      "zip 91175"
+    ],
+    [
+      "customer",
+      "password: doglover"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Okay, what is the new payment method you would like?"
+    ],
+    [
+      "customer",
+      "I'd like to pay by credit card"
+    ],
+    [
+      "action",
+      "Account has been updated with credit card."
+    ],
+    [
+      "agent",
+      "Thank you, everything has been updated in the system. Do you need help with anything else?"
+    ],
+    [
+      "customer",
+      "no, that's it"
+    ],
+    [
+      "customer",
+      "thanks"
+    ],
+    [
+      "agent",
+      "Okay, have a nice day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, this is acmebrands customer service. how may i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        47
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi",
+      "turn_count": 2,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'd like to change my primary payment method for my account",
+      "turn_count": 3,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it isn't showing up correctly. can you help me?",
+      "turn_count": 4,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, may i have your full name or your account id?",
+      "turn_count": 5,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        73
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok",
+      "turn_count": 6,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": " crystal minh",
+      "turn_count": 7,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "anything else?",
+      "turn_count": 8,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for crystal minh.",
+      "turn_count": 9,
+      "targets": [
+        "manage_payment_method",
+        "take_action",
+        "pull-up-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your current payment method (credit card/debit card/paypal)?",
+      "turn_count": 10,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        11
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hm",
+      "turn_count": 11,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it's by paypal",
+      "turn_count": 12,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of paypal has been recorded.",
+      "turn_count": 13,
+      "targets": [
+        "manage_payment_method",
+        "take_action",
+        "record-reason",
+        [
+          "paypal"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i will also need some extra information to verify your identity.",
+      "turn_count": 14,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        34
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok",
+      "turn_count": 15,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i will need 3 of the following: zip code / telephone number / pin / username / password / email address/ order id of previous purchase",
+      "turn_count": 16,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        10
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ooooook",
+      "turn_count": 17,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "username <username>",
+      "turn_count": 18,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "zip <zip_code>",
+      "turn_count": 19,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "password: doglover",
+      "turn_count": 20,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 22,
+      "targets": [
+        "manage_payment_method",
+        "take_action",
+        "verify-identity",
+        [
+          "91175",
+          "cm648512",
+          "doglover"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, what is the new payment method you would like?",
+      "turn_count": 23,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        47
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'd like to pay by credit card",
+      "turn_count": 24,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with credit card.",
+      "turn_count": 25,
+      "targets": [
+        "manage_payment_method",
+        "take_action",
+        "update-account",
+        [
+          "credit card"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, everything has been updated in the system. do you need help with anything else?",
+      "turn_count": 26,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        6
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that's it",
+      "turn_count": 27,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks",
+      "turn_count": 28,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, have a nice day.",
+      "turn_count": 29,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        82
+      ]
+    }
+  ]
+}

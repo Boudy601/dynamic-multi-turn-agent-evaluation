@@ -1,0 +1,318 @@
+{
+  "convo_id": 485,
+  "scenario": {
+    "personal": {
+      "customer_name": "crystal minh",
+      "member_level": "silver",
+      "password": "r5wumwrv",
+      "username": "cm392259"
+    },
+    "order": {
+      "street_address": "5113 1st ave",
+      "full_address": "5113 1st ave  newark, ca 894",
+      "city": "newark",
+      "num_products": "1",
+      "order_id": "1612571565",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'jacket', 'amount': 59, 'image_url': 'images/calvin_klein-jacket.jpeg'}]",
+      "state": "ca",
+      "zip_code": "894"
+    },
+    "product": {
+      "names": [
+        "calvin_klein jacket"
+      ],
+      "amounts": [
+        59
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_change_name"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how may I help you today?"
+    ],
+    [
+      "customer",
+      "hello, I have an issue with my account"
+    ],
+    [
+      "customer",
+      "The name on the account is spelled incorrectly, and I would like to have that fixed."
+    ],
+    [
+      "agent",
+      "Okay, can I have your full name or your account ID?"
+    ],
+    [
+      "customer",
+      "My full name is Crystal Minh, username cm392259"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Crystal Minh."
+    ],
+    [
+      "action",
+      "A reason of crystal minh has been recorded."
+    ],
+    [
+      "agent",
+      "Thank you. Before I can update your account, I need to verify your identity. Since you already provided your username, could you please provide two more of the following: your password, zip code, or the order ID of a previous purchase?"
+    ],
+    [
+      "customer",
+      "Sure, my password is r5wumwrv and my zip code is 894."
+    ],
+    [
+      "action",
+      "Identity has been verified for Crystal Minh."
+    ],
+    [
+      "agent",
+      "Thank you for verifying your identity. What is the new name or spelling you would like on your account?"
+    ],
+    [
+      "customer",
+      "I would like it to be Crystal Minh."
+    ],
+    [
+      "action",
+      "Account has been updated with Crystal Minh."
+    ],
+    [
+      "agent",
+      "The name in your account has been updated in the system."
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "That is all. Thank you for your help."
+    ],
+    [
+      "agent",
+      "You're welcome."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello, i have an issue with my account",
+      "turn_count": 2,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "the name on the account is spelled incorrectly, and i would like to have that fixed.",
+      "turn_count": 3,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, can i have your full name or your account id?",
+      "turn_count": 4,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my full name is crystal minh, username cm392259",
+      "turn_count": 5,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for crystal minh.",
+      "turn_count": 6,
+      "targets": [
+        "manage_change_name",
+        null,
+        "pull-up-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of crystal minh has been recorded.",
+      "turn_count": 7,
+      "targets": [
+        "manage_change_name",
+        null,
+        "record-reason",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. before i can update your account, i need to verify your identity. since you already provided your username, could you please provide two more of the following: your password, zip code, or the order id of a previous purchase?",
+      "turn_count": 8,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure, my password is r5wumwrv and my zip code is 894.",
+      "turn_count": 9,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity has been verified for crystal minh.",
+      "turn_count": 10,
+      "targets": [
+        "manage_change_name",
+        null,
+        "verify-identity",
+        [
+          "cm392259",
+          "r5wumwrv",
+          "894"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for verifying your identity. what is the new name or spelling you would like on your account?",
+      "turn_count": 11,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would like it to be crystal minh.",
+      "turn_count": 12,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with crystal minh.",
+      "turn_count": 13,
+      "targets": [
+        "manage_change_name",
+        null,
+        "update-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the name in your account has been updated in the system.",
+      "turn_count": 14,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with?",
+      "turn_count": 15,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that is all. thank you for your help.",
+      "turn_count": 16,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome.",
+      "turn_count": 17,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-02T10:30:49+00:00"
+}

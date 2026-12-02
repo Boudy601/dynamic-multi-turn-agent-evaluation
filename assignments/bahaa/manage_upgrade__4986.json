@@ -1,0 +1,301 @@
+{
+  "convo_id": 4986,
+  "scenario": {
+    "personal": {
+      "account_id": "qswgemwees",
+      "customer_name": "david williams",
+      "member_level": "silver",
+      "phone": "(881) 455-7171"
+    },
+    "order": {
+      "street_address": "4514 lincoln ave",
+      "full_address": "4514 lincoln ave  baltimore, ca 19866",
+      "city": "baltimore",
+      "num_products": "1",
+      "order_id": "3587878302",
+      "products": "[{'brand': 'guess', 'product_type': 'boots', 'amount': 94, 'image_url': 'images/guess-boots.jpeg'}]",
+      "shipping_status": "out for delivery",
+      "state": "ca",
+      "zip_code": "19866"
+    },
+    "product": {
+      "names": [
+        "guess boots"
+      ],
+      "amounts": [
+        94
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_upgrade"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi! How can I help you today?"
+    ],
+    [
+      "customer",
+      "Yes i would like to update my order to overnight shipping, Would like to get my order as soon as possible"
+    ],
+    [
+      "agent",
+      "Sure, I can help you with that! What is your full name, account ID, and order ID?"
+    ],
+    [
+      "customer",
+      "David Williams, my Account ID is QSWGEMWEES  and my Order ID: 3587878302"
+    ],
+    [
+      "action",
+      "Account has been pulled up for David Williams."
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Okay, great. And what is the shipping status of the order?"
+    ],
+    [
+      "customer",
+      "give me a sec let find out"
+    ],
+    [
+      "customer",
+      "Its saying out for delivery"
+    ],
+    [
+      "action",
+      "Shipping status: out for delivery"
+    ],
+    [
+      "agent",
+      "Okay, well unfortunately I can't upgrade the shipping. But the good news is that you should receive it today!"
+    ],
+    [
+      "agent",
+      "So that's even better than overnight, right? :)"
+    ],
+    [
+      "customer",
+      "Thats true and save me money lol. Thank you"
+    ],
+    [
+      "agent",
+      "Exactly!! I hope you enjoy your product when it arrives. Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "That will be all, thanks"
+    ],
+    [
+      "agent",
+      "Okay, you're welcome! Have a great day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi! how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes i would like to update my order to overnight shipping, would like to get my order as soon as possible",
+      "turn_count": 2,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, i can help you with that! what is your full name, account id, and order id?",
+      "turn_count": 3,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "david williams, my account id is qswgemwees  and my order id: 3587878302",
+      "turn_count": 4,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for david williams.",
+      "turn_count": 5,
+      "targets": [
+        "manage_upgrade",
+        null,
+        "pull-up-account",
+        [
+          "david williams"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 6,
+      "targets": [
+        "manage_upgrade",
+        null,
+        "verify-identity",
+        [
+          "david williams",
+          "qswgemwees",
+          "3587878302"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, great. and what is the shipping status of the order?",
+      "turn_count": 7,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "give me a sec let find out",
+      "turn_count": 8,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "its saying out for delivery",
+      "turn_count": 9,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status: out for delivery",
+      "turn_count": 10,
+      "targets": [
+        "manage_upgrade",
+        null,
+        "shipping-status",
+        [
+          "out for delivery"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, well unfortunately i can't upgrade the shipping. but the good news is that you should receive it today!",
+      "turn_count": 11,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "so that's even better than overnight, right? :)",
+      "turn_count": 12,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thats true and save me money lol. thank you",
+      "turn_count": 13,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "exactly!! i hope you enjoy your product when it arrives. is there anything else i can help you with?",
+      "turn_count": 14,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that will be all, thanks",
+      "turn_count": 15,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, you're welcome! have a great day.",
+      "turn_count": 16,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T16:26:44+00:00"
+}

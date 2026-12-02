@@ -1,0 +1,257 @@
+{
+  "convo_id": 2278,
+  "scenario": {
+    "personal": {
+      "account_id": "7ntduhunpb",
+      "customer_name": "joseph banter",
+      "member_level": "guest",
+      "phone": "(108) 446-0817"
+    },
+    "order": {
+      "street_address": "8498 lincoln ave",
+      "full_address": "8498 lincoln ave  monterey, ny 24417",
+      "city": "monterey",
+      "order_id": "3840426785",
+      "state": "ny",
+      "zip_code": "24417"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "status_due_date"
+  },
+  "original": [
+    [
+      "agent",
+      "ehllo how can i help you"
+    ],
+    [
+      "customer",
+      "I have some question about the subscription process."
+    ],
+    [
+      "agent",
+      "What is your question?"
+    ],
+    [
+      "customer",
+      "I want to know all the subscription level and the benefit of it."
+    ],
+    [
+      "action",
+      "Membership level of  has been noted."
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search membership"
+    ],
+    [
+      "agent",
+      "In every membership levels they are invited to attend our annual holiday. With bronze you can save on shipping and free promo codes"
+    ],
+    [
+      "agent",
+      "with silver agents can make purchases on their behalf and cancel orders at any time"
+    ],
+    [
+      "agent",
+      "with gold you get unlimited  refunds and will get the benefit on doubt in transactions."
+    ],
+    [
+      "action",
+      "FAQ answer related to membership (question3) was selected."
+    ],
+    [
+      "agent",
+      "Do you need any more help?"
+    ],
+    [
+      "customer",
+      "That sounds awesome! Nothing else."
+    ],
+    [
+      "agent",
+      "Okay, have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "ehllo how can i help you",
+      "turn_count": 1,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        9
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i have some question about the subscription process.",
+      "turn_count": 2,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your question?",
+      "turn_count": 3,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        69
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i want to know all the subscription level and the benefit of it.",
+      "turn_count": 4,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of  has been noted.",
+      "turn_count": 5,
+      "targets": [
+        "status_due_date",
+        "take_action",
+        "membership",
+        [
+          "guest"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 6,
+      "targets": [
+        "status_due_date",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search membership",
+      "turn_count": 7,
+      "targets": [
+        "status_due_date",
+        "take_action",
+        "search-membership",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "in every membership levels they are invited to attend our annual holiday. with bronze you can save on shipping and free promo codes",
+      "turn_count": 8,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        40
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "with silver agents can make purchases on their behalf and cancel orders at any time",
+      "turn_count": 9,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        9
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "with gold you get unlimited  refunds and will get the benefit on doubt in transactions.",
+      "turn_count": 10,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        91
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to membership (question3) was selected.",
+      "turn_count": 11,
+      "targets": [
+        "status_due_date",
+        "take_action",
+        "select-faq",
+        [
+          "membership_3"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you need any more help?",
+      "turn_count": 12,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        17
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that sounds awesome! nothing else.",
+      "turn_count": 13,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, have a great day!",
+      "turn_count": 14,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        25
+      ]
+    }
+  ]
+}

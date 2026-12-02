@@ -1,0 +1,544 @@
+{
+  "convo_id": 2772,
+  "scenario": {
+    "personal": {
+      "customer_name": "joyce wu",
+      "email": "jwu22877@email.com",
+      "member_level": "guest",
+      "phone": "(887) 850-3508",
+      "pin_number": "691359",
+      "username": "jwu22877"
+    },
+    "order": {
+      "street_address": "4800 lexington ave",
+      "full_address": "4800 lexington ave  brighton, wa 11324",
+      "city": "brighton",
+      "num_products": "1",
+      "order_id": "9647300206",
+      "payment_method": "credit card",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'shirt', 'amount': 79, 'image_url': 'images/tommy_hilfiger-shirt.jpeg'}]",
+      "state": "wa",
+      "zip_code": "11324"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger shirt"
+      ],
+      "amounts": [
+        79
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_payment_method"
+  },
+  "original": [
+    [
+      "agent",
+      "AcmeBrands, how may I help you?"
+    ],
+    [
+      "customer",
+      "my primary payment method isnt showing up correctly"
+    ],
+    [
+      "customer",
+      "can ou please hlep me update it"
+    ],
+    [
+      "agent",
+      "Sure"
+    ],
+    [
+      "agent",
+      "So you want to change your primary payment method?"
+    ],
+    [
+      "agent",
+      "Is it in a current order or do you want to change it for future orders?"
+    ],
+    [
+      "customer",
+      "future orders plesae"
+    ],
+    [
+      "agent",
+      "Could I have your full name or account id?"
+    ],
+    [
+      "customer",
+      "Name: Joyce Wu"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joyce Wu."
+    ],
+    [
+      "agent",
+      "What is your current payment method?"
+    ],
+    [
+      "customer",
+      "Credit Card"
+    ],
+    [
+      "action",
+      "A reason of Credit Card has been recorded."
+    ],
+    [
+      "agent",
+      "Let me verify your identity. Could I have three of the following; zip code, telephone number, pin number, username, password, email address, or order id of previous purchase?"
+    ],
+    [
+      "customer",
+      "11324"
+    ],
+    [
+      "customer",
+      "(887) 850-3508'"
+    ],
+    [
+      "customer",
+      "jwu22877"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Thank you"
+    ],
+    [
+      "agent",
+      "What would you like to use for future payments?"
+    ],
+    [
+      "customer",
+      "A new credit card number"
+    ],
+    [
+      "agent",
+      "ok"
+    ],
+    [
+      "customer",
+      "what are my options for payment"
+    ],
+    [
+      "agent",
+      "credit card, debit card, or paypal"
+    ],
+    [
+      "customer",
+      "can i do paypal"
+    ],
+    [
+      "agent",
+      "yes"
+    ],
+    [
+      "action",
+      "Account has been updated with paypal."
+    ],
+    [
+      "agent",
+      "Your account has been updated so that you can now make payments through paypal."
+    ],
+    [
+      "agent",
+      "Can I help you with anything else?"
+    ],
+    [
+      "customer",
+      "that is all"
+    ],
+    [
+      "agent",
+      "Have a good day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "acmebrands, how may i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        12
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my primary payment method isnt showing up correctly",
+      "turn_count": 2,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can ou please hlep me update it",
+      "turn_count": 3,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure",
+      "turn_count": 4,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "so you want to change your primary payment method?",
+      "turn_count": 5,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        95
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is it in a current order or do you want to change it for future orders?",
+      "turn_count": 6,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        94
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "future orders plesae",
+      "turn_count": 7,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "could i have your full name or account id?",
+      "turn_count": 8,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        29
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "name: joyce wu",
+      "turn_count": 9,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joyce wu.",
+      "turn_count": 10,
+      "targets": [
+        "manage_payment_method",
+        "take_action",
+        "pull-up-account",
+        [
+          "joyce wu"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your current payment method?",
+      "turn_count": 11,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "credit card",
+      "turn_count": 12,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of credit card has been recorded.",
+      "turn_count": 13,
+      "targets": [
+        "manage_payment_method",
+        "take_action",
+        "record-reason",
+        [
+          "credit card"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "let me verify your identity. could i have three of the following; zip code, telephone number, pin number, username, password, email address, or order id of previous purchase?",
+      "turn_count": 14,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        27
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<zip_code>",
+      "turn_count": 15,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<phone>'",
+      "turn_count": 16,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<username>",
+      "turn_count": 17,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 18,
+      "targets": [
+        "manage_payment_method",
+        "take_action",
+        "verify-identity",
+        [
+          "11324",
+          "(887) 850-3508",
+          "jwu22877"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you",
+      "turn_count": 19,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        68
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what would you like to use for future payments?",
+      "turn_count": 20,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        36
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "a new credit card number",
+      "turn_count": 21,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok",
+      "turn_count": 22,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "what are my options for payment",
+      "turn_count": 23,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "credit card, debit card, or paypal",
+      "turn_count": 24,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        24
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can i do paypal",
+      "turn_count": 25,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes",
+      "turn_count": 26,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        68
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with paypal.",
+      "turn_count": 27,
+      "targets": [
+        "manage_payment_method",
+        "take_action",
+        "update-account",
+        [
+          "paypal"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your account has been updated so that you can now make payments through paypal.",
+      "turn_count": 28,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        77
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i help you with anything else?",
+      "turn_count": 29,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        61
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that is all",
+      "turn_count": 30,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a good day.",
+      "turn_count": 31,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        12
+      ]
+    }
+  ]
+}

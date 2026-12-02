@@ -1,0 +1,480 @@
+{
+  "convo_id": 2816,
+  "scenario": {
+    "personal": {
+      "customer_name": "albert sanders",
+      "member_level": "silver",
+      "password": "m1wpzhfy"
+    },
+    "order": {
+      "street_address": "2768 kennedy st",
+      "full_address": "2768 kennedy st  monterey, mi 40300",
+      "city": "monterey",
+      "num_products": "1",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'jeans', 'amount': 94, 'image_url': 'images/calvin_klein-jeans.jpeg'}]",
+      "state": "mi",
+      "zip_code": "40300"
+    },
+    "product": {
+      "names": [
+        "calvin_klein jeans"
+      ],
+      "amounts": [
+        94
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_change_name"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how may I help you today?"
+    ],
+    [
+      "customer",
+      "Good morning . I see on my account my name is misspelled"
+    ],
+    [
+      "agent",
+      "Alright, may I have your full name and account ID?"
+    ],
+    [
+      "customer",
+      "Albert Sonders but you have it Albert Sanders"
+    ],
+    [
+      "customer",
+      "I don't see my account id . Can you look it up by my name please"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Albert Sanders ."
+    ],
+    [
+      "customer",
+      "Great . Can you please correct my name"
+    ],
+    [
+      "agent",
+      "Yes, sir. One moment please."
+    ],
+    [
+      "customer",
+      "Thank you"
+    ],
+    [
+      "action",
+      "A reason of Albert Sanders has been recorded."
+    ],
+    [
+      "agent",
+      "I will need 3 of the 7 following pieces of information: your zip code, telephone number,  PIN, username, password, email address, or previous order number."
+    ],
+    [
+      "customer",
+      "Just to clarify you have changed last name from Sanders to Sonders correct"
+    ],
+    [
+      "customer",
+      "zip code is 40300"
+    ],
+    [
+      "agent",
+      "I will be able to change your name after I verify your identity."
+    ],
+    [
+      "customer",
+      "my password is m1WpzHfy"
+    ],
+    [
+      "customer",
+      "my telephone number is 514 543 9751"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "One moment please."
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "There we go."
+    ],
+    [
+      "action",
+      "Account has been updated with Albert Sonders."
+    ],
+    [
+      "agent",
+      "Everything has been updated in the system to Albert Sonders."
+    ],
+    [
+      "customer",
+      "Great thanks so much ."
+    ],
+    [
+      "customer",
+      "Have a great day."
+    ],
+    [
+      "agent",
+      "Will that be all?"
+    ],
+    [
+      "customer",
+      "yes"
+    ],
+    [
+      "agent",
+      "Okay, have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "good morning . i see on my account my name is misspelled",
+      "turn_count": 2,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright, may i have your full name and account id?",
+      "turn_count": 3,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "albert sonders but you have it albert sanders",
+      "turn_count": 4,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i don't see my account id . can you look it up by my name please",
+      "turn_count": 5,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for albert sanders .",
+      "turn_count": 6,
+      "targets": [
+        "manage_change_name",
+        null,
+        "pull-up-account",
+        [
+          "albert sanders"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great . can you please correct my name",
+      "turn_count": 7,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes, sir. one moment please.",
+      "turn_count": 8,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you",
+      "turn_count": 9,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of albert sanders has been recorded.",
+      "turn_count": 10,
+      "targets": [
+        "manage_change_name",
+        null,
+        "record-reason",
+        [
+          "albert sanders"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i will need 3 of the 7 following pieces of information: your zip code, telephone number,  pin, username, password, email address, or previous order number.",
+      "turn_count": 11,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "just to clarify you have changed last name from sanders to sonders correct",
+      "turn_count": 12,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "zip code is 40300",
+      "turn_count": 13,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i will be able to change your name after i verify your identity.",
+      "turn_count": 14,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my password is m1wpzhfy",
+      "turn_count": 15,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my telephone number is 514 543 9751",
+      "turn_count": 16,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 17,
+      "targets": [
+        "manage_change_name",
+        null,
+        "verify-identity",
+        [
+          "40300",
+          "m1wpzhfy",
+          "5145439751"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "one moment please.",
+      "turn_count": 18,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 19,
+      "targets": [
+        "manage_change_name",
+        null,
+        "verify-identity",
+        [
+          "40300",
+          "password successfully verified! ✔",
+          "(514)543-9751"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "there we go.",
+      "turn_count": 20,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with albert sonders.",
+      "turn_count": 21,
+      "targets": [
+        "manage_change_name",
+        null,
+        "update-account",
+        [
+          "albert sonders"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "everything has been updated in the system to albert sonders.",
+      "turn_count": 22,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great thanks so much .",
+      "turn_count": 23,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "have a great day.",
+      "turn_count": 24,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "will that be all?",
+      "turn_count": 25,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 26,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, have a great day!",
+      "turn_count": 27,
+      "targets": [
+        "manage_change_name",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-02T10:06:48+00:00"
+}

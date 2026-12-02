@@ -1,0 +1,381 @@
+{
+  "convo_id": 7168,
+  "scenario": {
+    "personal": {
+      "account_id": "73v5khzisw",
+      "customer_name": "david williams",
+      "member_level": "gold",
+      "phone": "(076) 685-2426"
+    },
+    "order": {
+      "street_address": "0042 lexington ave",
+      "full_address": "0042 lexington ave  newark, tx 46834",
+      "city": "newark",
+      "num_products": "1",
+      "order_id": "2541183942",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'shirt', 'amount': 89, 'image_url': 'images/michael_kors-shirt.jpeg'}]",
+      "state": "tx",
+      "zip_code": "46834"
+    },
+    "product": {
+      "names": [
+        "michael_kors shirt"
+      ],
+      "amounts": [
+        89
+      ]
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "manage_dispute_bill"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I help you?"
+    ],
+    [
+      "customer",
+      "So according to my bank statement I was charged the annual fee of 99$ twice last night!"
+    ],
+    [
+      "customer",
+      "pretty sur eyou guys double charged me"
+    ],
+    [
+      "agent",
+      "I am so sorry about that."
+    ],
+    [
+      "agent",
+      "Can I have your name?"
+    ],
+    [
+      "customer",
+      "david williams"
+    ],
+    [
+      "action",
+      "Account has been pulled up for David Williams."
+    ],
+    [
+      "agent",
+      "Can I have your account ID and order ID?"
+    ],
+    [
+      "customer",
+      "73V5KHZISW"
+    ],
+    [
+      "customer",
+      "2541183942"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "What is your membership level?"
+    ],
+    [
+      "customer",
+      "Gold"
+    ],
+    [
+      "action",
+      "Membership level of Gold has been noted."
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $99.00."
+    ],
+    [
+      "customer",
+      "great"
+    ],
+    [
+      "agent",
+      "I am very sorry about that issue, your account has been credited back the $99"
+    ],
+    [
+      "customer",
+      "that's fine thanks for making it right"
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "no thank you take care"
+    ],
+    [
+      "agent",
+      "Have a great day"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        95
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "so according to my bank statement i was charged the annual fee of 99$ twice last night!",
+      "turn_count": 2,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "pretty sur eyou guys double charged me",
+      "turn_count": 3,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i am so sorry about that.",
+      "turn_count": 4,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        44
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i have your name?",
+      "turn_count": 5,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "david williams",
+      "turn_count": 6,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for david williams.",
+      "turn_count": 7,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "pull-up-account",
+        [
+          "david williams"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i have your account id and order id?",
+      "turn_count": 8,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        90
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<account_id>",
+      "turn_count": 9,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<order_id>",
+      "turn_count": 10,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 11,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "verify-identity",
+        [
+          "david williams",
+          "73v5khzisw",
+          "2541183942"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your membership level?",
+      "turn_count": 12,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "gold",
+      "turn_count": 13,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of gold has been noted.",
+      "turn_count": 14,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "membership",
+        [
+          "gold"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a refund has been made for the amount of $99.00.",
+      "turn_count": 15,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "offer-refund",
+        [
+          "99.00"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great",
+      "turn_count": 16,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i am very sorry about that issue, your account has been credited back the $99",
+      "turn_count": 17,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        41
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's fine thanks for making it right",
+      "turn_count": 18,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with?",
+      "turn_count": 19,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        15
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no thank you take care",
+      "turn_count": 20,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great day",
+      "turn_count": 21,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        67
+      ]
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "convo_id": 7541,
+  "scenario": {
+    "personal": {
+      "customer_name": "chloe zhang",
+      "email": "cz832598@email.com",
+      "member_level": "bronze",
+      "phone": "(230) 760-7230",
+      "username": "cz832598"
+    },
+    "order": {
+      "street_address": "2164 woodshore st",
+      "full_address": "2164 woodshore st  la fayette, ca 55584",
+      "city": "la fayette",
+      "state": "ca",
+      "zip_code": "55584"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "account_access",
+    "subflow": "reset_2fa"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi!"
+    ],
+    [
+      "agent",
+      "How can I help you?"
+    ],
+    [
+      "customer",
+      "Hello I lost my phone and I need to have that taken off my account as I used it for two factor authentication"
+    ],
+    [
+      "agent",
+      "Sure, I can help with that! Can I get your name please?"
+    ],
+    [
+      "customer",
+      "the account is under Chloe Zhang"
+    ],
+    [
+      "customer",
+      "cz832598 cz832598@email.com if you need those"
+    ],
+    [
+      "agent",
+      "ok, so you need to reset the 2FA?"
+    ],
+    [
+      "customer",
+      "correct"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Chloe Zhang."
+    ],
+    [
+      "agent",
+      "Thanks for providing that so quickly, next I'll need your PIN and the answer to your secret question"
+    ],
+    [
+      "action",
+      "Details of  cz832598@email.com have been entered."
+    ],
+    [
+      "customer",
+      "6162 mr bigglesworth"
+    ],
+    [
+      "action",
+      "Details of 6162 mr bigglesworth have been entered."
+    ],
+    [
+      "agent",
+      "Austin Powers fan I see!"
+    ],
+    [
+      "customer",
+      "something like that"
+    ],
+    [
+      "agent",
+      "I will be emailing you a link to reset the 2FA"
+    ],
+    [
+      "customer",
+      "great thank you"
+    ],
+    [
+      "agent",
+      "was there anything else I can help with?"
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "customer",
+      "that was all"
+    ],
+    [
+      "agent",
+      "ok, have a great day"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi!",
+      "turn_count": 1,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        5
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how can i help you?",
+      "turn_count": 2,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        35
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello i lost my phone and i need to have that taken off my account as i used it for two factor authentication",
+      "turn_count": 3,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, i can help with that! can i get your name please?",
+      "turn_count": 4,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        3
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "the account is under chloe zhang",
+      "turn_count": 5,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<username> <email> if you need those",
+      "turn_count": 6,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, so you need to reset the 2fa?",
+      "turn_count": 7,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        55
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "correct",
+      "turn_count": 8,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for chloe zhang.",
+      "turn_count": 9,
+      "targets": [
+        "reset_2fa",
+        "take_action",
+        "pull-up-account",
+        [
+          "chloe zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks for providing that so quickly, next i'll need your pin and the answer to your secret question",
+      "turn_count": 10,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        65
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of  <email> have been entered.",
+      "turn_count": 11,
+      "targets": [
+        "reset_2fa",
+        "take_action",
+        "enter-details",
+        [
+          "cz832598@email.com"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "6162 mr bigglesworth",
+      "turn_count": 12,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of 6162 mr bigglesworth have been entered.",
+      "turn_count": 13,
+      "targets": [
+        "reset_2fa",
+        "take_action",
+        "enter-details",
+        [
+          "6162 mr bigglesworth"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "austin powers fan i see!",
+      "turn_count": 14,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        86
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "something like that",
+      "turn_count": 15,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i will be emailing you a link to reset the 2fa",
+      "turn_count": 16,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        47
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great thank you",
+      "turn_count": 17,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "was there anything else i can help with?",
+      "turn_count": 18,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        14
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 19,
+      "targets": [
+        "reset_2fa",
+        "take_action",
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that was all",
+      "turn_count": 20,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, have a great day",
+      "turn_count": 21,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        9
+      ]
+    }
+  ]
+}

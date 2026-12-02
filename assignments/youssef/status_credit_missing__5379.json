@@ -1,0 +1,245 @@
+{
+  "convo_id": 5379,
+  "scenario": {
+    "personal": {
+      "customer_name": "joyce wu",
+      "member_level": "gold"
+    },
+    "order": {
+      "street_address": "2467 woodshore st",
+      "full_address": "2467 woodshore st  san lima, mi 46717",
+      "city": "san lima",
+      "num_products": "1",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'boots', 'amount': 99, 'image_url': 'images/michael_kors-boots.jpeg'}]",
+      "state": "mi",
+      "zip_code": "46717"
+    },
+    "product": {
+      "names": [
+        "michael_kors boots"
+      ],
+      "amounts": [
+        99
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_credit_missing"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can i help you"
+    ],
+    [
+      "customer",
+      "Hello, I have become aware that I am missing credits that resulted from a promotional package I bought"
+    ],
+    [
+      "agent",
+      "Okay let me help you with that. Could i get your full name or account ID"
+    ],
+    [
+      "customer",
+      "Joyce Wu"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joyce Wu."
+    ],
+    [
+      "action",
+      "A reason of Promotional Package has been recorded."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "Okay i am seeing that your credit is still there you are just not seeing it for some reason. Could you log out and log back in on your account and you should see it."
+    ],
+    [
+      "customer",
+      "Ok"
+    ],
+    [
+      "customer",
+      "Oh I see it now"
+    ],
+    [
+      "customer",
+      "Thank you"
+    ],
+    [
+      "agent",
+      "Great, is there anything else i can help you with"
+    ],
+    [
+      "customer",
+      "That is all"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you",
+      "turn_count": 1,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello, i have become aware that i am missing credits that resulted from a promotional package i bought",
+      "turn_count": 2,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay let me help you with that. could i get your full name or account id",
+      "turn_count": 3,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "joyce wu",
+      "turn_count": 4,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joyce wu.",
+      "turn_count": 5,
+      "targets": [
+        "status_credit_missing",
+        null,
+        "pull-up-account",
+        [
+          "joyce wu"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of promotional package has been recorded.",
+      "turn_count": 6,
+      "targets": [
+        "status_credit_missing",
+        null,
+        "record-reason",
+        [
+          "promotional package"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 7,
+      "targets": [
+        "status_credit_missing",
+        null,
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay i am seeing that your credit is still there you are just not seeing it for some reason. could you log out and log back in on your account and you should see it.",
+      "turn_count": 8,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok",
+      "turn_count": 9,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh i see it now",
+      "turn_count": 10,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you",
+      "turn_count": 11,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, is there anything else i can help you with",
+      "turn_count": 12,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that is all",
+      "turn_count": 13,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-02T10:33:31+00:00"
+}

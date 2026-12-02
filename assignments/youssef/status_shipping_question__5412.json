@@ -1,0 +1,370 @@
+{
+  "convo_id": 5412,
+  "scenario": {
+    "personal": {
+      "customer_name": "norman bouchard",
+      "member_level": "bronze"
+    },
+    "order": {
+      "street_address": "2386 brushwick dr",
+      "full_address": "2386 brushwick dr  raleigh, mi 14544",
+      "city": "raleigh",
+      "num_products": "1",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'shirt', 'amount': 49, 'image_url': 'images/calvin_klein-shirt.jpeg'}]",
+      "state": "mi",
+      "zip_code": "14544"
+    },
+    "product": {
+      "names": [
+        "calvin_klein shirt"
+      ],
+      "amounts": [
+        49
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_shipping_question"
+  },
+  "original": [
+    [
+      "agent",
+      "Thank you for contacting AcmeBrands! How can I help you?"
+    ],
+    [
+      "customer",
+      "I'd like to check the status of my account please."
+    ],
+    [
+      "customer",
+      "I want to know about shipping"
+    ],
+    [
+      "agent",
+      "I can help you with that. Can you provide me with your name and account ID?"
+    ],
+    [
+      "customer",
+      "my name is Norman Bouchard"
+    ],
+    [
+      "customer",
+      "I don't have my account ID on me"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Norman Bouchard."
+    ],
+    [
+      "agent",
+      "That's okay, I was able to locate your account."
+    ],
+    [
+      "customer",
+      "thanks"
+    ],
+    [
+      "agent",
+      "What would you like to know about your shipment?"
+    ],
+    [
+      "customer",
+      "Do I get free international shipping?"
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "I'm sorry but your account doesn't offer international shipping at this time."
+    ],
+    [
+      "customer",
+      "gotcha. thanks for looking that up"
+    ],
+    [
+      "agent",
+      "You're welcome. You can always check our FAQs for info about your subscription service at the link I'll be sending you."
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "customer",
+      "awesome! thanks!"
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "no that's fine"
+    ],
+    [
+      "agent",
+      "Great! I hope you have a great day!"
+    ],
+    [
+      "customer",
+      "you too"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "thank you for contacting acmebrands! how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        34
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'd like to check the status of my account please.",
+      "turn_count": 2,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i want to know about shipping",
+      "turn_count": 3,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can help you with that. can you provide me with your name and account id?",
+      "turn_count": 4,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        64
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my name is norman bouchard",
+      "turn_count": 5,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i don't have my account id on me",
+      "turn_count": 6,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for norman bouchard.",
+      "turn_count": 7,
+      "targets": [
+        "status_shipping_question",
+        "take_action",
+        "pull-up-account",
+        [
+          "norman bouchard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "that's okay, i was able to locate your account.",
+      "turn_count": 8,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        16
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks",
+      "turn_count": 9,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what would you like to know about your shipment?",
+      "turn_count": 10,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        69
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "do i get free international shipping?",
+      "turn_count": 11,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 12,
+      "targets": [
+        "status_shipping_question",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'm sorry but your account doesn't offer international shipping at this time.",
+      "turn_count": 13,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        96
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "gotcha. thanks for looking that up",
+      "turn_count": 14,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome. you can always check our faqs for info about your subscription service at the link i'll be sending you.",
+      "turn_count": 15,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        50
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 16,
+      "targets": [
+        "status_shipping_question",
+        "take_action",
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "awesome! thanks!",
+      "turn_count": 17,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with?",
+      "turn_count": 18,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        82
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that's fine",
+      "turn_count": 19,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great! i hope you have a great day!",
+      "turn_count": 20,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        14
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you too",
+      "turn_count": 21,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

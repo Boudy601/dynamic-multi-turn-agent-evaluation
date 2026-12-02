@@ -1,0 +1,375 @@
+{
+  "convo_id": 2482,
+  "scenario": {
+    "personal": {
+      "account_id": "rbljx7wxqo",
+      "customer_name": "norman bouchard",
+      "member_level": "bronze",
+      "phone": "(371) 113-2357"
+    },
+    "order": {
+      "street_address": "8595 brushwick dr",
+      "full_address": "8595 brushwick dr  raleigh, mi 96731",
+      "city": "raleigh",
+      "order_id": "7961309604",
+      "state": "mi",
+      "zip_code": "96731"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "manage_pay_bill"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I help you today?"
+    ],
+    [
+      "customer",
+      "Hi, my name is Norman Bouchard, I have a premium subscription with your site"
+    ],
+    [
+      "customer",
+      "I want to keep that subscription active, but I can't seem to figure out how to pay my subscription fee.  Can you help with that?"
+    ],
+    [
+      "agent",
+      "May I have your full name or your account ID?"
+    ],
+    [
+      "customer",
+      "Yes, account ID is"
+    ],
+    [
+      "customer",
+      "RBLJX7WXQO"
+    ],
+    [
+      "customer",
+      "full name Norman Bouchard"
+    ],
+    [
+      "action",
+      "Account has been pulled up for RBLJX7WXQO."
+    ],
+    [
+      "agent",
+      "And do you have an order ID?"
+    ],
+    [
+      "customer",
+      "7961309604"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Ok, a standard subscription is 99 dollars for a year."
+    ],
+    [
+      "agent",
+      "Would you like to pay the full amount today?"
+    ],
+    [
+      "customer",
+      "That sounds good, yes, I'd like to pay it now, if possible"
+    ],
+    [
+      "action",
+      "Details of 99 have been entered."
+    ],
+    [
+      "agent",
+      "Would you like to use the credit card on your account or enter a new card?"
+    ],
+    [
+      "customer",
+      "The one on my account would be perfect"
+    ],
+    [
+      "action",
+      "Account has been updated with renew subscription."
+    ],
+    [
+      "agent",
+      "Ok, your account is renewed for another year. Is there anything else I can assist you with?"
+    ],
+    [
+      "customer",
+      "No, that was everything.  Thanks for your help"
+    ],
+    [
+      "agent",
+      "Have a wonderful day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        88
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, my name is norman bouchard, i have a premium subscription with your site",
+      "turn_count": 2,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i want to keep that subscription active, but i can't seem to figure out how to pay my subscription fee.  can you help with that?",
+      "turn_count": 3,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your full name or your account id?",
+      "turn_count": 4,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        13
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes, account id is",
+      "turn_count": 5,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<account_id>",
+      "turn_count": 6,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "full name norman bouchard",
+      "turn_count": 7,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for <account_id>.",
+      "turn_count": 8,
+      "targets": [
+        "manage_pay_bill",
+        "take_action",
+        "pull-up-account",
+        [
+          "rbljx7wxqo"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and do you have an order id?",
+      "turn_count": 9,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        17
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<order_id>",
+      "turn_count": 10,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 11,
+      "targets": [
+        "manage_pay_bill",
+        "take_action",
+        "verify-identity",
+        [
+          "norman bouchard",
+          "rbljx7wxqo",
+          "7961309604"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, a standard subscription is 99 dollars for a year.",
+      "turn_count": 12,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        0
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "would you like to pay the full amount today?",
+      "turn_count": 13,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        92
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that sounds good, yes, i'd like to pay it now, if possible",
+      "turn_count": 14,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of 99 have been entered.",
+      "turn_count": 15,
+      "targets": [
+        "manage_pay_bill",
+        "take_action",
+        "enter-details",
+        [
+          "99"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "would you like to use the credit card on your account or enter a new card?",
+      "turn_count": 16,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        33
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "the one on my account would be perfect",
+      "turn_count": 17,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with renew subscription.",
+      "turn_count": 18,
+      "targets": [
+        "manage_pay_bill",
+        "take_action",
+        "update-account",
+        [
+          "renew subscription"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, your account is renewed for another year. is there anything else i can assist you with?",
+      "turn_count": 19,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that was everything.  thanks for your help",
+      "turn_count": 20,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a wonderful day.",
+      "turn_count": 21,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        44
+      ]
+    }
+  ]
+}

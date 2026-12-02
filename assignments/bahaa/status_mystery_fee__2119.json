@@ -1,0 +1,252 @@
+{
+  "convo_id": 2119,
+  "scenario": {
+    "personal": {
+      "account_id": "6tkcmq4yvb",
+      "customer_name": "chloe zhang",
+      "member_level": "bronze",
+      "phone": "(153) 759-3121"
+    },
+    "order": {
+      "street_address": "0708 2nd ave",
+      "full_address": "0708 2nd ave  la fayette, mi 46378",
+      "city": "la fayette",
+      "num_products": "1",
+      "order_id": "4200082955",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'shirt', 'amount': 69, 'image_url': 'images/tommy_hilfiger-shirt.jpeg'}]",
+      "shipping_status": "order received",
+      "state": "mi",
+      "zip_code": "46378"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger shirt"
+      ],
+      "amounts": [
+        69
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_mystery_fee"
+  },
+  "original": [
+    [
+      "customer",
+      "I have an extra fee added to my order, and I want to check to see why."
+    ],
+    [
+      "customer",
+      "Order ID: 4200082955"
+    ],
+    [
+      "agent",
+      "Okay, thank you for the order ID. I will also need your full name and account ID."
+    ],
+    [
+      "customer",
+      "Chloe Zhang  Account ID: 6TKCMQ4YVB"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Chloe Zhang."
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "The system says that the fee is valid, may I ask what your membership level is?"
+    ],
+    [
+      "customer",
+      "I'm a Bronze Member.  So what was the fee for?"
+    ],
+    [
+      "action",
+      "Membership level of Bronze has been noted."
+    ],
+    [
+      "agent",
+      "We are currently charging extra fees for shipping services during the pandemic. Unfortunately the fee cannot be removed."
+    ],
+    [
+      "customer",
+      "Well that stinks, but I guess I understand.  Thanks for your time."
+    ],
+    [
+      "agent",
+      "Thank you for being understanding. Have a nice day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "i have an extra fee added to my order, and i want to check to see why.",
+      "turn_count": 1,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 2,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, thank you for the order id. i will also need your full name and account id.",
+      "turn_count": 3,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        75
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "chloe zhang  account id: <account_id>",
+      "turn_count": 4,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for chloe zhang.",
+      "turn_count": 5,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "pull-up-account",
+        [
+          "chloe zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 6,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "verify-identity",
+        [
+          "chloe zhang",
+          "6tkcmq4yvb",
+          "4200082955"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 7,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the system says that the fee is valid, may i ask what your membership level is?",
+      "turn_count": 8,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        77
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'm a bronze member.  so what was the fee for?",
+      "turn_count": 9,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of bronze has been noted.",
+      "turn_count": 10,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "membership",
+        [
+          "bronze"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "we are currently charging extra fees for shipping services during the pandemic. unfortunately the fee cannot be removed.",
+      "turn_count": 11,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        20
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "well that stinks, but i guess i understand.  thanks for your time.",
+      "turn_count": 12,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for being understanding. have a nice day.",
+      "turn_count": 13,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        64
+      ]
+    }
+  ]
+}

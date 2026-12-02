@@ -1,0 +1,601 @@
+{
+  "convo_id": 2460,
+  "scenario": {
+    "personal": {
+      "account_id": "5pwxcn0mmh",
+      "customer_name": "chloe zhang",
+      "member_level": "guest",
+      "phone": "(688) 367-7885"
+    },
+    "order": {
+      "street_address": "6779 brushwick dr",
+      "full_address": "6779 brushwick dr  jacksonville, wa 11391",
+      "city": "jacksonville",
+      "order_id": "9827264937",
+      "state": "wa",
+      "zip_code": "11391"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "manage_extension"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello! Thank you for choosing AcmeBrands. How may I assist you?"
+    ],
+    [
+      "customer",
+      "Hi I need your help with something"
+    ],
+    [
+      "agent",
+      "Absolutely, glad to help. What may I assist you with?"
+    ],
+    [
+      "customer",
+      "I spent too much money last month"
+    ],
+    [
+      "customer",
+      "And I can't afford to pay for my premium subscription"
+    ],
+    [
+      "customer",
+      "Can you give me an extension on the bill?"
+    ],
+    [
+      "customer",
+      "I need time to save up"
+    ],
+    [
+      "agent",
+      "May I get your Full Name or Account ID, please?"
+    ],
+    [
+      "customer",
+      "Chloe Zhang"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Chloe Zhang."
+    ],
+    [
+      "agent",
+      "Thank you, Chloe. And your Account ID and most recent Order ID, please?"
+    ],
+    [
+      "customer",
+      "account is5PWXCN0MMH"
+    ],
+    [
+      "customer",
+      "order is 9827264937"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "What is your current Membership Level?"
+    ],
+    [
+      "customer",
+      "I'm a Guest"
+    ],
+    [
+      "agent",
+      "I'm so sorry, unfortunately Guests are not eligible for extensions."
+    ],
+    [
+      "agent",
+      "Is there anything more I may assist you with today?"
+    ],
+    [
+      "customer",
+      "What????"
+    ],
+    [
+      "customer",
+      "That's not fair"
+    ],
+    [
+      "action",
+      "Membership level of Guest has been noted."
+    ],
+    [
+      "customer",
+      "I'm a good customer"
+    ],
+    [
+      "customer",
+      "I would like to speak to a manager about this"
+    ],
+    [
+      "agent",
+      "I completely understand, Chloe. May I get your phone number that we can call you back on?"
+    ],
+    [
+      "customer",
+      "Yes"
+    ],
+    [
+      "customer",
+      "(688) 367-7885"
+    ],
+    [
+      "action",
+      "Details of (688) 367-7885 have been entered."
+    ],
+    [
+      "agent",
+      "I'll be glad to have a manager call you back for further assistance."
+    ],
+    [
+      "customer",
+      "Okay"
+    ],
+    [
+      "action",
+      "The manager has been notified."
+    ],
+    [
+      "customer",
+      "I will be waiting by the phone to hear from them"
+    ],
+    [
+      "customer",
+      "I have a lot to say"
+    ],
+    [
+      "agent",
+      "Is there anything more I may help you with today?"
+    ],
+    [
+      "customer",
+      "No, that's it"
+    ],
+    [
+      "agent",
+      "I sincerely apologize for the inconvenience! Thank you for contacting AcmeBrands, and have a great day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello! thank you for choosing acmebrands. how may i assist you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        0
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi i need your help with something",
+      "turn_count": 2,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "absolutely, glad to help. what may i assist you with?",
+      "turn_count": 3,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        34
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i spent too much money last month",
+      "turn_count": 4,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "and i can't afford to pay for my premium subscription",
+      "turn_count": 5,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can you give me an extension on the bill?",
+      "turn_count": 6,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i need time to save up",
+      "turn_count": 7,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i get your full name or account id, please?",
+      "turn_count": 8,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        27
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "chloe zhang",
+      "turn_count": 9,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for chloe zhang.",
+      "turn_count": 10,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "pull-up-account",
+        [
+          "chloe zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, chloe. and your account id and most recent order id, please?",
+      "turn_count": 11,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        76
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account is<account_id>",
+      "turn_count": 12,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order is <order_id>",
+      "turn_count": 13,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 14,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "verify-identity",
+        [
+          "chloe zhang",
+          "5pwxcn0mmh",
+          "9827264937"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your current membership level?",
+      "turn_count": 15,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        78
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'm a guest",
+      "turn_count": 16,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'm so sorry, unfortunately guests are not eligible for extensions.",
+      "turn_count": 17,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        99
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything more i may assist you with today?",
+      "turn_count": 18,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        34
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "what????",
+      "turn_count": 19,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's not fair",
+      "turn_count": 20,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of guest has been noted.",
+      "turn_count": 21,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "membership",
+        [
+          "guest"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'm a good customer",
+      "turn_count": 22,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would like to speak to a manager about this",
+      "turn_count": 23,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i completely understand, chloe. may i get your phone number that we can call you back on?",
+      "turn_count": 24,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 25,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<phone>",
+      "turn_count": 26,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of <phone> have been entered.",
+      "turn_count": 27,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "enter-details",
+        [
+          "(688) 367-7885"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'll be glad to have a manager call you back for further assistance.",
+      "turn_count": 28,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        11
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay",
+      "turn_count": 29,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "the manager has been notified.",
+      "turn_count": 30,
+      "targets": [
+        "manage_extension",
+        "take_action",
+        "notify-team",
+        [
+          "manager"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i will be waiting by the phone to hear from them",
+      "turn_count": 31,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i have a lot to say",
+      "turn_count": 32,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything more i may help you with today?",
+      "turn_count": 33,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        58
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that's it",
+      "turn_count": 34,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i sincerely apologize for the inconvenience! thank you for contacting acmebrands, and have a great day.",
+      "turn_count": 35,
+      "targets": [
+        "manage_extension",
+        "retrieve_utterance",
+        null,
+        [],
+        33
+      ]
+    }
+  ]
+}

@@ -1,0 +1,410 @@
+{
+  "convo_id": 8933,
+  "scenario": {
+    "personal": {
+      "account_id": "mqwzhh9ep4",
+      "customer_name": "david williams",
+      "member_level": "guest",
+      "phone": "(172) 581-6468"
+    },
+    "order": {
+      "street_address": "9800 lexington ave",
+      "full_address": "9800 lexington ave  brighton, wa 60488",
+      "city": "brighton",
+      "order_id": "0256679091",
+      "state": "wa",
+      "zip_code": "60488"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "manage_extension"
+  },
+  "original": [
+    [
+      "customer",
+      "Hello, I would like to get an extension on my account as I do not have the funds right now to pay it"
+    ],
+    [
+      "agent",
+      "Ho, what can I do for you?"
+    ],
+    [
+      "agent",
+      "Oh okay, let me check. Can I have your name?"
+    ],
+    [
+      "customer",
+      "David Williams"
+    ],
+    [
+      "action",
+      "Account has been pulled up for David Williams."
+    ],
+    [
+      "agent",
+      "Okay, can I have your account ID and order ID?"
+    ],
+    [
+      "customer",
+      "MQWZHH9EP4, 0256679091"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "what is your membership level?"
+    ],
+    [
+      "customer",
+      "guest"
+    ],
+    [
+      "action",
+      "Membership privileges have been checked for guest."
+    ],
+    [
+      "agent",
+      "So unfortunately, I cannot extend the payment."
+    ],
+    [
+      "agent",
+      "I can let a manager know and they might be able to help you"
+    ],
+    [
+      "customer",
+      "Yes please"
+    ],
+    [
+      "agent",
+      "Can I have your number for them to contact you?"
+    ],
+    [
+      "customer",
+      "(172) 581-6468"
+    ],
+    [
+      "action",
+      "Details of (172) 581-6468 have been entered."
+    ],
+    [
+      "action",
+      "The manager has been notified."
+    ],
+    [
+      "agent",
+      "Okay a manager will be contacting you shortly"
+    ],
+    [
+      "customer",
+      "Thank you"
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "That is all I needed"
+    ],
+    [
+      "agent",
+      "Have a nice day"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "hello, i would like to get an extension on my account as i do not have the funds right now to pay it",
+      "turn_count": 1,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ho, what can i do for you?",
+      "turn_count": 2,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "oh okay, let me check. can i have your name?",
+      "turn_count": 3,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "david williams",
+      "turn_count": 4,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for david williams.",
+      "turn_count": 5,
+      "targets": [
+        "manage_extension",
+        null,
+        "pull-up-account",
+        [
+          "david williams"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, can i have your account id and order id?",
+      "turn_count": 6,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "mqwzhh9ep4, 0256679091",
+      "turn_count": 7,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 8,
+      "targets": [
+        "manage_extension",
+        null,
+        "verify-identity",
+        [
+          "david williams",
+          "mqwzhh9ep4",
+          "0256679091"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your membership level?",
+      "turn_count": 9,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "guest",
+      "turn_count": 10,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership privileges have been checked for guest.",
+      "turn_count": 11,
+      "targets": [
+        "manage_extension",
+        null,
+        "membership-privileges",
+        [
+          "guest"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "so unfortunately, i cannot extend the payment.",
+      "turn_count": 12,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can let a manager know and they might be able to help you",
+      "turn_count": 13,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes please",
+      "turn_count": 14,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i have your number for them to contact you?",
+      "turn_count": 15,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "(172) 581-6468",
+      "turn_count": 16,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of (172) 581-6468 have been entered.",
+      "turn_count": 17,
+      "targets": [
+        "manage_extension",
+        null,
+        "enter-details",
+        [
+          "(172) 581-6468"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "the manager has been notified.",
+      "turn_count": 18,
+      "targets": [
+        "manage_extension",
+        null,
+        "notify-team",
+        [
+          "manager"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay a manager will be contacting you shortly",
+      "turn_count": 19,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you",
+      "turn_count": 20,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with?",
+      "turn_count": 21,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that is all i needed",
+      "turn_count": 22,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a nice day",
+      "turn_count": 23,
+      "targets": [
+        "manage_extension",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T21:16:37+00:00"
+}

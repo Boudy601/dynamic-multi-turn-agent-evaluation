@@ -1,0 +1,446 @@
+{
+  "convo_id": 2030,
+  "scenario": {
+    "personal": {
+      "account_id": "srnras1yvj",
+      "customer_name": "chloe zhang",
+      "member_level": "bronze",
+      "phone": "(047) 871-4960"
+    },
+    "order": {
+      "street_address": "2563 lexington ave",
+      "full_address": "2563 lexington ave  brighton, ca 47622",
+      "city": "brighton",
+      "num_products": "1",
+      "order_id": "9044990366",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'shirt', 'amount': 89, 'image_url': 'images/calvin_klein-shirt.jpeg'}]",
+      "shipping_status": "delivered",
+      "state": "ca",
+      "zip_code": "47622"
+    },
+    "product": {
+      "names": [
+        "calvin_klein shirt"
+      ],
+      "amounts": [
+        89
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_quantity"
+  },
+  "original": [
+    [
+      "agent",
+      "Good afternoon and thank you for contacting AcmeBrands! How can I help you today?"
+    ],
+    [
+      "customer",
+      "Hi! I ordered a CK shirt just now but the receipt shows 2 items. I only ordered 1. Can you help me with that?"
+    ],
+    [
+      "agent",
+      "I'm sorry your order has the wrong quantity applied. I can help you. Can you give me your name and Order ID please?"
+    ],
+    [
+      "customer",
+      "Chloe Zhang"
+    ],
+    [
+      "customer",
+      "and my order ID is 9044990366"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Chloe Zhang."
+    ],
+    [
+      "agent",
+      "Thank you. And do you know your account ID as well?"
+    ],
+    [
+      "customer",
+      "SRNRAS1YVJ"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Thank you, Chloe. Give me one moment to look at your order details."
+    ],
+    [
+      "customer",
+      "thank you"
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "I'm sorry, our system has made an error and ordered two of the shirts instead of just the one you intended. Do you know the shipping status of your order?"
+    ],
+    [
+      "customer",
+      "it is delivered but I haven' received it yet."
+    ],
+    [
+      "agent",
+      "Okay, you should be receiving the order today or tomorrow at the latest. Once your order arrives, we ask that you contact us again to start the return process."
+    ],
+    [
+      "agent",
+      "What was the cost of the shirt?"
+    ],
+    [
+      "customer",
+      "$89"
+    ],
+    [
+      "action",
+      "Shipping status of delivered has been noted."
+    ],
+    [
+      "customer",
+      "Do I need to pay the fee for returning the item?"
+    ],
+    [
+      "agent",
+      "I'll start the refund for you now, but you'll need to contact us for a return shipping label and it will be free to you to send it back."
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $89."
+    ],
+    [
+      "customer",
+      "ok sounds good"
+    ],
+    [
+      "agent",
+      "You should see the refund applied to your method of payment after we receive the unwanted shirt. Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "That is all. Appreciate your help"
+    ],
+    [
+      "agent",
+      "You're welcome. Enjoy the rest of your day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "good afternoon and thank you for contacting acmebrands! how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi! i ordered a ck shirt just now but the receipt shows 2 items. i only ordered 1. can you help me with that?",
+      "turn_count": 2,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'm sorry your order has the wrong quantity applied. i can help you. can you give me your name and order id please?",
+      "turn_count": 3,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        67
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "chloe zhang",
+      "turn_count": 4,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "and my order id is <order_id>",
+      "turn_count": 5,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for chloe zhang.",
+      "turn_count": 6,
+      "targets": [
+        "status_quantity",
+        "take_action",
+        "pull-up-account",
+        [
+          "chloe zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. and do you know your account id as well?",
+      "turn_count": 7,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        70
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<account_id>",
+      "turn_count": 8,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 9,
+      "targets": [
+        "status_quantity",
+        "take_action",
+        "verify-identity",
+        [
+          "chloe zhang",
+          "srnras1yvj",
+          "9044990366"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, chloe. give me one moment to look at your order details.",
+      "turn_count": 10,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        47
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you",
+      "turn_count": 11,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 12,
+      "targets": [
+        "status_quantity",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'm sorry, our system has made an error and ordered two of the shirts instead of just the one you intended. do you know the shipping status of your order?",
+      "turn_count": 13,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        12
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it is delivered but i haven' received it yet.",
+      "turn_count": 14,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, you should be receiving the order today or tomorrow at the latest. once your order arrives, we ask that you contact us again to start the return process.",
+      "turn_count": 15,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        85
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what was the cost of the shirt?",
+      "turn_count": 16,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        92
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "$<amount>",
+      "turn_count": 17,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of delivered has been noted.",
+      "turn_count": 18,
+      "targets": [
+        "status_quantity",
+        "take_action",
+        "shipping-status",
+        [
+          "delivered"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "do i need to pay the fee for returning the item?",
+      "turn_count": 19,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'll start the refund for you now, but you'll need to contact us for a return shipping label and it will be free to you to send it back.",
+      "turn_count": 20,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a refund has been made for the amount of $<amount>.",
+      "turn_count": 21,
+      "targets": [
+        "status_quantity",
+        "take_action",
+        "offer-refund",
+        [
+          "89"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok sounds good",
+      "turn_count": 22,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you should see the refund applied to your method of payment after we receive the unwanted shirt. is there anything else i can help you with today?",
+      "turn_count": 23,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        17
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that is all. appreciate your help",
+      "turn_count": 24,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome. enjoy the rest of your day.",
+      "turn_count": 25,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        2
+      ]
+    }
+  ]
+}

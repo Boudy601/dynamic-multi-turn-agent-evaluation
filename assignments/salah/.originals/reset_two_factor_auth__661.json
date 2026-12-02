@@ -1,0 +1,355 @@
+{
+  "convo_id": 661,
+  "scenario": {
+    "personal": {
+      "customer_name": "chloe zhang",
+      "email": "czhang77@email.com",
+      "member_level": "silver",
+      "phone": "(429) 780-1078",
+      "username": "czhang77"
+    },
+    "order": {
+      "street_address": "5739 kennedy st",
+      "full_address": "5739 kennedy st  brighton, mi 89906",
+      "city": "brighton",
+      "state": "mi",
+      "zip_code": "89906"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "account_access",
+    "subflow": "reset_2fa"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi! Thank you for contacting us today"
+    ],
+    [
+      "agent",
+      "How can I help you?"
+    ],
+    [
+      "customer",
+      "Hello. I am a Bronze member my name is Chloe Zhang, and I am looking to get an extension on some special discounts."
+    ],
+    [
+      "agent",
+      "Thank you for that information Chloe"
+    ],
+    [
+      "agent",
+      "What special discount do you have?"
+    ],
+    [
+      "customer",
+      "Right now it is expedited shipping. I am waiting until Friday to process payment when my check comes in. Will that be an issue?"
+    ],
+    [
+      "agent",
+      "Just to clarify, you want an extension on paying for expedited shipping on an order?"
+    ],
+    [
+      "customer",
+      "That is correct."
+    ],
+    [
+      "action",
+      "Account has been pulled up for Chloe Zhang."
+    ],
+    [
+      "agent",
+      "Ok great! I'll need some information to verify your account"
+    ],
+    [
+      "agent",
+      "What is your account ID and order ID"
+    ],
+    [
+      "customer",
+      "My account ID is EXT2LVWHXY"
+    ],
+    [
+      "customer",
+      "Order ID 1802397706"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "Thank you for all that information.  I have confirmed that you can make your payment on friday for your shipping"
+    ],
+    [
+      "customer",
+      "Wow. That helps a lot. Thank you."
+    ],
+    [
+      "agent",
+      "You're Welcome! Anything else I can assist with today"
+    ],
+    [
+      "customer",
+      "Not today thanks."
+    ],
+    [
+      "agent",
+      "Have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi! thank you for contacting us today",
+      "turn_count": 1,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        44
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how can i help you?",
+      "turn_count": 2,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        88
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello. i am a bronze member my name is chloe zhang, and i am looking to get an extension on some special discounts.",
+      "turn_count": 3,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for that information chloe",
+      "turn_count": 4,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        34
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what special discount do you have?",
+      "turn_count": 5,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "right now it is expedited shipping. i am waiting until friday to process payment when my check comes in. will that be an issue?",
+      "turn_count": 6,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "just to clarify, you want an extension on paying for expedited shipping on an order?",
+      "turn_count": 7,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        39
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that is correct.",
+      "turn_count": 8,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for chloe zhang.",
+      "turn_count": 9,
+      "targets": [
+        "reset_2fa",
+        "take_action",
+        "pull-up-account",
+        [
+          "chloe zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok great! i'll need some information to verify your account",
+      "turn_count": 10,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        78
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your account id and order id",
+      "turn_count": 11,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        88
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my account id is ext2lvwhxy",
+      "turn_count": 12,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id 1802397706",
+      "turn_count": 13,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 14,
+      "targets": [
+        "reset_2fa",
+        "take_action",
+        "verify-identity",
+        [
+          "chloe zhang",
+          "ext2lvwhxy",
+          "1802397706"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 15,
+      "targets": [
+        "reset_2fa",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for all that information.  i have confirmed that you can make your payment on friday for your shipping",
+      "turn_count": 16,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        23
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "wow. that helps a lot. thank you.",
+      "turn_count": 17,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome! anything else i can assist with today",
+      "turn_count": 18,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        69
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "not today thanks.",
+      "turn_count": 19,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great day!",
+      "turn_count": 20,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        38
+      ]
+    }
+  ]
+}

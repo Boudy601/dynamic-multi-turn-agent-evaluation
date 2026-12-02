@@ -1,0 +1,289 @@
+{
+  "convo_id": 1809,
+  "scenario": {
+    "personal": {
+      "account_id": "nfcozlhpqq",
+      "customer_name": "joyce wu",
+      "member_level": "bronze",
+      "phone": "(699) 932-7696"
+    },
+    "order": {
+      "street_address": "5330 kennedy st",
+      "full_address": "5330 kennedy st  jacksonville, wa 30593",
+      "city": "jacksonville",
+      "order_id": "8353197073",
+      "state": "wa",
+      "zip_code": "30593"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "status_due_amount"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, what can I do for you?"
+    ],
+    [
+      "customer",
+      "Hi! I just signed up for premium subscription service. Do I need to spend certain amount of money to keep my subscription?"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search pricing"
+    ],
+    [
+      "action",
+      "System Action: search membership"
+    ],
+    [
+      "action",
+      "FAQ answer related to membership (question2) was selected."
+    ],
+    [
+      "agent",
+      "You do need to spend a certain amount through purchases at our store. In the last year if you've spent $500 or more you get Bronze, $1000 or more and you get silver, and if you spend $2000 or more you get gold."
+    ],
+    [
+      "customer",
+      "What are the differences between silver and gold. Right now I have bronze"
+    ],
+    [
+      "action",
+      "FAQ answer related to membership (question3) was selected."
+    ],
+    [
+      "agent",
+      "Bronze only gets the savings on shipping fees and promo codes. Silver can cancel orders at any time and have an agent make purchases for them. Finally, gold members can make as many refunds as they want and are trusted more."
+    ],
+    [
+      "agent",
+      "Before I let you go, would you say you were more interested in the pricing or the benefits?"
+    ],
+    [
+      "customer",
+      "pricing"
+    ],
+    [
+      "agent",
+      "Okay, anything else?"
+    ],
+    [
+      "customer",
+      "That will be all"
+    ],
+    [
+      "agent",
+      "Thanks and have a good day!"
+    ],
+    [
+      "customer",
+      "Thanks. great information!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, what can i do for you?",
+      "turn_count": 1,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        56
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi! i just signed up for premium subscription service. do i need to spend certain amount of money to keep my subscription?",
+      "turn_count": 2,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 3,
+      "targets": [
+        "status_due_amount",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search pricing",
+      "turn_count": 4,
+      "targets": [
+        "status_due_amount",
+        "take_action",
+        "search-pricing",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search membership",
+      "turn_count": 5,
+      "targets": [
+        "status_due_amount",
+        "take_action",
+        "search-membership",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to membership (question2) was selected.",
+      "turn_count": 6,
+      "targets": [
+        "status_due_amount",
+        "take_action",
+        "select-faq",
+        [
+          "membership_2"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you do need to spend a certain amount through purchases at our store. in the last year if you've spent $500 or more you get bronze, $1000 or more and you get silver, and if you spend $2000 or more you get gold.",
+      "turn_count": 7,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        26
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "what are the differences between silver and gold. right now i have bronze",
+      "turn_count": 8,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to membership (question3) was selected.",
+      "turn_count": 9,
+      "targets": [
+        "status_due_amount",
+        "take_action",
+        "select-faq",
+        [
+          "membership_3"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "bronze only gets the savings on shipping fees and promo codes. silver can cancel orders at any time and have an agent make purchases for them. finally, gold members can make as many refunds as they want and are trusted more.",
+      "turn_count": 10,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        14
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "before i let you go, would you say you were more interested in the pricing or the benefits?",
+      "turn_count": 11,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        64
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "pricing",
+      "turn_count": 12,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, anything else?",
+      "turn_count": 13,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        17
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that will be all",
+      "turn_count": 14,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks and have a good day!",
+      "turn_count": 15,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        82
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks. great information!",
+      "turn_count": 16,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

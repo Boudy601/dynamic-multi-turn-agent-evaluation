@@ -1,0 +1,494 @@
+{
+  "convo_id": 8521,
+  "scenario": {
+    "personal": {
+      "account_id": "mfcjc3vcnu",
+      "customer_name": "rodriguez domingo",
+      "member_level": "guest",
+      "phone": "(518) 898-4428"
+    },
+    "order": {
+      "street_address": "2610 2nd ave",
+      "full_address": "2610 2nd ave  raleigh, ca 40500",
+      "city": "raleigh",
+      "num_products": "1",
+      "order_id": "7624060149",
+      "products": "[{'brand': 'guess', 'product_type': 'shirt', 'amount': 79, 'image_url': 'images/guess-shirt.jpeg'}]",
+      "shipping_status": "in transit",
+      "state": "ca",
+      "zip_code": "40500"
+    },
+    "product": {
+      "names": [
+        "guess shirt"
+      ],
+      "amounts": [
+        79
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_create"
+  },
+  "original": [
+    [
+      "agent",
+      "Wecome, how can I help you?"
+    ],
+    [
+      "customer",
+      "Hi there!   I totally forgot to add something to my cart before.  Can you help me add it to my order?"
+    ],
+    [
+      "agent",
+      "sure. what is your name?"
+    ],
+    [
+      "customer",
+      "It's Rodriguez Domingo"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Rodriguez Domingo."
+    ],
+    [
+      "agent",
+      "Hi there! What would you like to add to your order?"
+    ],
+    [
+      "customer",
+      "It's this awesome Guess Shirt that on for $79"
+    ],
+    [
+      "customer",
+      "It's for my brother, he will love it"
+    ],
+    [
+      "agent",
+      "Cool. Let mecheck on the satus of that order. I need you account & order ID please"
+    ],
+    [
+      "customer",
+      "Order ID: 7624060149"
+    ],
+    [
+      "agent",
+      "sheesh think I need some coffee! Sorry for typos!"
+    ],
+    [
+      "customer",
+      "Account ID: MFCJC3VCNU"
+    ],
+    [
+      "customer",
+      "No worries at all, I need some too!"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "coffe is the greatest! OK, what is the shipping status of the order?"
+    ],
+    [
+      "customer",
+      "It says that it is In Transit"
+    ],
+    [
+      "agent",
+      "and are you one of our members, sir?"
+    ],
+    [
+      "customer",
+      "I am a Guest level member right now"
+    ],
+    [
+      "action",
+      "Shipping status of in transit has been noted."
+    ],
+    [
+      "action",
+      "Membership level of guest has been noted."
+    ],
+    [
+      "agent",
+      "Oh I see. t is too late for me to add to that order, I am afraid. Even if I had had a liter of coffee!"
+    ],
+    [
+      "customer",
+      "Oh, ok.  That's no problem.  I will head back to the website and order it there."
+    ],
+    [
+      "customer",
+      "Thanks for trying to help!"
+    ],
+    [
+      "agent",
+      "I would need to be able to turn back time"
+    ],
+    [
+      "agent",
+      "Thanks for your understanding!"
+    ],
+    [
+      "customer",
+      "I can totally understand that"
+    ],
+    [
+      "customer",
+      "for sure!  Hope you get that coffee soon"
+    ],
+    [
+      "agent",
+      "you are my favorite customer today! Have a good one!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "wecome, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        54
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi there!   i totally forgot to add something to my cart before.  can you help me add it to my order?",
+      "turn_count": 2,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure. what is your name?",
+      "turn_count": 3,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        63
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it's rodriguez domingo",
+      "turn_count": 4,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for rodriguez domingo.",
+      "turn_count": 5,
+      "targets": [
+        "manage_create",
+        "take_action",
+        "pull-up-account",
+        [
+          "rodriguez domingo"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hi there! what would you like to add to your order?",
+      "turn_count": 6,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        78
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it's this awesome <name> that on for $<amount>",
+      "turn_count": 7,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it's for my brother, he will love it",
+      "turn_count": 8,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "cool. let mecheck on the satus of that order. i need you account & order id please",
+      "turn_count": 9,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        5
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 10,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sheesh think i need some coffee! sorry for typos!",
+      "turn_count": 11,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        92
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: <account_id>",
+      "turn_count": 12,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no worries at all, i need some too!",
+      "turn_count": 13,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 14,
+      "targets": [
+        "manage_create",
+        "take_action",
+        "verify-identity",
+        [
+          "rodriguez domingo",
+          "mfcjc3vcnu",
+          "7624060149"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "coffe is the greatest! ok, what is the shipping status of the order?",
+      "turn_count": 15,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        88
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it says that it is in transit",
+      "turn_count": 16,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and are you one of our members, sir?",
+      "turn_count": 17,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        61
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i am a guest level member right now",
+      "turn_count": 18,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of in transit has been noted.",
+      "turn_count": 19,
+      "targets": [
+        "manage_create",
+        "take_action",
+        "shipping-status",
+        [
+          "in transit"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of guest has been noted.",
+      "turn_count": 20,
+      "targets": [
+        "manage_create",
+        "take_action",
+        "membership",
+        [
+          "guest"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "oh i see. t is too late for me to add to that order, i am afraid. even if i had had a liter of coffee!",
+      "turn_count": 21,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        59
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh, ok.  that's no problem.  i will head back to the website and order it there.",
+      "turn_count": 22,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks for trying to help!",
+      "turn_count": 23,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i would need to be able to turn back time",
+      "turn_count": 24,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        31
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks for your understanding!",
+      "turn_count": 25,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        76
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i can totally understand that",
+      "turn_count": 26,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "for sure!  hope you get that coffee soon",
+      "turn_count": 27,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you are my favorite customer today! have a good one!",
+      "turn_count": 28,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        55
+      ]
+    }
+  ]
+}

@@ -1,0 +1,517 @@
+{
+  "convo_id": 10262,
+  "scenario": {
+    "personal": {
+      "account_id": "u8cube8ayt",
+      "customer_name": "alessandro phoenix",
+      "member_level": "silver",
+      "phone": "(013) 457-9110"
+    },
+    "order": {
+      "street_address": "8128 kennedy st",
+      "full_address": "8128 kennedy st  newark, ca 49074",
+      "city": "newark",
+      "order_id": "9681707519",
+      "state": "ca",
+      "zip_code": "49074"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "status_due_date"
+  },
+  "original": [
+    [
+      "customer",
+      "Hi"
+    ],
+    [
+      "agent",
+      "Hello, how can I help you today?"
+    ],
+    [
+      "customer",
+      "Could you tell me if I still have premium service?"
+    ],
+    [
+      "agent",
+      "I can look in to that for you. Can I get your full name or account ID?"
+    ],
+    [
+      "customer",
+      "Alessandro Phoenix"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Alessandro Phoenix."
+    ],
+    [
+      "agent",
+      "One moment while your account loads Alessandro."
+    ],
+    [
+      "customer",
+      "ok"
+    ],
+    [
+      "agent",
+      "to verify your identity can I also get your Account ID and Order ID?"
+    ],
+    [
+      "customer",
+      "Account ID: U8CUBE8AYT"
+    ],
+    [
+      "customer",
+      "Order ID: 9681707519"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "agent",
+      "It looks like you have a payment of $14 due today."
+    ],
+    [
+      "agent",
+      "It will become inactive if it is not paid today. Were you wanting me to take care of that for you?"
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "customer",
+      "Hm"
+    ],
+    [
+      "customer",
+      "Yes"
+    ],
+    [
+      "agent",
+      "I also just sent you a link so you can pay it yourself or look up the information yourself next time."
+    ],
+    [
+      "customer",
+      "I will pay today"
+    ],
+    [
+      "customer",
+      "great"
+    ],
+    [
+      "agent",
+      "Let me just get that paid for you. Once moment."
+    ],
+    [
+      "action",
+      "Details of 14 have been entered."
+    ],
+    [
+      "agent",
+      "Also, do you have your username so you can access the link I sent you?"
+    ],
+    [
+      "customer",
+      "I don't have it"
+    ],
+    [
+      "agent",
+      "It is aphoenix1  You are all set and it is paid for. Was there anything else you need help with Alessandro?"
+    ],
+    [
+      "customer",
+      "great"
+    ],
+    [
+      "customer",
+      "no, that's it"
+    ],
+    [
+      "customer",
+      "thanks"
+    ],
+    [
+      "agent",
+      "Thanks for contracting us, have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "hi",
+      "turn_count": 1,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you today?",
+      "turn_count": 2,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        40
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "could you tell me if i still have premium service?",
+      "turn_count": 3,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can look in to that for you. can i get your full name or account id?",
+      "turn_count": 4,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        70
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "alessandro phoenix",
+      "turn_count": 5,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for alessandro phoenix.",
+      "turn_count": 6,
+      "targets": [
+        "status_due_date",
+        "take_action",
+        "pull-up-account",
+        [
+          "alessandro phoenix"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "one moment while your account loads alessandro.",
+      "turn_count": 7,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        0
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok",
+      "turn_count": 8,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "to verify your identity can i also get your account id and order id?",
+      "turn_count": 9,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        79
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: <account_id>",
+      "turn_count": 10,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 11,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 12,
+      "targets": [
+        "status_due_date",
+        "take_action",
+        "verify-identity",
+        [
+          "alessandro phoenix",
+          "u8cube8ayt",
+          "9681707519"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 13,
+      "targets": [
+        "status_due_date",
+        "take_action",
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it looks like you have a payment of $14 due today.",
+      "turn_count": 14,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        82
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it will become inactive if it is not paid today. were you wanting me to take care of that for you?",
+      "turn_count": 15,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        63
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 16,
+      "targets": [
+        "status_due_date",
+        "take_action",
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hm",
+      "turn_count": 17,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 18,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i also just sent you a link so you can pay it yourself or look up the information yourself next time.",
+      "turn_count": 19,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        43
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i will pay today",
+      "turn_count": 20,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great",
+      "turn_count": 21,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "let me just get that paid for you. once moment.",
+      "turn_count": 22,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        87
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of 14 have been entered.",
+      "turn_count": 23,
+      "targets": [
+        "status_due_date",
+        "take_action",
+        "enter-details",
+        [
+          "14"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "also, do you have your username so you can access the link i sent you?",
+      "turn_count": 24,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        48
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i don't have it",
+      "turn_count": 25,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it is aphoenix1  you are all set and it is paid for. was there anything else you need help with alessandro?",
+      "turn_count": 26,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        79
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great",
+      "turn_count": 27,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that's it",
+      "turn_count": 28,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks",
+      "turn_count": 29,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks for contracting us, have a great day!",
+      "turn_count": 30,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        77
+      ]
+    }
+  ]
+}

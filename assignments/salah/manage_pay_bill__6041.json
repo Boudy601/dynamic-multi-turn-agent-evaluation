@@ -1,0 +1,520 @@
+{
+  "convo_id": 6041,
+  "scenario": {
+    "personal": {
+      "account_id": "j6m7tvi4xk",
+      "customer_name": "norman bouchard",
+      "member_level": "silver",
+      "phone": "(268) 383-6244"
+    },
+    "order": {
+      "street_address": "7987 2nd ave",
+      "full_address": "7987 2nd ave  raleigh, wa 74765",
+      "city": "raleigh",
+      "order_id": "1197223016",
+      "state": "wa",
+      "zip_code": "74765"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "manage_pay_bill"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello. How may I assist you today?"
+    ],
+    [
+      "customer",
+      "I wanted to check on the status of my premium membership"
+    ],
+    [
+      "agent",
+      "Can I have your full name please?"
+    ],
+    [
+      "customer",
+      "Id like to keep it active"
+    ],
+    [
+      "customer",
+      "Norman Bouchard"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Norman Bouchard."
+    ],
+    [
+      "agent",
+      "Okay, can you clarify what you mean by status?"
+    ],
+    [
+      "agent",
+      "Are you just generally trying to pay to make sure it doesn't lapse, or is there a specific thing you want to know?"
+    ],
+    [
+      "customer",
+      "whether it needs to be paid"
+    ],
+    [
+      "agent",
+      "Are you wondering if it is still active, or how much is due?"
+    ],
+    [
+      "customer",
+      "if there is anything due"
+    ],
+    [
+      "agent",
+      "Okay, I just want to make sure I know exactly what you want to happen :)"
+    ],
+    [
+      "customer",
+      "understood"
+    ],
+    [
+      "agent",
+      "What are your account and order IDs please?"
+    ],
+    [
+      "customer",
+      "J6M7TVI4XK  1197223016"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "I was able to locate your account with us."
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "agent",
+      "Your subscription is active, and $20 is due tomorrow."
+    ],
+    [
+      "agent",
+      "Would you like to go ahead and pay the $20 today to keep your subscription active?"
+    ],
+    [
+      "customer",
+      "yes please"
+    ],
+    [
+      "action",
+      "Entering payment detail of $20 ..."
+    ],
+    [
+      "agent",
+      "Do you have a credit card number you would like to use for this payment?"
+    ],
+    [
+      "customer",
+      "I dont have it on me right now"
+    ],
+    [
+      "agent",
+      "No problem at all, I will use the credit card on the account."
+    ],
+    [
+      "action",
+      "Updating account to renew subscription ..."
+    ],
+    [
+      "agent",
+      "Your $20 payment has been processed and your subscription has been renewed."
+    ],
+    [
+      "agent",
+      "Can I help with anything else?"
+    ],
+    [
+      "customer",
+      "no that was everything"
+    ],
+    [
+      "agent",
+      "Thank you, have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello. how may i assist you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i wanted to check on the status of my premium membership",
+      "turn_count": 2,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i have your full name please?",
+      "turn_count": 3,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "id like to keep it active",
+      "turn_count": 4,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "norman bouchard",
+      "turn_count": 5,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for norman bouchard.",
+      "turn_count": 6,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        "pull-up-account",
+        [
+          "norman bouchard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, can you clarify what you mean by status?",
+      "turn_count": 7,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "are you just generally trying to pay to make sure it doesn't lapse, or is there a specific thing you want to know?",
+      "turn_count": 8,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "whether it needs to be paid",
+      "turn_count": 9,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "are you wondering if it is still active, or how much is due?",
+      "turn_count": 10,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "if there is anything due",
+      "turn_count": 11,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i just want to make sure i know exactly what you want to happen :)",
+      "turn_count": 12,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "understood",
+      "turn_count": 13,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what are your account and order ids please?",
+      "turn_count": 14,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "j6m7tvi4xk  1197223016",
+      "turn_count": 15,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 16,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        "verify-identity",
+        [
+          "norman bouchard",
+          "j6m7tvi4xk",
+          "1197223016"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i was able to locate your account with us.",
+      "turn_count": 17,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 18,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your subscription is active, and $20 is due tomorrow.",
+      "turn_count": 19,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "would you like to go ahead and pay the $20 today to keep your subscription active?",
+      "turn_count": 20,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes please",
+      "turn_count": 21,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "entering payment detail of $20 ...",
+      "turn_count": 22,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        "enter-detail",
+        [
+          "$20"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you have a credit card number you would like to use for this payment?",
+      "turn_count": 23,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i dont have it on me right now",
+      "turn_count": 24,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem at all, i will use the credit card on the account.",
+      "turn_count": 25,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "updating account to renew subscription ...",
+      "turn_count": 26,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        "update-account",
+        [
+          "renew subscription"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your $20 payment has been processed and your subscription has been renewed.",
+      "turn_count": 27,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i help with anything else?",
+      "turn_count": 28,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that was everything",
+      "turn_count": 29,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, have a great day!",
+      "turn_count": 30,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T17:52:15+00:00"
+}

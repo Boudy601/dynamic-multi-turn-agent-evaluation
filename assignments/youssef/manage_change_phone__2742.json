@@ -1,0 +1,464 @@
+{
+  "convo_id": 2742,
+  "scenario": {
+    "personal": {
+      "customer_name": "joseph banter",
+      "email": "josephbanter981@email.com",
+      "member_level": "silver",
+      "password": "8pmx399w",
+      "phone": "(137) 992-5571",
+      "pin_number": "214312",
+      "username": "josephbanter981"
+    },
+    "order": {
+      "street_address": "0170 circle drive",
+      "full_address": "0170 circle drive  jacksonville, tx 53666",
+      "city": "jacksonville",
+      "num_products": "1",
+      "order_id": "7230755577",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'jacket', 'amount': 79, 'image_url': 'images/michael_kors-jacket.jpeg'}]",
+      "state": "tx",
+      "zip_code": "53666"
+    },
+    "product": {
+      "names": [
+        "michael_kors jacket"
+      ],
+      "amounts": [
+        79
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_change_phone"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how may I help you today?"
+    ],
+    [
+      "customer",
+      "I need to change the number on account. It is off by one."
+    ],
+    [
+      "agent",
+      "I just want to make sure I am understanding what you need. Was something entered wrong?"
+    ],
+    [
+      "customer",
+      "Yes phone number was off by one digit"
+    ],
+    [
+      "agent",
+      "Ok, you just want to update your phone number we have on file?"
+    ],
+    [
+      "customer",
+      "yes"
+    ],
+    [
+      "agent",
+      "I can help you with that. Can I get your full name or account number?"
+    ],
+    [
+      "customer",
+      "Joseph Banter"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joseph Banter."
+    ],
+    [
+      "agent",
+      "Please give me a minute while your account loads."
+    ],
+    [
+      "customer",
+      "is it done?"
+    ],
+    [
+      "agent",
+      "I just need to verify your account. Can you give me your current phone number?"
+    ],
+    [
+      "customer",
+      "(137) 992-5571"
+    ],
+    [
+      "action",
+      "A reason of (137) 992-5571 has been recorded."
+    ],
+    [
+      "agent",
+      "I have to verify your account. Can I also get you zip code, email address and Order ID of a previous purchase?"
+    ],
+    [
+      "customer",
+      "53666"
+    ],
+    [
+      "customer",
+      "josephbanter981@email.com"
+    ],
+    [
+      "customer",
+      "7230755577"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Great, you identity has been verified."
+    ],
+    [
+      "agent",
+      "Can I get the correct phone number now?"
+    ],
+    [
+      "customer",
+      "(137) 992-5571"
+    ],
+    [
+      "action",
+      "Account has been updated with (137) 992-5571."
+    ],
+    [
+      "agent",
+      "Your account has been updated with the new number. Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "no"
+    ],
+    [
+      "agent",
+      "Thank you so much, have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        72
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i need to change the number on account. it is off by one.",
+      "turn_count": 2,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i just want to make sure i am understanding what you need. was something entered wrong?",
+      "turn_count": 3,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        19
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes phone number was off by one digit",
+      "turn_count": 4,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, you just want to update your phone number we have on file?",
+      "turn_count": 5,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        89
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 6,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can help you with that. can i get your full name or account number?",
+      "turn_count": 7,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        9
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "joseph banter",
+      "turn_count": 8,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joseph banter.",
+      "turn_count": 9,
+      "targets": [
+        "manage_change_phone",
+        "take_action",
+        "pull-up-account",
+        [
+          "joseph banter"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "please give me a minute while your account loads.",
+      "turn_count": 10,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        28
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "is it done?",
+      "turn_count": 11,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i just need to verify your account. can you give me your current phone number?",
+      "turn_count": 12,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        34
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<phone>",
+      "turn_count": 13,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of <phone> has been recorded.",
+      "turn_count": 14,
+      "targets": [
+        "manage_change_phone",
+        "take_action",
+        "record-reason",
+        [
+          "(137) 992-5571"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i have to verify your account. can i also get you zip code, email address and order id of a previous purchase?",
+      "turn_count": 15,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        40
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<zip_code>",
+      "turn_count": 16,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<email>",
+      "turn_count": 17,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<order_id>",
+      "turn_count": 18,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 19,
+      "targets": [
+        "manage_change_phone",
+        "take_action",
+        "verify-identity",
+        [
+          "53666",
+          "josephbanter981@email.com",
+          "7230755577"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, you identity has been verified.",
+      "turn_count": 20,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        32
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i get the correct phone number now?",
+      "turn_count": 21,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        80
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<phone>",
+      "turn_count": 22,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with <phone>.",
+      "turn_count": 23,
+      "targets": [
+        "manage_change_phone",
+        "take_action",
+        "update-account",
+        [
+          "(137) 992-5571"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your account has been updated with the new number. is there anything else i can help you with today?",
+      "turn_count": 24,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        52
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no",
+      "turn_count": 25,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you so much, have a great day!",
+      "turn_count": 26,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    }
+  ]
+}

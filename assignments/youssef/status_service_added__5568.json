@@ -1,0 +1,484 @@
+{
+  "convo_id": 5568,
+  "scenario": {
+    "personal": {
+      "customer_name": "david williams",
+      "member_level": "silver"
+    },
+    "order": {
+      "street_address": "0998 woodshore st",
+      "full_address": "0998 woodshore st  brighton, tx 42024",
+      "city": "brighton",
+      "num_products": "1",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'boots', 'amount': 79, 'image_url': 'images/michael_kors-boots.jpeg'}]",
+      "state": "tx",
+      "zip_code": "42024"
+    },
+    "product": {
+      "names": [
+        "michael_kors boots"
+      ],
+      "amounts": [
+        79
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_service_added"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I help you today?"
+    ],
+    [
+      "customer",
+      "Hi I’m wondering if I was signed up for the premium service because if so I want to cancel"
+    ],
+    [
+      "customer",
+      "David Williams"
+    ],
+    [
+      "agent",
+      "Okay, so how did you find out you were signed up Mr. Williams?"
+    ],
+    [
+      "action",
+      "Account has been pulled up for David Williams."
+    ],
+    [
+      "customer",
+      "I looked at my account"
+    ],
+    [
+      "agent",
+      "Are you sure about that?"
+    ],
+    [
+      "agent",
+      "If so, can you please clarify exactly what your issue is?"
+    ],
+    [
+      "customer",
+      "I just want to cancel my premium service. Is that possible"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search pricing"
+    ],
+    [
+      "customer",
+      "I got an email saying I have it"
+    ],
+    [
+      "action",
+      "System Action: search membership"
+    ],
+    [
+      "customer",
+      "I don’t want it"
+    ],
+    [
+      "action",
+      "System Action: search membership"
+    ],
+    [
+      "agent",
+      "That's what I needed to hear. Telling me you got an email is an important part of this so I can see where things went wrong."
+    ],
+    [
+      "customer",
+      "Ok"
+    ],
+    [
+      "action",
+      "A reason of email has been recorded."
+    ],
+    [
+      "agent",
+      "Let me check the system."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "Sir, we never sent you an email about premium subscriptions."
+    ],
+    [
+      "customer",
+      "Ok. I guess it was spam"
+    ],
+    [
+      "agent",
+      "It was most likely some kind of scam. In the future be sure to check the sender to see if it's an official AcmeCorp email"
+    ],
+    [
+      "customer",
+      "great. Thanks"
+    ],
+    [
+      "customer",
+      "that’s all"
+    ],
+    [
+      "agent",
+      "Is there anything else I can do?"
+    ],
+    [
+      "customer",
+      "No"
+    ],
+    [
+      "agent",
+      "Well then have a nice day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        74
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi i’m wondering if i was signed up for the premium service because if so i want to cancel",
+      "turn_count": 2,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "david williams",
+      "turn_count": 3,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, so how did you find out you were signed up mr. williams?",
+      "turn_count": 4,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        29
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for david williams.",
+      "turn_count": 5,
+      "targets": [
+        "status_service_added",
+        "take_action",
+        "pull-up-account",
+        [
+          "david williams"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i looked at my account",
+      "turn_count": 6,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "are you sure about that?",
+      "turn_count": 7,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        72
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "if so, can you please clarify exactly what your issue is?",
+      "turn_count": 8,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        62
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i just want to cancel my premium service. is that possible",
+      "turn_count": 9,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 10,
+      "targets": [
+        "status_service_added",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search pricing",
+      "turn_count": 12,
+      "targets": [
+        "status_service_added",
+        "take_action",
+        "search-pricing",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i got an email saying i have it",
+      "turn_count": 13,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search membership",
+      "turn_count": 14,
+      "targets": [
+        "status_service_added",
+        "take_action",
+        "search-membership",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i don’t want it",
+      "turn_count": 15,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search membership",
+      "turn_count": 16,
+      "targets": [
+        "status_service_added",
+        "take_action",
+        "search-membership",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "that's what i needed to hear. telling me you got an email is an important part of this so i can see where things went wrong.",
+      "turn_count": 17,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        39
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok",
+      "turn_count": 18,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of email has been recorded.",
+      "turn_count": 19,
+      "targets": [
+        "status_service_added",
+        "take_action",
+        "record-reason",
+        [
+          "email"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "let me check the system.",
+      "turn_count": 20,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        35
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 21,
+      "targets": [
+        "status_service_added",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sir, we never sent you an email about premium subscriptions.",
+      "turn_count": 22,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        75
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok. i guess it was spam",
+      "turn_count": 23,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it was most likely some kind of scam. in the future be sure to check the sender to see if it's an official acmecorp email",
+      "turn_count": 24,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        68
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great. thanks",
+      "turn_count": 25,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that’s all",
+      "turn_count": 26,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can do?",
+      "turn_count": 27,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        39
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no",
+      "turn_count": 28,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "well then have a nice day!",
+      "turn_count": 29,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        12
+      ]
+    }
+  ]
+}

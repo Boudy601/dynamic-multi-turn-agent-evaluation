@@ -1,0 +1,343 @@
+{
+  "convo_id": 7899,
+  "scenario": {
+    "personal": {
+      "account_id": "g2gd9amgon",
+      "customer_name": "joseph banter",
+      "member_level": "guest",
+      "phone": "(652) 996-1323"
+    },
+    "order": {
+      "street_address": "3063 kennedy st",
+      "full_address": "3063 kennedy st  raleigh, wa 4923",
+      "city": "raleigh",
+      "order_id": "1392515236",
+      "state": "wa",
+      "zip_code": "4923"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "manage_pay_bill"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, thank you for contacting AcmeCorp, how may I help you today?"
+    ],
+    [
+      "customer",
+      "Hi I would like to pay the bill on my subscription with the credit card on file"
+    ],
+    [
+      "agent",
+      "I would be happy to help you with that. May I have your full name or account id please?"
+    ],
+    [
+      "customer",
+      "Joseph Banter"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joseph Banter."
+    ],
+    [
+      "agent",
+      "Thank you Joseph, may I have your account id and order id please?"
+    ],
+    [
+      "customer",
+      "Account ID: G2GD9AMGON"
+    ],
+    [
+      "customer",
+      "Order ID: 1392515236"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Did you want to pay the standard subscription of $99 today?"
+    ],
+    [
+      "customer",
+      "Yes"
+    ],
+    [
+      "action",
+      "Details of 99 have been entered."
+    ],
+    [
+      "agent",
+      "May I have your credit card number?"
+    ],
+    [
+      "customer",
+      "Can you just pay with the card on file"
+    ],
+    [
+      "agent",
+      "Yes I can."
+    ],
+    [
+      "action",
+      "Account has been updated with renew subscription."
+    ],
+    [
+      "agent",
+      "Your subscription has been paid, anymore questions today?"
+    ],
+    [
+      "customer",
+      "Thanks. That’s all"
+    ],
+    [
+      "agent",
+      "Your welcome. Thank you for contacting AcmeCorp, please be safe and stay well."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, thank you for contacting acmecorp, how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        39
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi i would like to pay the bill on my subscription with the credit card on file",
+      "turn_count": 2,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i would be happy to help you with that. may i have your full name or account id please?",
+      "turn_count": 3,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        34
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "joseph banter",
+      "turn_count": 4,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joseph banter.",
+      "turn_count": 5,
+      "targets": [
+        "manage_pay_bill",
+        "take_action",
+        "pull-up-account",
+        [
+          "joseph banter"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you joseph, may i have your account id and order id please?",
+      "turn_count": 6,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        69
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: <account_id>",
+      "turn_count": 7,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 8,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 9,
+      "targets": [
+        "manage_pay_bill",
+        "take_action",
+        "verify-identity",
+        [
+          "joseph banter",
+          "g2gd9amgon",
+          "1392515236"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "did you want to pay the standard subscription of $99 today?",
+      "turn_count": 10,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        26
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 11,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of 99 have been entered.",
+      "turn_count": 12,
+      "targets": [
+        "manage_pay_bill",
+        "take_action",
+        "enter-details",
+        [
+          "99"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your credit card number?",
+      "turn_count": 13,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        39
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can you just pay with the card on file",
+      "turn_count": 14,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes i can.",
+      "turn_count": 15,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        30
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with renew subscription.",
+      "turn_count": 16,
+      "targets": [
+        "manage_pay_bill",
+        "take_action",
+        "update-account",
+        [
+          "renew subscription"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your subscription has been paid, anymore questions today?",
+      "turn_count": 17,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        65
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks. that’s all",
+      "turn_count": 18,
+      "targets": [
+        "manage_pay_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your welcome. thank you for contacting acmecorp, please be safe and stay well.",
+      "turn_count": 19,
+      "targets": [
+        "manage_pay_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        35
+      ]
+    }
+  ]
+}

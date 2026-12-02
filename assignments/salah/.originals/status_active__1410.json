@@ -1,0 +1,471 @@
+{
+  "convo_id": 1410,
+  "scenario": {
+    "personal": {
+      "account_id": "r4v5kj8fom",
+      "customer_name": "alessandro phoenix",
+      "member_level": "gold",
+      "phone": "(143) 285-3329"
+    },
+    "order": {
+      "street_address": "8023 kennedy st",
+      "full_address": "8023 kennedy st  san mateo, mi 52490",
+      "city": "san mateo",
+      "order_id": "8159784069",
+      "state": "mi",
+      "zip_code": "52490"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "status_questions"
+  },
+  "original": [
+    [
+      "agent",
+      "how may i help you today"
+    ],
+    [
+      "customer",
+      "I wanted to see if my premium subscription service is active yet"
+    ],
+    [
+      "customer",
+      "I made a payment a few days ago and would like to know if it went through"
+    ],
+    [
+      "agent",
+      "i can assist you with checking your subscription is active today, that is correct?"
+    ],
+    [
+      "customer",
+      "yes"
+    ],
+    [
+      "agent",
+      "may i please have your full name and account id?"
+    ],
+    [
+      "agent",
+      "in order to pull up the account]"
+    ],
+    [
+      "customer",
+      "Alessandro Phoenix"
+    ],
+    [
+      "customer",
+      "R4V5KJ8FOM"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Alessandro Phoenix."
+    ],
+    [
+      "agent",
+      "and do you have the order id for the subscription?"
+    ],
+    [
+      "customer",
+      "8159784069"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "agent",
+      "It looks like the payment has not gone through, and is due in three days. The amount is $49"
+    ],
+    [
+      "customer",
+      "can I go ahead and pay that now?"
+    ],
+    [
+      "customer",
+      "add it to my card on file"
+    ],
+    [
+      "agent",
+      "One moment"
+    ],
+    [
+      "action",
+      "Details of 49 have been entered."
+    ],
+    [
+      "action",
+      "Account has been updated with renew subscription."
+    ],
+    [
+      "agent",
+      "ok i have updated and renewed your subscription with the card on file"
+    ],
+    [
+      "agent",
+      "in the future you can check the status at this link using your username"
+    ],
+    [
+      "agent",
+      "is there anything else i can help you with today"
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "customer",
+      "that's it, thanks"
+    ],
+    [
+      "agent",
+      "have a nice out"
+    ],
+    [
+      "customer",
+      "you too"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "how may i help you today",
+      "turn_count": 1,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        54
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i wanted to see if my premium subscription service is active yet",
+      "turn_count": 2,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i made a payment a few days ago and would like to know if it went through",
+      "turn_count": 3,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can assist you with checking your subscription is active today, that is correct?",
+      "turn_count": 4,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        80
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 5,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i please have your full name and account id?",
+      "turn_count": 6,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        64
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "in order to pull up the account]",
+      "turn_count": 7,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        66
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "alessandro phoenix",
+      "turn_count": 8,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<account_id>",
+      "turn_count": 9,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for alessandro phoenix.",
+      "turn_count": 10,
+      "targets": [
+        "status_active",
+        "take_action",
+        "pull-up-account",
+        [
+          "alessandro phoenix"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and do you have the order id for the subscription?",
+      "turn_count": 11,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        38
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<order_id>",
+      "turn_count": 12,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 13,
+      "targets": [
+        "status_active",
+        "take_action",
+        "verify-identity",
+        [
+          "alessandro phoenix",
+          "r4v5kj8fom",
+          "8159784069"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 14,
+      "targets": [
+        "status_active",
+        "take_action",
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it looks like the payment has not gone through, and is due in three days. the amount is $49",
+      "turn_count": 15,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        43
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can i go ahead and pay that now?",
+      "turn_count": 16,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "add it to my card on file",
+      "turn_count": 17,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "one moment",
+      "turn_count": 18,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        70
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of 49 have been entered.",
+      "turn_count": 19,
+      "targets": [
+        "status_active",
+        "take_action",
+        "enter-details",
+        [
+          "49"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with renew subscription.",
+      "turn_count": 20,
+      "targets": [
+        "status_active",
+        "take_action",
+        "update-account",
+        [
+          "extend subscription"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok i have updated and renewed your subscription with the card on file",
+      "turn_count": 21,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        13
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "in the future you can check the status at this link using your username",
+      "turn_count": 22,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        46
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with today",
+      "turn_count": 23,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 24,
+      "targets": [
+        "status_active",
+        "take_action",
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's it, thanks",
+      "turn_count": 25,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a nice out",
+      "turn_count": 26,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        51
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you too",
+      "turn_count": 27,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

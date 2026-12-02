@@ -1,0 +1,661 @@
+{
+  "convo_id": 162,
+  "scenario": {
+    "personal": {
+      "account_id": "10l5k4cxp4",
+      "customer_name": "sanya afzal",
+      "member_level": "gold",
+      "order_id": "any",
+      "phone": "(203) 489-8953"
+    },
+    "order": {
+      "street_address": "5483 1st ave",
+      "full_address": "5483 1st ave  san mateo, mi 65690",
+      "city": "san mateo",
+      "state": "mi",
+      "zip_code": "65690"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "status_questions"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi! How can I help you?"
+    ],
+    [
+      "agent",
+      "This chat will automatically disconnect after a couple of minutes."
+    ],
+    [
+      "customer",
+      "Yes i signed up for you guys premium subscription and i have some wuestions"
+    ],
+    [
+      "customer",
+      "questions?"
+    ],
+    [
+      "agent",
+      "Ok! Give me just a moment to pull up your info."
+    ],
+    [
+      "customer",
+      "I want to know the status of my subscription"
+    ],
+    [
+      "agent",
+      "Can I please have either your full name or your Account ID?"
+    ],
+    [
+      "customer",
+      "Yes my Account ID is 10L5K4CXP4"
+    ],
+    [
+      "agent",
+      "Oops I did NOT mean to click that haha"
+    ],
+    [
+      "agent",
+      "No refund was made, though. One moment please"
+    ],
+    [
+      "customer",
+      "haha that's play"
+    ],
+    [
+      "customer",
+      "okay"
+    ],
+    [
+      "agent",
+      "Ok, I've got your account pulled up."
+    ],
+    [
+      "agent",
+      "Do you have your order number and can I have your full name as well?"
+    ],
+    [
+      "customer",
+      "I don't have an order number. I'm just trying to find out if my payment went through and when this will be reflected on my account?I really like you guys service, so i'm trying to make sure i keep it"
+    ],
+    [
+      "customer",
+      "And if my payment hasn't went through i would like to pay the subscription fee now"
+    ],
+    [
+      "agent",
+      "Hmmm, it says your subscription isn't active and that you owe $0."
+    ],
+    [
+      "agent",
+      "Would you like to reactivate your subscription?"
+    ],
+    [
+      "agent",
+      "Here is the link to check your subscription status in the future."
+    ],
+    [
+      "customer",
+      "hmmm. what is it that it not active but my balance is at 0? Wouldn't i have a overdue balance if my subscription is no longer active?"
+    ],
+    [
+      "agent",
+      "It appears that you do not have a subscription at all and thus don't owe anything."
+    ],
+    [
+      "agent",
+      "I could look it up again with your full name if you like and see if the results are any different?"
+    ],
+    [
+      "customer",
+      "Yes please, my name is Sanya Afzal"
+    ],
+    [
+      "agent",
+      "Now it says it was due yesterday. Are you sure you don't have an order number?"
+    ],
+    [
+      "customer",
+      "Yes i'm very sure. All i have is my account Id number."
+    ],
+    [
+      "customer",
+      "Ok so can i pay the past due balance now and how much is it?"
+    ],
+    [
+      "agent",
+      "It says that it is $0 and therefore you do not owe anything."
+    ],
+    [
+      "customer",
+      "okay so is my subscription back active again?"
+    ],
+    [
+      "agent",
+      "You will need to go to the link I provided and reactivate it."
+    ],
+    [
+      "agent",
+      "Is there anything else I can help with?"
+    ],
+    [
+      "customer",
+      "okay thank you, no that will be all"
+    ],
+    [
+      "agent",
+      "Thank you for shopping with us! Have a great day,"
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $."
+    ],
+    [
+      "action",
+      "Account has been pulled up for 10L5K4CXP4."
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "action",
+      "Agent is looking for solutions ..."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi! how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        95
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "this chat will automatically disconnect after a couple of minutes.",
+      "turn_count": 2,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        0
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes i signed up for you guys premium subscription and i have some wuestions",
+      "turn_count": 3,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "questions?",
+      "turn_count": 4,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok! give me just a moment to pull up your info.",
+      "turn_count": 5,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        26
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i want to know the status of my subscription",
+      "turn_count": 6,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i please have either your full name or your account id?",
+      "turn_count": 7,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        14
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes my account id is <account_id>",
+      "turn_count": 8,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "oops i did not mean to click that haha",
+      "turn_count": 9,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        94
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no refund was made, though. one moment please",
+      "turn_count": 10,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        39
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "haha that's play",
+      "turn_count": 11,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay",
+      "turn_count": 12,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, i've got your account pulled up.",
+      "turn_count": 13,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        36
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you have your order number and can i have your full name as well?",
+      "turn_count": 14,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        86
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i don't have an order number. i'm just trying to find out if my payment went through and when this will be reflected on my account?i really like you guys service, so i'm trying to make sure i keep it",
+      "turn_count": 15,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "and if my payment hasn't went through i would like to pay the subscription fee now",
+      "turn_count": 16,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hmmm, it says your subscription isn't active and that you owe $0.",
+      "turn_count": 17,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        6
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "would you like to reactivate your subscription?",
+      "turn_count": 18,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        0
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "here is the link to check your subscription status in the future.",
+      "turn_count": 19,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        15
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hmmm. what is it that it not active but my balance is at 0? wouldn't i have a overdue balance if my subscription is no longer active?",
+      "turn_count": 20,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it appears that you do not have a subscription at all and thus don't owe anything.",
+      "turn_count": 21,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        98
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i could look it up again with your full name if you like and see if the results are any different?",
+      "turn_count": 22,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        6
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes please, my name is sanya afzal",
+      "turn_count": 23,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "now it says it was due yesterday. are you sure you don't have an order number?",
+      "turn_count": 24,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        67
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes i'm very sure. all i have is my account id number.",
+      "turn_count": 25,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok so can i pay the past due balance now and how much is it?",
+      "turn_count": 26,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it says that it is $0 and therefore you do not owe anything.",
+      "turn_count": 27,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        24
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay so is my subscription back active again?",
+      "turn_count": 28,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you will need to go to the link i provided and reactivate it.",
+      "turn_count": 29,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help with?",
+      "turn_count": 30,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        35
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay thank you, no that will be all",
+      "turn_count": 31,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for shopping with us! have a great day,",
+      "turn_count": 32,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        26
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a refund has been made for the amount of $.",
+      "turn_count": 33,
+      "targets": [
+        "status_active",
+        "take_action",
+        "offer-refund",
+        [
+          "20"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for <account_id>.",
+      "turn_count": 34,
+      "targets": [
+        "status_active",
+        "take_action",
+        "pull-up-account",
+        [
+          "joyce wu"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 35,
+      "targets": [
+        "status_active",
+        "take_action",
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 36,
+      "targets": [
+        "status_active",
+        "take_action",
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 37,
+      "targets": [
+        "status_active",
+        "take_action",
+        "validate-purchase",
+        [
+          "n/a",
+          "n/a",
+          "n/a"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 38,
+      "targets": [
+        "status_active",
+        "take_action",
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "agent is looking for solutions ...",
+      "turn_count": 39,
+      "targets": [
+        "status_active",
+        "take_action",
+        "try-again",
+        [],
+        -1
+      ]
+    }
+  ]
+}

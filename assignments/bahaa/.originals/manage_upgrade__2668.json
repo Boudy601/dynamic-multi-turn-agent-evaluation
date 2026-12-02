@@ -1,0 +1,266 @@
+{
+  "convo_id": 2668,
+  "scenario": {
+    "personal": {
+      "account_id": "njhkpvudnl",
+      "customer_name": "crystal minh",
+      "member_level": "guest",
+      "phone": "(284) 581-5141"
+    },
+    "order": {
+      "street_address": "3186 primrose ave",
+      "full_address": "3186 primrose ave  brighton, ny 90314",
+      "city": "brighton",
+      "num_products": "1",
+      "order_id": "7190670464",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'shirt', 'amount': 59, 'image_url': 'images/michael_kors-shirt.jpeg'}]",
+      "shipping_status": "delivered",
+      "state": "ny",
+      "zip_code": "90314"
+    },
+    "product": {
+      "names": [
+        "michael_kors shirt"
+      ],
+      "amounts": [
+        59
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_upgrade"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, what can I do for you?"
+    ],
+    [
+      "customer",
+      "Hi!  Can I upgrade my order to overnight shipping."
+    ],
+    [
+      "customer",
+      "i forgot I have an important meeting and this asap"
+    ],
+    [
+      "agent",
+      "Sure, can I have your name please?"
+    ],
+    [
+      "customer",
+      "yes, it is crystal minh"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Crystal Minh."
+    ],
+    [
+      "agent",
+      "Can I also have your account ID and order ID"
+    ],
+    [
+      "customer",
+      "Yes account Id is njhkpvudnl and order Id is 7190670464"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Thank you, can you see the shipping status?"
+    ],
+    [
+      "customer",
+      "it says delivered- let me check if it is..."
+    ],
+    [
+      "customer",
+      "it is!   That was really quick!  Thanks!"
+    ],
+    [
+      "agent",
+      "No problem, anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "no, thank you!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, what can i do for you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        72
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi!  can i upgrade my order to overnight shipping.",
+      "turn_count": 2,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i forgot i have an important meeting and this asap",
+      "turn_count": 3,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, can i have your name please?",
+      "turn_count": 4,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes, it is crystal minh",
+      "turn_count": 5,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for crystal minh.",
+      "turn_count": 6,
+      "targets": [
+        "manage_upgrade",
+        "take_action",
+        "pull-up-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i also have your account id and order id",
+      "turn_count": 7,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        7
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes account id is <account_id> and order id is <order_id>",
+      "turn_count": 8,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 9,
+      "targets": [
+        "manage_upgrade",
+        "take_action",
+        "verify-identity",
+        [
+          "crystal minh",
+          "njhkpvudnl",
+          "7190670464"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, can you see the shipping status?",
+      "turn_count": 10,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        91
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it says delivered- let me check if it is...",
+      "turn_count": 11,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it is!   that was really quick!  thanks!",
+      "turn_count": 12,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem, anything else i can help you with?",
+      "turn_count": 13,
+      "targets": [
+        "manage_upgrade",
+        "retrieve_utterance",
+        null,
+        [],
+        96
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, thank you!",
+      "turn_count": 14,
+      "targets": [
+        "manage_upgrade",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

@@ -1,0 +1,552 @@
+{
+  "convo_id": 200,
+  "scenario": {
+    "personal": {
+      "account_id": "gq9onsrwdj",
+      "customer_name": "rodriguez domingo",
+      "member_level": "gold",
+      "order_id": "any",
+      "phone": "(072) 629-4081"
+    },
+    "order": {
+      "street_address": "5742 1st ave",
+      "full_address": "5742 1st ave  jacksonville, ca 43082",
+      "city": "jacksonville",
+      "state": "ca",
+      "zip_code": "43082"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "status_questions"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello and thank you for contacting us! Before we begin I'll need to pull up your account. Can I please have your full name or Account ID?"
+    ],
+    [
+      "customer",
+      "Yes, my name is Rodriguez Domingo"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Rodriguez Domingo."
+    ],
+    [
+      "agent",
+      "Thank you Rodriguez, what can I help you with today?"
+    ],
+    [
+      "customer",
+      "I wanted to browse the site to try and find something to wear to a big event, but wanted to double check that my premium subscription is still valid. I'd like to utilize any discounts that I can!"
+    ],
+    [
+      "agent",
+      "Sure I can help with that, do you have your Account ID and Order ID available?"
+    ],
+    [
+      "customer",
+      "Yes, my account ID is GQ9ONSRWDJ"
+    ],
+    [
+      "customer",
+      "I do not have an order ID"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Alright, let's see what I can find."
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "agent",
+      "I regret to inform you that your subscription is currently not active."
+    ],
+    [
+      "agent",
+      "The balance due is $49, which is due today."
+    ],
+    [
+      "customer",
+      "Oh, okay. Is this something I can pay for now?"
+    ],
+    [
+      "agent",
+      "Sure thing! Let me get that set up for you."
+    ],
+    [
+      "customer",
+      "Thank you."
+    ],
+    [
+      "agent",
+      "Do you want to go ahead with the full amount now?"
+    ],
+    [
+      "customer",
+      "I do, thanks."
+    ],
+    [
+      "agent",
+      "Okay, do you have a credit card you would prefer to use?"
+    ],
+    [
+      "customer",
+      "Do I have one on file that I can use?"
+    ],
+    [
+      "agent",
+      "Sure, we can use the one that is on file."
+    ],
+    [
+      "customer",
+      "Great!"
+    ],
+    [
+      "agent",
+      "The amount that will be charged is $49, just double checking if that is alright."
+    ],
+    [
+      "customer",
+      "Yes."
+    ],
+    [
+      "action",
+      "Details of 49 have been entered."
+    ],
+    [
+      "agent",
+      "Alright, that's all taken care of and your subscription is active again!"
+    ],
+    [
+      "action",
+      "Link 'account login' has been sent."
+    ],
+    [
+      "agent",
+      "I've also sent you an account login link so you can sign into your account and check your subscription status anytime in the future. Just so you have it, your username is rdomingo1."
+    ],
+    [
+      "customer",
+      "Awesome, thank you for sending that over!"
+    ],
+    [
+      "agent",
+      "You're welcome! Is there anything else I can do for you today?"
+    ],
+    [
+      "customer",
+      "No, that is all. Thank you so much."
+    ],
+    [
+      "agent",
+      "Not a problem. Have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello and thank you for contacting us! before we begin i'll need to pull up your account. can i please have your full name or account id?",
+      "turn_count": 1,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes, my name is rodriguez domingo",
+      "turn_count": 2,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for rodriguez domingo.",
+      "turn_count": 3,
+      "targets": [
+        "status_questions",
+        null,
+        "pull-up-account",
+        [
+          "rodriguez domingo"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you rodriguez, what can i help you with today?",
+      "turn_count": 4,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i wanted to browse the site to try and find something to wear to a big event, but wanted to double check that my premium subscription is still valid. i'd like to utilize any discounts that i can!",
+      "turn_count": 5,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure i can help with that, do you have your account id and order id available?",
+      "turn_count": 6,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes, my account id is gq9onsrwdj",
+      "turn_count": 7,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i do not have an order id",
+      "turn_count": 8,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 9,
+      "targets": [
+        "status_questions",
+        null,
+        "verify-identity",
+        [
+          "rodriguez domingo",
+          "gq9onsrwdj",
+          "n/a"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright, let's see what i can find.",
+      "turn_count": 10,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 11,
+      "targets": [
+        "status_questions",
+        null,
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i regret to inform you that your subscription is currently not active.",
+      "turn_count": 12,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the balance due is $49, which is due today.",
+      "turn_count": 13,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh, okay. is this something i can pay for now?",
+      "turn_count": 14,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure thing! let me get that set up for you.",
+      "turn_count": 15,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you.",
+      "turn_count": 16,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you want to go ahead with the full amount now?",
+      "turn_count": 17,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i do, thanks.",
+      "turn_count": 18,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, do you have a credit card you would prefer to use?",
+      "turn_count": 19,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "do i have one on file that i can use?",
+      "turn_count": 20,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, we can use the one that is on file.",
+      "turn_count": 21,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great!",
+      "turn_count": 22,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the amount that will be charged is $49, just double checking if that is alright.",
+      "turn_count": 23,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes.",
+      "turn_count": 24,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of 49 have been entered.",
+      "turn_count": 25,
+      "targets": [
+        "status_questions",
+        null,
+        "enter-details",
+        [
+          "49"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright, that's all taken care of and your subscription is active again!",
+      "turn_count": 26,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "link 'account login' has been sent.",
+      "turn_count": 27,
+      "targets": [
+        "status_questions",
+        null,
+        "send-link",
+        [
+          "account login"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i've also sent you an account login link so you can sign into your account and check your subscription status anytime in the future. just so you have it, your username is rdomingo1.",
+      "turn_count": 28,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "awesome, thank you for sending that over!",
+      "turn_count": 29,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome! is there anything else i can do for you today?",
+      "turn_count": 30,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that is all. thank you so much.",
+      "turn_count": 31,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "not a problem. have a great day!",
+      "turn_count": 32,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T20:14:18+00:00"
+}

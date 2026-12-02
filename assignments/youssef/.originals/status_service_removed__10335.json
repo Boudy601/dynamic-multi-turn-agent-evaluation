@@ -1,0 +1,358 @@
+{
+  "convo_id": 10335,
+  "scenario": {
+    "personal": {
+      "customer_name": "crystal minh",
+      "member_level": "gold"
+    },
+    "order": {
+      "street_address": "6621 1st ave",
+      "full_address": "6621 1st ave  newark, ny 67624",
+      "city": "newark",
+      "num_products": "1",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'shirt', 'amount': 59, 'image_url': 'images/calvin_klein-shirt.jpeg'}]",
+      "state": "ny",
+      "zip_code": "67624"
+    },
+    "product": {
+      "names": [
+        "calvin_klein shirt"
+      ],
+      "amounts": [
+        59
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_service_removed"
+  },
+  "original": [
+    [
+      "agent",
+      "Thanks for contacting Acme.  How may I help?"
+    ],
+    [
+      "customer",
+      "Hello, I would like to check the status of my account as I read an email saying my subscription was removed but I do not want it removed"
+    ],
+    [
+      "agent",
+      "Okay, I can definitely check that out for you, and we can probably clear this up right away"
+    ],
+    [
+      "agent",
+      "May I just gather some information from you first, to verify the account details?"
+    ],
+    [
+      "customer",
+      "Sure"
+    ],
+    [
+      "agent",
+      "May I ask your full name, or your account ID?"
+    ],
+    [
+      "customer",
+      "Crystal Minh"
+    ],
+    [
+      "agent",
+      "Thanks, Ms. Minh"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Crystal Minh."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "and it looks like that email was legitimate, a service was indeed removed from your account.  Very sorry about that, but since it was a problem on our end, I can reinstate that for you right away"
+    ],
+    [
+      "customer",
+      "That would be great thank you"
+    ],
+    [
+      "action",
+      "A reason of email has been recorded."
+    ],
+    [
+      "action",
+      "Account has been updated with add service."
+    ],
+    [
+      "agent",
+      "Okay, that should be straightened out now.  If you check on your account page, you should see that everything is now active and up to date."
+    ],
+    [
+      "customer",
+      "Thanks so much"
+    ],
+    [
+      "agent",
+      "Again, sorry about that mix-up.  But is there anything else I can help with while we're here?"
+    ],
+    [
+      "customer",
+      "That is all I needed"
+    ],
+    [
+      "agent",
+      "Excellent, have a great day, Ms. Minh"
+    ],
+    [
+      "customer",
+      "you as well"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "thanks for contacting acme.  how may i help?",
+      "turn_count": 1,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        63
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello, i would like to check the status of my account as i read an email saying my subscription was removed but i do not want it removed",
+      "turn_count": 2,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i can definitely check that out for you, and we can probably clear this up right away",
+      "turn_count": 3,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        79
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i just gather some information from you first, to verify the account details?",
+      "turn_count": 4,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        23
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure",
+      "turn_count": 5,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i ask your full name, or your account id?",
+      "turn_count": 6,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        85
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "crystal minh",
+      "turn_count": 7,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks, ms. minh",
+      "turn_count": 8,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        43
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for crystal minh.",
+      "turn_count": 9,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "pull-up-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 10,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and it looks like that email was legitimate, a service was indeed removed from your account.  very sorry about that, but since it was a problem on our end, i can reinstate that for you right away",
+      "turn_count": 11,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        38
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that would be great thank you",
+      "turn_count": 12,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of email has been recorded.",
+      "turn_count": 13,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "record-reason",
+        [
+          "email"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with add service.",
+      "turn_count": 14,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "update-account",
+        [
+          "add service"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, that should be straightened out now.  if you check on your account page, you should see that everything is now active and up to date.",
+      "turn_count": 15,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        58
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks so much",
+      "turn_count": 16,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "again, sorry about that mix-up.  but is there anything else i can help with while we're here?",
+      "turn_count": 17,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        85
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that is all i needed",
+      "turn_count": 18,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "excellent, have a great day, ms. minh",
+      "turn_count": 19,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        79
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you as well",
+      "turn_count": 20,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

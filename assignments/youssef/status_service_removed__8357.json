@@ -1,0 +1,422 @@
+{
+  "convo_id": 8357,
+  "scenario": {
+    "personal": {
+      "customer_name": "albert sanders",
+      "member_level": "guest"
+    },
+    "order": {
+      "street_address": "4517 woodshore st",
+      "full_address": "4517 woodshore st  la fayette, ny 33232",
+      "city": "la fayette",
+      "num_products": "1",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'jeans', 'amount': 69, 'image_url': 'images/michael_kors-jeans.jpeg'}]",
+      "state": "ny",
+      "zip_code": "33232"
+    },
+    "product": {
+      "names": [
+        "michael_kors jeans"
+      ],
+      "amounts": [
+        69
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_service_removed"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I help you today>"
+    ],
+    [
+      "customer",
+      "Hi! I'm hoping my spouse is wrong, he usually is, but he informed me that I need to check the status of our account because our subscription was removed."
+    ],
+    [
+      "agent",
+      "Okay, can I have your full name?"
+    ],
+    [
+      "customer",
+      "My name is Albert Sanders."
+    ],
+    [
+      "action",
+      "Account has been pulled up for Albert Sanders."
+    ],
+    [
+      "agent",
+      "And you said you heard this form your spouse?"
+    ],
+    [
+      "customer",
+      "Yes. He's such a worry wart that it's hard to believe anything he says."
+    ],
+    [
+      "action",
+      "A reason of spouse has been recorded."
+    ],
+    [
+      "agent",
+      "Well let me check the system."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "Well I hate to say this but it seems your subscription was in fact removed."
+    ],
+    [
+      "agent",
+      "I'm assuming you'd like me to add it back to your account?"
+    ],
+    [
+      "customer",
+      "Oh my! This has to stay our secret!"
+    ],
+    [
+      "customer",
+      "Yes please."
+    ],
+    [
+      "action",
+      "Account has been updated with add service."
+    ],
+    [
+      "agent",
+      "Hahah, I promise it won't get out."
+    ],
+    [
+      "agent",
+      "And it's already back on!"
+    ],
+    [
+      "customer",
+      "Oh perfect! I'll just tell him he was wrong."
+    ],
+    [
+      "agent",
+      "If you can check that it's working for me?"
+    ],
+    [
+      "customer",
+      "Yes it is!"
+    ],
+    [
+      "customer",
+      "Thank you so much!"
+    ],
+    [
+      "agent",
+      "Is there anything else I can do for you?"
+    ],
+    [
+      "customer",
+      "That was it. Thank you for your help!"
+    ],
+    [
+      "agent",
+      "Then have a nice day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you today>",
+      "turn_count": 1,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        51
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi! i'm hoping my spouse is wrong, he usually is, but he informed me that i need to check the status of our account because our subscription was removed.",
+      "turn_count": 2,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, can i have your full name?",
+      "turn_count": 3,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        57
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my name is albert sanders.",
+      "turn_count": 4,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for albert sanders.",
+      "turn_count": 5,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "pull-up-account",
+        [
+          "albert sanders"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and you said you heard this form your spouse?",
+      "turn_count": 6,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        52
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes. he's such a worry wart that it's hard to believe anything he says.",
+      "turn_count": 7,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of spouse has been recorded.",
+      "turn_count": 8,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "record-reason",
+        [
+          "spouse"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "well let me check the system.",
+      "turn_count": 9,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        74
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 10,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "well i hate to say this but it seems your subscription was in fact removed.",
+      "turn_count": 11,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        94
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'm assuming you'd like me to add it back to your account?",
+      "turn_count": 12,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        80
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh my! this has to stay our secret!",
+      "turn_count": 13,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes please.",
+      "turn_count": 14,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with add service.",
+      "turn_count": 15,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "update-account",
+        [
+          "add service"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hahah, i promise it won't get out.",
+      "turn_count": 16,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        67
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and it's already back on!",
+      "turn_count": 17,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        74
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh perfect! i'll just tell him he was wrong.",
+      "turn_count": 18,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "if you can check that it's working for me?",
+      "turn_count": 19,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        47
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes it is!",
+      "turn_count": 20,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you so much!",
+      "turn_count": 21,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can do for you?",
+      "turn_count": 22,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        13
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that was it. thank you for your help!",
+      "turn_count": 23,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "then have a nice day!",
+      "turn_count": 24,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        14
+      ]
+    }
+  ]
+}

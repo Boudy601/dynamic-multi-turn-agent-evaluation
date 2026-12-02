@@ -1,0 +1,360 @@
+{
+  "convo_id": 2803,
+  "scenario": {
+    "personal": {
+      "customer_name": "rodriguez domingo",
+      "member_level": "gold"
+    },
+    "order": {
+      "street_address": "3830 2nd ave",
+      "full_address": "3830 2nd ave  jacksonville, ny 87343",
+      "city": "jacksonville",
+      "num_products": "1",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'boots', 'amount': 94, 'image_url': 'images/calvin_klein-boots.jpeg'}]",
+      "state": "ny",
+      "zip_code": "87343"
+    },
+    "product": {
+      "names": [
+        "calvin_klein boots"
+      ],
+      "amounts": [
+        94
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_service_removed"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi! How may I help you today"
+    ],
+    [
+      "customer",
+      "Hi could you check the status of my account"
+    ],
+    [
+      "agent",
+      "I would be happy to help with that.  Can you clarify what about the status of your account you are trying to check"
+    ],
+    [
+      "customer",
+      "My subscription was removed from my acocunt even though I want it."
+    ],
+    [
+      "agent",
+      "Ok, let me take a look.  Can I have your name"
+    ],
+    [
+      "customer",
+      "sure, that's Rodriguez Domingo"
+    ],
+    [
+      "action",
+      "Account has been pulled up for ."
+    ],
+    [
+      "action",
+      "Account has been pulled up for Rodriguez Domingo."
+    ],
+    [
+      "agent",
+      "How did you hear about this issue?"
+    ],
+    [
+      "agent",
+      "Was it an email?"
+    ],
+    [
+      "customer",
+      "yes, they took off my premium subscription shopping service and I would like it back please :)"
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "action",
+      "A reason of email has been recorded."
+    ],
+    [
+      "action",
+      "Account has been updated with add service."
+    ],
+    [
+      "agent",
+      "I do apologize that happen.  I do see it was removed in error.  I have added your subscription back to your account"
+    ],
+    [
+      "customer",
+      "thanks for your help, that will do it!"
+    ],
+    [
+      "agent",
+      "Can you check and see that it is active"
+    ],
+    [
+      "customer",
+      "it is, thanks"
+    ],
+    [
+      "agent",
+      "You're Welcome! Thank you for contacting us.  Have a great day"
+    ],
+    [
+      "customer",
+      "you too"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi! how may i help you today",
+      "turn_count": 1,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        66
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi could you check the status of my account",
+      "turn_count": 2,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i would be happy to help with that.  can you clarify what about the status of your account you are trying to check",
+      "turn_count": 3,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        13
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my subscription was removed from my acocunt even though i want it.",
+      "turn_count": 4,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, let me take a look.  can i have your name",
+      "turn_count": 5,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        41
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure, that's rodriguez domingo",
+      "turn_count": 6,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for .",
+      "turn_count": 7,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "pull-up-account",
+        [
+          "rodriguez domingo"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for rodriguez domingo.",
+      "turn_count": 8,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "pull-up-account",
+        [
+          "rodriguez domingo"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how did you hear about this issue?",
+      "turn_count": 9,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        96
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "was it an email?",
+      "turn_count": 10,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes, they took off my premium subscription shopping service and i would like it back please :)",
+      "turn_count": 11,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 12,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of email has been recorded.",
+      "turn_count": 13,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "record-reason",
+        [
+          "email"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with add service.",
+      "turn_count": 14,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "update-account",
+        [
+          "add service"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i do apologize that happen.  i do see it was removed in error.  i have added your subscription back to your account",
+      "turn_count": 15,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        21
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks for your help, that will do it!",
+      "turn_count": 16,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can you check and see that it is active",
+      "turn_count": 17,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        12
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it is, thanks",
+      "turn_count": 18,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome! thank you for contacting us.  have a great day",
+      "turn_count": 19,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        4
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you too",
+      "turn_count": 20,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

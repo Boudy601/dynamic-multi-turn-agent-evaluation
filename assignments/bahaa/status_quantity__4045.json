@@ -1,0 +1,282 @@
+{
+  "convo_id": 4045,
+  "scenario": {
+    "personal": {
+      "account_id": "kzzcaa37xf",
+      "customer_name": "joyce wu",
+      "member_level": "guest",
+      "phone": "(550) 793-6120"
+    },
+    "order": {
+      "street_address": "8534 woodshore st",
+      "full_address": "8534 woodshore st  raleigh, ca 21194",
+      "city": "raleigh",
+      "num_products": "1",
+      "order_id": "6341587282",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'shirt', 'amount': 94, 'image_url': 'images/calvin_klein-shirt.jpeg'}]",
+      "shipping_status": "delivered",
+      "state": "ca",
+      "zip_code": "21194"
+    },
+    "product": {
+      "names": [
+        "calvin_klein shirt"
+      ],
+      "amounts": [
+        94
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_quantity"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello how can i help you today"
+    ],
+    [
+      "customer",
+      "My email says that i have two tiems in my order but i ONLY ordered ne"
+    ],
+    [
+      "customer",
+      "My name is Joyce Wu"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joyce Wu."
+    ],
+    [
+      "agent",
+      "What is your full name, account id and order id?"
+    ],
+    [
+      "customer",
+      "KZZCAA37XF"
+    ],
+    [
+      "customer",
+      "6341587282"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Great, identeity is verified!!"
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "The email is wrong! you were only charged for one item."
+    ],
+    [
+      "agent",
+      "SOrry for the inconvenience"
+    ],
+    [
+      "customer",
+      "Thank you"
+    ],
+    [
+      "agent",
+      "Do i need anything else?"
+    ],
+    [
+      "customer",
+      "Nope, all set"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello how can i help you today",
+      "turn_count": 1,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        16
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my email says that i have two tiems in my order but i only ordered ne",
+      "turn_count": 2,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my name is joyce wu",
+      "turn_count": 3,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joyce wu.",
+      "turn_count": 4,
+      "targets": [
+        "status_quantity",
+        "take_action",
+        "pull-up-account",
+        [
+          "joyce wu"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your full name, account id and order id?",
+      "turn_count": 5,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<account_id>",
+      "turn_count": 6,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<order_id>",
+      "turn_count": 7,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 8,
+      "targets": [
+        "status_quantity",
+        "take_action",
+        "verify-identity",
+        [
+          "joyce wu",
+          "kzzcaa37xf",
+          "6341587282"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, identeity is verified!!",
+      "turn_count": 9,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        7
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 10,
+      "targets": [
+        "status_quantity",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the email is wrong! you were only charged for one item.",
+      "turn_count": 11,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        82
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sorry for the inconvenience",
+      "turn_count": 12,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        98
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you",
+      "turn_count": 13,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do i need anything else?",
+      "turn_count": 14,
+      "targets": [
+        "status_quantity",
+        "retrieve_utterance",
+        null,
+        [],
+        11
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "nope, all set",
+      "turn_count": 15,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

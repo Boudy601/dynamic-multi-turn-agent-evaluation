@@ -1,0 +1,240 @@
+{
+  "convo_id": 3118,
+  "scenario": {
+    "personal": {
+      "customer_name": "albert sanders",
+      "email": "albertsanders755@email.com",
+      "member_level": "bronze",
+      "password": "6ztimdug",
+      "pin_number": "883132",
+      "username": "albertsanders755"
+    },
+    "order": {
+      "street_address": "6215 primrose ave",
+      "full_address": "6215 primrose ave  newark, ca 34450",
+      "city": "newark",
+      "num_products": "1",
+      "order_id": "5628744116",
+      "payment_method": "paypal",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'shirt', 'amount': 69, 'image_url': 'images/calvin_klein-shirt.jpeg'}]",
+      "state": "ca",
+      "zip_code": "34450"
+    },
+    "product": {
+      "names": [
+        "calvin_klein shirt"
+      ],
+      "amounts": [
+        69
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_payment_method"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi! How may I help you?"
+    ],
+    [
+      "customer",
+      "Hi.  My name is Albert Sanders.  I would like to change my primary payment method on my account.  It is currently PayPal, and I would like to change it to Credit Card,"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Albert Sanders."
+    ],
+    [
+      "action",
+      "A reason of PayPal has been recorded."
+    ],
+    [
+      "agent",
+      "Thank you, before I change it I need 3 of the following:"
+    ],
+    [
+      "agent",
+      "Zip code, email, username or order or account id."
+    ],
+    [
+      "customer",
+      "zip code is 34450. Email is albertsanders755@email.com. Order ID is 5628744116."
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "action",
+      "Account has been updated with Credit Card."
+    ],
+    [
+      "agent",
+      "It has been fixed, thank you! Anything else today?"
+    ],
+    [
+      "customer",
+      "That's it for today.  Thank you so much."
+    ],
+    [
+      "agent",
+      "Have a good one!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi! how may i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        11
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi.  my name is albert sanders.  i would like to change my primary payment method on my account.  it is currently paypal, and i would like to change it to credit card,",
+      "turn_count": 2,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for albert sanders.",
+      "turn_count": 3,
+      "targets": [
+        "manage_payment_method",
+        "take_action",
+        "pull-up-account",
+        [
+          "albert sanders"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of paypal has been recorded.",
+      "turn_count": 4,
+      "targets": [
+        "manage_payment_method",
+        "take_action",
+        "record-reason",
+        [
+          "paypal"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, before i change it i need 3 of the following:",
+      "turn_count": 5,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        92
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "zip code, email, username or order or account id.",
+      "turn_count": 6,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        17
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "zip code is <zip_code>. email is <email>. order id is <order_id>.",
+      "turn_count": 7,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 8,
+      "targets": [
+        "manage_payment_method",
+        "take_action",
+        "verify-identity",
+        [
+          "4450",
+          "albertsanders755@email.com",
+          "5628744116"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with credit card.",
+      "turn_count": 9,
+      "targets": [
+        "manage_payment_method",
+        "take_action",
+        "update-account",
+        [
+          "credit card"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it has been fixed, thank you! anything else today?",
+      "turn_count": 10,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        3
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's it for today.  thank you so much.",
+      "turn_count": 11,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a good one!",
+      "turn_count": 12,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        11
+      ]
+    }
+  ]
+}

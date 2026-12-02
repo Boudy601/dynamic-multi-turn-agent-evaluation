@@ -1,0 +1,410 @@
+{
+  "convo_id": 601,
+  "scenario": {
+    "personal": {
+      "customer_name": "alessandro phoenix",
+      "member_level": "gold"
+    },
+    "order": {
+      "street_address": "0721 woodshore st",
+      "full_address": "0721 woodshore st  brighton, ca 22740",
+      "city": "brighton",
+      "num_products": "1",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'shirt', 'amount': 99, 'image_url': 'images/calvin_klein-shirt.jpeg'}]",
+      "state": "ca",
+      "zip_code": "22740"
+    },
+    "product": {
+      "names": [
+        "calvin_klein shirt"
+      ],
+      "amounts": [
+        99
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_service_removed"
+  },
+  "original": [
+    [
+      "customer",
+      "Hello!"
+    ],
+    [
+      "agent",
+      "Hello, how can I help you today?"
+    ],
+    [
+      "customer",
+      "My name is Alessandro Phoenix, and I’m a gold member"
+    ],
+    [
+      "customer",
+      "My subscription was removed!"
+    ],
+    [
+      "agent",
+      "Okay, what is your issue today?"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Alessandro Phoenix."
+    ],
+    [
+      "customer",
+      "I still want my subscription"
+    ],
+    [
+      "agent",
+      "Sure, let me check your status first."
+    ],
+    [
+      "customer",
+      "Thanks"
+    ],
+    [
+      "agent",
+      "Can I have your account id and order id?"
+    ],
+    [
+      "customer",
+      "15379953 & 42686"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Sorry that your name, account id and order id can't be verified. Can you double check the formation please?"
+    ],
+    [
+      "customer",
+      "Sorry I don’t have that information"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "agent",
+      "Okay, there is an amount due of $55 and the due date is yesterday."
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "customer",
+      "Thanks have a great day!"
+    ],
+    [
+      "agent",
+      "You can look up this in the future yourself."
+    ],
+    [
+      "customer",
+      "Bye 👋🏽"
+    ],
+    [
+      "agent",
+      "You too!"
+    ],
+    [
+      "agent",
+      "Byebye!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "hello!",
+      "turn_count": 1,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you today?",
+      "turn_count": 2,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        8
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my name is alessandro phoenix, and i’m a gold member",
+      "turn_count": 3,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my subscription was removed!",
+      "turn_count": 4,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, what is your issue today?",
+      "turn_count": 5,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        8
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for alessandro phoenix.",
+      "turn_count": 6,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "pull-up-account",
+        [
+          "alessandro phoenix"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i still want my subscription",
+      "turn_count": 7,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, let me check your status first.",
+      "turn_count": 8,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        76
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks",
+      "turn_count": 9,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i have your account id and order id?",
+      "turn_count": 10,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        33
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "1537<amount>53 & 42686",
+      "turn_count": 11,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 12,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "verify-identity",
+        [
+          "alessandro phoenix",
+          "15379953",
+          "42686"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sorry that your name, account id and order id can't be verified. can you double check the formation please?",
+      "turn_count": 13,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        43
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sorry i don’t have that information",
+      "turn_count": 14,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 15,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "verify-identity",
+        [
+          "alessandro phoenix",
+          "15379953",
+          "42686"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 16,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, there is an amount due of $55 and the due date is yesterday.",
+      "turn_count": 17,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        77
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 18,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks have a great day!",
+      "turn_count": 19,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you can look up this in the future yourself.",
+      "turn_count": 20,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        95
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "bye 👋🏽",
+      "turn_count": 21,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you too!",
+      "turn_count": 22,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        85
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "byebye!",
+      "turn_count": 23,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        17
+      ]
+    }
+  ]
+}

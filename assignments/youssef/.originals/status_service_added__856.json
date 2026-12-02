@@ -1,0 +1,310 @@
+{
+  "convo_id": 856,
+  "scenario": {
+    "personal": {
+      "customer_name": "sanya afzal",
+      "member_level": "bronze"
+    },
+    "order": {
+      "street_address": "6663 1st ave",
+      "full_address": "6663 1st ave  monterey, ny 35496",
+      "city": "monterey",
+      "num_products": "1",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'jacket', 'amount': 74, 'image_url': 'images/tommy_hilfiger-jacket.jpeg'}]",
+      "state": "ny",
+      "zip_code": "35496"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger jacket"
+      ],
+      "amounts": [
+        74
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_service_added"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi! How can I help you today?"
+    ],
+    [
+      "customer",
+      "Hi, my husband said he saw that a premium subscription was added to our account but we never asked for it to be added."
+    ],
+    [
+      "agent",
+      "Got it, one moment please"
+    ],
+    [
+      "agent",
+      "May I please have your account ID?"
+    ],
+    [
+      "customer",
+      "I don't have my id, my name is Sanya Afzal if you can find it that way."
+    ],
+    [
+      "agent",
+      "Yes, that will do, thank you!"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Sanya Afzal."
+    ],
+    [
+      "action",
+      "A reason of my husband said he saw that a premium subscription was added has been recorded."
+    ],
+    [
+      "agent",
+      "I'm going to go ahead and find out about this, one moment."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "action",
+      "Account has been updated with remove service."
+    ],
+    [
+      "customer",
+      "ok"
+    ],
+    [
+      "agent",
+      "The service was removed, have you been charged for it yet?"
+    ],
+    [
+      "customer",
+      "I am not sure, he didn't tell me that."
+    ],
+    [
+      "agent",
+      "Got it, that is all I'm going to need. Is there anything else you need help with today?"
+    ],
+    [
+      "customer",
+      "No, that was all."
+    ],
+    [
+      "agent",
+      "Great, Thanks for contacting acmecorp and have a good day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi! how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        53
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, my husband said he saw that a premium subscription was added to our account but we never asked for it to be added.",
+      "turn_count": 2,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "got it, one moment please",
+      "turn_count": 3,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        41
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i please have your account id?",
+      "turn_count": 4,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        11
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i don't have my id, my name is sanya afzal if you can find it that way.",
+      "turn_count": 5,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes, that will do, thank you!",
+      "turn_count": 6,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        6
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for sanya afzal.",
+      "turn_count": 7,
+      "targets": [
+        "status_service_added",
+        "take_action",
+        "pull-up-account",
+        [
+          "sanya afzal"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of my husband said he saw that a premium subscription was added has been recorded.",
+      "turn_count": 8,
+      "targets": [
+        "status_service_added",
+        "take_action",
+        "record-reason",
+        [
+          "my husband said he saw that a premium subscription was added"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'm going to go ahead and find out about this, one moment.",
+      "turn_count": 9,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        6
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 10,
+      "targets": [
+        "status_service_added",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with remove service.",
+      "turn_count": 11,
+      "targets": [
+        "status_service_added",
+        "take_action",
+        "update-account",
+        [
+          "remove service"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok",
+      "turn_count": 12,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the service was removed, have you been charged for it yet?",
+      "turn_count": 13,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        30
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i am not sure, he didn't tell me that.",
+      "turn_count": 14,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "got it, that is all i'm going to need. is there anything else you need help with today?",
+      "turn_count": 15,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        6
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that was all.",
+      "turn_count": 16,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, thanks for contacting acmecorp and have a good day!",
+      "turn_count": 17,
+      "targets": [
+        "status_service_added",
+        "retrieve_utterance",
+        null,
+        [],
+        50
+      ]
+    }
+  ]
+}

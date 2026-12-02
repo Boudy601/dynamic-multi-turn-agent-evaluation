@@ -1,0 +1,350 @@
+{
+  "convo_id": 1295,
+  "scenario": {
+    "personal": {
+      "customer_name": "joseph banter",
+      "email": "jb145369@email.com",
+      "member_level": "guest",
+      "password": "hktwitif",
+      "pin_number": "778228",
+      "username": "jb145369"
+    },
+    "order": {
+      "street_address": "8044 woodshore st",
+      "full_address": "8044 woodshore st  monterey, mi 51929",
+      "city": "monterey",
+      "num_products": "1",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'jeans', 'amount': 49, 'image_url': 'images/calvin_klein-jeans.jpeg'}]",
+      "state": "mi",
+      "zip_code": "51929"
+    },
+    "product": {
+      "names": [
+        "calvin_klein jeans"
+      ],
+      "amounts": [
+        49
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_change_address"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello. Can I be of any assistance?"
+    ],
+    [
+      "customer",
+      "I want to change the address in my account"
+    ],
+    [
+      "agent",
+      "I see. Can I have your name or account ID please?"
+    ],
+    [
+      "agent",
+      "Hello?"
+    ],
+    [
+      "customer",
+      "Joseph Banter"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joseph Banter."
+    ],
+    [
+      "agent",
+      "Can you provide me with your current address?"
+    ],
+    [
+      "customer",
+      "8044 Woodshore St Monterey, MI 51929"
+    ],
+    [
+      "action",
+      "A reason of 8044 Woodshore St has been recorded."
+    ],
+    [
+      "agent",
+      "Can you provide me with your phone number,  PIN, and username?"
+    ],
+    [
+      "customer",
+      "PIN : 778228 UserName: jb145369"
+    ],
+    [
+      "agent",
+      "Thanks Joseph."
+    ],
+    [
+      "agent",
+      "What will be the new address?"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "customer",
+      "just the street number was wrong the new one is 8045"
+    ],
+    [
+      "action",
+      "Account has been updated with 8045 Woodshore St."
+    ],
+    [
+      "agent",
+      "Alright Joseph I got everything updated for you."
+    ],
+    [
+      "customer",
+      "thank you for your help"
+    ],
+    [
+      "agent",
+      "You are welcome. Good bye."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello. can i be of any assistance?",
+      "turn_count": 1,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        78
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i want to change the address in my account",
+      "turn_count": 2,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i see. can i have your name or account id please?",
+      "turn_count": 3,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        0
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hello?",
+      "turn_count": 4,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        48
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "joseph banter",
+      "turn_count": 5,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joseph banter.",
+      "turn_count": 6,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "pull-up-account",
+        [
+          "joseph banter"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can you provide me with your current address?",
+      "turn_count": 7,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        3
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<street_address> monterey, mi <zip_code>",
+      "turn_count": 8,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of <street_address> has been recorded.",
+      "turn_count": 9,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "record-reason",
+        [
+          "8044 woodshore st"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can you provide me with your phone number,  pin, and username?",
+      "turn_count": 10,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        4
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "pin : <pin_number> username: <username>",
+      "turn_count": 11,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks joseph.",
+      "turn_count": 12,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        88
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what will be the new address?",
+      "turn_count": 13,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        82
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 14,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "verify-identity",
+        [
+          "51929",
+          "778228",
+          "jb145369"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "just the street number was wrong the new one is 8045",
+      "turn_count": 15,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with 8045 woodshore st.",
+      "turn_count": 16,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "update-account",
+        [
+          "8045 woodshore st"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright joseph i got everything updated for you.",
+      "turn_count": 17,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        35
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you for your help",
+      "turn_count": 18,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you are welcome. good bye.",
+      "turn_count": 19,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        81
+      ]
+    }
+  ]
+}

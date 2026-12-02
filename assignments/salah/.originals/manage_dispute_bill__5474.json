@@ -1,0 +1,371 @@
+{
+  "convo_id": 5474,
+  "scenario": {
+    "personal": {
+      "account_id": "smhlfvpnwm",
+      "customer_name": "alessandro phoenix",
+      "member_level": "gold",
+      "phone": "(985) 262-1004"
+    },
+    "order": {
+      "street_address": "8361 primrose ave",
+      "full_address": "8361 primrose ave  brighton, wa 7880",
+      "city": "brighton",
+      "num_products": "1",
+      "order_id": "9544726084",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'jacket', 'amount': 84, 'image_url': 'images/tommy_hilfiger-jacket.jpeg'}]",
+      "state": "wa",
+      "zip_code": "7880"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger jacket"
+      ],
+      "amounts": [
+        84
+      ]
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "manage_dispute_bill"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, how can I help you?"
+    ],
+    [
+      "customer",
+      "I am looking at my bill and I see that I was double charged for my subscription! I really don't want to pay twice for it."
+    ],
+    [
+      "agent",
+      "No problem, can I have your name please? I can definitely help with htat"
+    ],
+    [
+      "agent",
+      "*that"
+    ],
+    [
+      "customer",
+      "Alessandro Phoenix"
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $."
+    ],
+    [
+      "action",
+      "Account has been pulled up for Alessandro Phoenix."
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      " Thanks! May I have your account and order ID please?"
+    ],
+    [
+      "customer",
+      "Yeah, my account ID is SMHLFVPNWM and my order ID is 9544726084."
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Great, thank you, what is your membership level Alessandro?"
+    ],
+    [
+      "customer",
+      "Gold"
+    ],
+    [
+      "action",
+      "Membership level of gold has been noted."
+    ],
+    [
+      "agent",
+      "excellent, I can refund that total amount - how much were you overbilled for?"
+    ],
+    [
+      "customer",
+      "I'm not sure, actually."
+    ],
+    [
+      "agent",
+      "No problem, I'll find out and reverse the double charge. Is there anything else I can help you with tonight?"
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $10."
+    ],
+    [
+      "customer",
+      "That would be great! No, that's all I need today."
+    ],
+    [
+      "agent",
+      "Excellent, have a great night! Sorry about that extra charge!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        8
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i am looking at my bill and i see that i was double charged for my subscription! i really don't want to pay twice for it.",
+      "turn_count": 2,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem, can i have your name please? i can definitely help with htat",
+      "turn_count": 3,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        11
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "*that",
+      "turn_count": 4,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        86
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "alessandro phoenix",
+      "turn_count": 5,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a refund has been made for the amount of $.",
+      "turn_count": 6,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "offer-refund",
+        [
+          "10"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for alessandro phoenix.",
+      "turn_count": 7,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "pull-up-account",
+        [
+          "alessandro phoenix"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 8,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "verify-identity",
+        [
+          "alessandro phoenix",
+          "smhlfvpnwm",
+          "9544726084"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": " thanks! may i have your account and order id please?",
+      "turn_count": 9,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        95
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yeah, my account id is <account_id> and my order id is <order_id>.",
+      "turn_count": 10,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 11,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "verify-identity",
+        [
+          "alessandro phoenix",
+          "smhlfvpnwm",
+          "9544726084"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, thank you, what is your membership level alessandro?",
+      "turn_count": 12,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        45
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "gold",
+      "turn_count": 13,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of gold has been noted.",
+      "turn_count": 14,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "membership",
+        [
+          "gold"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "excellent, i can refund that total amount - how much were you overbilled for?",
+      "turn_count": 15,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'm not sure, actually.",
+      "turn_count": 16,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem, i'll find out and reverse the double charge. is there anything else i can help you with tonight?",
+      "turn_count": 17,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        49
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a refund has been made for the amount of $10.",
+      "turn_count": 18,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "offer-refund",
+        [
+          "10"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that would be great! no, that's all i need today.",
+      "turn_count": 19,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "excellent, have a great night! sorry about that extra charge!",
+      "turn_count": 20,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        30
+      ]
+    }
+  ]
+}

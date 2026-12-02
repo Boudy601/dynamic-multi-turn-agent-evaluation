@@ -1,0 +1,413 @@
+{
+  "convo_id": 2681,
+  "scenario": {
+    "personal": {
+      "customer_name": "chloe zhang",
+      "member_level": "gold",
+      "password": "merxucqy"
+    },
+    "order": {
+      "street_address": "6826 lexington ave",
+      "full_address": "6826 lexington ave  san mateo, ca 75485",
+      "city": "san mateo",
+      "num_products": "1",
+      "payment_method": "debit card",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'boots', 'amount': 89, 'image_url': 'images/michael_kors-boots.jpeg'}]",
+      "state": "ca",
+      "zip_code": "75485"
+    },
+    "product": {
+      "names": [
+        "michael_kors boots"
+      ],
+      "amounts": [
+        89
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_payment_method"
+  },
+  "original": [
+    [
+      "agent",
+      "Thank you for contacting AcmeBrands! How can I help you today?"
+    ],
+    [
+      "customer",
+      "yes I would like to change the Primary payment method on my account because the Payment method now is showing up incorrectly"
+    ],
+    [
+      "agent",
+      "Alright, no problem. Could you provide me with your name and account ID please?"
+    ],
+    [
+      "customer",
+      "Sure, Chloe Zhang and my account id is EF45GH69"
+    ],
+    [
+      "agent",
+      "Thank you. Give me one moment while I pull up your account."
+    ],
+    [
+      "customer",
+      "ok"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Chloe Zhang."
+    ],
+    [
+      "agent",
+      "Okay, Choloe, and what is the current method of payment on your account?"
+    ],
+    [
+      "customer",
+      "Debit card"
+    ],
+    [
+      "action",
+      "A reason of debit card has been recorded."
+    ],
+    [
+      "agent",
+      "Before I can update your account, I'm required to verify your identity to protect your account. Could you provide me with your zip code, phone number and email address?"
+    ],
+    [
+      "customer",
+      "phone number is 4675673589 and zip code is 75485"
+    ],
+    [
+      "customer",
+      "email address is CZhang@gmail.com"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Thank you. Which method of payment would you like to use for future purchases now?"
+    ],
+    [
+      "customer",
+      "Credit card my info is card # 3485 5768 3990 exp date 12/23 cvv.344"
+    ],
+    [
+      "action",
+      "Account has been updated with credit card."
+    ],
+    [
+      "agent",
+      "I've update your account with your credit card information. All future orders will now use that method of payment."
+    ],
+    [
+      "customer",
+      "okay thank you for your help"
+    ],
+    [
+      "agent",
+      "You're welcome. Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "thats it"
+    ],
+    [
+      "agent",
+      "Great! Have a wonderful day!"
+    ],
+    [
+      "customer",
+      "you too"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "thank you for contacting acmebrands! how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes i would like to change the primary payment method on my account because the payment method now is showing up incorrectly",
+      "turn_count": 2,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright, no problem. could you provide me with your name and account id please?",
+      "turn_count": 3,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure, chloe zhang and my account id is ef45gh69",
+      "turn_count": 4,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. give me one moment while i pull up your account.",
+      "turn_count": 5,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok",
+      "turn_count": 6,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for chloe zhang.",
+      "turn_count": 7,
+      "targets": [
+        "manage_payment_method",
+        null,
+        "pull-up-account",
+        [
+          "chloe zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, choloe, and what is the current method of payment on your account?",
+      "turn_count": 8,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "debit card",
+      "turn_count": 9,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of debit card has been recorded.",
+      "turn_count": 10,
+      "targets": [
+        "manage_payment_method",
+        null,
+        "record-reason",
+        [
+          "debit card"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "before i can update your account, i'm required to verify your identity to protect your account. could you provide me with your zip code, phone number and email address?",
+      "turn_count": 11,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "phone number is 4675673589 and zip code is 75485",
+      "turn_count": 12,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "email address is czhang@gmail.com",
+      "turn_count": 13,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 14,
+      "targets": [
+        "manage_payment_method",
+        null,
+        "verify-identity",
+        [
+          "4675673589",
+          "75485",
+          "czhang@gmail.com"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. which method of payment would you like to use for future purchases now?",
+      "turn_count": 15,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "credit card my info is card # 3485 5768 3990 exp date 12/23 cvv.344",
+      "turn_count": 16,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with credit card.",
+      "turn_count": 17,
+      "targets": [
+        "manage_payment_method",
+        null,
+        "update-account",
+        [
+          "credit card"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i've update your account with your credit card information. all future orders will now use that method of payment.",
+      "turn_count": 18,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay thank you for your help",
+      "turn_count": 19,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome. is there anything else i can help you with today?",
+      "turn_count": 20,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thats it",
+      "turn_count": 21,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great! have a wonderful day!",
+      "turn_count": 22,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you too",
+      "turn_count": 23,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-02T10:12:15+00:00"
+}

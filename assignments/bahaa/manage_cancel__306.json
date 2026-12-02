@@ -1,0 +1,319 @@
+{
+  "convo_id": 306,
+  "scenario": {
+    "personal": {
+      "account_id": "1n527yvmna",
+      "customer_name": "chloe zhang",
+      "member_level": "guest",
+      "phone": "(885) 708-2971"
+    },
+    "order": {
+      "street_address": "8580 kennedy st",
+      "full_address": "8580 kennedy st  la fayette, mi 30114",
+      "city": "la fayette",
+      "num_products": "2",
+      "order_id": "9605836271",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'boots', 'amount': 54, 'image_url': 'images/michael_kors-boots.jpeg'}, {'brand': 'tommy_hilfiger', 'product_type': 'jeans', 'amount': 49, 'image_url': 'images/tommy_hilfiger-jeans.jpeg'}]",
+      "shipping_status": "out for delivery",
+      "state": "mi",
+      "zip_code": "30114"
+    },
+    "product": {
+      "names": [
+        "michael_kors boots",
+        "tommy_hilfiger jeans"
+      ],
+      "amounts": [
+        54,
+        49
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_cancel"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello! How can I be of assistance to you today?"
+    ],
+    [
+      "customer",
+      "Hi, I recently received my order and my husband doesn't like the jeans, so I want to return those."
+    ],
+    [
+      "agent",
+      "No problem, I can help with that! Do the jeans have any defects?"
+    ],
+    [
+      "customer",
+      "It's actually out for delivery I saw online, but I showed them to him online. Is there anything that can be done about this situation?"
+    ],
+    [
+      "customer",
+      "There are no defects, he just doesn't like the look."
+    ],
+    [
+      "agent",
+      "To get started initiating a return, can I get your full name or account ID?"
+    ],
+    [
+      "customer",
+      "Sure, it is Chloe Zhang."
+    ],
+    [
+      "action",
+      "Account has been pulled up for Chloe Zhang."
+    ],
+    [
+      "agent",
+      "Thank you Chloe! To verify your identity and look up your order, could I also get your Account ID and Order ID?"
+    ],
+    [
+      "customer",
+      "Sure, my Account ID is 1n527yvmna and my Order ID is 9605836271."
+    ],
+    [
+      "action",
+      "Identity verified for Chloe Zhang."
+    ],
+    [
+      "action",
+      "Shipping status recorded as out for delivery."
+    ],
+    [
+      "agent",
+      "Thank you! Since your order is currently out for delivery, could you let me know what your membership level is?"
+    ],
+    [
+      "customer",
+      "I'm just a Guest customer."
+    ],
+    [
+      "agent",
+      "Thank you for letting me know. Because you are a Guest customer and the item is already out for delivery, you will need to wait until the package arrives and then call back to customer support to start the return process. Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "Okay, I understand. No, that was all I needed, thanks for your help!"
+    ],
+    [
+      "agent",
+      "Have a nice day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello! how can i be of assistance to you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i recently received my order and my husband doesn't like the jeans, so i want to return those.",
+      "turn_count": 2,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem, i can help with that! do the jeans have any defects?",
+      "turn_count": 3,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it's actually out for delivery i saw online, but i showed them to him online. is there anything that can be done about this situation?",
+      "turn_count": 4,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "there are no defects, he just doesn't like the look.",
+      "turn_count": 5,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "to get started initiating a return, can i get your full name or account id?",
+      "turn_count": 6,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure, it is chloe zhang.",
+      "turn_count": 7,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for chloe zhang.",
+      "turn_count": 8,
+      "targets": [
+        "manage_cancel",
+        null,
+        "pull-up-account",
+        [
+          "chloe zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you chloe! to verify your identity and look up your order, could i also get your account id and order id?",
+      "turn_count": 9,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure, my account id is 1n527yvmna and my order id is 9605836271.",
+      "turn_count": 10,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verified for chloe zhang.",
+      "turn_count": 11,
+      "targets": [
+        "manage_cancel",
+        null,
+        "verify-identity",
+        [
+          "chloe zhang",
+          "1n527yvmna",
+          "9605836271"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status recorded as out for delivery.",
+      "turn_count": 12,
+      "targets": [
+        "manage_cancel",
+        null,
+        "shipping-status",
+        [
+          "out for delivery"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you! since your order is currently out for delivery, could you let me know what your membership level is?",
+      "turn_count": 13,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'm just a guest customer.",
+      "turn_count": 14,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for letting me know. because you are a guest customer and the item is already out for delivery, you will need to wait until the package arrives and then call back to customer support to start the return process. is there anything else i can help you with today?",
+      "turn_count": 15,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay, i understand. no, that was all i needed, thanks for your help!",
+      "turn_count": 16,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a nice day!",
+      "turn_count": 17,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T17:18:32+00:00"
+}

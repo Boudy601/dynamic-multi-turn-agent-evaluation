@@ -1,0 +1,287 @@
+{
+  "convo_id": 384,
+  "scenario": {
+    "personal": {
+      "account_id": "9gplccflj5",
+      "customer_name": "chloe zhang",
+      "member_level": "bronze",
+      "phone": "(055) 524-5919"
+    },
+    "order": {
+      "street_address": "7286 circle drive",
+      "full_address": "7286 circle drive  la fayette, ny 21857",
+      "city": "la fayette",
+      "order_id": "5225831166",
+      "state": "ny",
+      "zip_code": "21857"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "status_due_amount"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how may I help you today?"
+    ],
+    [
+      "customer",
+      "Hi! I previously signed up for the premium tier and was wondering when it expired."
+    ],
+    [
+      "agent",
+      "May I have your full name?"
+    ],
+    [
+      "customer",
+      "Chloe Zhang"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Chloe Zhang."
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "agent",
+      "It expires today."
+    ],
+    [
+      "customer",
+      "Can I renew for it to stay active?"
+    ],
+    [
+      "agent",
+      "There is a 55 dollar charge for renewal."
+    ],
+    [
+      "customer",
+      "Ok, can you please process my renewal?"
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "agent",
+      "Yes you can look up your status and renew at the link I have just sent."
+    ],
+    [
+      "customer",
+      "Ok great! Thank you!"
+    ],
+    [
+      "agent",
+      "Anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "No, that's all, have a great day!"
+    ],
+    [
+      "agent",
+      "You too, have a wonderful day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        64
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi! i previously signed up for the premium tier and was wondering when it expired.",
+      "turn_count": 2,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your full name?",
+      "turn_count": 3,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "chloe zhang",
+      "turn_count": 4,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for chloe zhang.",
+      "turn_count": 5,
+      "targets": [
+        "status_due_amount",
+        "take_action",
+        "pull-up-account",
+        [
+          "chloe zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 6,
+      "targets": [
+        "status_due_amount",
+        "take_action",
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it expires today.",
+      "turn_count": 7,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        10
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can i renew for it to stay active?",
+      "turn_count": 8,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "there is a 55 dollar charge for renewal.",
+      "turn_count": 9,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        91
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok, can you please process my renewal?",
+      "turn_count": 10,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 11,
+      "targets": [
+        "status_due_amount",
+        "take_action",
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes you can look up your status and renew at the link i have just sent.",
+      "turn_count": 12,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        14
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok great! thank you!",
+      "turn_count": 13,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "anything else i can help you with today?",
+      "turn_count": 14,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        62
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that's all, have a great day!",
+      "turn_count": 15,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you too, have a wonderful day.",
+      "turn_count": 16,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        14
+      ]
+    }
+  ]
+}

@@ -1,0 +1,492 @@
+{
+  "convo_id": 6914,
+  "scenario": {
+    "personal": {
+      "account_id": "muecqxdidh",
+      "customer_name": "alessandro phoenix",
+      "member_level": "guest",
+      "phone": "(213) 406-5282"
+    },
+    "order": {
+      "street_address": "7338 lexington ave",
+      "full_address": "7338 lexington ave  brighton, wa 13324",
+      "city": "brighton",
+      "num_products": "1",
+      "order_id": "6784162648",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'jeans', 'amount': 84, 'image_url': 'images/calvin_klein-jeans.jpeg'}]",
+      "shipping_status": "out for delivery",
+      "state": "wa",
+      "zip_code": "13324"
+    },
+    "product": {
+      "names": [
+        "calvin_klein jeans"
+      ],
+      "amounts": [
+        84
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_mystery_fee"
+  },
+  "original": [
+    [
+      "customer",
+      "Hello"
+    ],
+    [
+      "agent",
+      "Welcome to AcmeBrands. How may I help?"
+    ],
+    [
+      "customer",
+      "I recently looked at my order and noticed there was an unspecified fee on my order."
+    ],
+    [
+      "agent",
+      "OK. Let me look into that for you. One moment."
+    ],
+    [
+      "agent",
+      "May I have your full name or account ID"
+    ],
+    [
+      "customer",
+      "MUECQXDIDH"
+    ],
+    [
+      "action",
+      "Account has been pulled up for MUECQXDIDH."
+    ],
+    [
+      "customer",
+      "Awesome."
+    ],
+    [
+      "agent",
+      "Thanks. I have pulled up your account."
+    ],
+    [
+      "customer",
+      "Were you able to look at the extra charge?"
+    ],
+    [
+      "agent",
+      "May I have your full name and order ID"
+    ],
+    [
+      "customer",
+      "Alessandro Phoenix"
+    ],
+    [
+      "customer",
+      " 6784162648"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Thanks. I have verified our ID"
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "It seems like it was an error on our end. One moment."
+    ],
+    [
+      "agent",
+      "How much were you overcharged?"
+    ],
+    [
+      "customer",
+      "7.49"
+    ],
+    [
+      "action",
+      "Order has been updated with 7.49."
+    ],
+    [
+      "customer",
+      "How is the weather today?"
+    ],
+    [
+      "agent",
+      "Rainy and dark, unfortunately"
+    ],
+    [
+      "customer",
+      "So what will be my new total amount charged to the card?"
+    ],
+    [
+      "agent",
+      "I have gone ahead and credited the 7.49 back"
+    ],
+    [
+      "agent",
+      "Anything else I can help with?"
+    ],
+    [
+      "customer",
+      "yes"
+    ],
+    [
+      "customer",
+      "thank you"
+    ],
+    [
+      "customer",
+      "that is all"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "hello",
+      "turn_count": 1,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "welcome to acmebrands. how may i help?",
+      "turn_count": 2,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        30
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i recently looked at my order and noticed there was an unspecified fee on my order.",
+      "turn_count": 3,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok. let me look into that for you. one moment.",
+      "turn_count": 4,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        49
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your full name or account id",
+      "turn_count": 5,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        75
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<account_id>",
+      "turn_count": 6,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for <account_id>.",
+      "turn_count": 7,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "pull-up-account",
+        [
+          "muecqxdidh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "awesome.",
+      "turn_count": 8,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks. i have pulled up your account.",
+      "turn_count": 9,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        25
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "were you able to look at the extra charge?",
+      "turn_count": 10,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your full name and order id",
+      "turn_count": 11,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        99
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "alessandro phoenix",
+      "turn_count": 12,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": " <order_id>",
+      "turn_count": 13,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 14,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "verify-identity",
+        [
+          "alessandro phoenix",
+          "muecqxdidh",
+          "6784162648"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks. i have verified our id",
+      "turn_count": 15,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        29
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 16,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it seems like it was an error on our end. one moment.",
+      "turn_count": 17,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        20
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how much were you overcharged?",
+      "turn_count": 18,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "7.49",
+      "turn_count": 19,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with 7.49.",
+      "turn_count": 20,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "update-order",
+        [
+          "7.49"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "how is the weather today?",
+      "turn_count": 21,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "rainy and dark, unfortunately",
+      "turn_count": 22,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        42
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "so what will be my new total amount charged to the card?",
+      "turn_count": 23,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i have gone ahead and credited the 7.49 back",
+      "turn_count": 24,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        81
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "anything else i can help with?",
+      "turn_count": 25,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        66
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 26,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you",
+      "turn_count": 27,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that is all",
+      "turn_count": 28,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

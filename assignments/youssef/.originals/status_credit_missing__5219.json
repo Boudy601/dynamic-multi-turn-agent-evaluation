@@ -1,0 +1,436 @@
+{
+  "convo_id": 5219,
+  "scenario": {
+    "personal": {
+      "customer_name": "david williams",
+      "member_level": "gold"
+    },
+    "order": {
+      "street_address": "8068 2nd ave",
+      "full_address": "8068 2nd ave  la fayette, mi 72680",
+      "city": "la fayette",
+      "num_products": "1",
+      "products": "[{'brand': 'guess', 'product_type': 'jacket', 'amount': 49, 'image_url': 'images/guess-jacket.jpeg'}]",
+      "state": "mi",
+      "zip_code": "72680"
+    },
+    "product": {
+      "names": [
+        "guess jacket"
+      ],
+      "amounts": [
+        49
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_credit_missing"
+  },
+  "original": [
+    [
+      "agent",
+      "Thank you for contacting AcmeBrands! How can I help you?"
+    ],
+    [
+      "customer",
+      "I wanna check my acount cause I might be missing account credits worth 40 dollars"
+    ],
+    [
+      "agent",
+      "Alright and were the credit from a previous purchase or promotion?"
+    ],
+    [
+      "customer",
+      "not sure"
+    ],
+    [
+      "agent",
+      "Well, how about we start with your name and account ID so I can take pull up your account?"
+    ],
+    [
+      "customer",
+      "Name: David Williams"
+    ],
+    [
+      "customer",
+      "I dont know about my account ID"
+    ],
+    [
+      "action",
+      "Account has been pulled up for David Williams."
+    ],
+    [
+      "agent",
+      "That's alright, I was able to find your account."
+    ],
+    [
+      "agent",
+      "Do you know if the credits were from a subscription refund or returned order?"
+    ],
+    [
+      "customer",
+      "not sure"
+    ],
+    [
+      "agent",
+      "Why were you suppose to get credits towards your account?"
+    ],
+    [
+      "customer",
+      "my wife just told me and I was wondering. I dont know"
+    ],
+    [
+      "agent",
+      "Give me one moment while I look at your account."
+    ],
+    [
+      "customer",
+      "okay"
+    ],
+    [
+      "action",
+      "Details of spouse have been entered."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "And the missing credit was for $40?"
+    ],
+    [
+      "customer",
+      "yes"
+    ],
+    [
+      "action",
+      "A promo code has been created."
+    ],
+    [
+      "agent",
+      "There was a credit applied to your account previously but expired. You can use the promo code V59T1 for $40 off your next purchase."
+    ],
+    [
+      "customer",
+      "thanks"
+    ],
+    [
+      "agent",
+      "You're welcome. Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "no"
+    ],
+    [
+      "agent",
+      "Great, enjoy the rest of your day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "thank you for contacting acmebrands! how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        36
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i wanna check my acount cause i might be missing account credits worth 40 dollars",
+      "turn_count": 2,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright and were the credit from a previous purchase or promotion?",
+      "turn_count": 3,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        91
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "not sure",
+      "turn_count": 4,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "well, how about we start with your name and account id so i can take pull up your account?",
+      "turn_count": 5,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        31
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "name: david williams",
+      "turn_count": 6,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i dont know about my account id",
+      "turn_count": 7,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for david williams.",
+      "turn_count": 8,
+      "targets": [
+        "status_credit_missing",
+        "take_action",
+        "pull-up-account",
+        [
+          "david williams"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "that's alright, i was able to find your account.",
+      "turn_count": 9,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        78
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you know if the credits were from a subscription refund or returned order?",
+      "turn_count": 10,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        15
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "not sure",
+      "turn_count": 11,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "why were you suppose to get credits towards your account?",
+      "turn_count": 12,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        11
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my wife just told me and i was wondering. i dont know",
+      "turn_count": 13,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "give me one moment while i look at your account.",
+      "turn_count": 14,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        87
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay",
+      "turn_count": 15,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of spouse have been entered.",
+      "turn_count": 16,
+      "targets": [
+        "status_credit_missing",
+        "take_action",
+        "enter-details",
+        [
+          "spouse"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 17,
+      "targets": [
+        "status_credit_missing",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and the missing credit was for $40?",
+      "turn_count": 18,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 19,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a promo code has been created.",
+      "turn_count": 20,
+      "targets": [
+        "status_credit_missing",
+        "take_action",
+        "promo-code",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "there was a credit applied to your account previously but expired. you can use the promo code v59t1 for $40 off your next purchase.",
+      "turn_count": 21,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        3
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks",
+      "turn_count": 22,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome. is there anything else i can help you with?",
+      "turn_count": 23,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        91
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no",
+      "turn_count": 24,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, enjoy the rest of your day.",
+      "turn_count": 25,
+      "targets": [
+        "status_credit_missing",
+        "retrieve_utterance",
+        null,
+        [],
+        2
+      ]
+    }
+  ]
+}

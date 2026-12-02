@@ -1,0 +1,258 @@
+{
+  "convo_id": 8525,
+  "scenario": {
+    "personal": {
+      "customer_name": "chloe zhang",
+      "member_level": "bronze"
+    },
+    "order": {
+      "street_address": "1433 primrose ave",
+      "full_address": "1433 primrose ave  brighton, mi 59218",
+      "city": "brighton",
+      "num_products": "1",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'jeans', 'amount': 94, 'image_url': 'images/michael_kors-jeans.jpeg'}]",
+      "state": "mi",
+      "zip_code": "59218"
+    },
+    "product": {
+      "names": [
+        "michael_kors jeans"
+      ],
+      "amounts": [
+        94
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_shipping_question"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, thanks for contacting Acme support. How can I help you today?"
+    ],
+    [
+      "customer",
+      "Hello, I would like to know if my membership offers free shipping to out of the country"
+    ],
+    [
+      "agent",
+      "I can look into that for you. May I start by getting your full name?"
+    ],
+    [
+      "customer",
+      "Chloe Zhang"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Chloe Zhang."
+    ],
+    [
+      "agent",
+      "Just one moment while I bring up your account, Ms. Zhang."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "You do qualify for free international shipping! Also, if you have any more shipping questions you can refer to this document that I'm sending you."
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "customer",
+      "Great thank you very much"
+    ],
+    [
+      "agent",
+      "Is there anything else that I can help with today?"
+    ],
+    [
+      "customer",
+      "That is all I needed"
+    ],
+    [
+      "agent",
+      "Have a great day!"
+    ],
+    [
+      "customer",
+      "You too"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, thanks for contacting acme support. how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        76
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello, i would like to know if my membership offers free shipping to out of the country",
+      "turn_count": 2,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can look into that for you. may i start by getting your full name?",
+      "turn_count": 3,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        41
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "chloe zhang",
+      "turn_count": 4,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for chloe zhang.",
+      "turn_count": 5,
+      "targets": [
+        "status_shipping_question",
+        "take_action",
+        "pull-up-account",
+        [
+          "chloe zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "just one moment while i bring up your account, ms. zhang.",
+      "turn_count": 6,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        80
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 7,
+      "targets": [
+        "status_shipping_question",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you do qualify for free international shipping! also, if you have any more shipping questions you can refer to this document that i'm sending you.",
+      "turn_count": 8,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        35
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 9,
+      "targets": [
+        "status_shipping_question",
+        "take_action",
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great thank you very much",
+      "turn_count": 10,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else that i can help with today?",
+      "turn_count": 11,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        52
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that is all i needed",
+      "turn_count": 12,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great day!",
+      "turn_count": 13,
+      "targets": [
+        "status_shipping_question",
+        "retrieve_utterance",
+        null,
+        [],
+        14
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you too",
+      "turn_count": 14,
+      "targets": [
+        "status_shipping_question",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "convo_id": 4301,
+  "scenario": {
+    "personal": {
+      "account_id": "g5xbmhnb7n",
+      "customer_name": "norman bouchard",
+      "member_level": "silver",
+      "phone": "(317) 274-6245"
+    },
+    "order": {
+      "street_address": "5922 lincoln ave",
+      "full_address": "5922 lincoln ave  raleigh, mi 2613",
+      "city": "raleigh",
+      "num_products": "1",
+      "order_id": "1883745778",
+      "payment_method": "paypal",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'jeans', 'amount': 54, 'image_url': 'images/tommy_hilfiger-jeans.jpeg'}]",
+      "shipping_status": "out for delivery",
+      "state": "mi",
+      "zip_code": "2613"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger jeans"
+      ],
+      "amounts": [
+        54
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_payment_method"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, thank you for contacting AcmeCorp how may I help you?"
+    ],
+    [
+      "customer",
+      "The payment method of my order looks to be wrong."
+    ],
+    [
+      "agent",
+      "Oh no, I can look into that for you."
+    ],
+    [
+      "agent",
+      "Just to verify you need to change the payment method?"
+    ],
+    [
+      "customer",
+      "yes"
+    ],
+    [
+      "agent",
+      "May I have your full name or Account ID?"
+    ],
+    [
+      "customer",
+      "Norman Bouchard"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Norman Bouchard."
+    ],
+    [
+      "agent",
+      "What is the current payment method that is wrong?"
+    ],
+    [
+      "customer",
+      "I wanna use debit and not PayPal"
+    ],
+    [
+      "action",
+      "A reason of PayPal has been recorded."
+    ],
+    [
+      "agent",
+      "I will need to verify your identity do you have your username, email address, and order id?"
+    ],
+    [
+      "customer",
+      "Order ID: 1883745778"
+    ],
+    [
+      "customer",
+      "no username and email"
+    ],
+    [
+      "agent",
+      "Do you have your zipcode, telephone, or pin number?"
+    ],
+    [
+      "customer",
+      "2613"
+    ],
+    [
+      "customer",
+      "(317) 274-6245"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Great, and you would like to change to debit correct?"
+    ],
+    [
+      "customer",
+      "yes"
+    ],
+    [
+      "action",
+      "Account has been updated with debit card."
+    ],
+    [
+      "agent",
+      "This has been updated, is there anything else I may do for you today?"
+    ],
+    [
+      "customer",
+      "no"
+    ],
+    [
+      "agent",
+      "Thank you for contacting AcmeCorp, please be safe and stay well."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, thank you for contacting acmecorp how may i help you?",
+      "turn_count": 1,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        78
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "the payment method of my order looks to be wrong.",
+      "turn_count": 2,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "oh no, i can look into that for you.",
+      "turn_count": 3,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        98
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "just to verify you need to change the payment method?",
+      "turn_count": 4,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        55
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 5,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your full name or account id?",
+      "turn_count": 6,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        2
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "norman bouchard",
+      "turn_count": 7,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for norman bouchard.",
+      "turn_count": 8,
+      "targets": [
+        "status_payment_method",
+        "take_action",
+        "pull-up-account",
+        [
+          "norman bouchard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is the current payment method that is wrong?",
+      "turn_count": 9,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        64
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i wanna use debit and not paypal",
+      "turn_count": 10,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of paypal has been recorded.",
+      "turn_count": 11,
+      "targets": [
+        "status_payment_method",
+        "take_action",
+        "record-reason",
+        [
+          "paypal"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i will need to verify your identity do you have your username, email address, and order id?",
+      "turn_count": 12,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        44
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 13,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no username and email",
+      "turn_count": 14,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you have your zipcode, telephone, or pin number?",
+      "turn_count": 15,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        52
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<zip_code>",
+      "turn_count": 16,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<phone>",
+      "turn_count": 17,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 18,
+      "targets": [
+        "status_payment_method",
+        "take_action",
+        "verify-identity",
+        [
+          "(317) 274-6245",
+          "2613",
+          "1883745778"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, and you would like to change to debit correct?",
+      "turn_count": 19,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        57
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 20,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with debit card.",
+      "turn_count": 21,
+      "targets": [
+        "status_payment_method",
+        "take_action",
+        "update-account",
+        [
+          "debit card"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "this has been updated, is there anything else i may do for you today?",
+      "turn_count": 22,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        61
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no",
+      "turn_count": 23,
+      "targets": [
+        "status_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for contacting acmecorp, please be safe and stay well.",
+      "turn_count": 24,
+      "targets": [
+        "status_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        54
+      ]
+    }
+  ]
+}

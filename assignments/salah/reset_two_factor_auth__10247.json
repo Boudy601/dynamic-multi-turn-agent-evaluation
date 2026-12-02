@@ -1,0 +1,257 @@
+{
+  "convo_id": 10247,
+  "scenario": {
+    "personal": {
+      "customer_name": "joseph banter",
+      "email": "josephbanter716@email.com",
+      "member_level": "guest",
+      "phone": "(822) 577-6709",
+      "username": "josephbanter716"
+    },
+    "order": {
+      "street_address": "5887 circle drive",
+      "full_address": "5887 circle drive  la fayette, ca 21131",
+      "city": "la fayette",
+      "state": "ca",
+      "zip_code": "21131"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "account_access",
+    "subflow": "reset_2fa"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello and welcome to AcmeCorp, how can I help you today?"
+    ],
+    [
+      "customer",
+      "can not access my account since the phone i used for the two factor authentication got lost."
+    ],
+    [
+      "agent",
+      "Sure, I'll be able to help you reset your two factor authentication for you.  First can I have the full name on your account?"
+    ],
+    [
+      "customer",
+      "Joseph Banter"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joseph Banter."
+    ],
+    [
+      "agent",
+      "Hi Joseph.  I'm going to need the email on file so you can get your code for the two factor authentication."
+    ],
+    [
+      "customer",
+      "josephbanter716@email.com"
+    ],
+    [
+      "action",
+      "Details of josephbanter716@email.com have been entered."
+    ],
+    [
+      "agent",
+      "Thanks so much.  I'm also going to send you a link to read about the best security practices for your account."
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "customer",
+      "ok thanks"
+    ],
+    [
+      "agent",
+      "You're welcome.  The email has been sent and you should be able to reset your two factor authentication now.  Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "that is all"
+    ],
+    [
+      "agent",
+      "Wonderful, hope you have a nice day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello and welcome to acmecorp, how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        20
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can not access my account since the phone i used for the two factor authentication got lost.",
+      "turn_count": 2,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, i'll be able to help you reset your two factor authentication for you.  first can i have the full name on your account?",
+      "turn_count": 3,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        12
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "joseph banter",
+      "turn_count": 4,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joseph banter.",
+      "turn_count": 5,
+      "targets": [
+        "reset_2fa",
+        "take_action",
+        "pull-up-account",
+        [
+          "joseph banter"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hi joseph.  i'm going to need the email on file so you can get your code for the two factor authentication.",
+      "turn_count": 6,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<email>",
+      "turn_count": 7,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of <email> have been entered.",
+      "turn_count": 8,
+      "targets": [
+        "reset_2fa",
+        "take_action",
+        "enter-details",
+        [
+          "josephbanter716@email.com"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks so much.  i'm also going to send you a link to read about the best security practices for your account.",
+      "turn_count": 9,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        68
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 10,
+      "targets": [
+        "reset_2fa",
+        "take_action",
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok thanks",
+      "turn_count": 11,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome.  the email has been sent and you should be able to reset your two factor authentication now.  is there anything else i can help you with today?",
+      "turn_count": 12,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        22
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that is all",
+      "turn_count": 13,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "wonderful, hope you have a nice day!",
+      "turn_count": 14,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        99
+      ]
+    }
+  ]
+}

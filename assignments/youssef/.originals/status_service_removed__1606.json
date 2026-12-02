@@ -1,0 +1,346 @@
+{
+  "convo_id": 1606,
+  "scenario": {
+    "personal": {
+      "customer_name": "crystal minh",
+      "member_level": "bronze"
+    },
+    "order": {
+      "street_address": "2112 circle drive",
+      "full_address": "2112 circle drive  san mateo, mi 42751",
+      "city": "san mateo",
+      "num_products": "1",
+      "products": "[{'brand': 'guess', 'product_type': 'shirt', 'amount': 64, 'image_url': 'images/guess-shirt.jpeg'}]",
+      "state": "mi",
+      "zip_code": "42751"
+    },
+    "product": {
+      "names": [
+        "guess shirt"
+      ],
+      "amounts": [
+        64
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_service_removed"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi! How may I help you?"
+    ],
+    [
+      "customer",
+      "I need check my subscription status on my account."
+    ],
+    [
+      "agent",
+      "May I have your full name, account ID and order ID to verify?"
+    ],
+    [
+      "customer",
+      "My full name is Crystal Minh. My account ID is 822734."
+    ],
+    [
+      "agent",
+      "Do you have an Order ID?"
+    ],
+    [
+      "customer",
+      "No, I don't have that available."
+    ],
+    [
+      "agent",
+      "One second."
+    ],
+    [
+      "action",
+      "Account has been pulled up for Crystal Minh."
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "agent",
+      "You have it active, it is due today for 49 dollars."
+    ],
+    [
+      "customer",
+      "I would like to pay it now."
+    ],
+    [
+      "agent",
+      "May I use the card on file?"
+    ],
+    [
+      "customer",
+      "Yes."
+    ],
+    [
+      "action",
+      "Details of 49 have been entered."
+    ],
+    [
+      "action",
+      "Account has been updated with 49."
+    ],
+    [
+      "agent",
+      "It has been paid. Anything else today?"
+    ],
+    [
+      "customer",
+      "Nothing else."
+    ],
+    [
+      "agent",
+      "Have a good one!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi! how may i help you?",
+      "turn_count": 1,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        16
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i need check my subscription status on my account.",
+      "turn_count": 2,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your full name, account id and order id to verify?",
+      "turn_count": 3,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        54
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my full name is crystal minh. my account id is 822734.",
+      "turn_count": 4,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you have an order id?",
+      "turn_count": 5,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        11
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, i don't have that available.",
+      "turn_count": 6,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "one second.",
+      "turn_count": 7,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        95
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for crystal minh.",
+      "turn_count": 8,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "pull-up-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 9,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "verify-identity",
+        [
+          "crystal minh",
+          "822734",
+          "n/a"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 10,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you have it active, it is due today for 49 dollars.",
+      "turn_count": 11,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        30
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would like to pay it now.",
+      "turn_count": 12,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i use the card on file?",
+      "turn_count": 13,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        18
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes.",
+      "turn_count": 14,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of 49 have been entered.",
+      "turn_count": 15,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "enter-details",
+        [
+          "49"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with 49.",
+      "turn_count": 16,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "update-account",
+        [
+          "49"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it has been paid. anything else today?",
+      "turn_count": 17,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        73
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "nothing else.",
+      "turn_count": 18,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a good one!",
+      "turn_count": 19,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        65
+      ]
+    }
+  ]
+}

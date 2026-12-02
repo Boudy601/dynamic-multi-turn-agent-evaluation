@@ -1,0 +1,334 @@
+{
+  "convo_id": 759,
+  "scenario": {
+    "personal": {
+      "customer_name": "albert sanders",
+      "email": "albertsanders822@email.com",
+      "member_level": "guest",
+      "phone": "(054) 000-8597",
+      "username": "albertsanders822"
+    },
+    "order": {
+      "street_address": "4875 2nd ave",
+      "full_address": "4875 2nd ave  baltimore, ny 6774",
+      "city": "baltimore",
+      "num_products": "1",
+      "order_id": "7658809216",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'jacket', 'amount': 84, 'image_url': 'images/michael_kors-jacket.jpeg'}]",
+      "state": "ny",
+      "zip_code": "6774"
+    },
+    "product": {
+      "names": [
+        "michael_kors jacket"
+      ],
+      "amounts": [
+        84
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_change_phone"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi! How may I help you?"
+    ],
+    [
+      "customer",
+      "Hello, it looks like my account has the wrong phone number and I wanted to change it."
+    ],
+    [
+      "agent",
+      "We can do that! First, I need your full name or account ID."
+    ],
+    [
+      "customer",
+      "Albert Sanders"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Albert Sanders."
+    ],
+    [
+      "agent",
+      "What phone number is on the account currently?"
+    ],
+    [
+      "customer",
+      "(054) 000-8597"
+    ],
+    [
+      "action",
+      "A reason of (054) 000-8597 has been recorded."
+    ],
+    [
+      "agent",
+      "OK. Now I need three of the following to verify your identity: zip code, PIN number, username, password, email, or previous order ID."
+    ],
+    [
+      "customer",
+      "Username: albertsanders822, email: albertsanders822@email.com, order ID: 7658809216"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Perfect! What phone number do you need to change it to?"
+    ],
+    [
+      "customer",
+      "(054) 000-8598 please."
+    ],
+    [
+      "action",
+      "Account has been updated with (054) 000-8598."
+    ],
+    [
+      "agent",
+      "Your account has been updated :)"
+    ],
+    [
+      "agent",
+      "Can I help you with anything else?"
+    ],
+    [
+      "customer",
+      "Perfect, thanks so much! That's all for me today."
+    ],
+    [
+      "agent",
+      "Thank you for shopping with us! Goodbye!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi! how may i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        7
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello, it looks like my account has the wrong phone number and i wanted to change it.",
+      "turn_count": 2,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "we can do that! first, i need your full name or account id.",
+      "turn_count": 3,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        57
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "albert sanders",
+      "turn_count": 4,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for albert sanders.",
+      "turn_count": 5,
+      "targets": [
+        "manage_change_phone",
+        "take_action",
+        "pull-up-account",
+        [
+          "albert sanders"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what phone number is on the account currently?",
+      "turn_count": 6,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        58
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<phone>",
+      "turn_count": 7,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of <phone> has been recorded.",
+      "turn_count": 8,
+      "targets": [
+        "manage_change_phone",
+        "take_action",
+        "record-reason",
+        [
+          "(054) 000-8597"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok. now i need three of the following to verify your identity: zip code, pin number, username, password, email, or previous order id.",
+      "turn_count": 9,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        36
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "username: <username>, email: <email>, order id: <order_id>",
+      "turn_count": 10,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 11,
+      "targets": [
+        "manage_change_phone",
+        "take_action",
+        "verify-identity",
+        [
+          "albertsanders822",
+          "albertsanders822@email.com",
+          "7658809216"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "perfect! what phone number do you need to change it to?",
+      "turn_count": 12,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        29
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "(054) 000-8598 please.",
+      "turn_count": 13,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with <phone>.",
+      "turn_count": 14,
+      "targets": [
+        "manage_change_phone",
+        "take_action",
+        "update-account",
+        [
+          "(054) 000-8598"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your account has been updated :)",
+      "turn_count": 15,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        35
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i help you with anything else?",
+      "turn_count": 16,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        83
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "perfect, thanks so much! that's all for me today.",
+      "turn_count": 17,
+      "targets": [
+        "manage_change_phone",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for shopping with us! goodbye!",
+      "turn_count": 18,
+      "targets": [
+        "manage_change_phone",
+        "retrieve_utterance",
+        null,
+        [],
+        7
+      ]
+    }
+  ]
+}

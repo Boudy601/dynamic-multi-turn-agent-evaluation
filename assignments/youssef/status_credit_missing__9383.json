@@ -1,0 +1,359 @@
+{
+  "convo_id": 9383,
+  "scenario": {
+    "personal": {
+      "customer_name": "norman bouchard",
+      "member_level": "bronze"
+    },
+    "order": {
+      "street_address": "7821 kennedy st",
+      "full_address": "7821 kennedy st  brighton, tx 29811",
+      "city": "brighton",
+      "num_products": "1",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'shirt', 'amount': 49, 'image_url': 'images/calvin_klein-shirt.jpeg'}]",
+      "state": "tx",
+      "zip_code": "29811"
+    },
+    "product": {
+      "names": [
+        "calvin_klein shirt"
+      ],
+      "amounts": [
+        49
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_credit_missing"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, how can I help you?"
+    ],
+    [
+      "customer",
+      "hi just looking to inquire about my acount"
+    ],
+    [
+      "customer",
+      "seems there is $40 credit missing"
+    ],
+    [
+      "agent",
+      "Okay, what specifically did you need to know about?"
+    ],
+    [
+      "agent",
+      "Okay, I can look into that."
+    ],
+    [
+      "agent",
+      "Can I have your name?"
+    ],
+    [
+      "customer",
+      "Norman Bouchard"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Norman Bouchard."
+    ],
+    [
+      "agent",
+      "So just to confirm, you returned something and were supposed to receieve a credit, but its not there?"
+    ],
+    [
+      "customer",
+      "yeah, i had gotten credit from a one-time deal from previous purchase"
+    ],
+    [
+      "customer",
+      "now its not there"
+    ],
+    [
+      "agent",
+      "I'm sorry for the inconvenience! Let me record that reason and check on your missing credit for you."
+    ],
+    [
+      "action",
+      "Reason 'previous purchase' has been recorded."
+    ],
+    [
+      "action",
+      "Oracle returned: Yes"
+    ],
+    [
+      "agent",
+      "I checked our system and confirmed that the credit is indeed missing from your account. You mentioned earlier it was $40—would you like me to add that $40 credit back to your account?"
+    ],
+    [
+      "customer",
+      "yes please, it was $40"
+    ],
+    [
+      "action",
+      "Generated promo code: CREDIT40 for $40."
+    ],
+    [
+      "agent",
+      "I've generated a $40 promo code for you: CREDIT40. You can apply this code to get your credit back."
+    ],
+    [
+      "customer",
+      "awesome, thank you so much for the help"
+    ],
+    [
+      "agent",
+      "You're welcome! Have a great day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi just looking to inquire about my acount",
+      "turn_count": 2,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "seems there is $40 credit missing",
+      "turn_count": 3,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, what specifically did you need to know about?",
+      "turn_count": 4,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i can look into that.",
+      "turn_count": 5,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i have your name?",
+      "turn_count": 6,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "norman bouchard",
+      "turn_count": 7,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for norman bouchard.",
+      "turn_count": 8,
+      "targets": [
+        "status_credit_missing",
+        null,
+        "pull-up-account",
+        [
+          "norman bouchard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "so just to confirm, you returned something and were supposed to receieve a credit, but its not there?",
+      "turn_count": 9,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yeah, i had gotten credit from a one-time deal from previous purchase",
+      "turn_count": 10,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "now its not there",
+      "turn_count": 11,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'm sorry for the inconvenience! let me record that reason and check on your missing credit for you.",
+      "turn_count": 12,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "reason 'previous purchase' has been recorded.",
+      "turn_count": 13,
+      "targets": [
+        "status_credit_missing",
+        null,
+        "record-reason",
+        [
+          "previous purchase"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "oracle returned: yes",
+      "turn_count": 14,
+      "targets": [
+        "status_credit_missing",
+        null,
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i checked our system and confirmed that the credit is indeed missing from your account. you mentioned earlier it was $40—would you like me to add that $40 credit back to your account?",
+      "turn_count": 15,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes please, it was $40",
+      "turn_count": 16,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "generated promo code: credit40 for $40.",
+      "turn_count": 17,
+      "targets": [
+        "status_credit_missing",
+        null,
+        "promo-code",
+        [
+          "40"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i've generated a $40 promo code for you: credit40. you can apply this code to get your credit back.",
+      "turn_count": 18,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "awesome, thank you so much for the help",
+      "turn_count": 19,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome! have a great day.",
+      "turn_count": 20,
+      "targets": [
+        "status_credit_missing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-02T10:04:19+00:00"
+}

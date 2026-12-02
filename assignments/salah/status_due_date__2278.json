@@ -1,0 +1,311 @@
+{
+  "convo_id": 2278,
+  "scenario": {
+    "personal": {
+      "account_id": "7ntduhunpb",
+      "customer_name": "joseph banter",
+      "member_level": "guest",
+      "phone": "(108) 446-0817"
+    },
+    "order": {
+      "street_address": "8498 lincoln ave",
+      "full_address": "8498 lincoln ave  monterey, ny 24417",
+      "city": "monterey",
+      "order_id": "3840426785",
+      "state": "ny",
+      "zip_code": "24417"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "status_due_date"
+  },
+  "original": [
+    [
+      "agent",
+      "ehllo how can i help you"
+    ],
+    [
+      "customer",
+      "I have some question about the subscription process."
+    ],
+    [
+      "agent",
+      "What is your question?"
+    ],
+    [
+      "customer",
+      "I want to know the monthly renewal date for my subscription."
+    ],
+    [
+      "agent",
+      "I can check that for you. Could you please share your full name or Account ID?"
+    ],
+    [
+      "customer",
+      "My name is Joseph Banter and my Account ID is 7ntduhunpb."
+    ],
+    [
+      "action",
+      "Pulled up account for joseph banter (7ntduhunpb)."
+    ],
+    [
+      "agent",
+      "Thanks! Could you also provide your Order ID so I can verify your identity and look up the subscription?"
+    ],
+    [
+      "customer",
+      "Sure, it is 3840426785."
+    ],
+    [
+      "action",
+      "Verified identity and looked up order 3840426785 for joseph banter."
+    ],
+    [
+      "action",
+      "Retrieved subscription status: Active, due amount $19.99, next due date December 15, 2026."
+    ],
+    [
+      "agent",
+      "Your subscription is currently active, and your next monthly renewal date is December 15, 2026, for $19.99."
+    ],
+    [
+      "action",
+      "Sent account login link to customer."
+    ],
+    [
+      "agent",
+      "I have also sent you a link to sign into your account so you can look this up anytime in the future. Your username is jbanter1."
+    ],
+    [
+      "agent",
+      "Do you need any more help?"
+    ],
+    [
+      "customer",
+      "That sounds awesome! Nothing else."
+    ],
+    [
+      "agent",
+      "Okay, have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "ehllo how can i help you",
+      "turn_count": 1,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i have some question about the subscription process.",
+      "turn_count": 2,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your question?",
+      "turn_count": 3,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i want to know the monthly renewal date for my subscription.",
+      "turn_count": 4,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can check that for you. could you please share your full name or account id?",
+      "turn_count": 5,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my name is joseph banter and my account id is 7ntduhunpb.",
+      "turn_count": 6,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "pulled up account for joseph banter (7ntduhunpb).",
+      "turn_count": 7,
+      "targets": [
+        "status_due_date",
+        null,
+        "pull-up-account",
+        [
+          "joseph banter",
+          "7ntduhunpb"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks! could you also provide your order id so i can verify your identity and look up the subscription?",
+      "turn_count": 8,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure, it is 3840426785.",
+      "turn_count": 9,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "verified identity and looked up order 3840426785 for joseph banter.",
+      "turn_count": 10,
+      "targets": [
+        "status_due_date",
+        null,
+        "verify-identity",
+        [
+          "joseph banter",
+          "7ntduhunpb",
+          "3840426785"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "retrieved subscription status: active, due amount $19.99, next due date december 15, 2026.",
+      "turn_count": 11,
+      "targets": [
+        "status_due_date",
+        null,
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your subscription is currently active, and your next monthly renewal date is december 15, 2026, for $19.99.",
+      "turn_count": 12,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "sent account login link to customer.",
+      "turn_count": 13,
+      "targets": [
+        "status_due_date",
+        null,
+        "send-link",
+        [
+          "account login"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i have also sent you a link to sign into your account so you can look this up anytime in the future. your username is jbanter1.",
+      "turn_count": 14,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you need any more help?",
+      "turn_count": 15,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that sounds awesome! nothing else.",
+      "turn_count": 16,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, have a great day!",
+      "turn_count": 17,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T21:07:39+00:00"
+}

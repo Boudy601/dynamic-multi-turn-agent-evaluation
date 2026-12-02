@@ -1,0 +1,269 @@
+{
+  "convo_id": 2758,
+  "scenario": {
+    "personal": {
+      "account_id": "gma5nwpbeh",
+      "customer_name": "norman bouchard",
+      "member_level": "bronze",
+      "phone": "(576) 471-4091"
+    },
+    "order": {
+      "street_address": "4465 1st ave",
+      "full_address": "4465 1st ave  la fayette, tx 1811",
+      "city": "la fayette",
+      "num_products": "1",
+      "order_id": "9288808532",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'boots', 'amount': 74, 'image_url': 'images/tommy_hilfiger-boots.jpeg'}]",
+      "shipping_status": "delivered",
+      "state": "tx",
+      "zip_code": "1811"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger boots"
+      ],
+      "amounts": [
+        74
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_quantity"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello. How may I help you today?"
+    ],
+    [
+      "customer",
+      "Can you please check an order for me.  I ordered 1 but my e-mail confirmation states two?"
+    ],
+    [
+      "agent",
+      "Of course. lets take a look. May I have your full name, account ID, and order ID please?"
+    ],
+    [
+      "customer",
+      "Norman Bouchard Account ID: GMA5NWPBEH"
+    ],
+    [
+      "customer",
+      "Order ID: 9288808532"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Norman Bouchard."
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "One moment please while I look into this."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "I see that the order was placed twice. Could you tell me what the current shipping status is?"
+    ],
+    [
+      "customer",
+      "It says it has been delivered."
+    ],
+    [
+      "action",
+      "Shipping status of delivered has been submitted."
+    ],
+    [
+      "agent",
+      "Since the item has already been delivered, we cannot cancel it now. You will need to call back to customer support to start the return process for the extra item."
+    ],
+    [
+      "customer",
+      "ok, thanks."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello. how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can you please check an order for me.  i ordered 1 but my e-mail confirmation states two?",
+      "turn_count": 2,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "of course. lets take a look. may i have your full name, account id, and order id please?",
+      "turn_count": 3,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "norman bouchard account id: gma5nwpbeh",
+      "turn_count": 4,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: 9288808532",
+      "turn_count": 5,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for norman bouchard.",
+      "turn_count": 6,
+      "targets": [
+        "status_quantity",
+        null,
+        "pull-up-account",
+        [
+          "norman bouchard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 7,
+      "targets": [
+        "status_quantity",
+        null,
+        "verify-identity",
+        [
+          "norman bouchard",
+          "gma5nwpbeh",
+          "9288808532"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "one moment please while i look into this.",
+      "turn_count": 8,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 9,
+      "targets": [
+        "status_quantity",
+        null,
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i see that the order was placed twice. could you tell me what the current shipping status is?",
+      "turn_count": 10,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it says it has been delivered.",
+      "turn_count": 11,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of delivered has been submitted.",
+      "turn_count": 12,
+      "targets": [
+        "status_quantity",
+        null,
+        "shipping-status",
+        [
+          "delivered"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "since the item has already been delivered, we cannot cancel it now. you will need to call back to customer support to start the return process for the extra item.",
+      "turn_count": 13,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok, thanks.",
+      "turn_count": 14,
+      "targets": [
+        "status_quantity",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T16:08:00+00:00"
+}

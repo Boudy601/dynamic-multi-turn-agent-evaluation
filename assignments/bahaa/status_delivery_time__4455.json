@@ -1,0 +1,396 @@
+{
+  "convo_id": 4455,
+  "scenario": {
+    "personal": {
+      "account_id": "ddhow9q5k8",
+      "customer_name": "sanya afzal",
+      "member_level": "guest",
+      "phone": "(724) 559-2986"
+    },
+    "order": {
+      "street_address": "0050 circle drive",
+      "full_address": "0050 circle drive  la fayette, wa 65239",
+      "city": "la fayette",
+      "num_products": "1",
+      "order_id": "2475490027",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'shirt', 'amount': 89, 'image_url': 'images/tommy_hilfiger-shirt.jpeg'}]",
+      "shipping_status": "in transit",
+      "state": "wa",
+      "zip_code": "65239"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger shirt"
+      ],
+      "amounts": [
+        89
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_delivery_time"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello! Thank you for contacting us today. How can I assist you?"
+    ],
+    [
+      "customer",
+      "I need to change the delivery time. Can I check the status of my order?"
+    ],
+    [
+      "agent",
+      "Sure. Can I get your name please?"
+    ],
+    [
+      "customer",
+      "Sanya Afzal"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Sanya Afzal."
+    ],
+    [
+      "agent",
+      "Thank you, Sanya. Can you please provide me the Account ID and Order ID as well?"
+    ],
+    [
+      "customer",
+      "DDHOW9Q5K8 and 2475490027"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Great! Alright. Were you hoping to change the delivery from morning to evening or vice versa?"
+    ],
+    [
+      "customer",
+      "Evening please"
+    ],
+    [
+      "agent",
+      "Is the delivery time incorrect on your order?"
+    ],
+    [
+      "customer",
+      "yes I'd like to change it"
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "Perfect. It does look like there was an error in our system so I can get that fixed for you."
+    ],
+    [
+      "action",
+      "Order has been updated with Change Time."
+    ],
+    [
+      "customer",
+      "perfect!"
+    ],
+    [
+      "agent",
+      "Okay I have changed the delivery time to be in the evening now instead. I apologize for the inconvenience."
+    ],
+    [
+      "customer",
+      "no worries"
+    ],
+    [
+      "agent",
+      "Can I help you with anything else today?"
+    ],
+    [
+      "customer",
+      "thank you"
+    ],
+    [
+      "customer",
+      "that is all"
+    ],
+    [
+      "agent",
+      "Thank you and have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello! thank you for contacting us today. how can i assist you?",
+      "turn_count": 1,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        16
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i need to change the delivery time. can i check the status of my order?",
+      "turn_count": 2,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure. can i get your name please?",
+      "turn_count": 3,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        90
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sanya afzal",
+      "turn_count": 4,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for sanya afzal.",
+      "turn_count": 5,
+      "targets": [
+        "status_delivery_time",
+        "take_action",
+        "pull-up-account",
+        [
+          "sanya afzal"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, sanya. can you please provide me the account id and order id as well?",
+      "turn_count": 6,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        36
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<account_id> and <order_id>",
+      "turn_count": 7,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 8,
+      "targets": [
+        "status_delivery_time",
+        "take_action",
+        "verify-identity",
+        [
+          "sanya afzal",
+          "ddhow9q5k8",
+          "2475490027"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great! alright. were you hoping to change the delivery from morning to evening or vice versa?",
+      "turn_count": 9,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        79
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "evening please",
+      "turn_count": 10,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is the delivery time incorrect on your order?",
+      "turn_count": 11,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        66
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes i'd like to change it",
+      "turn_count": 12,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 13,
+      "targets": [
+        "status_delivery_time",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "perfect. it does look like there was an error in our system so i can get that fixed for you.",
+      "turn_count": 14,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        37
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with change time.",
+      "turn_count": 15,
+      "targets": [
+        "status_delivery_time",
+        "take_action",
+        "update-order",
+        [
+          "change time"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "perfect!",
+      "turn_count": 16,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay i have changed the delivery time to be in the evening now instead. i apologize for the inconvenience.",
+      "turn_count": 17,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        67
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no worries",
+      "turn_count": 18,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i help you with anything else today?",
+      "turn_count": 19,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        33
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you",
+      "turn_count": 20,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that is all",
+      "turn_count": 21,
+      "targets": [
+        "status_delivery_time",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you and have a great day!",
+      "turn_count": 22,
+      "targets": [
+        "status_delivery_time",
+        "retrieve_utterance",
+        null,
+        [],
+        36
+      ]
+    }
+  ]
+}

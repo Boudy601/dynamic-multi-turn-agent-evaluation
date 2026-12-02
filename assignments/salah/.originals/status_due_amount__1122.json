@@ -1,0 +1,403 @@
+{
+  "convo_id": 1122,
+  "scenario": {
+    "personal": {
+      "account_id": "lwlccybubu",
+      "customer_name": "chloe zhang",
+      "member_level": "guest",
+      "phone": "(106) 892-9200"
+    },
+    "order": {
+      "street_address": "2737 2nd ave",
+      "full_address": "2737 2nd ave  jacksonville, ca 8925",
+      "city": "jacksonville",
+      "order_id": "0918229416",
+      "state": "ca",
+      "zip_code": "8925"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "status_due_amount"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello! How can I help you today?"
+    ],
+    [
+      "customer",
+      "I have a question about my premium subscription. Is it active?"
+    ],
+    [
+      "agent",
+      "Sure give me one second and I can help you with that."
+    ],
+    [
+      "agent",
+      "Can I have your full name or account ID please"
+    ],
+    [
+      "customer",
+      "Chloe Zhang, LWLCCYBUBU"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Chloe Zhang."
+    ],
+    [
+      "agent",
+      "Can I now have your full name and order ID please"
+    ],
+    [
+      "agent",
+      "sorry, I already have your full name, just your order ID"
+    ],
+    [
+      "customer",
+      "0918229416"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Alright your account is validated."
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "agent",
+      "Your account is not active. You owed $49 yesterday"
+    ],
+    [
+      "customer",
+      "I'd like to pay it now"
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "agent",
+      "You can do so by clicking on that link."
+    ],
+    [
+      "customer",
+      "Okay. Thank you"
+    ],
+    [
+      "agent",
+      "Do you know your username?"
+    ],
+    [
+      "customer",
+      "I do not"
+    ],
+    [
+      "agent",
+      "it's czhang1 you will need that when accessing the link."
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "No, that is all"
+    ],
+    [
+      "agent",
+      "I hope you have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello! how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        95
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i have a question about my premium subscription. is it active?",
+      "turn_count": 2,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure give me one second and i can help you with that.",
+      "turn_count": 3,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        89
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i have your full name or account id please",
+      "turn_count": 4,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        31
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "chloe zhang, <account_id>",
+      "turn_count": 5,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for chloe zhang.",
+      "turn_count": 6,
+      "targets": [
+        "status_due_amount",
+        "take_action",
+        "pull-up-account",
+        [
+          "chloe zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i now have your full name and order id please",
+      "turn_count": 7,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        64
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sorry, i already have your full name, just your order id",
+      "turn_count": 8,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        15
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<order_id>",
+      "turn_count": 9,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 10,
+      "targets": [
+        "status_due_amount",
+        "take_action",
+        "verify-identity",
+        [
+          "chloe zhang",
+          "lwlccybubu",
+          "0918229416"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright your account is validated.",
+      "turn_count": 11,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        36
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 12,
+      "targets": [
+        "status_due_amount",
+        "take_action",
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your account is not active. you owed $49 yesterday",
+      "turn_count": 13,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        89
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'd like to pay it now",
+      "turn_count": 14,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 15,
+      "targets": [
+        "status_due_amount",
+        "take_action",
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you can do so by clicking on that link.",
+      "turn_count": 16,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        89
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay. thank you",
+      "turn_count": 17,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you know your username?",
+      "turn_count": 18,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        80
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i do not",
+      "turn_count": 19,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it's czhang1 you will need that when accessing the link.",
+      "turn_count": 20,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        92
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with today?",
+      "turn_count": 21,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        36
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that is all",
+      "turn_count": 22,
+      "targets": [
+        "status_due_amount",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i hope you have a great day!",
+      "turn_count": 23,
+      "targets": [
+        "status_due_amount",
+        "retrieve_utterance",
+        null,
+        [],
+        49
+      ]
+    }
+  ]
+}

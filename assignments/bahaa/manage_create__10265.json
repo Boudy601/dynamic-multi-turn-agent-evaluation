@@ -1,0 +1,417 @@
+{
+  "convo_id": 10265,
+  "scenario": {
+    "personal": {
+      "account_id": "gqorafds83",
+      "customer_name": "alessandro phoenix",
+      "member_level": "silver",
+      "phone": "(265) 350-0789"
+    },
+    "order": {
+      "street_address": "7281 brushwick dr",
+      "full_address": "7281 brushwick dr  newark, wa 85052",
+      "city": "newark",
+      "num_products": "1",
+      "order_id": "2984247396",
+      "products": "[{'brand': 'guess', 'product_type': 'boots', 'amount': 99, 'image_url': 'images/guess-boots.jpeg'}]",
+      "shipping_status": "delivered",
+      "state": "wa",
+      "zip_code": "85052"
+    },
+    "product": {
+      "names": [
+        "guess boots"
+      ],
+      "amounts": [
+        99
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_create"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, there.  How may I help you?"
+    ],
+    [
+      "customer",
+      "I would like to add a pair of boots to my order please"
+    ],
+    [
+      "agent",
+      "Okay, I can assist you with that.  May I have your name please?"
+    ],
+    [
+      "customer",
+      "Alessandro Phoenix"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Alessandro Phoenix."
+    ],
+    [
+      "agent",
+      "May I have your Account ID & Order ID?"
+    ],
+    [
+      "customer",
+      "Account ID: GQORAFDS83"
+    ],
+    [
+      "customer",
+      "Order ID: 2984247396"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "May I have the shipping status?"
+    ],
+    [
+      "customer",
+      "Delivered"
+    ],
+    [
+      "action",
+      "Shipping status of delivered has been noted."
+    ],
+    [
+      "agent",
+      "Since it's been delivered, it is too late to add to the order.  May I have your membership level?"
+    ],
+    [
+      "customer",
+      "Silver"
+    ],
+    [
+      "action",
+      "Membership level of silver has been noted."
+    ],
+    [
+      "agent",
+      "As a Silver member, I can ship the new item to you ASAP in a separate order with no shipping fee. What is the item you'd like to add?"
+    ],
+    [
+      "customer",
+      "The Guess boots"
+    ],
+    [
+      "action",
+      "A purchase of guess boots was made."
+    ],
+    [
+      "agent",
+      "Okay, I've made the purchase for you in a separate order with no shipping fee, and it should be delivered within a few days."
+    ],
+    [
+      "customer",
+      "Thank you"
+    ],
+    [
+      "agent",
+      "You're welcome. Is there anything else you need?"
+    ],
+    [
+      "customer",
+      "No that is all"
+    ],
+    [
+      "agent",
+      "Have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, there.  how may i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would like to add a pair of boots to my order please",
+      "turn_count": 2,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i can assist you with that.  may i have your name please?",
+      "turn_count": 3,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "alessandro phoenix",
+      "turn_count": 4,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for alessandro phoenix.",
+      "turn_count": 5,
+      "targets": [
+        "manage_create",
+        null,
+        "pull-up-account",
+        [
+          "alessandro phoenix"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your account id & order id?",
+      "turn_count": 6,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: gqorafds83",
+      "turn_count": 7,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: 2984247396",
+      "turn_count": 8,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 9,
+      "targets": [
+        "manage_create",
+        null,
+        "verify-identity",
+        [
+          "alessandro phoenix",
+          "gqorafds83",
+          "2984247396"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have the shipping status?",
+      "turn_count": 10,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "delivered",
+      "turn_count": 11,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of delivered has been noted.",
+      "turn_count": 12,
+      "targets": [
+        "manage_create",
+        null,
+        "shipping-status",
+        [
+          "delivered"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "since it's been delivered, it is too late to add to the order.  may i have your membership level?",
+      "turn_count": 13,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "silver",
+      "turn_count": 14,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of silver has been noted.",
+      "turn_count": 15,
+      "targets": [
+        "manage_create",
+        null,
+        "membership",
+        [
+          "silver"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "as a silver member, i can ship the new item to you asap in a separate order with no shipping fee. what is the item you'd like to add?",
+      "turn_count": 16,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "the guess boots",
+      "turn_count": 17,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a purchase of guess boots was made.",
+      "turn_count": 18,
+      "targets": [
+        "manage_create",
+        null,
+        "make-purchase",
+        [
+          "guess boots"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i've made the purchase for you in a separate order with no shipping fee, and it should be delivered within a few days.",
+      "turn_count": 19,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you",
+      "turn_count": 20,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome. is there anything else you need?",
+      "turn_count": 21,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that is all",
+      "turn_count": 22,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great day!",
+      "turn_count": 23,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T16:59:07+00:00"
+}

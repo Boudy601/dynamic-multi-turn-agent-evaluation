@@ -1,0 +1,524 @@
+{
+  "convo_id": 1665,
+  "scenario": {
+    "personal": {
+      "account_id": "atqnd383zc",
+      "customer_name": "sanya afzal",
+      "member_level": "bronze",
+      "phone": "(833) 637-8641"
+    },
+    "order": {
+      "street_address": "3881 brushwick dr",
+      "full_address": "3881 brushwick dr  baltimore, ny 88265",
+      "city": "baltimore",
+      "num_products": "1",
+      "order_id": "3060915932",
+      "products": "[{'brand': 'guess', 'product_type': 'jeans', 'amount': 64, 'image_url': 'images/guess-jeans.jpeg'}]",
+      "state": "ny",
+      "zip_code": "88265"
+    },
+    "product": {
+      "names": [
+        "guess jeans"
+      ],
+      "amounts": [
+        64
+      ]
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "manage_dispute_bill"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, thank you for contacting us today. How can I help you?"
+    ],
+    [
+      "customer",
+      "yes"
+    ],
+    [
+      "customer",
+      "I have signed up for a premium subscription shopping service, which offers benefits such as expedited shipping and special discounts."
+    ],
+    [
+      "customer",
+      "BUT"
+    ],
+    [
+      "customer",
+      "i would like to dispute my bill because i got charged twice for something me  bought."
+    ],
+    [
+      "agent",
+      "Oh I'm really sorry to hear that you got charged twice."
+    ],
+    [
+      "customer",
+      "yes"
+    ],
+    [
+      "agent",
+      "It sounds like you might have been charged for something you never bought."
+    ],
+    [
+      "customer",
+      "yes"
+    ],
+    [
+      "agent",
+      "Can I please get your account ID or Full name so I can pull up your account?"
+    ],
+    [
+      "customer",
+      "Sanya Afzal"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Sanya Afzal."
+    ],
+    [
+      "agent",
+      "In order to verify the purchase I'll also need your Username, Email Address and Order ID, could you provide me with those please?"
+    ],
+    [
+      "customer",
+      "Order ID: 3060915932"
+    ],
+    [
+      "customer",
+      "Account ID: ATQND383ZC"
+    ],
+    [
+      "agent",
+      "Alright I think I made a mistake it actually sounds like this might be directly related to billing  thanks for that information. I'll be using the details provided to verify your identity."
+    ],
+    [
+      "customer",
+      "oh ok"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Alright looks like that is in order lets see what we can do to get the billing issue fixed."
+    ],
+    [
+      "agent",
+      "First can I ask your membership level?"
+    ],
+    [
+      "customer",
+      "Member Level: Bronze"
+    ],
+    [
+      "action",
+      "Checking membership privileges for Bronze ..."
+    ],
+    [
+      "agent",
+      "Alright let me check to see if there was an error"
+    ],
+    [
+      "customer",
+      "ok"
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "It looks like the billing amount was actually correct. I apologize for it being higher than expected."
+    ],
+    [
+      "customer",
+      "ok thank for the help"
+    ],
+    [
+      "agent",
+      "Was there anything else I could assist you with?"
+    ],
+    [
+      "customer",
+      "no thanks"
+    ],
+    [
+      "agent",
+      "Thank you for shipping with us and I'm sorry for the inconvenience. Have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, thank you for contacting us today. how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 2,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i have signed up for a premium subscription shopping service, which offers benefits such as expedited shipping and special discounts.",
+      "turn_count": 3,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "but",
+      "turn_count": 4,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would like to dispute my bill because i got charged twice for something me  bought.",
+      "turn_count": 5,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "oh i'm really sorry to hear that you got charged twice.",
+      "turn_count": 6,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 7,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it sounds like you might have been charged for something you never bought.",
+      "turn_count": 8,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 9,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i please get your account id or full name so i can pull up your account?",
+      "turn_count": 10,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sanya afzal",
+      "turn_count": 11,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for sanya afzal.",
+      "turn_count": 12,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        "pull-up-account",
+        [
+          "sanya afzal"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "in order to verify the purchase i'll also need your username, email address and order id, could you provide me with those please?",
+      "turn_count": 13,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: 3060915932",
+      "turn_count": 14,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: atqnd383zc",
+      "turn_count": 15,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright i think i made a mistake it actually sounds like this might be directly related to billing  thanks for that information. i'll be using the details provided to verify your identity.",
+      "turn_count": 16,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh ok",
+      "turn_count": 17,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 18,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        "verify-identity",
+        [
+          "sanya afzal",
+          "atqnd383zc",
+          "3060915932"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright looks like that is in order lets see what we can do to get the billing issue fixed.",
+      "turn_count": 19,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "first can i ask your membership level?",
+      "turn_count": 20,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "member level: bronze",
+      "turn_count": 21,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "checking membership privileges for bronze ...",
+      "turn_count": 22,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        "membership-privileges",
+        [
+          "bronze"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright let me check to see if there was an error",
+      "turn_count": 23,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok",
+      "turn_count": 24,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 25,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it looks like the billing amount was actually correct. i apologize for it being higher than expected.",
+      "turn_count": 26,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok thank for the help",
+      "turn_count": 27,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "was there anything else i could assist you with?",
+      "turn_count": 28,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no thanks",
+      "turn_count": 29,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for shipping with us and i'm sorry for the inconvenience. have a great day!",
+      "turn_count": 30,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T17:34:27+00:00"
+}

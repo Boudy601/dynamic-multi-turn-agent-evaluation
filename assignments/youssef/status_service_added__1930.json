@@ -1,0 +1,297 @@
+{
+  "convo_id": 1930,
+  "scenario": {
+    "personal": {
+      "customer_name": "alessandro phoenix",
+      "member_level": "gold"
+    },
+    "order": {
+      "street_address": "2169 circle drive",
+      "full_address": "2169 circle drive  la fayette, wa 85515",
+      "city": "la fayette",
+      "num_products": "1",
+      "products": "[{'brand': 'guess', 'product_type': 'jeans', 'amount': 84, 'image_url': 'images/guess-jeans.jpeg'}]",
+      "state": "wa",
+      "zip_code": "85515"
+    },
+    "product": {
+      "names": [
+        "guess jeans"
+      ],
+      "amounts": [
+        84
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_service_added"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, thank you for contacting AcmeBrand. How can I help you today?"
+    ],
+    [
+      "customer",
+      "Hi, I noticed an unknown service was added to my account and I want to get it checked out."
+    ],
+    [
+      "agent",
+      "I would be happy to look into that for you. Could you please provide your full name or Account ID so I can pull up your account?"
+    ],
+    [
+      "customer",
+      "Sure, my name is Alessandro Phoenix."
+    ],
+    [
+      "action",
+      "System Action: Pull up Account"
+    ],
+    [
+      "agent",
+      "Thank you, Alessandro. How did you hear about this unknown service being added to your account—was it through an email, your spouse, or the news?"
+    ],
+    [
+      "customer",
+      "I received an email saying a new service was added to my account."
+    ],
+    [
+      "action",
+      "System Action: Record Reason"
+    ],
+    [
+      "agent",
+      "Got it, thank you. Please give me a moment while I check our system about this problem."
+    ],
+    [
+      "action",
+      "System Action: Ask the Oracle (Result: Yes)"
+    ],
+    [
+      "action",
+      "System Action: Update Account"
+    ],
+    [
+      "agent",
+      "Thank you for waiting. I checked our system and confirmed this was a legitimate error. I have removed the extra service from your account."
+    ],
+    [
+      "action",
+      "System Action: Offer Refund"
+    ],
+    [
+      "agent",
+      "Since this was a valid error, I would also like to offer you a $40 refund, which I have processed for your account. Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "No, thank you very much for your help!"
+    ],
+    [
+      "agent",
+      "You're very welcome! Thank you for contacting AcmeBrand, and have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, thank you for contacting acmebrand. how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i noticed an unknown service was added to my account and i want to get it checked out.",
+      "turn_count": 2,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i would be happy to look into that for you. could you please provide your full name or account id so i can pull up your account?",
+      "turn_count": 3,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure, my name is alessandro phoenix.",
+      "turn_count": 4,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: pull up account",
+      "turn_count": 5,
+      "targets": [
+        "status_service_added",
+        null,
+        "pull-up-account",
+        [
+          "alessandro phoenix"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, alessandro. how did you hear about this unknown service being added to your account—was it through an email, your spouse, or the news?",
+      "turn_count": 6,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i received an email saying a new service was added to my account.",
+      "turn_count": 7,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: record reason",
+      "turn_count": 8,
+      "targets": [
+        "status_service_added",
+        null,
+        "record-reason",
+        [
+          "email"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "got it, thank you. please give me a moment while i check our system about this problem.",
+      "turn_count": 9,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: ask the oracle (result: yes)",
+      "turn_count": 10,
+      "targets": [
+        "status_service_added",
+        null,
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: update account",
+      "turn_count": 11,
+      "targets": [
+        "status_service_added",
+        null,
+        "update-account",
+        [
+          "remove service"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for waiting. i checked our system and confirmed this was a legitimate error. i have removed the extra service from your account.",
+      "turn_count": 12,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: offer refund",
+      "turn_count": 13,
+      "targets": [
+        "status_service_added",
+        null,
+        "offer-refund",
+        [
+          "40"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "since this was a valid error, i would also like to offer you a $40 refund, which i have processed for your account. is there anything else i can help you with today?",
+      "turn_count": 14,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, thank you very much for your help!",
+      "turn_count": 15,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're very welcome! thank you for contacting acmebrand, and have a great day!",
+      "turn_count": 16,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-02T10:34:12+00:00"
+}

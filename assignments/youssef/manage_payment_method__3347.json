@@ -1,0 +1,499 @@
+{
+  "convo_id": 3347,
+  "scenario": {
+    "personal": {
+      "customer_name": "norman bouchard",
+      "email": "nbouchard089@email.com",
+      "member_level": "silver",
+      "password": "olluj8md",
+      "pin_number": "723795",
+      "username": "nbouchard089"
+    },
+    "order": {
+      "street_address": "9608 kennedy st",
+      "full_address": "9608 kennedy st  raleigh, ca 96891",
+      "city": "raleigh",
+      "num_products": "1",
+      "payment_method": "paypal",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'jacket', 'amount': 74, 'image_url': 'images/tommy_hilfiger-jacket.jpeg'}]",
+      "state": "ca",
+      "zip_code": "96891"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger jacket"
+      ],
+      "amounts": [
+        74
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_payment_method"
+  },
+  "original": [
+    [
+      "agent",
+      "Welcome to AcmeBrands. How may I help?"
+    ],
+    [
+      "customer",
+      "I have a question about my account"
+    ],
+    [
+      "customer",
+      "I need to change my primary paymet method"
+    ],
+    [
+      "agent",
+      "ok. i can help"
+    ],
+    [
+      "agent",
+      "May I have your full name or account ID"
+    ],
+    [
+      "customer",
+      "Norman Bouchard"
+    ],
+    [
+      "customer",
+      "my user name is nbouchard089"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Norman Bouchard."
+    ],
+    [
+      "agent",
+      "Thanks. Your account has been pulled up."
+    ],
+    [
+      "agent",
+      "what is your current payment method?"
+    ],
+    [
+      "customer",
+      "paypal"
+    ],
+    [
+      "action",
+      "A reason of paypal has been recorded."
+    ],
+    [
+      "agent",
+      "what is your zipcode and telephone"
+    ],
+    [
+      "customer",
+      "96891"
+    ],
+    [
+      "customer",
+      "812-555-5687"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "What is your pin #"
+    ],
+    [
+      "customer",
+      "723795"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Thanks. I have verified your ID"
+    ],
+    [
+      "customer",
+      "great"
+    ],
+    [
+      "agent",
+      "How would you like to pay now?"
+    ],
+    [
+      "customer",
+      "with my visa"
+    ],
+    [
+      "agent",
+      "is it a visa credit card or debit card?"
+    ],
+    [
+      "customer",
+      "credit card"
+    ],
+    [
+      "action",
+      "Account has been updated with credit card."
+    ],
+    [
+      "agent",
+      "OK. I have updated your payment method, Norman? Anything else I can help with?"
+    ],
+    [
+      "customer",
+      "no that's it"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "welcome to acmebrands. how may i help?",
+      "turn_count": 1,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        62
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i have a question about my account",
+      "turn_count": 2,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i need to change my primary paymet method",
+      "turn_count": 3,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok. i can help",
+      "turn_count": 4,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        34
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your full name or account id",
+      "turn_count": 5,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        80
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "norman bouchard",
+      "turn_count": 6,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my user name is <username>",
+      "turn_count": 7,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for norman bouchard.",
+      "turn_count": 8,
+      "targets": [
+        "manage_payment_method",
+        "take_action",
+        "pull-up-account",
+        [
+          "norman bouchard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks. your account has been pulled up.",
+      "turn_count": 9,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        84
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your current payment method?",
+      "turn_count": 10,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        84
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "paypal",
+      "turn_count": 11,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of paypal has been recorded.",
+      "turn_count": 12,
+      "targets": [
+        "manage_payment_method",
+        "take_action",
+        "record-reason",
+        [
+          "paypal"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your zipcode and telephone",
+      "turn_count": 13,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        55
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<zip_code>",
+      "turn_count": 14,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "812-555-5687",
+      "turn_count": 15,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 17,
+      "targets": [
+        "manage_payment_method",
+        "take_action",
+        "verify-identity",
+        [
+          "96891",
+          "nbouchard089",
+          "(812)-555-5687"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your pin #",
+      "turn_count": 18,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        49
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<pin_number>",
+      "turn_count": 19,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 20,
+      "targets": [
+        "manage_payment_method",
+        "take_action",
+        "verify-identity",
+        [
+          "96891",
+          "nbouchard089",
+          "723795"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks. i have verified your id",
+      "turn_count": 21,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        11
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great",
+      "turn_count": 22,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how would you like to pay now?",
+      "turn_count": 23,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        16
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "with my visa",
+      "turn_count": 24,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is it a visa credit card or debit card?",
+      "turn_count": 25,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        68
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "credit card",
+      "turn_count": 26,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with credit card.",
+      "turn_count": 27,
+      "targets": [
+        "manage_payment_method",
+        "take_action",
+        "update-account",
+        [
+          "credit card"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok. i have updated your payment method, norman? anything else i can help with?",
+      "turn_count": 28,
+      "targets": [
+        "manage_payment_method",
+        "retrieve_utterance",
+        null,
+        [],
+        52
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that's it",
+      "turn_count": 29,
+      "targets": [
+        "manage_payment_method",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

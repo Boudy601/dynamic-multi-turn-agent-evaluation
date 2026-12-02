@@ -1,0 +1,332 @@
+{
+  "convo_id": 7497,
+  "scenario": {
+    "personal": {
+      "account_id": "hjv9oxabmz",
+      "customer_name": "david williams",
+      "member_level": "guest",
+      "phone": "(345) 782-8670"
+    },
+    "order": {
+      "street_address": "1868 1st ave",
+      "full_address": "1868 1st ave  san lima, ny 64548",
+      "city": "san lima",
+      "num_products": "1",
+      "order_id": "3956431760",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'jeans', 'amount': 84, 'image_url': 'images/calvin_klein-jeans.jpeg'}]",
+      "shipping_status": "out for delivery",
+      "state": "ny",
+      "zip_code": "64548"
+    },
+    "product": {
+      "names": [
+        "calvin_klein jeans"
+      ],
+      "amounts": [
+        84
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_create"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I help you?"
+    ],
+    [
+      "customer",
+      "Can i add an item to an order i placed?"
+    ],
+    [
+      "agent",
+      "Let's check on that. Can I get your full name, account ID, and order ID?"
+    ],
+    [
+      "customer",
+      " David Williams"
+    ],
+    [
+      "action",
+      "Account has been pulled up for David Williams."
+    ],
+    [
+      "customer",
+      "Account ID: HJV9OXABMZ"
+    ],
+    [
+      "customer",
+      "Order ID: 3956431760"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "What is the shipping status?"
+    ],
+    [
+      "customer",
+      "out for delivery"
+    ],
+    [
+      "action",
+      "Shipping status of out for delivery has been noted."
+    ],
+    [
+      "agent",
+      "Thank you. One more thing, what is your membership level?"
+    ],
+    [
+      "customer",
+      "guest"
+    ],
+    [
+      "agent",
+      "Okay, unfortunately it is too late to add a new item to the order. I would suggest making a new purchase"
+    ],
+    [
+      "customer",
+      "Oh, Okay. thanks you."
+    ],
+    [
+      "agent",
+      "Is there anything else you need?"
+    ],
+    [
+      "customer",
+      "That's all i needed."
+    ],
+    [
+      "agent",
+      "Have a great day"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        46
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can i add an item to an order i placed?",
+      "turn_count": 2,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "let's check on that. can i get your full name, account id, and order id?",
+      "turn_count": 3,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        34
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": " david williams",
+      "turn_count": 4,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for david williams.",
+      "turn_count": 5,
+      "targets": [
+        "manage_create",
+        "take_action",
+        "pull-up-account",
+        [
+          "david williams"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: <account_id>",
+      "turn_count": 6,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 7,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 8,
+      "targets": [
+        "manage_create",
+        "take_action",
+        "verify-identity",
+        [
+          "david williams",
+          "hjv9oxabmz",
+          "3956431760"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is the shipping status?",
+      "turn_count": 9,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        25
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "out for delivery",
+      "turn_count": 10,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of out for delivery has been noted.",
+      "turn_count": 11,
+      "targets": [
+        "manage_create",
+        "take_action",
+        "shipping-status",
+        [
+          "out for delivery"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. one more thing, what is your membership level?",
+      "turn_count": 12,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        51
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "guest",
+      "turn_count": 13,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, unfortunately it is too late to add a new item to the order. i would suggest making a new purchase",
+      "turn_count": 14,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        59
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh, okay. thanks you.",
+      "turn_count": 15,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else you need?",
+      "turn_count": 16,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        29
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's all i needed.",
+      "turn_count": 17,
+      "targets": [
+        "manage_create",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great day",
+      "turn_count": 18,
+      "targets": [
+        "manage_create",
+        "retrieve_utterance",
+        null,
+        [],
+        72
+      ]
+    }
+  ]
+}

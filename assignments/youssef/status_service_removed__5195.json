@@ -1,0 +1,340 @@
+{
+  "convo_id": 5195,
+  "scenario": {
+    "personal": {
+      "customer_name": "chloe zhang",
+      "member_level": "bronze"
+    },
+    "order": {
+      "street_address": "7247 1st ave",
+      "full_address": "7247 1st ave  raleigh, tx 45408",
+      "city": "raleigh",
+      "num_products": "1",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'boots', 'amount': 49, 'image_url': 'images/tommy_hilfiger-boots.jpeg'}]",
+      "state": "tx",
+      "zip_code": "45408"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger boots"
+      ],
+      "amounts": [
+        49
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_service_removed"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can i help you"
+    ],
+    [
+      "customer",
+      "You have to help me, my husband just told me something that freaked me out!"
+    ],
+    [
+      "agent",
+      "What is it?"
+    ],
+    [
+      "customer",
+      "He says the subscription was removed from my account, but that's not right. I still want it!"
+    ],
+    [
+      "agent",
+      "Okay, I will help you with this issue. We will solve it together."
+    ],
+    [
+      "customer",
+      "Can you help me with that? My name is Chloe Zhang."
+    ],
+    [
+      "customer",
+      "Thanks, I appreciate it!"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Chloe Zhang."
+    ],
+    [
+      "action",
+      "A reason of spouse has been recorded."
+    ],
+    [
+      "agent",
+      "I found your account. I will now consult with the system to see if this is a valid error."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "It seems that there is nothing wrong with your account. Your husband may have just misheard or misread something. Everything looks good on my end."
+    ],
+    [
+      "customer",
+      "WHEW!"
+    ],
+    [
+      "agent",
+      "You wont have any extra charges or anything."
+    ],
+    [
+      "customer",
+      "Man/lady, you have made my day :)"
+    ],
+    [
+      "customer",
+      "Thank you so much for that, I really appreciate it."
+    ],
+    [
+      "agent",
+      "Im glad. Do you need any further help?"
+    ],
+    [
+      "customer",
+      "That's it, thanks!!"
+    ],
+    [
+      "agent",
+      "Have a great day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you",
+      "turn_count": 1,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        34
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you have to help me, my husband just told me something that freaked me out!",
+      "turn_count": 2,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is it?",
+      "turn_count": 3,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        50
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "he says the subscription was removed from my account, but that's not right. i still want it!",
+      "turn_count": 4,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i will help you with this issue. we will solve it together.",
+      "turn_count": 5,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        42
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can you help me with that? my name is chloe zhang.",
+      "turn_count": 6,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks, i appreciate it!",
+      "turn_count": 7,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for chloe zhang.",
+      "turn_count": 8,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "pull-up-account",
+        [
+          "chloe zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of spouse has been recorded.",
+      "turn_count": 9,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "record-reason",
+        [
+          "spouse"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i found your account. i will now consult with the system to see if this is a valid error.",
+      "turn_count": 10,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        61
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 11,
+      "targets": [
+        "status_service_removed",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it seems that there is nothing wrong with your account. your husband may have just misheard or misread something. everything looks good on my end.",
+      "turn_count": 12,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        35
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "whew!",
+      "turn_count": 13,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you wont have any extra charges or anything.",
+      "turn_count": 14,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        11
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "man/lady, you have made my day :)",
+      "turn_count": 15,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you so much for that, i really appreciate it.",
+      "turn_count": 16,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "im glad. do you need any further help?",
+      "turn_count": 17,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        33
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's it, thanks!!",
+      "turn_count": 18,
+      "targets": [
+        "status_service_removed",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great day.",
+      "turn_count": 19,
+      "targets": [
+        "status_service_removed",
+        "retrieve_utterance",
+        null,
+        [],
+        66
+      ]
+    }
+  ]
+}

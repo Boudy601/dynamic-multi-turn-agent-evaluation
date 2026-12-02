@@ -1,0 +1,473 @@
+{
+  "convo_id": 10591,
+  "scenario": {
+    "personal": {
+      "customer_name": "joyce wu",
+      "member_level": "silver"
+    },
+    "order": {
+      "street_address": "9457 2nd ave",
+      "full_address": "9457 2nd ave  la fayette, mi 9403",
+      "city": "la fayette",
+      "num_products": "1",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'boots', 'amount': 84, 'image_url': 'images/michael_kors-boots.jpeg'}]",
+      "state": "mi",
+      "zip_code": "9403"
+    },
+    "product": {
+      "names": [
+        "michael_kors boots"
+      ],
+      "amounts": [
+        84
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "status_service_added"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, how may I help you today?"
+    ],
+    [
+      "customer",
+      "Hi, my name is Joyce and I want to check the status of my account"
+    ],
+    [
+      "agent",
+      "Hello Joyce, my name is Peter and I'd be happy to help you with that today"
+    ],
+    [
+      "agent",
+      "what would you like to know about your account?"
+    ],
+    [
+      "customer",
+      "So it seems an extra service was added without my knowledge? I just got an email about it."
+    ],
+    [
+      "customer",
+      "I never asked for this, I bet I accidentally clicked on one of those ads"
+    ],
+    [
+      "agent",
+      "OK, we can take care of this for you"
+    ],
+    [
+      "agent",
+      "Can I get your last name to pull up your account?"
+    ],
+    [
+      "customer",
+      "Wu"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joyce Wu."
+    ],
+    [
+      "agent",
+      "Ok, and you mentioned you heard about this through an email notification"
+    ],
+    [
+      "customer",
+      "Yea"
+    ],
+    [
+      "action",
+      "A reason of email has been recorded."
+    ],
+    [
+      "agent",
+      "Ok, and let's see what the system has to say"
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "Ok, this does seem to be an issue"
+    ],
+    [
+      "action",
+      "Account has been updated with remove service."
+    ],
+    [
+      "agent",
+      "I've gone ahead and removed that extra service from your account."
+    ],
+    [
+      "customer",
+      "Great, thank you! I shop at AcmeBrands quite often but the extra subscription service isn't really needed"
+    ],
+    [
+      "customer",
+      "I got charged $40 for it, can I get a refund?"
+    ],
+    [
+      "agent",
+      "Certainly, let's process that refund too"
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $40."
+    ],
+    [
+      "customer",
+      "Great!"
+    ],
+    [
+      "agent",
+      "Sorry for the inconvenience. Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "No, that's all"
+    ],
+    [
+      "agent",
+      "Great, have a nice day then Joyce!"
+    ],
+    [
+      "customer",
+      "You too"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, my name is joyce and i want to check the status of my account",
+      "turn_count": 2,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hello joyce, my name is peter and i'd be happy to help you with that today",
+      "turn_count": 3,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what would you like to know about your account?",
+      "turn_count": 4,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "so it seems an extra service was added without my knowledge? i just got an email about it.",
+      "turn_count": 5,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i never asked for this, i bet i accidentally clicked on one of those ads",
+      "turn_count": 6,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, we can take care of this for you",
+      "turn_count": 7,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i get your last name to pull up your account?",
+      "turn_count": 8,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "wu",
+      "turn_count": 9,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joyce wu.",
+      "turn_count": 10,
+      "targets": [
+        "status_service_added",
+        null,
+        "pull-up-account",
+        [
+          "joyce wu"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, and you mentioned you heard about this through an email notification",
+      "turn_count": 11,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yea",
+      "turn_count": 12,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of email has been recorded.",
+      "turn_count": 13,
+      "targets": [
+        "status_service_added",
+        null,
+        "record-reason",
+        [
+          "email"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, and let's see what the system has to say",
+      "turn_count": 14,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 15,
+      "targets": [
+        "status_service_added",
+        null,
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, this does seem to be an issue",
+      "turn_count": 16,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with remove service.",
+      "turn_count": 17,
+      "targets": [
+        "status_service_added",
+        null,
+        "update-account",
+        [
+          "remove service"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i've gone ahead and removed that extra service from your account.",
+      "turn_count": 18,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great, thank you! i shop at acmebrands quite often but the extra subscription service isn't really needed",
+      "turn_count": 19,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i got charged $40 for it, can i get a refund?",
+      "turn_count": 20,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "certainly, let's process that refund too",
+      "turn_count": 21,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a refund has been made for the amount of $40.",
+      "turn_count": 22,
+      "targets": [
+        "status_service_added",
+        null,
+        "offer-refund",
+        [
+          "40"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great!",
+      "turn_count": 23,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sorry for the inconvenience. is there anything else i can help you with today?",
+      "turn_count": 24,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that's all",
+      "turn_count": 25,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, have a nice day then joyce!",
+      "turn_count": 26,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you too",
+      "turn_count": 27,
+      "targets": [
+        "status_service_added",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-02T10:08:53+00:00"
+}

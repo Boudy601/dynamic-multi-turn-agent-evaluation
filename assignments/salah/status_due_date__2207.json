@@ -1,0 +1,438 @@
+{
+  "convo_id": 2207,
+  "scenario": {
+    "personal": {
+      "account_id": "8i5nzfpeuj",
+      "customer_name": "norman bouchard",
+      "member_level": "guest",
+      "phone": "(446) 754-7083"
+    },
+    "order": {
+      "street_address": "5046 woodshore st",
+      "full_address": "5046 woodshore st  baltimore, ny 40568",
+      "city": "baltimore",
+      "order_id": "0640436917",
+      "state": "ny",
+      "zip_code": "40568"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "status_due_date"
+  },
+  "original": [
+    [
+      "agent",
+      "Thank you for choosing AcmeBrands! How can I assist you?"
+    ],
+    [
+      "customer",
+      "Hi! I have a question about the status of my subscriotion"
+    ],
+    [
+      "customer",
+      "WHat is my subscription status"
+    ],
+    [
+      "agent",
+      "Happy to help. Can I get your name so that I pull up your account, please?"
+    ],
+    [
+      "agent",
+      "I will also need your account ID and order ID to verify your identity."
+    ],
+    [
+      "customer",
+      "Name: Norman Bouchard"
+    ],
+    [
+      "customer",
+      "Account ID: 8I5NZFPEUJ"
+    ],
+    [
+      "customer",
+      "Order ID: 0640436917"
+    ],
+    [
+      "agent",
+      "Thank you."
+    ],
+    [
+      "action",
+      "Account has been pulled up for Norman Bouchard."
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Success!"
+    ],
+    [
+      "agent",
+      "What would you like to know about your subscription? If it is active, or something else?"
+    ],
+    [
+      "customer",
+      "if its active and if i owe money"
+    ],
+    [
+      "agent",
+      "Sure."
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "agent",
+      "It is active, and you owe $49 in three days."
+    ],
+    [
+      "agent",
+      "I will send you a link for signing into your account so that you can look this up in the future. You will just need to use your username for that. Do you know it?"
+    ],
+    [
+      "customer",
+      "great! thank you"
+    ],
+    [
+      "customer",
+      "that owuld be great"
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "agent",
+      "Your username is nbouchard1."
+    ],
+    [
+      "agent",
+      "Can I help you with anything else today?"
+    ],
+    [
+      "customer",
+      "no thanks"
+    ],
+    [
+      "agent",
+      "Okay, have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "thank you for choosing acmebrands! how can i assist you?",
+      "turn_count": 1,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi! i have a question about the status of my subscriotion",
+      "turn_count": 2,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "what is my subscription status",
+      "turn_count": 3,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "happy to help. can i get your name so that i pull up your account, please?",
+      "turn_count": 4,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i will also need your account id and order id to verify your identity.",
+      "turn_count": 5,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "name: norman bouchard",
+      "turn_count": 6,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: 8i5nzfpeuj",
+      "turn_count": 7,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: 0640436917",
+      "turn_count": 8,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you.",
+      "turn_count": 9,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for norman bouchard.",
+      "turn_count": 10,
+      "targets": [
+        "status_due_date",
+        null,
+        "pull-up-account",
+        [
+          "norman bouchard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 11,
+      "targets": [
+        "status_due_date",
+        null,
+        "verify-identity",
+        [
+          "norman bouchard",
+          "8i5nzfpeuj",
+          "0640436917"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "success!",
+      "turn_count": 12,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what would you like to know about your subscription? if it is active, or something else?",
+      "turn_count": 13,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "if its active and if i owe money",
+      "turn_count": 14,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure.",
+      "turn_count": 15,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 16,
+      "targets": [
+        "status_due_date",
+        null,
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it is active, and you owe $49 in three days.",
+      "turn_count": 17,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i will send you a link for signing into your account so that you can look this up in the future. you will just need to use your username for that. do you know it?",
+      "turn_count": 18,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great! thank you",
+      "turn_count": 19,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that owuld be great",
+      "turn_count": 20,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 21,
+      "targets": [
+        "status_due_date",
+        null,
+        "send-link",
+        [
+          "account login"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your username is nbouchard1.",
+      "turn_count": 22,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i help you with anything else today?",
+      "turn_count": 23,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no thanks",
+      "turn_count": 24,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, have a great day!",
+      "turn_count": 25,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T18:19:15+00:00"
+}

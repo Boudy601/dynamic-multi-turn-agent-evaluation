@@ -1,0 +1,495 @@
+{
+  "convo_id": 3445,
+  "scenario": {
+    "personal": {
+      "customer_name": "david williams",
+      "email": "dwilliams756@email.com",
+      "member_level": "guest",
+      "password": "abx24tbm",
+      "username": "dwilliams756"
+    },
+    "order": {
+      "street_address": "3099 circle drive",
+      "full_address": "3099 circle drive  monterey, ny 29584",
+      "city": "monterey",
+      "num_products": "1",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'boots', 'amount': 79, 'image_url': 'images/tommy_hilfiger-boots.jpeg'}]",
+      "state": "ny",
+      "zip_code": "29584"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger boots"
+      ],
+      "amounts": [
+        79
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_change_address"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello! Thank you for contacting us today. How can I help you?"
+    ],
+    [
+      "customer",
+      "Hello my name is David Williams"
+    ],
+    [
+      "customer",
+      "and I need to change the address on my account"
+    ],
+    [
+      "agent",
+      "Okay I can do that for you. Let me pull your account up quickly, David."
+    ],
+    [
+      "action",
+      "Account has been pulled up for David Williams."
+    ],
+    [
+      "agent",
+      "Can you provide me with the incorrect address please?"
+    ],
+    [
+      "customer",
+      "Yeah I can"
+    ],
+    [
+      "customer",
+      " fbcc-3527"
+    ],
+    [
+      "customer",
+      "sorry"
+    ],
+    [
+      "customer",
+      "Address: 3099 Circle Drive  Monterey, NY 29584"
+    ],
+    [
+      "action",
+      "Details of 3099 Circle Drive have been entered."
+    ],
+    [
+      "action",
+      "A reason of 3099 Circle Drive has been recorded."
+    ],
+    [
+      "customer",
+      "and the correct address is"
+    ],
+    [
+      "customer",
+      "3095 Circle Drive  Monterey, NY 29584"
+    ],
+    [
+      "agent",
+      "I'll just need to verify your identity quickly. Can I get your zip code, phone number, and PIN number?"
+    ],
+    [
+      "customer",
+      "zip code: 29584"
+    ],
+    [
+      "customer",
+      "Password: abx24Tbm"
+    ],
+    [
+      "customer",
+      "and no phone number"
+    ],
+    [
+      "agent",
+      "How about username?"
+    ],
+    [
+      "customer",
+      "Username: dwilliams756"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Perfect. All verified. Let me make that address change quickly."
+    ],
+    [
+      "action",
+      "Account has been updated with 3095 Circle Drive."
+    ],
+    [
+      "agent",
+      "Alright I have updated that all into your account."
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "ok thanks a lot"
+    ],
+    [
+      "customer",
+      "no that would be all"
+    ],
+    [
+      "agent",
+      "Thank you and have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello! thank you for contacting us today. how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        47
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello my name is david williams",
+      "turn_count": 2,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "and i need to change the address on my account",
+      "turn_count": 3,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay i can do that for you. let me pull your account up quickly, david.",
+      "turn_count": 4,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        25
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for david williams.",
+      "turn_count": 5,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "pull-up-account",
+        [
+          "david williams"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can you provide me with the incorrect address please?",
+      "turn_count": 6,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        20
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yeah i can",
+      "turn_count": 7,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": " fbcc-3527",
+      "turn_count": 8,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sorry",
+      "turn_count": 9,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "address: <street_address>  monterey, ny <zip_code>",
+      "turn_count": 10,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of <street_address> have been entered.",
+      "turn_count": 11,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "enter-details",
+        [
+          "3099 circle drive"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of <street_address> has been recorded.",
+      "turn_count": 12,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "record-reason",
+        [
+          "3099 circle drive"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "and the correct address is",
+      "turn_count": 13,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "3095 circle drive  monterey, ny <zip_code>",
+      "turn_count": 14,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'll just need to verify your identity quickly. can i get your zip code, phone number, and pin number?",
+      "turn_count": 15,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        21
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "zip code: <zip_code>",
+      "turn_count": 16,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "password: abx24tbm",
+      "turn_count": 17,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "and no phone number",
+      "turn_count": 18,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how about username?",
+      "turn_count": 19,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        69
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "username: <username>",
+      "turn_count": 20,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 21,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "verify-identity",
+        [
+          "29584",
+          "dwilliams756",
+          "abx24tbm"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "perfect. all verified. let me make that address change quickly.",
+      "turn_count": 22,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        56
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with 3095 circle drive.",
+      "turn_count": 23,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "update-account",
+        [
+          "3095 circle drive"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright i have updated that all into your account.",
+      "turn_count": 24,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        80
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with today?",
+      "turn_count": 25,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        3
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok thanks a lot",
+      "turn_count": 26,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that would be all",
+      "turn_count": 27,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you and have a great day!",
+      "turn_count": 28,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        72
+      ]
+    }
+  ]
+}

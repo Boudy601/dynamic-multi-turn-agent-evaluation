@@ -1,0 +1,454 @@
+{
+  "convo_id": 1383,
+  "scenario": {
+    "personal": {
+      "account_id": "beluvsvorx",
+      "customer_name": "crystal minh",
+      "member_level": "guest",
+      "phone": "(151) 056-1754"
+    },
+    "order": {
+      "street_address": "0168 lexington ave",
+      "full_address": "0168 lexington ave  brighton, ca 35071",
+      "city": "brighton",
+      "order_id": "4068474878",
+      "state": "ca",
+      "zip_code": "35071"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "status_questions"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, thanks for contacting AcmeBrands, how can I help you?"
+    ],
+    [
+      "customer",
+      "Hello, I need to check and see if my subscription is active. Can you see if my payment went through?"
+    ],
+    [
+      "agent",
+      "Sure, I can help you with that. Can I get your full name please?"
+    ],
+    [
+      "customer",
+      "Crystal Minh"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Crystal Minh."
+    ],
+    [
+      "agent",
+      "Thanks, give me one second here to pull this up."
+    ],
+    [
+      "customer",
+      "Sure."
+    ],
+    [
+      "agent",
+      "Can I get your Account ID and Order ID as well please?"
+    ],
+    [
+      "customer",
+      "Account ID: BELUVSVORX"
+    ],
+    [
+      "customer",
+      "Order ID: 4068474878"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Thanks."
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "agent",
+      "It looks like your subscription is still active, but there is an amount due of $14 which is due tomorrow."
+    ],
+    [
+      "customer",
+      "Can you charge my payment method on file for that amount now?"
+    ],
+    [
+      "agent",
+      "Sure thing. First though, I'm going to send you a link so you can check on your status in the future."
+    ],
+    [
+      "customer",
+      "That's great. Thank you!"
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "agent",
+      "So the link I'm sending is to login to your account. Do you know your username?"
+    ],
+    [
+      "agent",
+      "Are you still there?"
+    ],
+    [
+      "agent",
+      "Your username in case you don't have it on hand is: cminh1"
+    ],
+    [
+      "agent",
+      "Now, I'll go ahead and process that $14 payment using your payment method on file."
+    ],
+    [
+      "action",
+      "Entering payment detail for $14."
+    ],
+    [
+      "agent",
+      "All set! Your $14 payment has been processed, so your subscription is completely up to date. Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "No, that was everything. Thank you so much for your help!"
+    ],
+    [
+      "agent",
+      "You're very welcome! Thank you for contacting AcmeBrands, and have a great rest of your day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, thanks for contacting acmebrands, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello, i need to check and see if my subscription is active. can you see if my payment went through?",
+      "turn_count": 2,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, i can help you with that. can i get your full name please?",
+      "turn_count": 3,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "crystal minh",
+      "turn_count": 4,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for crystal minh.",
+      "turn_count": 5,
+      "targets": [
+        "status_questions",
+        null,
+        "pull-up-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks, give me one second here to pull this up.",
+      "turn_count": 6,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure.",
+      "turn_count": 7,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i get your account id and order id as well please?",
+      "turn_count": 8,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: beluvsvorx",
+      "turn_count": 9,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: 4068474878",
+      "turn_count": 10,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 11,
+      "targets": [
+        "status_questions",
+        null,
+        "verify-identity",
+        [
+          "crystal minh",
+          "beluvsvorx",
+          "4068474878"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks.",
+      "turn_count": 12,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 13,
+      "targets": [
+        "status_questions",
+        null,
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it looks like your subscription is still active, but there is an amount due of $14 which is due tomorrow.",
+      "turn_count": 14,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can you charge my payment method on file for that amount now?",
+      "turn_count": 15,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure thing. first though, i'm going to send you a link so you can check on your status in the future.",
+      "turn_count": 16,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's great. thank you!",
+      "turn_count": 17,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 18,
+      "targets": [
+        "status_questions",
+        null,
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "so the link i'm sending is to login to your account. do you know your username?",
+      "turn_count": 19,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "are you still there?",
+      "turn_count": 20,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your username in case you don't have it on hand is: cminh1",
+      "turn_count": 21,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "now, i'll go ahead and process that $14 payment using your payment method on file.",
+      "turn_count": 22,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "entering payment detail for $14.",
+      "turn_count": 23,
+      "targets": [
+        "status_questions",
+        null,
+        "enter-detail",
+        [
+          "$14"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "all set! your $14 payment has been processed, so your subscription is completely up to date. is there anything else i can help you with today?",
+      "turn_count": 24,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that was everything. thank you so much for your help!",
+      "turn_count": 25,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're very welcome! thank you for contacting acmebrands, and have a great rest of your day.",
+      "turn_count": 26,
+      "targets": [
+        "status_questions",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T21:32:34+00:00"
+}

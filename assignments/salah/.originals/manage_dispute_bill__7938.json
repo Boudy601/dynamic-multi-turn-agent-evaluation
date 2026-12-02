@@ -1,0 +1,381 @@
+{
+  "convo_id": 7938,
+  "scenario": {
+    "personal": {
+      "account_id": "xaswjsgx7m",
+      "customer_name": "chloe zhang",
+      "member_level": "silver",
+      "phone": "(023) 300-7493"
+    },
+    "order": {
+      "street_address": "0461 2nd ave",
+      "full_address": "0461 2nd ave  raleigh, mi 56158",
+      "city": "raleigh",
+      "num_products": "1",
+      "order_id": "9640279593",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'boots', 'amount': 59, 'image_url': 'images/tommy_hilfiger-boots.jpeg'}]",
+      "state": "mi",
+      "zip_code": "56158"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger boots"
+      ],
+      "amounts": [
+        59
+      ]
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "manage_dispute_bill"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello how cnai help you today?"
+    ],
+    [
+      "customer",
+      "I got charged twice for my subscription"
+    ],
+    [
+      "agent",
+      "im sorry!"
+    ],
+    [
+      "agent",
+      "what is your name please?"
+    ],
+    [
+      "agent",
+      "also please provide your account id and order id"
+    ],
+    [
+      "customer",
+      "Chloe Zhang"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Chloe Zhang."
+    ],
+    [
+      "customer",
+      "XASWJSGX7M 9640279593"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "What is your membership level?"
+    ],
+    [
+      "customer",
+      "silver"
+    ],
+    [
+      "action",
+      "Membership level of Silver has been noted."
+    ],
+    [
+      "agent",
+      "What is the amount that is incorrect?"
+    ],
+    [
+      "customer",
+      "40$"
+    ],
+    [
+      "agent",
+      "Silver members get a refund for up to 10$ no matter what. ANything larger, i will need ot check in my system"
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "Looks like there was a valid error"
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $40."
+    ],
+    [
+      "agent",
+      "DO you need anything else?"
+    ],
+    [
+      "customer",
+      "no that was all"
+    ],
+    [
+      "agent",
+      "have a good day"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello how cnai help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        76
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i got charged twice for my subscription",
+      "turn_count": 2,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "im sorry!",
+      "turn_count": 3,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your name please?",
+      "turn_count": 4,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        86
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "also please provide your account id and order id",
+      "turn_count": 5,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        69
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "chloe zhang",
+      "turn_count": 6,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for chloe zhang.",
+      "turn_count": 7,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "pull-up-account",
+        [
+          "chloe zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<account_id> <order_id>",
+      "turn_count": 8,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 9,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "verify-identity",
+        [
+          "chloe zhang",
+          "xaswjsgx7m",
+          "9640279593"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your membership level?",
+      "turn_count": 10,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        92
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "silver",
+      "turn_count": 11,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of silver has been noted.",
+      "turn_count": 12,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "membership",
+        [
+          "silver"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is the amount that is incorrect?",
+      "turn_count": 13,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        80
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "40$",
+      "turn_count": 14,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "silver members get a refund for up to 10$ no matter what. anything larger, i will need ot check in my system",
+      "turn_count": 15,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        43
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 16,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "looks like there was a valid error",
+      "turn_count": 17,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        39
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a refund has been made for the amount of $40.",
+      "turn_count": 18,
+      "targets": [
+        "manage_dispute_bill",
+        "take_action",
+        "offer-refund",
+        [
+          "40"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you need anything else?",
+      "turn_count": 19,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        81
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that was all",
+      "turn_count": 20,
+      "targets": [
+        "manage_dispute_bill",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a good day",
+      "turn_count": 21,
+      "targets": [
+        "manage_dispute_bill",
+        "retrieve_utterance",
+        null,
+        [],
+        11
+      ]
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "convo_id": 4287,
+  "scenario": {
+    "personal": {
+      "account_id": "5pdchqfzqq",
+      "customer_name": "david williams",
+      "member_level": "guest",
+      "phone": "(760) 339-3624"
+    },
+    "order": {
+      "street_address": "4354 circle drive",
+      "full_address": "4354 circle drive  monterey, mi 85314",
+      "city": "monterey",
+      "num_products": "2",
+      "order_id": "7553766948",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'jeans', 'amount': 94, 'image_url': 'images/calvin_klein-jeans.jpeg'}, {'brand': 'calvin_klein', 'product_type': 'jacket', 'amount': 89, 'image_url': 'images/calvin_klein-jacket.jpeg'}]",
+      "shipping_status": "out for delivery",
+      "state": "mi",
+      "zip_code": "85314"
+    },
+    "product": {
+      "names": [
+        "calvin_klein jeans",
+        "calvin_klein jacket"
+      ],
+      "amounts": [
+        94,
+        89
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "manage_cancel"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I help you today?"
+    ],
+    [
+      "customer",
+      "Hi there, so I ordered something and my wife decided they didn't want it. Would we be able to remove that from the order?"
+    ],
+    [
+      "agent",
+      "Let me see if I can help you with that. Can I have your full name?"
+    ],
+    [
+      "customer",
+      "Sure thing it's David Williams"
+    ],
+    [
+      "action",
+      "Account has been pulled up for David Williams."
+    ],
+    [
+      "agent",
+      "And you're looking to remove an item from an existing order correct?"
+    ],
+    [
+      "customer",
+      "Yes please"
+    ],
+    [
+      "agent",
+      "Great, to look up your order and verify your identity, could I have your Account ID and Order ID?"
+    ],
+    [
+      "customer",
+      "Sure, my Account ID is 5PDCHQFZQQ and the order ID is 7553766948."
+    ],
+    [
+      "action",
+      "Identity has been verified for David Williams."
+    ],
+    [
+      "agent",
+      "Thanks! Can I have the shipping status of your order?"
+    ],
+    [
+      "customer",
+      "Hmm let me grab it for you. Says it's out for delivery."
+    ],
+    [
+      "action",
+      "Shipping status of out for delivery has been noted."
+    ],
+    [
+      "agent",
+      "Well if that's the case, can I have your membership status?"
+    ],
+    [
+      "customer",
+      "I don't think I have one as I checked out via Guest. Oh bother this might be harder than I originally thought, I was hoping to get this message out before it even left your building."
+    ],
+    [
+      "agent",
+      "Sorry about that! Since you checked out as a Guest and the item is already out for delivery, you'll need to wait until the item arrives and then call back to customer support to start the return process."
+    ],
+    [
+      "customer",
+      "That's alright. I figured as much once I saw it was out for delivery. This'll teach me to never purchase something without making an account."
+    ],
+    [
+      "agent",
+      "Is there anything else I can do for you today?"
+    ],
+    [
+      "customer",
+      "I think that's it. Guess I'll just call back once it gets here. Thank you though!"
+    ],
+    [
+      "agent",
+      "Well then have a nice day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi there, so i ordered something and my wife decided they didn't want it. would we be able to remove that from the order?",
+      "turn_count": 2,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "let me see if i can help you with that. can i have your full name?",
+      "turn_count": 3,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure thing it's david williams",
+      "turn_count": 4,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for david williams.",
+      "turn_count": 5,
+      "targets": [
+        "manage_cancel",
+        null,
+        "pull-up-account",
+        [
+          "david williams"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and you're looking to remove an item from an existing order correct?",
+      "turn_count": 6,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes please",
+      "turn_count": 7,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, to look up your order and verify your identity, could i have your account id and order id?",
+      "turn_count": 8,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure, my account id is 5pdchqfzqq and the order id is 7553766948.",
+      "turn_count": 9,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity has been verified for david williams.",
+      "turn_count": 10,
+      "targets": [
+        "manage_cancel",
+        null,
+        "verify-identity",
+        [
+          "david williams",
+          "5pdchqfzqq",
+          "7553766948"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks! can i have the shipping status of your order?",
+      "turn_count": 11,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hmm let me grab it for you. says it's out for delivery.",
+      "turn_count": 12,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "shipping status of out for delivery has been noted.",
+      "turn_count": 13,
+      "targets": [
+        "manage_cancel",
+        null,
+        "shipping-status",
+        [
+          "out for delivery"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "well if that's the case, can i have your membership status?",
+      "turn_count": 14,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i don't think i have one as i checked out via guest. oh bother this might be harder than i originally thought, i was hoping to get this message out before it even left your building.",
+      "turn_count": 15,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sorry about that! since you checked out as a guest and the item is already out for delivery, you'll need to wait until the item arrives and then call back to customer support to start the return process.",
+      "turn_count": 16,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's alright. i figured as much once i saw it was out for delivery. this'll teach me to never purchase something without making an account.",
+      "turn_count": 17,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can do for you today?",
+      "turn_count": 18,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i think that's it. guess i'll just call back once it gets here. thank you though!",
+      "turn_count": 19,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "well then have a nice day!",
+      "turn_count": 20,
+      "targets": [
+        "manage_cancel",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T17:12:50+00:00"
+}

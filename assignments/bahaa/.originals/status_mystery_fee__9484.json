@@ -1,0 +1,430 @@
+{
+  "convo_id": 9484,
+  "scenario": {
+    "personal": {
+      "account_id": "ftpnwlbszv",
+      "customer_name": "sanya afzal",
+      "member_level": "gold",
+      "phone": "(146) 184-1528"
+    },
+    "order": {
+      "street_address": "5139 brushwick dr",
+      "full_address": "5139 brushwick dr  baltimore, mi 21145",
+      "city": "baltimore",
+      "num_products": "1",
+      "order_id": "7935838076",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'jeans', 'amount': 74, 'image_url': 'images/calvin_klein-jeans.jpeg'}]",
+      "shipping_status": "in transit",
+      "state": "mi",
+      "zip_code": "21145"
+    },
+    "product": {
+      "names": [
+        "calvin_klein jeans"
+      ],
+      "amounts": [
+        74
+      ]
+    },
+    "flow": "order_issue",
+    "subflow": "status_mystery_fee"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello! Thank you for shopping with AcmeBrands. How may I assist you?"
+    ],
+    [
+      "customer",
+      "Hi...I just bought a pair of calvin klein jeans because I thought the shipping would be free but it seems that a fee has been added and I would like to know why if possible"
+    ],
+    [
+      "agent",
+      "I'm so sorry for the inconvenience!"
+    ],
+    [
+      "agent",
+      "I'll be glad to help you with that. May I get your full name, please?"
+    ],
+    [
+      "customer",
+      "Sanya Afzal"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Sanya Afzal."
+    ],
+    [
+      "agent",
+      "To continue assisting you, may I please get your Account ID and Order ID?"
+    ],
+    [
+      "customer",
+      "account id is FTPNWLBSZV and the order id is 7935838076"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Thank you, Sanya. Let me check the system for you to see what the nature is of this fee that you noticed."
+    ],
+    [
+      "action",
+      "Querying the system for an answer ..."
+    ],
+    [
+      "agent",
+      "I do apologize, it does look like an extra fee was assessed. May I ask for your membership level, please?"
+    ],
+    [
+      "customer",
+      "it is gold"
+    ],
+    [
+      "action",
+      "Membership level of Gold has been noted."
+    ],
+    [
+      "agent",
+      "Thank you, Sanya. Good news! As a Gold member, I'm able to refund the fee for you. Would you please let me know the amount that was charged in error?"
+    ],
+    [
+      "customer",
+      "i can't seem to find the amount....I misplace the paper I wrote it on...can you look it up for me?"
+    ],
+    [
+      "customer",
+      "So sorry about that"
+    ],
+    [
+      "agent",
+      "What is the shipping status on your order? It may be \"Order Received\", \"In Transit\", \"Out For Delivery\", or \"Delivered\"."
+    ],
+    [
+      "customer",
+      "it says in transit"
+    ],
+    [
+      "action",
+      "Order has been updated with Waive Fee."
+    ],
+    [
+      "agent",
+      "Thank you! I have updated your order to have the erroneous shipping fee waived."
+    ],
+    [
+      "agent",
+      "Is there anything more I may help you with today?"
+    ],
+    [
+      "customer",
+      "Thank you so much!"
+    ],
+    [
+      "agent",
+      "Thank you so much for contacting AcmeBrands customer service. Goodbye!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello! thank you for shopping with acmebrands. how may i assist you?",
+      "turn_count": 1,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        71
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi...i just bought a pair of calvin klein jeans because i thought the shipping would be free but it seems that a fee has been added and i would like to know why if possible",
+      "turn_count": 2,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'm so sorry for the inconvenience!",
+      "turn_count": 3,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'll be glad to help you with that. may i get your full name, please?",
+      "turn_count": 4,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        96
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sanya afzal",
+      "turn_count": 5,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for sanya afzal.",
+      "turn_count": 6,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "pull-up-account",
+        [
+          "sanya afzal"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "to continue assisting you, may i please get your account id and order id?",
+      "turn_count": 7,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        48
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id is <account_id> and the order id is <order_id>",
+      "turn_count": 8,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 9,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "verify-identity",
+        [
+          "sanya afzal",
+          "ftpnwlbszv",
+          "7935838076"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, sanya. let me check the system for you to see what the nature is of this fee that you noticed.",
+      "turn_count": 10,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        71
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for an answer ...",
+      "turn_count": 11,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "ask-the-oracle",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i do apologize, it does look like an extra fee was assessed. may i ask for your membership level, please?",
+      "turn_count": 12,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        45
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it is gold",
+      "turn_count": 13,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of gold has been noted.",
+      "turn_count": 14,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "membership",
+        [
+          "gold"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, sanya. good news! as a gold member, i'm able to refund the fee for you. would you please let me know the amount that was charged in error?",
+      "turn_count": 15,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        49
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i can't seem to find the amount....i misplace the paper i wrote it on...can you look it up for me?",
+      "turn_count": 16,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "so sorry about that",
+      "turn_count": 17,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is the shipping status on your order? it may be \"order received\", \"in transit\", \"out for delivery\", or \"delivered\".",
+      "turn_count": 18,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        88
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it says in transit",
+      "turn_count": 19,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with waive fee.",
+      "turn_count": 20,
+      "targets": [
+        "status_mystery_fee",
+        "take_action",
+        "update-order",
+        [
+          "waive fee"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you! i have updated your order to have the erroneous shipping fee waived.",
+      "turn_count": 21,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        89
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything more i may help you with today?",
+      "turn_count": 22,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        47
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you so much!",
+      "turn_count": 23,
+      "targets": [
+        "status_mystery_fee",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you so much for contacting acmebrands customer service. goodbye!",
+      "turn_count": 24,
+      "targets": [
+        "status_mystery_fee",
+        "retrieve_utterance",
+        null,
+        [],
+        68
+      ]
+    }
+  ]
+}

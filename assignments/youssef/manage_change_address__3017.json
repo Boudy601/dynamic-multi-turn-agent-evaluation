@@ -1,0 +1,542 @@
+{
+  "convo_id": 3017,
+  "scenario": {
+    "personal": {
+      "customer_name": "norman bouchard",
+      "email": "normanbouchard957@email.com",
+      "member_level": "bronze",
+      "phone": "(679) 905-7272",
+      "pin_number": "764954",
+      "username": "normanbouchard957"
+    },
+    "order": {
+      "street_address": "6745 lincoln ave",
+      "full_address": "6745 lincoln ave  la fayette, wa 70652",
+      "city": "la fayette",
+      "num_products": "1",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'jeans', 'amount': 59, 'image_url': 'images/calvin_klein-jeans.jpeg'}]",
+      "state": "wa",
+      "zip_code": "70652"
+    },
+    "product": {
+      "names": [
+        "calvin_klein jeans"
+      ],
+      "amounts": [
+        59
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_change_address"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello! How may I help you?"
+    ],
+    [
+      "customer",
+      "Hi so sorry to have to trouble you guys with this, my cat stepped on my keyboard as I was saving my address into the account and now the number is wrong"
+    ],
+    [
+      "agent",
+      "Oh no! I have been there plenty with my cat.  I'll get your address updated for you!"
+    ],
+    [
+      "customer",
+      "Thanks! He must be a coder or something because now I'm not seeing an edit button on there @_@"
+    ],
+    [
+      "customer",
+      "I name is Norman Bouchard and my actual address is 6745 Lincoln Ave  La Fayette, WA 70652"
+    ],
+    [
+      "agent",
+      "Cats are just THAT smart! I'm a crazy cat lady myself. I know."
+    ],
+    [
+      "agent",
+      "Thank you for your information."
+    ],
+    [
+      "customer",
+      "Maybe we"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Norman Bouchard."
+    ],
+    [
+      "customer",
+      "*we'll have to start making them pay rent"
+    ],
+    [
+      "agent",
+      "We should!"
+    ],
+    [
+      "action",
+      "A reason of 6745 Lincoln Ave has been recorded."
+    ],
+    [
+      "agent",
+      "I will need to verify your identity."
+    ],
+    [
+      "customer",
+      "Of course"
+    ],
+    [
+      "agent",
+      "Please provide 3 of the follow. Zip, telephone, pin, username, password, email address, or order ID"
+    ],
+    [
+      "customer",
+      "Alrighty let's start with pin 764954"
+    ],
+    [
+      "customer",
+      "Email is normanbouchard957@email.com"
+    ],
+    [
+      "customer",
+      "Andddddd last but not least! Username is normanbouchard957"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "Anndddd you're verified!"
+    ],
+    [
+      "customer",
+      "Awesome!"
+    ],
+    [
+      "agent",
+      "You would like for your address to be fixed to 6745 Lincoln Ave?"
+    ],
+    [
+      "customer",
+      "I always knew I'd be good at something"
+    ],
+    [
+      "customer",
+      "Yessss"
+    ],
+    [
+      "action",
+      "Account has been updated with 6745 Lincoln Ave."
+    ],
+    [
+      "agent",
+      "Updated!"
+    ],
+    [
+      "agent",
+      "No cats here to step on the keyboard!"
+    ],
+    [
+      "customer",
+      "Wootwoot!"
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "I think you got everything, thanks for being so awesome!"
+    ],
+    [
+      "agent",
+      "I hope you have a great day! Stay safe!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello! how may i help you?",
+      "turn_count": 1,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        77
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi so sorry to have to trouble you guys with this, my cat stepped on my keyboard as i was saving my address into the account and now the number is wrong",
+      "turn_count": 2,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "oh no! i have been there plenty with my cat.  i'll get your address updated for you!",
+      "turn_count": 3,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        2
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks! he must be a coder or something because now i'm not seeing an edit button on there @_@",
+      "turn_count": 4,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i name is norman bouchard and my actual address is <street_address>  la fayette, wa <zip_code>",
+      "turn_count": 5,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "cats are just that smart! i'm a crazy cat lady myself. i know.",
+      "turn_count": 6,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        47
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for your information.",
+      "turn_count": 7,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        32
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "maybe we",
+      "turn_count": 8,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for norman bouchard.",
+      "turn_count": 9,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "pull-up-account",
+        [
+          "norman bouchard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "*we'll have to start making them pay rent",
+      "turn_count": 10,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "we should!",
+      "turn_count": 11,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        0
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of <street_address> has been recorded.",
+      "turn_count": 12,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "record-reason",
+        [
+          "6745 lincoln ave"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i will need to verify your identity.",
+      "turn_count": 13,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        44
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "of course",
+      "turn_count": 14,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "please provide 3 of the follow. zip, telephone, pin, username, password, email address, or order id",
+      "turn_count": 15,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        56
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "alrighty let's start with pin <pin_number>",
+      "turn_count": 16,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "email is <email>",
+      "turn_count": 17,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "andddddd last but not least! username is <username>",
+      "turn_count": 18,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 19,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "verify-identity",
+        [
+          "764954",
+          "normanbouchard957@email.com",
+          "normanbouchard957"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "anndddd you're verified!",
+      "turn_count": 20,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        19
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "awesome!",
+      "turn_count": 21,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you would like for your address to be fixed to <street_address>?",
+      "turn_count": 22,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        52
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i always knew i'd be good at something",
+      "turn_count": 23,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yessss",
+      "turn_count": 24,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with <street_address>.",
+      "turn_count": 25,
+      "targets": [
+        "manage_change_address",
+        "take_action",
+        "update-account",
+        [
+          "6745 lincoln ave"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "updated!",
+      "turn_count": 26,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        29
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no cats here to step on the keyboard!",
+      "turn_count": 27,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        7
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "wootwoot!",
+      "turn_count": 28,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with?",
+      "turn_count": 29,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        82
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i think you got everything, thanks for being so awesome!",
+      "turn_count": 30,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i hope you have a great day! stay safe!",
+      "turn_count": 31,
+      "targets": [
+        "manage_change_address",
+        "retrieve_utterance",
+        null,
+        [],
+        34
+      ]
+    }
+  ]
+}

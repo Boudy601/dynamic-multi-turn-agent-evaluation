@@ -1,0 +1,373 @@
+{
+  "convo_id": 6728,
+  "scenario": {
+    "personal": {
+      "account_id": "atryissxie",
+      "customer_name": "chloe zhang",
+      "member_level": "gold",
+      "phone": "(191) 015-3014"
+    },
+    "order": {
+      "street_address": "4063 2nd ave",
+      "full_address": "4063 2nd ave  san lima, wa 91186",
+      "city": "san lima",
+      "order_id": "6648244832",
+      "state": "wa",
+      "zip_code": "91186"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "status_due_date"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, thank you for contacting AcmeCorp, how may I help you today?"
+    ],
+    [
+      "customer",
+      "Hi I'd like to find out about the status of my subscription please"
+    ],
+    [
+      "agent",
+      "Ok I can help you with this. Do you want to make sure your subscription is still active?"
+    ],
+    [
+      "customer",
+      "Yes exactly, I want to keep it"
+    ],
+    [
+      "agent",
+      "May I get your full name and account id please?"
+    ],
+    [
+      "customer",
+      "My name is Chloe Zhang"
+    ],
+    [
+      "customer",
+      "My ID is ATRYISSXIE"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Chloe Zhang."
+    ],
+    [
+      "agent",
+      "Thanks Chloe, may I have your order id please?"
+    ],
+    [
+      "customer",
+      "Sure it's 6648244832"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "action",
+      "Details of 49 have been entered."
+    ],
+    [
+      "agent",
+      "I am showing that your subscription is not active and needs a $49 payment."
+    ],
+    [
+      "agent",
+      "Would you like to pay with card on file?"
+    ],
+    [
+      "customer",
+      "Yeah, go ahead and do that"
+    ],
+    [
+      "agent",
+      "I am also going to send you a link so you are able to look this up anytime in the future. You just need your username to login in."
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "agent",
+      "Do you need help with anything else today?"
+    ],
+    [
+      "customer",
+      "That was it, thanks"
+    ],
+    [
+      "agent",
+      "Your welcome. Thank you for contacting AcmeCorp, please be safe and stay well."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, thank you for contacting acmecorp, how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        35
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi i'd like to find out about the status of my subscription please",
+      "turn_count": 2,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok i can help you with this. do you want to make sure your subscription is still active?",
+      "turn_count": 3,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        43
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes exactly, i want to keep it",
+      "turn_count": 4,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i get your full name and account id please?",
+      "turn_count": 5,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        58
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my name is chloe zhang",
+      "turn_count": 6,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my id is <account_id>",
+      "turn_count": 7,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for chloe zhang.",
+      "turn_count": 8,
+      "targets": [
+        "status_due_date",
+        "take_action",
+        "pull-up-account",
+        [
+          "chloe zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks chloe, may i have your order id please?",
+      "turn_count": 9,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        95
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure it's <order_id>",
+      "turn_count": 10,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 11,
+      "targets": [
+        "status_due_date",
+        "take_action",
+        "verify-identity",
+        [
+          "chloe zhang",
+          "atryissxie",
+          "6648244832"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 12,
+      "targets": [
+        "status_due_date",
+        "take_action",
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of 49 have been entered.",
+      "turn_count": 13,
+      "targets": [
+        "status_due_date",
+        "take_action",
+        "enter-details",
+        [
+          "49"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i am showing that your subscription is not active and needs a $49 payment.",
+      "turn_count": 14,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        18
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "would you like to pay with card on file?",
+      "turn_count": 15,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        69
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yeah, go ahead and do that",
+      "turn_count": 16,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i am also going to send you a link so you are able to look this up anytime in the future. you just need your username to login in.",
+      "turn_count": 17,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 18,
+      "targets": [
+        "status_due_date",
+        "take_action",
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you need help with anything else today?",
+      "turn_count": 19,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        89
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that was it, thanks",
+      "turn_count": 20,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your welcome. thank you for contacting acmecorp, please be safe and stay well.",
+      "turn_count": 21,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        74
+      ]
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "convo_id": 941,
+  "scenario": {
+    "personal": {
+      "account_id": "ngpqb70yir",
+      "customer_name": "sanya afzal",
+      "member_level": "gold",
+      "phone": "(710) 055-8405"
+    },
+    "order": {
+      "street_address": "6368 lexington ave",
+      "full_address": "6368 lexington ave  la fayette, tx 88216",
+      "city": "la fayette",
+      "order_id": "9884923656",
+      "state": "tx",
+      "zip_code": "88216"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "status_questions"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I help you?"
+    ],
+    [
+      "customer",
+      "Hey there. Well, I signed up for one of the premium subscriptions but I'm not too sure. What is the status of my current subscription?"
+    ],
+    [
+      "customer",
+      "Are you there?"
+    ],
+    [
+      "agent",
+      "Can I please have your full name and account number?"
+    ],
+    [
+      "customer",
+      "yup, it's Sanya Afzal and it's NGPQB70YIR"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Sanya Afzal."
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "agent",
+      "Okay, Ms. Afzal, You're subscription is active and $49 is due today."
+    ],
+    [
+      "customer",
+      "Ok, so when was my last payment that went through?"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search membership"
+    ],
+    [
+      "customer",
+      "Ok well nevermind then, I'll just pay the fee."
+    ],
+    [
+      "agent",
+      "Okay, would you like a link to your account?"
+    ],
+    [
+      "customer",
+      "Sure that will be okay."
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "customer",
+      "thanks, have a good day"
+    ],
+    [
+      "agent",
+      "Here's a link so you can login and manage your account. Do you know your username?"
+    ],
+    [
+      "agent",
+      "Is there anything else I can assist you with?"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        89
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hey there. well, i signed up for one of the premium subscriptions but i'm not too sure. what is the status of my current subscription?",
+      "turn_count": 2,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "are you there?",
+      "turn_count": 3,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i please have your full name and account number?",
+      "turn_count": 4,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        90
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yup, it's sanya afzal and it's <account_id>",
+      "turn_count": 5,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for sanya afzal.",
+      "turn_count": 6,
+      "targets": [
+        "status_active",
+        "take_action",
+        "pull-up-account",
+        [
+          "sanya afzal"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 7,
+      "targets": [
+        "status_active",
+        "take_action",
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, ms. afzal, you're subscription is active and $49 is due today.",
+      "turn_count": 8,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        70
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok, so when was my last payment that went through?",
+      "turn_count": 9,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 10,
+      "targets": [
+        "status_active",
+        "take_action",
+        "verify-identity",
+        [
+          "sanya afzal",
+          "ngpqb70yir",
+          "9884923656"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 11,
+      "targets": [
+        "status_active",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search membership",
+      "turn_count": 12,
+      "targets": [
+        "status_active",
+        "take_action",
+        "search-membership",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok well nevermind then, i'll just pay the fee.",
+      "turn_count": 13,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, would you like a link to your account?",
+      "turn_count": 14,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        48
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure that will be okay.",
+      "turn_count": 15,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 16,
+      "targets": [
+        "status_active",
+        "take_action",
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks, have a good day",
+      "turn_count": 17,
+      "targets": [
+        "status_active",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "here's a link so you can login and manage your account. do you know your username?",
+      "turn_count": 18,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        48
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can assist you with?",
+      "turn_count": 19,
+      "targets": [
+        "status_active",
+        "retrieve_utterance",
+        null,
+        [],
+        40
+      ]
+    }
+  ]
+}

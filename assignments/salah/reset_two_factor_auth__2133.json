@@ -1,0 +1,320 @@
+{
+  "convo_id": 2133,
+  "scenario": {
+    "personal": {
+      "customer_name": "chloe zhang",
+      "member_level": "silver",
+      "phone": "(220) 293-1923",
+      "security_answer": "ahmed"
+    },
+    "order": {
+      "street_address": "5184 lexington ave",
+      "full_address": "5184 lexington ave  san lima, ca 641",
+      "city": "san lima",
+      "state": "ca",
+      "zip_code": "641"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "account_access",
+    "subflow": "reset_2fa"
+  },
+  "original": [
+    [
+      "agent",
+      "hello how can i help you"
+    ],
+    [
+      "customer",
+      "I want to check my order status please. I cannot do it online because I lost my phone."
+    ],
+    [
+      "agent",
+      "Are you trying to check on shipping? or what about your order."
+    ],
+    [
+      "customer",
+      "Actually I just need to log in, but I cannot because I lost my phone. I use two-factor authentification."
+    ],
+    [
+      "agent",
+      "Oh,  I will be happy to help you gain access of your account again."
+    ],
+    [
+      "agent",
+      "Can I get a name"
+    ],
+    [
+      "customer",
+      "Perfect"
+    ],
+    [
+      "customer",
+      "Chloe Zhang"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Chloe Zhang."
+    ],
+    [
+      "agent",
+      "Okay I pulled up your account. I will now need your email so I can send you the reset code."
+    ],
+    [
+      "customer",
+      "it is chloezhangisgreat@gmail.com"
+    ],
+    [
+      "action",
+      "Details of chloezhangisgreat@gmail.com have been entered."
+    ],
+    [
+      "agent",
+      "Okay I sent the email. Now I will send you a link about how to practice good security measures to more so help in situations like these."
+    ],
+    [
+      "action",
+      "A link will be sent."
+    ],
+    [
+      "customer",
+      "Great thanks!"
+    ],
+    [
+      "agent",
+      "Do you need anymore help?"
+    ],
+    [
+      "customer",
+      "Nope that's it, thank you."
+    ],
+    [
+      "agent",
+      "Okay have a great day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello how can i help you",
+      "turn_count": 1,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        84
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i want to check my order status please. i cannot do it online because i lost my phone.",
+      "turn_count": 2,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "are you trying to check on shipping? or what about your order.",
+      "turn_count": 3,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        53
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "actually i just need to log in, but i cannot because i lost my phone. i use two-factor authentification.",
+      "turn_count": 4,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "oh,  i will be happy to help you gain access of your account again.",
+      "turn_count": 5,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        99
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i get a name",
+      "turn_count": 6,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        27
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "perfect",
+      "turn_count": 7,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "chloe zhang",
+      "turn_count": 8,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for chloe zhang.",
+      "turn_count": 9,
+      "targets": [
+        "reset_2fa",
+        "take_action",
+        "pull-up-account",
+        [
+          "chloe zhang"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay i pulled up your account. i will now need your email so i can send you the reset code.",
+      "turn_count": 10,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        69
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it is chloezhangisgreat@gmail.com",
+      "turn_count": 11,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of chloezhangisgreat@gmail.com have been entered.",
+      "turn_count": 12,
+      "targets": [
+        "reset_2fa",
+        "take_action",
+        "enter-details",
+        [
+          "chloezhangisgreat@gmail.com"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay i sent the email. now i will send you a link about how to practice good security measures to more so help in situations like these.",
+      "turn_count": 13,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        70
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a link will be sent.",
+      "turn_count": 14,
+      "targets": [
+        "reset_2fa",
+        "take_action",
+        "send-link",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great thanks!",
+      "turn_count": 15,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you need anymore help?",
+      "turn_count": 16,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        38
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "nope that's it, thank you.",
+      "turn_count": 17,
+      "targets": [
+        "reset_2fa",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay have a great day.",
+      "turn_count": 18,
+      "targets": [
+        "reset_2fa",
+        "retrieve_utterance",
+        null,
+        [],
+        19
+      ]
+    }
+  ]
+}

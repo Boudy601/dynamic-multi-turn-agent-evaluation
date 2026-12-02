@@ -1,0 +1,511 @@
+{
+  "convo_id": 1040,
+  "scenario": {
+    "personal": {
+      "customer_name": "joseph banter",
+      "email": "jb927928@email.com",
+      "member_level": "gold",
+      "password": "bwshtxtc",
+      "pin_number": "121803",
+      "username": "jb927928"
+    },
+    "order": {
+      "street_address": "4861 primrose ave",
+      "full_address": "4861 primrose ave  la fayette, ny 60207",
+      "city": "la fayette",
+      "num_products": "1",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'shirt', 'amount': 49, 'image_url': 'images/michael_kors-shirt.jpeg'}]",
+      "state": "ny",
+      "zip_code": "60207"
+    },
+    "product": {
+      "names": [
+        "michael_kors shirt"
+      ],
+      "amounts": [
+        49
+      ]
+    },
+    "flow": "manage_account",
+    "subflow": "manage_change_address"
+  },
+  "original": [
+    [
+      "customer",
+      "hello i need help changing my address on my order"
+    ],
+    [
+      "agent",
+      "Hi thanks for contact us.  What can I help you with today?"
+    ],
+    [
+      "customer",
+      "changing my address on my account"
+    ],
+    [
+      "agent",
+      "Okay, I can help you with address changes. May I ask your full name before we begin?"
+    ],
+    [
+      "customer",
+      "Joseph Banter"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joseph Banter."
+    ],
+    [
+      "agent",
+      "Thank you, Joseph, and you wish to change the address on your account, is that correct?"
+    ],
+    [
+      "customer",
+      "yes"
+    ],
+    [
+      "agent",
+      "Excellent.  In that case, I will need the address that is currently associated with your account.  Just the street address will be fine."
+    ],
+    [
+      "customer",
+      "5861 Primrose Ave La Fayette, Ny 60207"
+    ],
+    [
+      "agent",
+      "Hmm, that street address doesn't match what is currently on your account. Could you double-check and provide your current street address?"
+    ],
+    [
+      "customer",
+      "Oh my bad, my current street address is 4861 Primrose Ave"
+    ],
+    [
+      "action",
+      "A reason of 4861 Primrose Ave has been recorded."
+    ],
+    [
+      "agent",
+      "Thank you! I also see your zip code from earlier, which is good. To verify your identity, can you also provide me with any two of the following: your telephone number, PIN, username, password, email address, or the order ID of a previous purchase?"
+    ],
+    [
+      "customer",
+      "PIN 121803"
+    ],
+    [
+      "customer",
+      "jb927928"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Thank you for verifying your identity, Joseph. Now what would you like your new street address to be?"
+    ],
+    [
+      "customer",
+      "5861 Primrose Ave"
+    ],
+    [
+      "agent",
+      "and this is your new address, is that correct?"
+    ],
+    [
+      "customer",
+      "yes"
+    ],
+    [
+      "agent",
+      "ok I'll update that for you now"
+    ],
+    [
+      "action",
+      "Account has been updated with 5861 Primrose Ave."
+    ],
+    [
+      "agent",
+      "Excellent, it looks like everything has been updated in our system"
+    ],
+    [
+      "customer",
+      "awesome thank you"
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "nope"
+    ],
+    [
+      "agent",
+      "Have an A-1 day, Mr. Banter"
+    ],
+    [
+      "customer",
+      "thanks"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "hello i need help changing my address on my order",
+      "turn_count": 1,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hi thanks for contact us.  what can i help you with today?",
+      "turn_count": 2,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "changing my address on my account",
+      "turn_count": 3,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i can help you with address changes. may i ask your full name before we begin?",
+      "turn_count": 4,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "joseph banter",
+      "turn_count": 5,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joseph banter.",
+      "turn_count": 6,
+      "targets": [
+        "manage_change_address",
+        null,
+        "pull-up-account",
+        [
+          "joseph banter"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, joseph, and you wish to change the address on your account, is that correct?",
+      "turn_count": 7,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 8,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "excellent.  in that case, i will need the address that is currently associated with your account.  just the street address will be fine.",
+      "turn_count": 9,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "5861 primrose ave la fayette, ny 60207",
+      "turn_count": 10,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hmm, that street address doesn't match what is currently on your account. could you double-check and provide your current street address?",
+      "turn_count": 11,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh my bad, my current street address is 4861 primrose ave",
+      "turn_count": 12,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of 4861 primrose ave has been recorded.",
+      "turn_count": 13,
+      "targets": [
+        "manage_change_address",
+        null,
+        "record-reason",
+        [
+          "4861 primrose ave"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you! i also see your zip code from earlier, which is good. to verify your identity, can you also provide me with any two of the following: your telephone number, pin, username, password, email address, or the order id of a previous purchase?",
+      "turn_count": 14,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "pin 121803",
+      "turn_count": 15,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "jb927928",
+      "turn_count": 16,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 17,
+      "targets": [
+        "manage_change_address",
+        null,
+        "verify-identity",
+        [
+          "60207",
+          "121803",
+          "jb927928"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for verifying your identity, joseph. now what would you like your new street address to be?",
+      "turn_count": 18,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "5861 primrose ave",
+      "turn_count": 19,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and this is your new address, is that correct?",
+      "turn_count": 20,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 21,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok i'll update that for you now",
+      "turn_count": 22,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been updated with 5861 primrose ave.",
+      "turn_count": 23,
+      "targets": [
+        "manage_change_address",
+        null,
+        "update-account",
+        [
+          "5861 primrose ave"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "excellent, it looks like everything has been updated in our system",
+      "turn_count": 24,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "awesome thank you",
+      "turn_count": 25,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with today?",
+      "turn_count": 26,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "nope",
+      "turn_count": 27,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have an a-1 day, mr. banter",
+      "turn_count": 28,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks",
+      "turn_count": 29,
+      "targets": [
+        "manage_change_address",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-02T09:59:07+00:00"
+}

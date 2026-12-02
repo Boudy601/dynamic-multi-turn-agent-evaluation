@@ -1,0 +1,437 @@
+{
+  "convo_id": 3148,
+  "scenario": {
+    "personal": {
+      "account_id": "yloxzs8lgk",
+      "customer_name": "crystal minh",
+      "member_level": "silver",
+      "phone": "(303) 232-5521"
+    },
+    "order": {
+      "street_address": "6598 lincoln ave",
+      "full_address": "6598 lincoln ave  san lima, wa 11373",
+      "city": "san lima",
+      "order_id": "5960073039",
+      "state": "wa",
+      "zip_code": "11373"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "subscription_inquiry",
+    "subflow": "status_due_date"
+  },
+  "original": [
+    [
+      "agent",
+      "Thank you for contacting Acme.  How may I help you today?"
+    ],
+    [
+      "customer",
+      "I have signed up for a premium subscription shopping service"
+    ],
+    [
+      "customer",
+      "I wanted to check the status of my subscription"
+    ],
+    [
+      "customer",
+      "I would like to keep the subscription"
+    ],
+    [
+      "agent",
+      "Okay, I can help you with that"
+    ],
+    [
+      "agent",
+      "May I ask your full name to begin with"
+    ],
+    [
+      "customer",
+      "Crystal Minh"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Crystal Minh."
+    ],
+    [
+      "agent",
+      "and so that I can check on your subscription status, can I also have your account ID and order ID"
+    ],
+    [
+      "customer",
+      "Account ID: YLOXZS8LGK"
+    ],
+    [
+      "customer",
+      "Order ID: 5960073039"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "action",
+      "Querying the system for subscription status ..."
+    ],
+    [
+      "agent",
+      "Okay, I can see your account now."
+    ],
+    [
+      "agent",
+      "It looks like the account is currently inactive.  There is a $55 membership fee that was actually due yesterday"
+    ],
+    [
+      "customer",
+      "Can i pay today and make it active?"
+    ],
+    [
+      "agent",
+      "I saw that you wanted to keep the subscription open--ah, yes, you can indeed, thank you"
+    ],
+    [
+      "customer",
+      "Thank you"
+    ],
+    [
+      "agent",
+      "I'll go ahead and charge $55 to your regular-payment method, if that's okay"
+    ],
+    [
+      "customer",
+      "Sure. Thank you"
+    ],
+    [
+      "action",
+      "Details of 55 have been entered."
+    ],
+    [
+      "agent",
+      "Okay, your account should be up to date now, and it will be active again shortly"
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "Appreciate your help. Thank you"
+    ],
+    [
+      "agent",
+      "You're welcome, have a great day, Ms Minh"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "thank you for contacting acme.  how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        92
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i have signed up for a premium subscription shopping service",
+      "turn_count": 2,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i wanted to check the status of my subscription",
+      "turn_count": 3,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would like to keep the subscription",
+      "turn_count": 4,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i can help you with that",
+      "turn_count": 5,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        91
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i ask your full name to begin with",
+      "turn_count": 6,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        44
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "crystal minh",
+      "turn_count": 7,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for crystal minh.",
+      "turn_count": 8,
+      "targets": [
+        "status_due_date",
+        "take_action",
+        "pull-up-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and so that i can check on your subscription status, can i also have your account id and order id",
+      "turn_count": 9,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        39
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: <account_id>",
+      "turn_count": 10,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 11,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 12,
+      "targets": [
+        "status_due_date",
+        "take_action",
+        "verify-identity",
+        [
+          "crystal minh",
+          "yloxzs8lgk",
+          "5960073039"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "querying the system for subscription status ...",
+      "turn_count": 13,
+      "targets": [
+        "status_due_date",
+        "take_action",
+        "subscription-status",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i can see your account now.",
+      "turn_count": 14,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        8
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it looks like the account is currently inactive.  there is a $55 membership fee that was actually due yesterday",
+      "turn_count": 15,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        77
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can i pay today and make it active?",
+      "turn_count": 16,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i saw that you wanted to keep the subscription open--ah, yes, you can indeed, thank you",
+      "turn_count": 17,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        14
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you",
+      "turn_count": 18,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'll go ahead and charge $55 to your regular-payment method, if that's okay",
+      "turn_count": 19,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        96
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure. thank you",
+      "turn_count": 20,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of 55 have been entered.",
+      "turn_count": 21,
+      "targets": [
+        "status_due_date",
+        "take_action",
+        "enter-details",
+        [
+          "55"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, your account should be up to date now, and it will be active again shortly",
+      "turn_count": 22,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        75
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with today?",
+      "turn_count": 23,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        15
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "appreciate your help. thank you",
+      "turn_count": 24,
+      "targets": [
+        "status_due_date",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome, have a great day, ms minh",
+      "turn_count": 25,
+      "targets": [
+        "status_due_date",
+        "retrieve_utterance",
+        null,
+        [],
+        41
+      ]
+    }
+  ]
+}

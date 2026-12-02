@@ -1,0 +1,563 @@
+{
+  "convo_id": 3466,
+  "scenario": {
+    "personal": {
+      "customer_name": "joyce wu",
+      "member_level": "gold",
+      "phone": "(199) 931-7494"
+    },
+    "order": {
+      "street_address": "6336 1st ave",
+      "full_address": "6336 1st ave  monterey, wa 88508",
+      "city": "monterey",
+      "num_products": "1",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'boots', 'amount': 69, 'image_url': 'images/michael_kors-boots.jpeg'}]",
+      "state": "wa",
+      "zip_code": "88508"
+    },
+    "product": {
+      "names": [
+        "michael_kors boots"
+      ],
+      "amounts": [
+        69
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "boots_how_1"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi! How can I help you today?"
+    ],
+    [
+      "customer",
+      "I’m interested in knowing how get a stain out Michael Korda boots"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "customer",
+      "Paint stain"
+    ],
+    [
+      "action",
+      "System Action: search boots"
+    ],
+    [
+      "agent",
+      "No problem, To remove a stain, follow these steps"
+    ],
+    [
+      "agent",
+      "Brush off the paint, then use a course brush or a tooth brush is also fine to remove paint flakes."
+    ],
+    [
+      "agent",
+      "Then, apply soap to the stain, and scrape off the softened paint."
+    ],
+    [
+      "customer",
+      "Thanks so much!  Can I order another pair?"
+    ],
+    [
+      "agent",
+      "After that, rub with detergent and apply nail polish remover."
+    ],
+    [
+      "agent",
+      "Absolutely!"
+    ],
+    [
+      "action",
+      "System Action: search boots"
+    ],
+    [
+      "agent",
+      "One moment please."
+    ],
+    [
+      "customer",
+      "I’m sorry I meant another boot from Michael know?"
+    ],
+    [
+      "customer",
+      "Korda"
+    ],
+    [
+      "customer",
+      "Kors"
+    ],
+    [
+      "agent",
+      "That's fine, I am just making sure the item is in stock."
+    ],
+    [
+      "customer",
+      "Thanks.  Size 8 wide"
+    ],
+    [
+      "agent",
+      "Got it, just a few more seconds."
+    ],
+    [
+      "agent",
+      "Can I please have your credit card number?"
+    ],
+    [
+      "customer",
+      "6011123412341234"
+    ],
+    [
+      "customer",
+      "Exp 09/24"
+    ],
+    [
+      "agent",
+      "Great, and whats the -"
+    ],
+    [
+      "agent",
+      "Fantastic!"
+    ],
+    [
+      "action",
+      "A purchase of Michael Kors boots was made."
+    ],
+    [
+      "agent",
+      "I have purchased the boots, is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "How much will that be?"
+    ],
+    [
+      "agent",
+      "I am not aware of the price, but it will show on your receipt."
+    ],
+    [
+      "customer",
+      "Ok ty"
+    ],
+    [
+      "agent",
+      "No problem, is there anything else you need today?"
+    ],
+    [
+      "customer",
+      "No thanks"
+    ],
+    [
+      "agent",
+      "Great, we appreciate your business with acmecorp and have a good day!"
+    ],
+    [
+      "customer",
+      "You too"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi! how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        8
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i’m interested in knowing how get a stain out michael korda boots",
+      "turn_count": 2,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 3,
+      "targets": [
+        "boots",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "paint stain",
+      "turn_count": 4,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search boots",
+      "turn_count": 5,
+      "targets": [
+        "boots",
+        "take_action",
+        "search-boots",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem, to remove a stain, follow these steps",
+      "turn_count": 6,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        23
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "brush off the paint, then use a course brush or a tooth brush is also fine to remove paint flakes.",
+      "turn_count": 7,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        28
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "then, apply soap to the stain, and scrape off the softened paint.",
+      "turn_count": 8,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        43
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks so much!  can i order another pair?",
+      "turn_count": 9,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "after that, rub with detergent and apply nail polish remover.",
+      "turn_count": 10,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        83
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "absolutely!",
+      "turn_count": 11,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        28
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search boots",
+      "turn_count": 12,
+      "targets": [
+        "boots",
+        "take_action",
+        "search-boots",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "one moment please.",
+      "turn_count": 13,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        99
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i’m sorry i meant another boot from michael know?",
+      "turn_count": 14,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "korda",
+      "turn_count": 15,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "kors",
+      "turn_count": 16,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "that's fine, i am just making sure the item is in stock.",
+      "turn_count": 17,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        56
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks.  size 8 wide",
+      "turn_count": 18,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "got it, just a few more seconds.",
+      "turn_count": 19,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        8
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i please have your credit card number?",
+      "turn_count": 20,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        12
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "6011123412341234",
+      "turn_count": 21,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "exp 09/24",
+      "turn_count": 22,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, and whats the -",
+      "turn_count": 23,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        64
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "fantastic!",
+      "turn_count": 24,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        31
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a purchase of michael kors boots was made.",
+      "turn_count": 25,
+      "targets": [
+        "boots",
+        "take_action",
+        "make-purchase",
+        [
+          "michael kors boots"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i have purchased the boots, is there anything else i can help you with today?",
+      "turn_count": 26,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        61
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "how much will that be?",
+      "turn_count": 27,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i am not aware of the price, but it will show on your receipt.",
+      "turn_count": 28,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        58
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok ty",
+      "turn_count": 29,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem, is there anything else you need today?",
+      "turn_count": 30,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        71
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no thanks",
+      "turn_count": 31,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, we appreciate your business with acmecorp and have a good day!",
+      "turn_count": 32,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        20
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you too",
+      "turn_count": 33,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

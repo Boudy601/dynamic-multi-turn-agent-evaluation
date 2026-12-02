@@ -1,0 +1,259 @@
+{
+  "convo_id": 3870,
+  "scenario": {
+    "personal": {
+      "customer_name": "crystal minh",
+      "member_level": "gold",
+      "phone": "(671) 463-3249"
+    },
+    "order": {
+      "street_address": "1369 2nd ave",
+      "full_address": "1369 2nd ave  raleigh, wa 74029",
+      "city": "raleigh",
+      "num_products": "1",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'shirt', 'amount': 79, 'image_url': 'images/michael_kors-shirt.jpeg'}]",
+      "state": "wa",
+      "zip_code": "74029"
+    },
+    "product": {
+      "names": [
+        "michael_kors shirt"
+      ],
+      "amounts": [
+        79
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "shirt_other_3"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I help you today?"
+    ],
+    [
+      "customer",
+      "i have a question about an item that i am interested in."
+    ],
+    [
+      "agent",
+      "Okay, what item and what would you like to know?"
+    ],
+    [
+      "customer",
+      "it is a michael kors shirt and i can't tell clearly from the image if the buttons are brown or black."
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search shirt"
+    ],
+    [
+      "action",
+      "FAQ answer related to shirt (other3) was selected."
+    ],
+    [
+      "agent",
+      "Our buttons are dark brown, the purchasing team chose as such because they're considered more stylish!"
+    ],
+    [
+      "customer",
+      "ok.  that is the button color i wanted!"
+    ],
+    [
+      "agent",
+      "Good to hear!"
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "that is all i needed.  i can complete my order now myself on the site."
+    ],
+    [
+      "agent",
+      "Okay then, have a nice day!"
+    ],
+    [
+      "customer",
+      "thanks."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "shirt",
+        "retrieve_utterance",
+        null,
+        [],
+        59
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i have a question about an item that i am interested in.",
+      "turn_count": 2,
+      "targets": [
+        "shirt",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, what item and what would you like to know?",
+      "turn_count": 3,
+      "targets": [
+        "shirt",
+        "retrieve_utterance",
+        null,
+        [],
+        30
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it is a michael kors shirt and i can't tell clearly from the image if the buttons are brown or black.",
+      "turn_count": 4,
+      "targets": [
+        "shirt",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 5,
+      "targets": [
+        "shirt",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search shirt",
+      "turn_count": 6,
+      "targets": [
+        "shirt",
+        "take_action",
+        "search-shirt",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to shirt (other3) was selected.",
+      "turn_count": 7,
+      "targets": [
+        "shirt",
+        "take_action",
+        "select-faq",
+        [
+          "shirt_other_3"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "our buttons are dark brown, the purchasing team chose as such because they're considered more stylish!",
+      "turn_count": 8,
+      "targets": [
+        "shirt",
+        "retrieve_utterance",
+        null,
+        [],
+        67
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok.  that is the button color i wanted!",
+      "turn_count": 9,
+      "targets": [
+        "shirt",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "good to hear!",
+      "turn_count": 10,
+      "targets": [
+        "shirt",
+        "retrieve_utterance",
+        null,
+        [],
+        50
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with today?",
+      "turn_count": 11,
+      "targets": [
+        "shirt",
+        "retrieve_utterance",
+        null,
+        [],
+        7
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that is all i needed.  i can complete my order now myself on the site.",
+      "turn_count": 12,
+      "targets": [
+        "shirt",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay then, have a nice day!",
+      "turn_count": 13,
+      "targets": [
+        "shirt",
+        "retrieve_utterance",
+        null,
+        [],
+        19
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks.",
+      "turn_count": 14,
+      "targets": [
+        "shirt",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

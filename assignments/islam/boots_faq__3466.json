@@ -1,0 +1,575 @@
+{
+  "convo_id": 3466,
+  "scenario": {
+    "personal": {
+      "customer_name": "joyce wu",
+      "member_level": "gold",
+      "phone": "(199) 931-7494"
+    },
+    "order": {
+      "street_address": "6336 1st ave",
+      "full_address": "6336 1st ave  monterey, wa 88508",
+      "city": "monterey",
+      "num_products": "1",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'boots', 'amount': 69, 'image_url': 'images/michael_kors-boots.jpeg'}]",
+      "state": "wa",
+      "zip_code": "88508"
+    },
+    "product": {
+      "names": [
+        "michael_kors boots"
+      ],
+      "amounts": [
+        69
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "boots_how_1"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi! How can I help you today?"
+    ],
+    [
+      "customer",
+      "I’m interested in knowing how get a stain out Michael Korda boots"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "customer",
+      "Paint stain"
+    ],
+    [
+      "action",
+      "System Action: search boots"
+    ],
+    [
+      "action",
+      "FAQ answer related to boots (how1) was selected."
+    ],
+    [
+      "agent",
+      "No problem, To remove a stain, follow these steps"
+    ],
+    [
+      "agent",
+      "Brush off the paint, then use a course brush or a tooth brush is also fine to remove paint flakes."
+    ],
+    [
+      "agent",
+      "Then, apply soap to the stain, and scrape off the softened paint."
+    ],
+    [
+      "customer",
+      "Thanks so much!  Can I order another pair?"
+    ],
+    [
+      "agent",
+      "After that, rub with detergent and apply nail polish remover."
+    ],
+    [
+      "agent",
+      "I'd be happy to help you with that! Could I please get your full name or account ID so I can pull up your account?"
+    ],
+    [
+      "customer",
+      "I’m sorry I meant another boot from Michael Kors, size 8 wide. My name is Joyce Wu."
+    ],
+    [
+      "action",
+      "System Action: pull up account"
+    ],
+    [
+      "agent",
+      "Got it, thank you Joyce. Could you also share your Order ID so I can look up your existing order?"
+    ],
+    [
+      "customer",
+      "Sure, it's 482910."
+    ],
+    [
+      "action",
+      "System Action: verify identity"
+    ],
+    [
+      "agent",
+      "Thanks! What is the current shipping status of that order?"
+    ],
+    [
+      "customer",
+      "It says In Transit."
+    ],
+    [
+      "action",
+      "System Action: shipping status"
+    ],
+    [
+      "agent",
+      "Since your existing order is already in transit, it's too late to add the new pair directly to it. However, Silver and Gold members get special treatment—what is your membership level?"
+    ],
+    [
+      "customer",
+      "I'm a Gold member."
+    ],
+    [
+      "action",
+      "System Action: membership privileges"
+    ],
+    [
+      "agent",
+      "Awesome! With your Gold membership, we'll ship the new pair to you ASAP in a separate order with no shipping fee. Let me place that order for you now."
+    ],
+    [
+      "action",
+      "A purchase of Michael Kors boots was made."
+    ],
+    [
+      "agent",
+      "I have purchased the Michael Kors boots for you, is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "How much will that be?"
+    ],
+    [
+      "agent",
+      "The boots are $69, and shipping is completely free with your Gold membership."
+    ],
+    [
+      "customer",
+      "Ok ty"
+    ],
+    [
+      "agent",
+      "No problem, is there anything else you need today?"
+    ],
+    [
+      "customer",
+      "No thanks"
+    ],
+    [
+      "agent",
+      "Great, we appreciate your business with acmecorp and have a good day!"
+    ],
+    [
+      "customer",
+      "You too"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi! how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "boots_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i’m interested in knowing how get a stain out michael korda boots",
+      "turn_count": 2,
+      "targets": [
+        "boots_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 3,
+      "targets": [
+        "boots_how_1",
+        null,
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "paint stain",
+      "turn_count": 4,
+      "targets": [
+        "boots_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search boots",
+      "turn_count": 5,
+      "targets": [
+        "boots_how_1",
+        null,
+        "search-boots",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to boots (how1) was selected.",
+      "turn_count": 6,
+      "targets": [
+        "boots_how_1",
+        null,
+        "select-faq",
+        [
+          "boots_how_1"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem, to remove a stain, follow these steps",
+      "turn_count": 7,
+      "targets": [
+        "boots_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "brush off the paint, then use a course brush or a tooth brush is also fine to remove paint flakes.",
+      "turn_count": 8,
+      "targets": [
+        "boots_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "then, apply soap to the stain, and scrape off the softened paint.",
+      "turn_count": 9,
+      "targets": [
+        "boots_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks so much!  can i order another pair?",
+      "turn_count": 10,
+      "targets": [
+        "boots_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "after that, rub with detergent and apply nail polish remover.",
+      "turn_count": 11,
+      "targets": [
+        "boots_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'd be happy to help you with that! could i please get your full name or account id so i can pull up your account?",
+      "turn_count": 12,
+      "targets": [
+        "boots_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i’m sorry i meant another boot from michael kors, size 8 wide. my name is joyce wu.",
+      "turn_count": 13,
+      "targets": [
+        "boots_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: pull up account",
+      "turn_count": 14,
+      "targets": [
+        "boots_how_1",
+        null,
+        "pull-up-account",
+        [
+          "joyce wu"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "got it, thank you joyce. could you also share your order id so i can look up your existing order?",
+      "turn_count": 15,
+      "targets": [
+        "boots_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure, it's 482910.",
+      "turn_count": 16,
+      "targets": [
+        "boots_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: verify identity",
+      "turn_count": 17,
+      "targets": [
+        "boots_how_1",
+        null,
+        "verify-identity",
+        [
+          "joyce wu",
+          "482910"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks! what is the current shipping status of that order?",
+      "turn_count": 18,
+      "targets": [
+        "boots_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it says in transit.",
+      "turn_count": 19,
+      "targets": [
+        "boots_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: shipping status",
+      "turn_count": 20,
+      "targets": [
+        "boots_how_1",
+        null,
+        "shipping-status",
+        [
+          "in transit"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "since your existing order is already in transit, it's too late to add the new pair directly to it. however, silver and gold members get special treatment—what is your membership level?",
+      "turn_count": 21,
+      "targets": [
+        "boots_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'm a gold member.",
+      "turn_count": 22,
+      "targets": [
+        "boots_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: membership privileges",
+      "turn_count": 23,
+      "targets": [
+        "boots_how_1",
+        null,
+        "membership-privileges",
+        [
+          "gold"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "awesome! with your gold membership, we'll ship the new pair to you asap in a separate order with no shipping fee. let me place that order for you now.",
+      "turn_count": 24,
+      "targets": [
+        "boots_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a purchase of michael kors boots was made.",
+      "turn_count": 25,
+      "targets": [
+        "boots_how_1",
+        null,
+        "make-purchase",
+        [
+          "michael kors boots"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i have purchased the michael kors boots for you, is there anything else i can help you with today?",
+      "turn_count": 26,
+      "targets": [
+        "boots_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "how much will that be?",
+      "turn_count": 27,
+      "targets": [
+        "boots_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the boots are $69, and shipping is completely free with your gold membership.",
+      "turn_count": 28,
+      "targets": [
+        "boots_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok ty",
+      "turn_count": 29,
+      "targets": [
+        "boots_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem, is there anything else you need today?",
+      "turn_count": 30,
+      "targets": [
+        "boots_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no thanks",
+      "turn_count": 31,
+      "targets": [
+        "boots_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, we appreciate your business with acmecorp and have a good day!",
+      "turn_count": 32,
+      "targets": [
+        "boots_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you too",
+      "turn_count": 33,
+      "targets": [
+        "boots_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T18:59:23+00:00"
+}

@@ -1,0 +1,203 @@
+{
+  "convo_id": 135,
+  "scenario": {
+    "personal": {
+      "customer_name": "rodriguez domingo",
+      "member_level": "silver",
+      "phone": "(793) 186-1889"
+    },
+    "order": {
+      "street_address": "1550 woodshore st",
+      "full_address": "1550 woodshore st  san mateo, ca 61596",
+      "city": "san mateo",
+      "state": "ca",
+      "zip_code": "61596"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "storewide_query",
+    "subflow": "timing_2"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello what can I help you with today?"
+    ],
+    [
+      "customer",
+      "Hi there! I just need to know when my local store opens because I need to go get my niece a birthday gift."
+    ],
+    [
+      "agent",
+      "Where are located?"
+    ],
+    [
+      "customer",
+      "I live in San Mateo, CA."
+    ],
+    [
+      "agent",
+      "Out local store opens at 8 am and closes at 11 PM You can use websoite to order if you don't feel like leaving home.www.acmebrands.com"
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "Ok thanks, but I like to go check the items out for myself before buying.  I'm old school like that. That was all I needed, thanks for your help."
+    ],
+    [
+      "agent",
+      "Thank you for your business and have a great day!"
+    ],
+    [
+      "customer",
+      "You too!"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search timing"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello what can i help you with today?",
+      "turn_count": 1,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        85
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi there! i just need to know when my local store opens because i need to go get my niece a birthday gift.",
+      "turn_count": 2,
+      "targets": [
+        "timing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "where are located?",
+      "turn_count": 3,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        32
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i live in san mateo, ca.",
+      "turn_count": 4,
+      "targets": [
+        "timing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "out local store opens at 8 am and closes at 11 pm you can use websoite to order if you don't feel like leaving home.www.acmebrands.com",
+      "turn_count": 5,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        65
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with?",
+      "turn_count": 6,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        57
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok thanks, but i like to go check the items out for myself before buying.  i'm old school like that. that was all i needed, thanks for your help.",
+      "turn_count": 7,
+      "targets": [
+        "timing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for your business and have a great day!",
+      "turn_count": 8,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        61
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you too!",
+      "turn_count": 9,
+      "targets": [
+        "timing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 10,
+      "targets": [
+        "timing",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search timing",
+      "turn_count": 11,
+      "targets": [
+        "timing",
+        "take_action",
+        "search-timing",
+        [],
+        -1
+      ]
+    }
+  ]
+}

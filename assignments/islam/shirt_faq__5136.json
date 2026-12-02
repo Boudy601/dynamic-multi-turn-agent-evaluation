@@ -1,0 +1,275 @@
+{
+  "convo_id": 5136,
+  "scenario": {
+    "personal": {
+      "customer_name": "joseph banter",
+      "member_level": "silver",
+      "phone": "(095) 083-9949"
+    },
+    "order": {
+      "street_address": "1636 circle drive",
+      "full_address": "1636 circle drive  baltimore, ca 37640",
+      "city": "baltimore",
+      "num_products": "1",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'shirt', 'amount': 59, 'image_url': 'images/tommy_hilfiger-shirt.jpeg'}]",
+      "state": "ca",
+      "zip_code": "37640"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger shirt"
+      ],
+      "amounts": [
+        59
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "shirt_other_1"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello! Thank you so much for choosing AcmeBrands. How may I assist you?"
+    ],
+    [
+      "customer",
+      "I was curious if a shirt would shrink after watching"
+    ],
+    [
+      "customer",
+      "it was made by tommy hilfiger"
+    ],
+    [
+      "agent",
+      "I'll be glad to help you with that! One moment, please."
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search shirt"
+    ],
+    [
+      "action",
+      "FAQ answer related to shirt (other1) was selected."
+    ],
+    [
+      "agent",
+      "Our recommendation is that you wash your shirt in cold water, as hot water has the tendency to shrink the fabric."
+    ],
+    [
+      "customer",
+      "so that would alleviate the concern then?"
+    ],
+    [
+      "agent",
+      "The same goes with drying: line/air drying or using a lower heat setting on your dryer will be really beneficial."
+    ],
+    [
+      "agent",
+      "Yes, using a cold water wash should go a long way to alleviate potential shrinking."
+    ],
+    [
+      "customer",
+      "alright thanks for the info"
+    ],
+    [
+      "agent",
+      "Is there anything more I may help you with today?"
+    ],
+    [
+      "customer",
+      "no that was all"
+    ],
+    [
+      "agent",
+      "Thank you so much for contacting AcmeBrands customer service. Goodbye!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello! thank you so much for choosing acmebrands. how may i assist you?",
+      "turn_count": 1,
+      "targets": [
+        "shirt",
+        "retrieve_utterance",
+        null,
+        [],
+        30
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i was curious if a shirt would shrink after watching",
+      "turn_count": 2,
+      "targets": [
+        "shirt",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it was made by tommy hilfiger",
+      "turn_count": 3,
+      "targets": [
+        "shirt",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'll be glad to help you with that! one moment, please.",
+      "turn_count": 4,
+      "targets": [
+        "shirt",
+        "retrieve_utterance",
+        null,
+        [],
+        67
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 5,
+      "targets": [
+        "shirt",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search shirt",
+      "turn_count": 6,
+      "targets": [
+        "shirt",
+        "take_action",
+        "search-shirt",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to shirt (other1) was selected.",
+      "turn_count": 7,
+      "targets": [
+        "shirt",
+        "take_action",
+        "select-faq",
+        [
+          "shirt_other_1"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "our recommendation is that you wash your shirt in cold water, as hot water has the tendency to shrink the fabric.",
+      "turn_count": 8,
+      "targets": [
+        "shirt",
+        "retrieve_utterance",
+        null,
+        [],
+        31
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "so that would alleviate the concern then?",
+      "turn_count": 9,
+      "targets": [
+        "shirt",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the same goes with drying: line/air drying or using a lower heat setting on your dryer will be really beneficial.",
+      "turn_count": 10,
+      "targets": [
+        "shirt",
+        "retrieve_utterance",
+        null,
+        [],
+        16
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes, using a cold water wash should go a long way to alleviate potential shrinking.",
+      "turn_count": 11,
+      "targets": [
+        "shirt",
+        "retrieve_utterance",
+        null,
+        [],
+        50
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "alright thanks for the info",
+      "turn_count": 12,
+      "targets": [
+        "shirt",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything more i may help you with today?",
+      "turn_count": 13,
+      "targets": [
+        "shirt",
+        "retrieve_utterance",
+        null,
+        [],
+        50
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that was all",
+      "turn_count": 14,
+      "targets": [
+        "shirt",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you so much for contacting acmebrands customer service. goodbye!",
+      "turn_count": 15,
+      "targets": [
+        "shirt",
+        "retrieve_utterance",
+        null,
+        [],
+        88
+      ]
+    }
+  ]
+}

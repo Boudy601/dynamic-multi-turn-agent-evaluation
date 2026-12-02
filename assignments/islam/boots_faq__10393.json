@@ -1,0 +1,451 @@
+{
+  "convo_id": 10393,
+  "scenario": {
+    "personal": {
+      "customer_name": "rodriguez domingo",
+      "member_level": "gold",
+      "phone": "(457) 282-8571"
+    },
+    "order": {
+      "street_address": "2475 woodshore st",
+      "full_address": "2475 woodshore st  baltimore, ca 28203",
+      "city": "baltimore",
+      "num_products": "1",
+      "products": "[{'brand': 'guess', 'product_type': 'boots', 'amount': 79, 'image_url': 'images/guess-boots.jpeg'}]",
+      "state": "ca",
+      "zip_code": "28203"
+    },
+    "product": {
+      "names": [
+        "guess boots"
+      ],
+      "amounts": [
+        79
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "boots_other_2"
+  },
+  "original": [
+    [
+      "agent",
+      "hello, how can I help?"
+    ],
+    [
+      "customer",
+      "Hi, I had a question about some Guess boots I want to buy."
+    ],
+    [
+      "agent",
+      "What would you like to know?"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "customer",
+      "Is the lace on them black or dark brown?"
+    ],
+    [
+      "action",
+      "System Action: search boots"
+    ],
+    [
+      "customer",
+      "My wife is very particular about these kinds of things and I want to make sure I get it right."
+    ],
+    [
+      "agent",
+      "That makes you a perfect spouse!"
+    ],
+    [
+      "customer",
+      "Learned the hard way, to be honest."
+    ],
+    [
+      "action",
+      "FAQ answer related to boots (other2) was selected."
+    ],
+    [
+      "agent",
+      "The laces are black."
+    ],
+    [
+      "agent",
+      "I hope that works"
+    ],
+    [
+      "customer",
+      "Okay. Thanks!"
+    ],
+    [
+      "customer",
+      "We'll see. I think it will."
+    ],
+    [
+      "agent",
+      "Some of them fade a bit to brown"
+    ],
+    [
+      "agent",
+      "over time"
+    ],
+    [
+      "customer",
+      "Okay, I'll keep that in mind. Thank you!"
+    ],
+    [
+      "agent",
+      "our team thinks black are more stylish"
+    ],
+    [
+      "agent",
+      "is there anything else?"
+    ],
+    [
+      "customer",
+      "Eh, depends on who you're talking to. Like my wife, for example, lol"
+    ],
+    [
+      "customer",
+      "That was all I needed. Thank you again."
+    ],
+    [
+      "agent",
+      "I agree completely"
+    ],
+    [
+      "agent",
+      "also, your wife is always right"
+    ],
+    [
+      "customer",
+      "You know it!"
+    ],
+    [
+      "agent",
+      "but you already knew that!"
+    ],
+    [
+      "agent",
+      "bye for now"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help?",
+      "turn_count": 1,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        12
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i had a question about some <name> i want to buy.",
+      "turn_count": 2,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what would you like to know?",
+      "turn_count": 3,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        78
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 4,
+      "targets": [
+        "boots",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "is the lace on them black or dark brown?",
+      "turn_count": 5,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search boots",
+      "turn_count": 6,
+      "targets": [
+        "boots",
+        "take_action",
+        "search-boots",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my wife is very particular about these kinds of things and i want to make sure i get it right.",
+      "turn_count": 7,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "that makes you a perfect spouse!",
+      "turn_count": 8,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        51
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "learned the hard way, to be honest.",
+      "turn_count": 9,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to boots (other2) was selected.",
+      "turn_count": 10,
+      "targets": [
+        "boots",
+        "take_action",
+        "select-faq",
+        [
+          "boots_other_2"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the laces are black.",
+      "turn_count": 11,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        49
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i hope that works",
+      "turn_count": 12,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        76
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay. thanks!",
+      "turn_count": 13,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "we'll see. i think it will.",
+      "turn_count": 14,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "some of them fade a bit to brown",
+      "turn_count": 15,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        38
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "over time",
+      "turn_count": 16,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        39
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay, i'll keep that in mind. thank you!",
+      "turn_count": 17,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "our team thinks black are more stylish",
+      "turn_count": 18,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else?",
+      "turn_count": 19,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        68
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "eh, depends on who you're talking to. like my wife, for example, lol",
+      "turn_count": 20,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that was all i needed. thank you again.",
+      "turn_count": 21,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i agree completely",
+      "turn_count": 22,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        17
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "also, your wife is always right",
+      "turn_count": 23,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        23
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you know it!",
+      "turn_count": 24,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "but you already knew that!",
+      "turn_count": 25,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        43
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "bye for now",
+      "turn_count": 26,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        79
+      ]
+    }
+  ]
+}

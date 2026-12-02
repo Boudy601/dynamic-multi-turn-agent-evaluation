@@ -1,0 +1,312 @@
+{
+  "convo_id": 2813,
+  "scenario": {
+    "personal": {
+      "customer_name": "david williams",
+      "member_level": "silver",
+      "phone": "(300) 537-4902"
+    },
+    "order": {
+      "street_address": "8272 kennedy st",
+      "full_address": "8272 kennedy st  brighton, tx 14046",
+      "city": "brighton",
+      "num_products": "3",
+      "products": "[{'brand': 'guess', 'product_type': 'boots', 'amount': 94, 'image_url': 'images/guess-boots.jpeg'}, {'brand': 'michael_kors', 'product_type': 'jeans', 'amount': 94, 'image_url': 'images/michael_kors-jeans.jpeg'}, {'brand': 'tommy_hilfiger', 'product_type': 'shirt', 'amount': 79, 'image_url': 'images/tommy_hilfiger-shirt.jpeg'}]",
+      "state": "tx",
+      "zip_code": "14046"
+    },
+    "product": {
+      "names": [
+        "guess boots",
+        "michael_kors jeans",
+        "tommy_hilfiger shirt"
+      ],
+      "amounts": [
+        94,
+        94,
+        79
+      ]
+    },
+    "flow": "storewide_query",
+    "subflow": "pricing_2"
+  },
+  "original": [
+    [
+      "agent",
+      "Welcome to our customer service unit"
+    ],
+    [
+      "customer",
+      "Hello, I would like to find out how I could get my name stitched to an item"
+    ],
+    [
+      "agent",
+      "Ok"
+    ],
+    [
+      "agent",
+      "Please give me your full name"
+    ],
+    [
+      "customer",
+      "David Williams"
+    ],
+    [
+      "agent",
+      "What type of item is this?"
+    ],
+    [
+      "customer",
+      "a pair of Michael Kors Jeans"
+    ],
+    [
+      "agent",
+      "okay"
+    ],
+    [
+      "agent",
+      "Let me look for the right information for you"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search pricing"
+    ],
+    [
+      "action",
+      "FAQ answer related to pricing (question2) was selected."
+    ],
+    [
+      "agent",
+      "Since you are a silver member, getting your name stitched onto the jeans will be free for you without any extra charges. This option is free for bronze, silver, and gold members, and you can request it directly on your item."
+    ],
+    [
+      "customer",
+      "Oh great, thank you for letting me know"
+    ],
+    [
+      "agent",
+      "You're welcome. Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "No, that's all. Thanks!"
+    ],
+    [
+      "agent",
+      "Thank you for contacting our customer service unit. Have a great day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "welcome to our customer service unit",
+      "turn_count": 1,
+      "targets": [
+        "pricing_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello, i would like to find out how i could get my name stitched to an item",
+      "turn_count": 2,
+      "targets": [
+        "pricing_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok",
+      "turn_count": 3,
+      "targets": [
+        "pricing_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "please give me your full name",
+      "turn_count": 4,
+      "targets": [
+        "pricing_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "david williams",
+      "turn_count": 5,
+      "targets": [
+        "pricing_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what type of item is this?",
+      "turn_count": 6,
+      "targets": [
+        "pricing_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "a pair of michael kors jeans",
+      "turn_count": 7,
+      "targets": [
+        "pricing_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay",
+      "turn_count": 8,
+      "targets": [
+        "pricing_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "let me look for the right information for you",
+      "turn_count": 9,
+      "targets": [
+        "pricing_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 10,
+      "targets": [
+        "pricing_2",
+        null,
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search pricing",
+      "turn_count": 11,
+      "targets": [
+        "pricing_2",
+        null,
+        "search-pricing",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to pricing (question2) was selected.",
+      "turn_count": 12,
+      "targets": [
+        "pricing_2",
+        null,
+        "select-faq",
+        [
+          "pricing_2"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "since you are a silver member, getting your name stitched onto the jeans will be free for you without any extra charges. this option is free for bronze, silver, and gold members, and you can request it directly on your item.",
+      "turn_count": 13,
+      "targets": [
+        "pricing_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh great, thank you for letting me know",
+      "turn_count": 14,
+      "targets": [
+        "pricing_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome. is there anything else i can help you with today?",
+      "turn_count": 15,
+      "targets": [
+        "pricing_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that's all. thanks!",
+      "turn_count": 16,
+      "targets": [
+        "pricing_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for contacting our customer service unit. have a great day.",
+      "turn_count": 17,
+      "targets": [
+        "pricing_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-02T14:00:51+00:00"
+}

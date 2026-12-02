@@ -1,0 +1,283 @@
+{
+  "convo_id": 1206,
+  "scenario": {
+    "personal": {
+      "customer_name": "david williams",
+      "member_level": "bronze",
+      "phone": "(832) 557-9308"
+    },
+    "order": {
+      "street_address": "3474 woodshore st",
+      "full_address": "3474 woodshore st  raleigh, ny 18032",
+      "city": "raleigh",
+      "state": "ny",
+      "zip_code": "18032"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "storewide_query",
+    "subflow": "policy_4"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello! Thank you for contacting us today. How can I help you?"
+    ],
+    [
+      "customer",
+      "Hello! What happens if I am late on a subsciption payment?"
+    ],
+    [
+      "agent",
+      "I can find that information for you. Can I start by having your name please?"
+    ],
+    [
+      "customer",
+      "I am David Williams"
+    ],
+    [
+      "agent",
+      "Thank you, David. Let me pull that information up."
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search policy"
+    ],
+    [
+      "customer",
+      "I am a bronze member"
+    ],
+    [
+      "agent",
+      "Perfect thank you."
+    ],
+    [
+      "customer",
+      "If I am late on a payment, can I still order?"
+    ],
+    [
+      "agent",
+      "A late fee is charged for any late payment for the subscription service. The fee is 2 dollars per day past the monthly deadline."
+    ],
+    [
+      "customer",
+      "Is there a way that the fee could be waived, please?"
+    ],
+    [
+      "agent",
+      "Unfortunately the fee is only waived for gold and silver members and only for 5 days past the payment period."
+    ],
+    [
+      "agent",
+      "I'm sorry about that. Was there anything else I could help you with?"
+    ],
+    [
+      "customer",
+      "Well, thank you anyway. Have a good day."
+    ],
+    [
+      "agent",
+      "Have a great afternoon!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello! thank you for contacting us today. how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        43
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello! what happens if i am late on a subsciption payment?",
+      "turn_count": 2,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can find that information for you. can i start by having your name please?",
+      "turn_count": 3,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        82
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i am david williams",
+      "turn_count": 4,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, david. let me pull that information up.",
+      "turn_count": 5,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        77
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 6,
+      "targets": [
+        "policy",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search policy",
+      "turn_count": 7,
+      "targets": [
+        "policy",
+        "take_action",
+        "search-policy",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i am a bronze member",
+      "turn_count": 8,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "perfect thank you.",
+      "turn_count": 9,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        74
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "if i am late on a payment, can i still order?",
+      "turn_count": 10,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "a late fee is charged for any late payment for the subscription service. the fee is 2 dollars per day past the monthly deadline.",
+      "turn_count": 11,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        18
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "is there a way that the fee could be waived, please?",
+      "turn_count": 12,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "unfortunately the fee is only waived for gold and silver members and only for 5 days past the payment period.",
+      "turn_count": 13,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        23
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'm sorry about that. was there anything else i could help you with?",
+      "turn_count": 14,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        25
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "well, thank you anyway. have a good day.",
+      "turn_count": 15,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great afternoon!",
+      "turn_count": 16,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    }
+  ]
+}

@@ -1,0 +1,397 @@
+{
+  "convo_id": 3379,
+  "scenario": {
+    "personal": {
+      "customer_name": "joseph banter",
+      "member_level": "bronze",
+      "phone": "(652) 094-0684"
+    },
+    "order": {
+      "street_address": "3195 kennedy st",
+      "full_address": "3195 kennedy st  la fayette, ny 13400",
+      "city": "la fayette",
+      "state": "ny",
+      "zip_code": "13400"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "storewide_query",
+    "subflow": "policy_2"
+  },
+  "original": [
+    [
+      "customer",
+      "Hello"
+    ],
+    [
+      "customer",
+      "My name is Joseph Banter"
+    ],
+    [
+      "agent",
+      "Hi! How can I help you today?"
+    ],
+    [
+      "customer",
+      "and I want to know more about the refund policies of the company"
+    ],
+    [
+      "agent",
+      "Is this for an order you've placed or more about or general policies?"
+    ],
+    [
+      "customer",
+      "I just want to know more about general policies"
+    ],
+    [
+      "agent",
+      "No problem, Joseph, I'll bring that right up for you."
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "customer",
+      "Im thinking of making a purchase but I want to know the policies first."
+    ],
+    [
+      "action",
+      "System Action: search policy"
+    ],
+    [
+      "agent",
+      "I see."
+    ],
+    [
+      "agent",
+      "Refunds are given for items that have not shipped yet."
+    ],
+    [
+      "agent",
+      "We'd just need your order details and then we'll be able to process the refund for you."
+    ],
+    [
+      "agent",
+      "As long as you have your info, it will be very easy!"
+    ],
+    [
+      "agent",
+      "Does that answer your questions?"
+    ],
+    [
+      "customer",
+      "Yeah I think that pretty much answers the inquiry I had"
+    ],
+    [
+      "customer",
+      "I think iim ready to shop now"
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with, Joseph?"
+    ],
+    [
+      "customer",
+      "no that would be all"
+    ],
+    [
+      "agent",
+      "Have a great day!"
+    ],
+    [
+      "action",
+      "FAQ answer related to policy (question2) was selected."
+    ],
+    [
+      "customer",
+      "you too"
+    ],
+    [
+      "customer",
+      "have a nice one"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "hello",
+      "turn_count": 1,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my name is joseph banter",
+      "turn_count": 2,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hi! how can i help you today?",
+      "turn_count": 3,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "and i want to know more about the refund policies of the company",
+      "turn_count": 4,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is this for an order you've placed or more about or general policies?",
+      "turn_count": 5,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i just want to know more about general policies",
+      "turn_count": 6,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem, joseph, i'll bring that right up for you.",
+      "turn_count": 7,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        80
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 8,
+      "targets": [
+        "policy",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "im thinking of making a purchase but i want to know the policies first.",
+      "turn_count": 9,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search policy",
+      "turn_count": 10,
+      "targets": [
+        "policy",
+        "take_action",
+        "search-policy",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i see.",
+      "turn_count": 11,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        2
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "refunds are given for items that have not shipped yet.",
+      "turn_count": 12,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        72
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "we'd just need your order details and then we'll be able to process the refund for you.",
+      "turn_count": 13,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        57
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "as long as you have your info, it will be very easy!",
+      "turn_count": 14,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        97
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "does that answer your questions?",
+      "turn_count": 15,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        37
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yeah i think that pretty much answers the inquiry i had",
+      "turn_count": 16,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i think iim ready to shop now",
+      "turn_count": 17,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with, joseph?",
+      "turn_count": 18,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        57
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that would be all",
+      "turn_count": 19,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great day!",
+      "turn_count": 20,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        96
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to policy (question2) was selected.",
+      "turn_count": 21,
+      "targets": [
+        "policy",
+        "take_action",
+        "select-faq",
+        [
+          "policy_2"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you too",
+      "turn_count": 22,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "have a nice one",
+      "turn_count": 23,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

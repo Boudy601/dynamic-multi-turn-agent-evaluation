@@ -1,0 +1,259 @@
+{
+  "convo_id": 7778,
+  "scenario": {
+    "personal": {
+      "customer_name": "crystal minh",
+      "member_level": "guest",
+      "phone": "(121) 573-7965"
+    },
+    "order": {
+      "street_address": "0598 woodshore st",
+      "full_address": "0598 woodshore st  newark, mi 14507",
+      "city": "newark",
+      "num_products": "1",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'jacket', 'amount': 59, 'image_url': 'images/calvin_klein-jacket.jpeg'}]",
+      "state": "mi",
+      "zip_code": "14507"
+    },
+    "product": {
+      "names": [
+        "calvin_klein jacket"
+      ],
+      "amounts": [
+        59
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "jacket_other_4"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I help you?"
+    ],
+    [
+      "customer",
+      "Hi.  I'm looking to buy a Calvin Klein jacket and I have a question for you."
+    ],
+    [
+      "customer",
+      "I'm just wondering what material it is made out of?"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search jacket"
+    ],
+    [
+      "action",
+      "FAQ answer related to jacket (other4) was selected."
+    ],
+    [
+      "agent",
+      "Hello, the outside of the jacket is made with synthetic materials such as polyester, nylon, and tricot, to ensure it is wind-proof. The inside of the jacket is lined with cotton, which optimizes the jacket for insulation and body heat retension."
+    ],
+    [
+      "customer",
+      "Oh, that sounds very nice and comfy."
+    ],
+    [
+      "customer",
+      "Thanks for the information!"
+    ],
+    [
+      "agent",
+      "It really is! I love mine"
+    ],
+    [
+      "agent",
+      "Anything else you need?"
+    ],
+    [
+      "customer",
+      "That's all."
+    ],
+    [
+      "customer",
+      "Thank you.,"
+    ],
+    [
+      "agent",
+      "Have a great day]"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        0
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi.  i'm looking to buy a calvin klein jacket and i have a question for you.",
+      "turn_count": 2,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'm just wondering what material it is made out of?",
+      "turn_count": 3,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 4,
+      "targets": [
+        "jacket",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search jacket",
+      "turn_count": 5,
+      "targets": [
+        "jacket",
+        "take_action",
+        "search-jacket",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to jacket (other4) was selected.",
+      "turn_count": 6,
+      "targets": [
+        "jacket",
+        "take_action",
+        "select-faq",
+        [
+          "jacket_other_4"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hello, the outside of the jacket is made with synthetic materials such as polyester, nylon, and tricot, to ensure it is wind-proof. the inside of the jacket is lined with cotton, which optimizes the jacket for insulation and body heat retension.",
+      "turn_count": 7,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        30
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh, that sounds very nice and comfy.",
+      "turn_count": 8,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks for the information!",
+      "turn_count": 9,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it really is! i love mine",
+      "turn_count": 10,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        59
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "anything else you need?",
+      "turn_count": 11,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        23
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's all.",
+      "turn_count": 12,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you.,",
+      "turn_count": 13,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great day]",
+      "turn_count": 14,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        57
+      ]
+    }
+  ]
+}

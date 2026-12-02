@@ -1,0 +1,308 @@
+{
+  "convo_id": 7677,
+  "scenario": {
+    "personal": {
+      "customer_name": "joseph banter",
+      "member_level": "silver",
+      "phone": "(819) 970-3037"
+    },
+    "order": {
+      "street_address": "3305 woodshore st",
+      "full_address": "3305 woodshore st  monterey, wa 54579",
+      "city": "monterey",
+      "num_products": "1",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'jacket', 'amount': 49, 'image_url': 'images/tommy_hilfiger-jacket.jpeg'}]",
+      "state": "wa",
+      "zip_code": "54579"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger jacket"
+      ],
+      "amounts": [
+        49
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "jacket_other_2"
+  },
+  "original": [
+    [
+      "agent",
+      "Hey, I’m Donny. How can I help you today?"
+    ],
+    [
+      "customer",
+      "Hi"
+    ],
+    [
+      "customer",
+      "can you please tell me more about the tommy jacket"
+    ],
+    [
+      "agent",
+      "Absolutely!"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "customer",
+      "I would like to know if you have a medium in stock?"
+    ],
+    [
+      "action",
+      "System Action: search jacket"
+    ],
+    [
+      "customer",
+      "Thank you!"
+    ],
+    [
+      "action",
+      "FAQ answer related to jacket (other2) was selected."
+    ],
+    [
+      "agent",
+      "I can't check live inventory for specific sizes like a medium on my end, so if the website shows medium as unavailable, it's currently out of stock."
+    ],
+    [
+      "agent",
+      "Jackets do restock at the end of every month, though, so I'd recommend checking back around the end of April or beginning of May!"
+    ],
+    [
+      "customer",
+      "Ok  thank you"
+    ],
+    [
+      "customer",
+      "no worries"
+    ],
+    [
+      "agent",
+      "No problem. Is there anything else I could help you with?"
+    ],
+    [
+      "customer",
+      "That was all, thank you."
+    ],
+    [
+      "customer",
+      "Have a terrific day!"
+    ],
+    [
+      "agent",
+      "Awesome. Have a good one!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hey, i’m donny. how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "jacket_other_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi",
+      "turn_count": 2,
+      "targets": [
+        "jacket_other_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can you please tell me more about the tommy jacket",
+      "turn_count": 3,
+      "targets": [
+        "jacket_other_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "absolutely!",
+      "turn_count": 4,
+      "targets": [
+        "jacket_other_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 5,
+      "targets": [
+        "jacket_other_2",
+        null,
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would like to know if you have a medium in stock?",
+      "turn_count": 6,
+      "targets": [
+        "jacket_other_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search jacket",
+      "turn_count": 7,
+      "targets": [
+        "jacket_other_2",
+        null,
+        "search-jacket",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you!",
+      "turn_count": 8,
+      "targets": [
+        "jacket_other_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to jacket (other2) was selected.",
+      "turn_count": 9,
+      "targets": [
+        "jacket_other_2",
+        null,
+        "select-faq",
+        [
+          "jacket_other_2"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can't check live inventory for specific sizes like a medium on my end, so if the website shows medium as unavailable, it's currently out of stock.",
+      "turn_count": 10,
+      "targets": [
+        "jacket_other_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "jackets do restock at the end of every month, though, so i'd recommend checking back around the end of april or beginning of may!",
+      "turn_count": 11,
+      "targets": [
+        "jacket_other_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok  thank you",
+      "turn_count": 12,
+      "targets": [
+        "jacket_other_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no worries",
+      "turn_count": 13,
+      "targets": [
+        "jacket_other_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem. is there anything else i could help you with?",
+      "turn_count": 14,
+      "targets": [
+        "jacket_other_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that was all, thank you.",
+      "turn_count": 15,
+      "targets": [
+        "jacket_other_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "have a terrific day!",
+      "turn_count": 16,
+      "targets": [
+        "jacket_other_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "awesome. have a good one!",
+      "turn_count": 17,
+      "targets": [
+        "jacket_other_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T17:53:39+00:00"
+}

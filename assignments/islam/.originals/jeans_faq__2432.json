@@ -1,0 +1,339 @@
+{
+  "convo_id": 2432,
+  "scenario": {
+    "personal": {
+      "customer_name": "crystal minh",
+      "member_level": "silver",
+      "phone": "(869) 232-2880"
+    },
+    "order": {
+      "street_address": "7731 brushwick dr",
+      "full_address": "7731 brushwick dr  san mateo, tx 77985",
+      "city": "san mateo",
+      "num_products": "1",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'jeans', 'amount': 64, 'image_url': 'images/michael_kors-jeans.jpeg'}]",
+      "state": "tx",
+      "zip_code": "77985"
+    },
+    "product": {
+      "names": [
+        "michael_kors jeans"
+      ],
+      "amounts": [
+        64
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "jeans_other_3"
+  },
+  "original": [
+    [
+      "agent",
+      "Thank you for contacting AcmeBrands! How can I help you?"
+    ],
+    [
+      "customer",
+      "Hi I had a question about a product I am thinking of buying."
+    ],
+    [
+      "agent",
+      "I can help you with that, but can I first have your name?"
+    ],
+    [
+      "customer",
+      "Crystal Minh"
+    ],
+    [
+      "agent",
+      "Which product would like to know more about, Crystal?"
+    ],
+    [
+      "customer",
+      "the michael kors jeans"
+    ],
+    [
+      "customer",
+      "I want to buy it for my father but I don't see his size listed. All I can find is the size 40 and I need at least a size 44."
+    ],
+    [
+      "customer",
+      "Can you check if you have it in stock?"
+    ],
+    [
+      "agent",
+      "Yes, give me one moment to find that information for you."
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search jacket"
+    ],
+    [
+      "agent",
+      "Unfortunately, we only have the sizes that are listed online at this time. At the beginning of every month we restock depending on the seasons and trends. I'm sorry it's out of stock at this time but you can try again at the start of the next month."
+    ],
+    [
+      "action",
+      "FAQ answer related to jacket (other2) was selected."
+    ],
+    [
+      "customer",
+      "so I have to wait until May then?"
+    ],
+    [
+      "agent",
+      "Yes, I'm sorry. The online listing is correct."
+    ],
+    [
+      "customer",
+      "ok then"
+    ],
+    [
+      "agent",
+      "Is there anything else that I can help you with?"
+    ],
+    [
+      "customer",
+      "that was it"
+    ],
+    [
+      "agent",
+      "Okay. I hope you enjoy the rest of your day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "thank you for contacting acmebrands! how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "jeans",
+        "retrieve_utterance",
+        null,
+        [],
+        99
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi i had a question about a product i am thinking of buying.",
+      "turn_count": 2,
+      "targets": [
+        "jeans",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can help you with that, but can i first have your name?",
+      "turn_count": 3,
+      "targets": [
+        "jeans",
+        "retrieve_utterance",
+        null,
+        [],
+        9
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "crystal minh",
+      "turn_count": 4,
+      "targets": [
+        "jeans",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "which product would like to know more about, crystal?",
+      "turn_count": 5,
+      "targets": [
+        "jeans",
+        "retrieve_utterance",
+        null,
+        [],
+        16
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "the michael kors jeans",
+      "turn_count": 6,
+      "targets": [
+        "jeans",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i want to buy it for my father but i don't see his size listed. all i can find is the size 40 and i need at least a size 44.",
+      "turn_count": 7,
+      "targets": [
+        "jeans",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can you check if you have it in stock?",
+      "turn_count": 8,
+      "targets": [
+        "jeans",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes, give me one moment to find that information for you.",
+      "turn_count": 9,
+      "targets": [
+        "jeans",
+        "retrieve_utterance",
+        null,
+        [],
+        70
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 10,
+      "targets": [
+        "jeans",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search jacket",
+      "turn_count": 11,
+      "targets": [
+        "jeans",
+        "take_action",
+        "search-jacket",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "unfortunately, we only have the sizes that are listed online at this time. at the beginning of every month we restock depending on the seasons and trends. i'm sorry it's out of stock at this time but you can try again at the start of the next month.",
+      "turn_count": 12,
+      "targets": [
+        "jeans",
+        "retrieve_utterance",
+        null,
+        [],
+        58
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to jacket (other2) was selected.",
+      "turn_count": 13,
+      "targets": [
+        "jeans",
+        "take_action",
+        "select-faq",
+        [
+          "jacket_other_2"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "so i have to wait until may then?",
+      "turn_count": 14,
+      "targets": [
+        "jeans",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes, i'm sorry. the online listing is correct.",
+      "turn_count": 15,
+      "targets": [
+        "jeans",
+        "retrieve_utterance",
+        null,
+        [],
+        61
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok then",
+      "turn_count": 16,
+      "targets": [
+        "jeans",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else that i can help you with?",
+      "turn_count": 17,
+      "targets": [
+        "jeans",
+        "retrieve_utterance",
+        null,
+        [],
+        98
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that was it",
+      "turn_count": 18,
+      "targets": [
+        "jeans",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay. i hope you enjoy the rest of your day!",
+      "turn_count": 19,
+      "targets": [
+        "jeans",
+        "retrieve_utterance",
+        null,
+        [],
+        48
+      ]
+    }
+  ]
+}

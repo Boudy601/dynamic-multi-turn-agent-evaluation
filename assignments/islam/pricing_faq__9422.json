@@ -1,0 +1,231 @@
+{
+  "convo_id": 9422,
+  "scenario": {
+    "personal": {
+      "customer_name": "david williams",
+      "member_level": "bronze",
+      "phone": "(769) 591-3098"
+    },
+    "order": {
+      "street_address": "7430 lexington ave",
+      "full_address": "7430 lexington ave  jacksonville, wa 62082",
+      "city": "jacksonville",
+      "num_products": "3",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'jeans', 'amount': 64, 'image_url': 'images/michael_kors-jeans.jpeg'}, {'brand': 'tommy_hilfiger', 'product_type': 'boots', 'amount': 84, 'image_url': 'images/tommy_hilfiger-boots.jpeg'}, {'brand': 'tommy_hilfiger', 'product_type': 'boots', 'amount': 49, 'image_url': 'images/tommy_hilfiger-boots.jpeg'}]",
+      "state": "wa",
+      "zip_code": "62082"
+    },
+    "product": {
+      "names": [
+        "michael_kors jeans",
+        "tommy_hilfiger boots",
+        "tommy_hilfiger boots"
+      ],
+      "amounts": [
+        64,
+        84,
+        49
+      ]
+    },
+    "flow": "storewide_query",
+    "subflow": "pricing_4"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how may I help you today?"
+    ],
+    [
+      "customer",
+      "Can you tell me how I know if my cart qualifies for free shipping?"
+    ],
+    [
+      "agent",
+      "I would be happy to help, let me pull up the shipping cost policy for you."
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search pricing"
+    ],
+    [
+      "action",
+      "FAQ answer related to pricing (question4) was selected."
+    ],
+    [
+      "agent",
+      "It will depend on the total cost of the items in your cart. If they add up to over $25.00, then your purchase will qualify for free shipping with a shipping time of 5 business days."
+    ],
+    [
+      "agent",
+      "Otherwise, it'll be a flat shipping fee of $4.99."
+    ],
+    [
+      "customer",
+      "alright thanks"
+    ],
+    [
+      "agent",
+      "Is there anything else I can help with?"
+    ],
+    [
+      "customer",
+      "that was all thank you"
+    ],
+    [
+      "agent",
+      "Sure thing, enjoy the rest of your day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "pricing",
+        "retrieve_utterance",
+        null,
+        [],
+        19
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can you tell me how i know if my cart qualifies for free shipping?",
+      "turn_count": 2,
+      "targets": [
+        "pricing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i would be happy to help, let me pull up the shipping cost policy for you.",
+      "turn_count": 3,
+      "targets": [
+        "pricing",
+        "retrieve_utterance",
+        null,
+        [],
+        68
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 4,
+      "targets": [
+        "pricing",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search pricing",
+      "turn_count": 5,
+      "targets": [
+        "pricing",
+        "take_action",
+        "search-pricing",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to pricing (question4) was selected.",
+      "turn_count": 6,
+      "targets": [
+        "pricing",
+        "take_action",
+        "select-faq",
+        [
+          "pricing_4"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it will depend on the total cost of the items in your cart. if they add up to over $25.00, then your purchase will qualify for free shipping with a shipping time of 5 business days.",
+      "turn_count": 7,
+      "targets": [
+        "pricing",
+        "retrieve_utterance",
+        null,
+        [],
+        8
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "otherwise, it'll be a flat shipping fee of $4.99.",
+      "turn_count": 8,
+      "targets": [
+        "pricing",
+        "retrieve_utterance",
+        null,
+        [],
+        94
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "alright thanks",
+      "turn_count": 9,
+      "targets": [
+        "pricing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help with?",
+      "turn_count": 10,
+      "targets": [
+        "pricing",
+        "retrieve_utterance",
+        null,
+        [],
+        94
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that was all thank you",
+      "turn_count": 11,
+      "targets": [
+        "pricing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure thing, enjoy the rest of your day!",
+      "turn_count": 12,
+      "targets": [
+        "pricing",
+        "retrieve_utterance",
+        null,
+        [],
+        30
+      ]
+    }
+  ]
+}

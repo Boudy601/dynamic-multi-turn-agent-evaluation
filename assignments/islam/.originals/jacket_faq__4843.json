@@ -1,0 +1,599 @@
+{
+  "convo_id": 4843,
+  "scenario": {
+    "personal": {
+      "customer_name": "albert sanders",
+      "member_level": "bronze",
+      "phone": "(812) 268-1599"
+    },
+    "order": {
+      "street_address": "3627 1st ave",
+      "full_address": "3627 1st ave  raleigh, wa 12354",
+      "city": "raleigh",
+      "num_products": "1",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'jacket', 'amount': 94, 'image_url': 'images/michael_kors-jacket.jpeg'}]",
+      "state": "wa",
+      "zip_code": "12354"
+    },
+    "product": {
+      "names": [
+        "michael_kors jacket"
+      ],
+      "amounts": [
+        94
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "jacket_other_1"
+  },
+  "original": [
+    [
+      "customer",
+      "Hello?"
+    ],
+    [
+      "agent",
+      "good afternoon, how can I help you?"
+    ],
+    [
+      "customer",
+      "Hi! I have a question about a product listed on your site"
+    ],
+    [
+      "agent",
+      "tell me the details"
+    ],
+    [
+      "customer",
+      "I'm interested in buying a long jack from Michael Kors. The price is nice. But I'm not 100% sold on it"
+    ],
+    [
+      "agent",
+      "What details about it would you like to know before buying it?"
+    ],
+    [
+      "customer",
+      "I was wondering, is this product perfect for light rain use, heavy rain or is it more for cooler yet drier weather?"
+    ],
+    [
+      "customer",
+      "Also, it doesn't show an image of the back and I wanted to know if a hood is offered for this product"
+    ],
+    [
+      "agent",
+      "ok, one moment please"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search jacket"
+    ],
+    [
+      "action",
+      "FAQ answer related to jacket (other3) was selected."
+    ],
+    [
+      "customer",
+      "One other question. What's the material made of? Is it water resistant?"
+    ],
+    [
+      "agent",
+      "Ok our jackets are designed to avoid cold windy conditions, keeping you cool so it also works for rainy climates keeping you warmer"
+    ],
+    [
+      "agent",
+      "the jackets have all hood"
+    ],
+    [
+      "agent",
+      "The outside of the jacket is made with synthetic materials."
+    ],
+    [
+      "agent",
+      "The inside of the jacket is lined with cotton"
+    ],
+    [
+      "customer",
+      "Perfect! I'd like this jacket to last me a while. So I need it to withstand rain, mud, puddles and baby barf"
+    ],
+    [
+      "customer",
+      "I noticed there are two pockets on the ouside. Are there any pockets on the inside for protect stuff like a wallet?"
+    ],
+    [
+      "agent",
+      "our jacket is your solution"
+    ],
+    [
+      "agent",
+      "no, only from the outside"
+    ],
+    [
+      "action",
+      "FAQ answer related to jacket (other4) was selected."
+    ],
+    [
+      "customer",
+      "Alrighty. Finally, do you accept returns in case I end up not liking the product?"
+    ],
+    [
+      "agent",
+      "yes we do sir"
+    ],
+    [
+      "customer",
+      "Oh, I'm sorry. I do have another question. Do you know if this material holds up in the washer? I'm concerned about shrinking"
+    ],
+    [
+      "agent",
+      "sure, one moment"
+    ],
+    [
+      "action",
+      "FAQ answer related to jacket (other1) was selected."
+    ],
+    [
+      "agent",
+      "won't shrink after washing"
+    ],
+    [
+      "agent",
+      "^^"
+    ],
+    [
+      "customer",
+      "Perfect. That's all of my questions"
+    ],
+    [
+      "customer",
+      "I appreciate the help!"
+    ],
+    [
+      "agent",
+      "A pleasure to help you, sir, just to confirm which one would you say was the most important to define your purchase?"
+    ],
+    [
+      "customer",
+      "Definitely shrinkage. I need to look like I actually bought the right size"
+    ],
+    [
+      "agent",
+      "ok thanks"
+    ],
+    [
+      "customer",
+      "Thank you"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "hello?",
+      "turn_count": 1,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "good afternoon, how can i help you?",
+      "turn_count": 2,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        55
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi! i have a question about a product listed on your site",
+      "turn_count": 3,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "tell me the details",
+      "turn_count": 4,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        68
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'm interested in buying a long jack from michael kors. the price is nice. but i'm not 100% sold on it",
+      "turn_count": 5,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what details about it would you like to know before buying it?",
+      "turn_count": 6,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        70
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i was wondering, is this product perfect for light rain use, heavy rain or is it more for cooler yet drier weather?",
+      "turn_count": 7,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "also, it doesn't show an image of the back and i wanted to know if a hood is offered for this product",
+      "turn_count": 8,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, one moment please",
+      "turn_count": 9,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        55
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 10,
+      "targets": [
+        "jacket",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search jacket",
+      "turn_count": 11,
+      "targets": [
+        "jacket",
+        "take_action",
+        "search-jacket",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to jacket (other3) was selected.",
+      "turn_count": 12,
+      "targets": [
+        "jacket",
+        "take_action",
+        "select-faq",
+        [
+          "jacket_other_3"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "one other question. what's the material made of? is it water resistant?",
+      "turn_count": 13,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok our jackets are designed to avoid cold windy conditions, keeping you cool so it also works for rainy climates keeping you warmer",
+      "turn_count": 14,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        95
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the jackets have all hood",
+      "turn_count": 15,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        39
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the outside of the jacket is made with synthetic materials.",
+      "turn_count": 16,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        52
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the inside of the jacket is lined with cotton",
+      "turn_count": 17,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        4
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "perfect! i'd like this jacket to last me a while. so i need it to withstand rain, mud, puddles and baby barf",
+      "turn_count": 18,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i noticed there are two pockets on the ouside. are there any pockets on the inside for protect stuff like a wallet?",
+      "turn_count": 19,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "our jacket is your solution",
+      "turn_count": 20,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        90
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no, only from the outside",
+      "turn_count": 21,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        4
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to jacket (other4) was selected.",
+      "turn_count": 22,
+      "targets": [
+        "jacket",
+        "take_action",
+        "select-faq",
+        [
+          "jacket_other_4"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "alrighty. finally, do you accept returns in case i end up not liking the product?",
+      "turn_count": 23,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes we do sir",
+      "turn_count": 24,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        9
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh, i'm sorry. i do have another question. do you know if this material holds up in the washer? i'm concerned about shrinking",
+      "turn_count": 25,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, one moment",
+      "turn_count": 26,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        91
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to jacket (other1) was selected.",
+      "turn_count": 27,
+      "targets": [
+        "jacket",
+        "take_action",
+        "select-faq",
+        [
+          "jacket_other_1"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "won't shrink after washing",
+      "turn_count": 28,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        56
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "^^",
+      "turn_count": 29,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        54
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "perfect. that's all of my questions",
+      "turn_count": 30,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i appreciate the help!",
+      "turn_count": 31,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "a pleasure to help you, sir, just to confirm which one would you say was the most important to define your purchase?",
+      "turn_count": 32,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        70
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "definitely shrinkage. i need to look like i actually bought the right size",
+      "turn_count": 33,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok thanks",
+      "turn_count": 34,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        3
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you",
+      "turn_count": 35,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

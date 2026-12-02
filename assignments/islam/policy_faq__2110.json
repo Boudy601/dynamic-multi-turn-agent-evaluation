@@ -1,0 +1,206 @@
+{
+  "convo_id": 2110,
+  "scenario": {
+    "personal": {
+      "customer_name": "joseph banter",
+      "member_level": "gold",
+      "phone": "(426) 522-5598"
+    },
+    "order": {
+      "street_address": "8823 primrose ave",
+      "full_address": "8823 primrose ave  raleigh, tx 82155",
+      "city": "raleigh",
+      "state": "tx",
+      "zip_code": "82155"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "storewide_query",
+    "subflow": "policy_3"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi! How may I help you?"
+    ],
+    [
+      "customer",
+      "what has to happen to cancel a subscription?"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "customer",
+      "I am thinking of buying stuff"
+    ],
+    [
+      "action",
+      "System Action: search policy"
+    ],
+    [
+      "action",
+      "FAQ answer related to policy (question3) was selected."
+    ],
+    [
+      "agent",
+      "You may cancel at anytime, and won't be charged for the later months. You are only responsible for the current month's bill and will still receive the subscription for that month."
+    ],
+    [
+      "customer",
+      "thanks"
+    ],
+    [
+      "agent",
+      "Anything else today?"
+    ],
+    [
+      "customer",
+      "no"
+    ],
+    [
+      "agent",
+      "Have a good day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi! how may i help you?",
+      "turn_count": 1,
+      "targets": [
+        "policy_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "what has to happen to cancel a subscription?",
+      "turn_count": 2,
+      "targets": [
+        "policy_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 3,
+      "targets": [
+        "policy_3",
+        null,
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i am thinking of buying stuff",
+      "turn_count": 4,
+      "targets": [
+        "policy_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search policy",
+      "turn_count": 5,
+      "targets": [
+        "policy_3",
+        null,
+        "search-policy",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to policy (question3) was selected.",
+      "turn_count": 6,
+      "targets": [
+        "policy_3",
+        null,
+        "select-faq",
+        [
+          "policy_3"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you may cancel at anytime, and won't be charged for the later months. you are only responsible for the current month's bill and will still receive the subscription for that month.",
+      "turn_count": 7,
+      "targets": [
+        "policy_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks",
+      "turn_count": 8,
+      "targets": [
+        "policy_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "anything else today?",
+      "turn_count": 9,
+      "targets": [
+        "policy_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no",
+      "turn_count": 10,
+      "targets": [
+        "policy_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a good day!",
+      "turn_count": 11,
+      "targets": [
+        "policy_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-02T11:49:36+00:00"
+}

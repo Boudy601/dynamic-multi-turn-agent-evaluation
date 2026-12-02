@@ -1,0 +1,307 @@
+{
+  "convo_id": 7677,
+  "scenario": {
+    "personal": {
+      "customer_name": "joseph banter",
+      "member_level": "silver",
+      "phone": "(819) 970-3037"
+    },
+    "order": {
+      "street_address": "3305 woodshore st",
+      "full_address": "3305 woodshore st  monterey, wa 54579",
+      "city": "monterey",
+      "num_products": "1",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'jacket', 'amount': 49, 'image_url': 'images/tommy_hilfiger-jacket.jpeg'}]",
+      "state": "wa",
+      "zip_code": "54579"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger jacket"
+      ],
+      "amounts": [
+        49
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "jacket_other_2"
+  },
+  "original": [
+    [
+      "agent",
+      "Hey, I’m Donny. How can I help you today?"
+    ],
+    [
+      "customer",
+      "Hi"
+    ],
+    [
+      "customer",
+      "can you please tell me more about the tommy jacket"
+    ],
+    [
+      "agent",
+      "Absolutely!"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "customer",
+      "I would like to know if you have a medium in stock?"
+    ],
+    [
+      "action",
+      "System Action: search jacket"
+    ],
+    [
+      "customer",
+      "Thank you!"
+    ],
+    [
+      "agent",
+      "It appears that if the site show that the item is empty on the website then it is currently out of stock. Jackets, however, refill ever month at the end of the month so if it isn't in stock at the moment, I would check back at the end of April or beg"
+    ],
+    [
+      "agent",
+      "Sorry May, not beg"
+    ],
+    [
+      "customer",
+      "Ok  thank you"
+    ],
+    [
+      "customer",
+      "no worries"
+    ],
+    [
+      "agent",
+      "No problem. Is there anything else I could help you with?"
+    ],
+    [
+      "customer",
+      "That was all, thank you."
+    ],
+    [
+      "customer",
+      "Have a terrific day!"
+    ],
+    [
+      "agent",
+      "Awesome. Have a good one!"
+    ],
+    [
+      "action",
+      "FAQ answer related to jacket (other2) was selected."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hey, i’m donny. how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        84
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi",
+      "turn_count": 2,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can you please tell me more about the tommy jacket",
+      "turn_count": 3,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "absolutely!",
+      "turn_count": 4,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        13
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 5,
+      "targets": [
+        "jacket",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would like to know if you have a medium in stock?",
+      "turn_count": 6,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search jacket",
+      "turn_count": 7,
+      "targets": [
+        "jacket",
+        "take_action",
+        "search-jacket",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you!",
+      "turn_count": 8,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it appears that if the site show that the item is empty on the website then it is currently out of stock. jackets, however, refill ever month at the end of the month so if it isn't in stock at the moment, i would check back at the end of april or beg",
+      "turn_count": 9,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        62
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sorry may, not beg",
+      "turn_count": 10,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        51
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok  thank you",
+      "turn_count": 11,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no worries",
+      "turn_count": 12,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem. is there anything else i could help you with?",
+      "turn_count": 13,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        64
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that was all, thank you.",
+      "turn_count": 14,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "have a terrific day!",
+      "turn_count": 15,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "awesome. have a good one!",
+      "turn_count": 16,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        20
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to jacket (other2) was selected.",
+      "turn_count": 17,
+      "targets": [
+        "jacket",
+        "take_action",
+        "select-faq",
+        [
+          "jacket_other_2"
+        ],
+        -1
+      ]
+    }
+  ]
+}

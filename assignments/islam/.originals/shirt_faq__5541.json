@@ -1,0 +1,177 @@
+{
+  "convo_id": 5541,
+  "scenario": {
+    "personal": {
+      "customer_name": "david williams",
+      "member_level": "gold",
+      "phone": "(647) 960-0303"
+    },
+    "order": {
+      "street_address": "9063 woodshore st",
+      "full_address": "9063 woodshore st  newark, tx 74648",
+      "city": "newark",
+      "num_products": "1",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'shirt', 'amount': 94, 'image_url': 'images/calvin_klein-shirt.jpeg'}]",
+      "state": "tx",
+      "zip_code": "74648"
+    },
+    "product": {
+      "names": [
+        "calvin_klein shirt"
+      ],
+      "amounts": [
+        94
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "shirt_how_4"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello. How can I help you today?"
+    ],
+    [
+      "customer",
+      "Hi I’m wondering how wide the size small Calvin Klein shirts collar is"
+    ],
+    [
+      "agent",
+      "I can look that up for. One moment please."
+    ],
+    [
+      "action",
+      "Agent is looking for solutions ..."
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search shirt"
+    ],
+    [
+      "agent",
+      "The CK small shirt has a collar that measures 14\". Did you need additional information on the item?"
+    ],
+    [
+      "customer",
+      "Great that’s all. Thanks"
+    ],
+    [
+      "agent",
+      "You are welcome. Have an awesome day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello. how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "shirt",
+        "retrieve_utterance",
+        null,
+        [],
+        91
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi i’m wondering how wide the size small calvin klein shirts collar is",
+      "turn_count": 2,
+      "targets": [
+        "shirt",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can look that up for. one moment please.",
+      "turn_count": 3,
+      "targets": [
+        "shirt",
+        "retrieve_utterance",
+        null,
+        [],
+        67
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "agent is looking for solutions ...",
+      "turn_count": 4,
+      "targets": [
+        "shirt",
+        "take_action",
+        "instructions",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 5,
+      "targets": [
+        "shirt",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search shirt",
+      "turn_count": 6,
+      "targets": [
+        "shirt",
+        "take_action",
+        "search-shirt",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the ck small shirt has a collar that measures 14\". did you need additional information on the item?",
+      "turn_count": 7,
+      "targets": [
+        "shirt",
+        "retrieve_utterance",
+        null,
+        [],
+        79
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great that’s all. thanks",
+      "turn_count": 8,
+      "targets": [
+        "shirt",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you are welcome. have an awesome day!",
+      "turn_count": 9,
+      "targets": [
+        "shirt",
+        "retrieve_utterance",
+        null,
+        [],
+        55
+      ]
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "convo_id": 5092,
+  "scenario": {
+    "personal": {
+      "customer_name": "joseph banter",
+      "member_level": "silver",
+      "phone": "(525) 270-4533"
+    },
+    "order": {
+      "street_address": "9931 woodshore st",
+      "full_address": "9931 woodshore st  san mateo, ca 80399",
+      "city": "san mateo",
+      "num_products": "1",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'boots', 'amount': 59, 'image_url': 'images/tommy_hilfiger-boots.jpeg'}]",
+      "state": "ca",
+      "zip_code": "80399"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger boots"
+      ],
+      "amounts": [
+        59
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "boots_other_1"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can i help you today"
+    ],
+    [
+      "customer",
+      "Hi"
+    ],
+    [
+      "customer",
+      "Are these shoes waterpr oof?"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "customer",
+      "Tomy Hilfiger boots?"
+    ],
+    [
+      "action",
+      "System Action: search boots"
+    ],
+    [
+      "action",
+      "FAQ answer related to boots (other1) was selected."
+    ],
+    [
+      "agent",
+      "You would need to check the packaging as many of our boots are varied as water proof and not waterproof. It should say on the purchasing page."
+    ],
+    [
+      "customer",
+      "Ok thanks"
+    ],
+    [
+      "customer",
+      "That's all I needed to know"
+    ],
+    [
+      "agent",
+      "No problem, can i help you with anything else"
+    ],
+    [
+      "agent",
+      "Okay have a nice day"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you today",
+      "turn_count": 1,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        76
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi",
+      "turn_count": 2,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "are these shoes waterpr oof?",
+      "turn_count": 3,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 4,
+      "targets": [
+        "boots",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "tomy hilfiger boots?",
+      "turn_count": 5,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search boots",
+      "turn_count": 6,
+      "targets": [
+        "boots",
+        "take_action",
+        "search-boots",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to boots (other1) was selected.",
+      "turn_count": 7,
+      "targets": [
+        "boots",
+        "take_action",
+        "select-faq",
+        [
+          "boots_other_1"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you would need to check the packaging as many of our boots are varied as water proof and not waterproof. it should say on the purchasing page.",
+      "turn_count": 8,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        11
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok thanks",
+      "turn_count": 9,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's all i needed to know",
+      "turn_count": 10,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem, can i help you with anything else",
+      "turn_count": 11,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        31
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay have a nice day",
+      "turn_count": 12,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        65
+      ]
+    }
+  ]
+}

@@ -628,10 +628,10 @@
     "8246": {
       "status": "no_error",
       "reason": "PF, AA, IU: Customer sought subscription status, balance due, and payment if needed. Agent treated goals as mutually exclusive, delaying lookup, and used extend instead of renew subscription in update-account. Removed clarification loop and fixed renewal param.",
-      "reviewed_by": "human",
-      "reviewed_at": "2026-11-29T19:15:41+00:00",
       "edited": true,
-      "edited_at": "2026-11-29T02:31:12+00:00"
+      "edited_at": "2026-11-29T02:31:12+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T19:15:41+00:00"
     },
     "7647": {
       "status": "no_error",
@@ -709,7 +709,7 @@
       "edited": true,
       "edited_at": "2026-11-28T21:41:32+00:00",
       "reviewed_by": "human",
-      "reviewed_at": "2026-11-29T17:57:34+00:00"
+      "reviewed_at": "2026-12-02T14:26:22+00:00"
     },
     "7746": {
       "status": "no_error",
@@ -718,6 +718,232 @@
       "edited_at": "2026-11-28T21:41:58+00:00",
       "reviewed_by": "human",
       "reviewed_at": "2026-11-29T17:57:37+00:00"
+    },
+    "8779": {
+      "status": "no_error",
+      "reason": "The agent mistakenly clicked search-policy twice instead of only selecting search-membership, gave an overly brief reply for membership benefits without explaining details naturally, and falsely confirmed signing the customer up before backtracking without selecting the membership_2 FAQ.",
+      "edited": true,
+      "edited_at": "2026-12-01T14:32:28+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-01T14:36:31+00:00"
+    },
+    "10393": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-01T14:49:17+00:00"
+    },
+    "3379": {
+      "status": "no_error",
+      "reason": "The agent properly opened the FAQ view and selected the Policy category, but violated the causal order by explaining the refund policy details to the customer before calling select-faq (policy_2), only selecting the answer at the very end of the conversation after saying goodbye.",
+      "edited": true,
+      "edited_at": "2026-12-01T14:53:28+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-01T14:53:32+00:00"
+    },
+    "565": {
+      "status": "no_error",
+      "reason": "The agent properly opened the FAQ view and selected the Membership category, but violated the causal order by explaining how to qualify for membership tiers before calling select-faq (membership_2), only selecting the FAQ answer after already giving the full explanation",
+      "edited": true,
+      "edited_at": "2026-12-01T15:02:14+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-01T15:36:43+00:00"
+    },
+    "4216": {
+      "status": "no_error",
+      "reason": "The agent properly opened the FAQ view and selected the Jeans category, but violated the causal order by explaining how to remove a grass stain before calling select-faq (jeans_how_1), only selecting the FAQ answer after already giving the full instructions.",
+      "edited": true,
+      "edited_at": "2026-12-01T15:46:02+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-01T15:46:16+00:00"
+    },
+    "5136": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-01T15:47:43+00:00"
+    },
+    "3870": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-01T15:49:36+00:00"
+    },
+    "7778": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-01T15:50:57+00:00"
+    },
+    "9422": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-01T15:53:19+00:00"
+    },
+    "135": {
+      "status": "no_error",
+      "reason": "The agent violated causal order by answering the local store hours question and concluding the chat before calling search-faq and search-timing at the very end, and completely skipped calling select-faq (timing_2) to select the matching FAQ answer.",
+      "edited": true,
+      "edited_at": "2026-12-01T15:58:41+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-01T16:00:00+00:00"
+    },
+    "4843": {
+      "status": "no_error",
+      "reason": "The agent properly opened the FAQ view, selected the Jacket category, and selected jacket_other_3 and jacket_other_1 in order, but violated causal order by explaining the jacket's materials before calling select-faq (jacket_other_4) and gave an overly brief fragment for the shrinking answer.",
+      "edited": true,
+      "edited_at": "2026-12-01T16:21:55+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-01T16:22:03+00:00"
+    },
+    "6112": {
+      "status": "no_error",
+      "reason": "The agent correctly searched the FAQ and selected the Jacket category, but violated the Select Answer step by choosing jacket_other_4 instead of jacket_other_3 (jacket materials). They also invoked search-policy, which is outside the Jacket FAQ SOP, when asked about a manufacturer guarantee.",
+      "edited": true,
+      "edited_at": "2026-12-01T17:38:59+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-01T17:39:11+00:00"
+    },
+    "7677": {
+      "status": "no_error",
+      "reason": "The SOP has no live size-lookup tool—only the general stock FAQ (jacket_other_2). However, the agent failed to acknowledge the \"medium\" size request in natural language and violated causal order by executing select-faq in Turn 17 after already answering in Turn 9.",
+      "edited": true,
+      "edited_at": "2026-12-01T17:53:39+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-01T17:53:43+00:00"
+    },
+    "3466": {
+      "status": "no_error",
+      "reason": "The agent skipped the Boots FAQ selection and failed to follow Manage Create: Pull Up Account, Verify Identity, Shipping Status, and applicable Gold Membership Privileges. They collected unnecessary card details, omitted size 8 Wide from the purchase parameters, and failed to disclose the known $69",
+      "edited": true,
+      "edited_at": "2026-12-01T18:59:23+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-01T18:59:27+00:00"
+    },
+    "5092": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-01T19:01:30+00:00"
+    },
+    "2935": {
+      "status": "no_error",
+      "reason": "call select-faq after answering the question of customer",
+      "edited": true,
+      "edited_at": "2026-12-01T19:07:41+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-01T19:07:53+00:00"
+    },
+    "1119": {
+      "status": "no_error",
+      "reason": "The agent followed the Search FAQ, Membership, and Communication steps properly, but violated the Select Answer step by answering how long a premium membership lasts in Turn 13 before calling select-faq (membership_4), which was mistakenly delayed until Turn 24 near the end of the chat.",
+      "edited": true,
+      "edited_at": "2026-12-01T19:14:48+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-01T19:14:52+00:00"
+    },
+    "8777": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-01T19:16:17+00:00"
+    },
+    "8994": {
+      "status": "no_error",
+      "reason": "call select-faq after answering the question of customer",
+      "edited": true,
+      "edited_at": "2026-12-01T19:19:38+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-01T19:19:50+00:00"
+    },
+    "7709": {
+      "status": "no_error",
+      "reason": "the Select Answer step by completely skipping the required select-faq (jeans_other_4) action before answering the customer's question",
+      "edited": true,
+      "edited_at": "2026-12-01T19:24:45+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-01T19:34:43+00:00"
+    },
+    "6421": {
+      "status": "error",
+      "reason": "need revision ??????????????",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-01T19:34:34+00:00"
+    },
+    "8384": {
+      "status": "no_error",
+      "reason": "he Select Answer step by completely skipping the required select-faq (jeans_other_4) action before answering the customer's question",
+      "edited": true,
+      "edited_at": "2026-12-02T11:35:41+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-02T11:36:07+00:00"
+    },
+    "1206": {
+      "status": "no_error",
+      "reason": "he Select Answer step by completely skipping the required select-faq (jeans_other_4) action before answering the customer's question",
+      "edited": true,
+      "edited_at": "2026-12-02T11:49:03+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-02T11:47:16+00:00"
+    },
+    "2110": {
+      "status": "no_error",
+      "reason": "he Select Answer step by completely skipping the required select-faq (jeans_other_4) action before answering the customer's question",
+      "edited": true,
+      "edited_at": "2026-12-02T11:49:36+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-02T11:50:08+00:00"
+    },
+    "9339": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-02T11:52:18+00:00"
+    },
+    "5541": {
+      "status": "no_error",
+      "reason": "call a wrong action (instructions), and skip calling action select-faq",
+      "edited": true,
+      "edited_at": "2026-12-02T11:56:24+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-02T11:58:59+00:00"
+    },
+    "10009": {
+      "status": "no_error",
+      "reason": "hallucination of range of shipping charge, overlap between to range",
+      "edited": true,
+      "edited_at": "2026-12-02T13:59:18+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-02T13:59:27+00:00"
+    },
+    "2813": {
+      "status": "no_error",
+      "reason": "The agent violated the Pricing FAQ SOP by searching the wrong category (search-jeans instead of search-pricing) and selecting the wrong FAQ answer (jeans_how_4 instead of pricing_2). They also failed to confirm the customer's Silver membership eligibility or resolve the inquiry naturally.",
+      "edited": true,
+      "edited_at": "2026-12-02T14:00:51+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-02T14:01:49+00:00"
+    },
+    "2521": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-02T14:10:36+00:00"
+    },
+    "7337": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-02T14:14:40+00:00"
+    },
+    "2432": {
+      "status": "no_error",
+      "reason": "The agent violated the Jeans FAQ SOP in three ways: they clicked the wrong clothing category (search-jacket instead of search-jeans), answered the customer's sizing question in Turn 12 before calling select-faq, and selected the wrong FAQ answer (jacket_other_2 instead of jeans_other_3).",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-02T14:56:20+00:00",
+      "edited": true,
+      "edited_at": "2026-12-02T14:54:06+00:00"
     }
   },
   "salah": {

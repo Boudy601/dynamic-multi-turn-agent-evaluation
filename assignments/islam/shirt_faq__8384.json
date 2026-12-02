@@ -1,0 +1,340 @@
+{
+  "convo_id": 8384,
+  "scenario": {
+    "personal": {
+      "customer_name": "norman bouchard",
+      "member_level": "bronze",
+      "phone": "(265) 671-1510"
+    },
+    "order": {
+      "street_address": "8617 kennedy st",
+      "full_address": "8617 kennedy st  raleigh, tx 70086",
+      "city": "raleigh",
+      "num_products": "1",
+      "products": "[{'brand': 'guess', 'product_type': 'shirt', 'amount': 59, 'image_url': 'images/guess-shirt.jpeg'}]",
+      "state": "tx",
+      "zip_code": "70086"
+    },
+    "product": {
+      "names": [
+        "guess shirt"
+      ],
+      "amounts": [
+        59
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "shirt_other_4"
+  },
+  "original": [
+    [
+      "customer",
+      "Hello"
+    ],
+    [
+      "agent",
+      "Hello, how may I help you today?"
+    ],
+    [
+      "customer",
+      "I am thinking about buying this Guess shirt"
+    ],
+    [
+      "customer",
+      "can you tell me what materials this shirt is made of?"
+    ],
+    [
+      "agent",
+      "Of course, let's see what we can find out."
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search shirt"
+    ],
+    [
+      "action",
+      "FAQ answer related to shirt (other4) was selected."
+    ],
+    [
+      "agent",
+      "So here is what I have found out for you."
+    ],
+    [
+      "agent",
+      "Generally shirt fabric is made out of 100% natural fibers like cotton, linen, wool or a blend."
+    ],
+    [
+      "agent",
+      "The most popular blend is 90% cotton / 10% linen."
+    ],
+    [
+      "customer",
+      "Oh I see."
+    ],
+    [
+      "customer",
+      "Thank you."
+    ],
+    [
+      "agent",
+      "The label will verify but almost certainly it is 90% cotton/ 10% linen that is 97% of our stock in shirts."
+    ],
+    [
+      "customer",
+      "ok, thank you for your help"
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "no. that was all"
+    ],
+    [
+      "agent",
+      "You have a wonderful rest of your day!"
+    ],
+    [
+      "customer",
+      "you too. bye"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "hello",
+      "turn_count": 1,
+      "targets": [
+        "shirt_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hello, how may i help you today?",
+      "turn_count": 2,
+      "targets": [
+        "shirt_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i am thinking about buying this guess shirt",
+      "turn_count": 3,
+      "targets": [
+        "shirt_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can you tell me what materials this shirt is made of?",
+      "turn_count": 4,
+      "targets": [
+        "shirt_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "of course, let's see what we can find out.",
+      "turn_count": 5,
+      "targets": [
+        "shirt_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 6,
+      "targets": [
+        "shirt_other_4",
+        null,
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search shirt",
+      "turn_count": 7,
+      "targets": [
+        "shirt_other_4",
+        null,
+        "search-shirt",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to shirt (other4) was selected.",
+      "turn_count": 8,
+      "targets": [
+        "shirt_other_4",
+        null,
+        "select-faq",
+        [
+          "shirt_other_4"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "so here is what i have found out for you.",
+      "turn_count": 9,
+      "targets": [
+        "shirt_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "generally shirt fabric is made out of 100% natural fibers like cotton, linen, wool or a blend.",
+      "turn_count": 10,
+      "targets": [
+        "shirt_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the most popular blend is 90% cotton / 10% linen.",
+      "turn_count": 11,
+      "targets": [
+        "shirt_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh i see.",
+      "turn_count": 12,
+      "targets": [
+        "shirt_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you.",
+      "turn_count": 13,
+      "targets": [
+        "shirt_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the label will verify but almost certainly it is 90% cotton/ 10% linen that is 97% of our stock in shirts.",
+      "turn_count": 14,
+      "targets": [
+        "shirt_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok, thank you for your help",
+      "turn_count": 15,
+      "targets": [
+        "shirt_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with today?",
+      "turn_count": 16,
+      "targets": [
+        "shirt_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no. that was all",
+      "turn_count": 17,
+      "targets": [
+        "shirt_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you have a wonderful rest of your day!",
+      "turn_count": 18,
+      "targets": [
+        "shirt_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you too. bye",
+      "turn_count": 19,
+      "targets": [
+        "shirt_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-02T11:35:41+00:00"
+}

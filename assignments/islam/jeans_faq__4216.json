@@ -1,0 +1,356 @@
+{
+  "convo_id": 4216,
+  "scenario": {
+    "personal": {
+      "customer_name": "crystal minh",
+      "member_level": "gold",
+      "phone": "(668) 021-3259"
+    },
+    "order": {
+      "street_address": "7317 lexington ave",
+      "full_address": "7317 lexington ave  san lima, wa 96283",
+      "city": "san lima",
+      "num_products": "1",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'jeans', 'amount': 94, 'image_url': 'images/tommy_hilfiger-jeans.jpeg'}]",
+      "state": "wa",
+      "zip_code": "96283"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger jeans"
+      ],
+      "amounts": [
+        94
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "jeans_how_1"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, I'm Danny from ACME. How may I help you today?"
+    ],
+    [
+      "customer",
+      "Thinking buyung Tommy Hilfiger jeans"
+    ],
+    [
+      "customer",
+      "Want to know more about it?"
+    ],
+    [
+      "agent",
+      "That's no problem. What would you like to know?"
+    ],
+    [
+      "customer",
+      "How do I have a grass stain from jeans?"
+    ],
+    [
+      "agent",
+      "I'm sorry. Do you mean that your jeans from grass stains on them?"
+    ],
+    [
+      "customer",
+      "Remove them I meant"
+    ],
+    [
+      "agent",
+      "Okay. Let me look it up right now. Give me one moment please."
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search jeans"
+    ],
+    [
+      "customer",
+      "Thank you sir"
+    ],
+    [
+      "customer",
+      "I'm going to poo, hurry 😭"
+    ],
+    [
+      "action",
+      "FAQ answer related to jeans (how1) was selected."
+    ],
+    [
+      "agent",
+      "Okay, so you want to use a vinegar soaked sponge to lightly dab the stained area. Dry area with paper towels and then repeat."
+    ],
+    [
+      "agent",
+      "Reverse jeans to wash."
+    ],
+    [
+      "customer",
+      "Thanks"
+    ],
+    [
+      "agent",
+      "Is there anything else?"
+    ],
+    [
+      "customer",
+      "Good tip 👌"
+    ],
+    [
+      "customer",
+      "No"
+    ],
+    [
+      "agent",
+      "Have a nice day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, i'm danny from acme. how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "jeans_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thinking buyung tommy hilfiger jeans",
+      "turn_count": 2,
+      "targets": [
+        "jeans_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "want to know more about it?",
+      "turn_count": 3,
+      "targets": [
+        "jeans_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "that's no problem. what would you like to know?",
+      "turn_count": 4,
+      "targets": [
+        "jeans_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "how do i have a grass stain from jeans?",
+      "turn_count": 5,
+      "targets": [
+        "jeans_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'm sorry. do you mean that your jeans from grass stains on them?",
+      "turn_count": 6,
+      "targets": [
+        "jeans_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "remove them i meant",
+      "turn_count": 7,
+      "targets": [
+        "jeans_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay. let me look it up right now. give me one moment please.",
+      "turn_count": 8,
+      "targets": [
+        "jeans_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 9,
+      "targets": [
+        "jeans_how_1",
+        null,
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search jeans",
+      "turn_count": 10,
+      "targets": [
+        "jeans_how_1",
+        null,
+        "search-jeans",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you sir",
+      "turn_count": 11,
+      "targets": [
+        "jeans_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'm going to poo, hurry 😭",
+      "turn_count": 12,
+      "targets": [
+        "jeans_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to jeans (how1) was selected.",
+      "turn_count": 13,
+      "targets": [
+        "jeans_how_1",
+        null,
+        "select-faq",
+        [
+          "jeans_how_1"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, so you want to use a vinegar soaked sponge to lightly dab the stained area. dry area with paper towels and then repeat.",
+      "turn_count": 14,
+      "targets": [
+        "jeans_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "reverse jeans to wash.",
+      "turn_count": 15,
+      "targets": [
+        "jeans_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks",
+      "turn_count": 16,
+      "targets": [
+        "jeans_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else?",
+      "turn_count": 17,
+      "targets": [
+        "jeans_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "good tip 👌",
+      "turn_count": 18,
+      "targets": [
+        "jeans_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no",
+      "turn_count": 19,
+      "targets": [
+        "jeans_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a nice day.",
+      "turn_count": 20,
+      "targets": [
+        "jeans_how_1",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T15:46:02+00:00"
+}

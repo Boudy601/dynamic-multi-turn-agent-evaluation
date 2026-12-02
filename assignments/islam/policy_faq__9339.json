@@ -1,0 +1,205 @@
+{
+  "convo_id": 9339,
+  "scenario": {
+    "personal": {
+      "customer_name": "joseph banter",
+      "member_level": "gold",
+      "phone": "(180) 271-5650"
+    },
+    "order": {
+      "street_address": "5713 1st ave",
+      "full_address": "5713 1st ave  san lima, ca 33637",
+      "city": "san lima",
+      "state": "ca",
+      "zip_code": "33637"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "storewide_query",
+    "subflow": "policy_4"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can i help you today"
+    ],
+    [
+      "customer",
+      "Can you tell me what happens if I am late on a subscription payment?"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search policy"
+    ],
+    [
+      "action",
+      "FAQ answer related to policy (question4) was selected."
+    ],
+    [
+      "agent",
+      "A late fee will be carhed for any late payments. The fee is 2.00 per day, if you are a gold member you get a grace period of 5 days every month"
+    ],
+    [
+      "agent",
+      "*charged"
+    ],
+    [
+      "customer",
+      "Alright, so a late fee then"
+    ],
+    [
+      "customer",
+      "thanks for that info"
+    ],
+    [
+      "agent",
+      "No problem, is there anything else i can do for you"
+    ],
+    [
+      "customer",
+      "that was everything thanks"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you today",
+      "turn_count": 1,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        6
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can you tell me what happens if i am late on a subscription payment?",
+      "turn_count": 2,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 3,
+      "targets": [
+        "policy",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search policy",
+      "turn_count": 4,
+      "targets": [
+        "policy",
+        "take_action",
+        "search-policy",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to policy (question4) was selected.",
+      "turn_count": 5,
+      "targets": [
+        "policy",
+        "take_action",
+        "select-faq",
+        [
+          "policy_4"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "a late fee will be carhed for any late payments. the fee is 2.00 per day, if you are a gold member you get a grace period of 5 days every month",
+      "turn_count": 6,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        61
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "*charged",
+      "turn_count": 7,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        45
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "alright, so a late fee then",
+      "turn_count": 8,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks for that info",
+      "turn_count": 9,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem, is there anything else i can do for you",
+      "turn_count": 10,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        89
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that was everything thanks",
+      "turn_count": 11,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

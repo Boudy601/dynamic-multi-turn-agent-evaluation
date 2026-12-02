@@ -1,0 +1,349 @@
+{
+  "convo_id": 8777,
+  "scenario": {
+    "personal": {
+      "customer_name": "crystal minh",
+      "member_level": "bronze",
+      "phone": "(296) 792-7834"
+    },
+    "order": {
+      "street_address": "6296 kennedy st",
+      "full_address": "6296 kennedy st  brighton, wa 43163",
+      "city": "brighton",
+      "state": "wa",
+      "zip_code": "43163"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "storewide_query",
+    "subflow": "membership_2"
+  },
+  "original": [
+    [
+      "customer",
+      "hi!"
+    ],
+    [
+      "agent",
+      "Welcome to AcmeBrands. How may I help?"
+    ],
+    [
+      "customer",
+      "I want to know how I can get premium membership because I am thinking of buying stuff"
+    ],
+    [
+      "agent",
+      "OK. Let me check."
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search membership"
+    ],
+    [
+      "action",
+      "FAQ answer related to membership (question2) was selected."
+    ],
+    [
+      "agent",
+      "We do not actually sell premium memberships."
+    ],
+    [
+      "agent",
+      "Memberships are based on levels."
+    ],
+    [
+      "agent",
+      "You qualify based on purchases"
+    ],
+    [
+      "customer",
+      "is there a premium level?"
+    ],
+    [
+      "customer",
+      "awesome!"
+    ],
+    [
+      "agent",
+      "Bronze members have purchased $500 in the year"
+    ],
+    [
+      "agent",
+      "Silver is $1000"
+    ],
+    [
+      "agent",
+      "Gold is $2000"
+    ],
+    [
+      "customer",
+      "I am currently bronze level"
+    ],
+    [
+      "agent",
+      "If you achieve each one, you get it for the rest of that year, and the next year."
+    ],
+    [
+      "agent",
+      "Great. Glad to have you as a bronze member."
+    ],
+    [
+      "agent",
+      "Anything else I can help with?"
+    ],
+    [
+      "customer",
+      "no thanks!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "hi!",
+      "turn_count": 1,
+      "targets": [
+        "membership",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "welcome to acmebrands. how may i help?",
+      "turn_count": 2,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        29
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i want to know how i can get premium membership because i am thinking of buying stuff",
+      "turn_count": 3,
+      "targets": [
+        "membership",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok. let me check.",
+      "turn_count": 4,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        38
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 5,
+      "targets": [
+        "membership",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search membership",
+      "turn_count": 6,
+      "targets": [
+        "membership",
+        "take_action",
+        "search-membership",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to membership (question2) was selected.",
+      "turn_count": 7,
+      "targets": [
+        "membership",
+        "take_action",
+        "select-faq",
+        [
+          "membership_2"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "we do not actually sell premium memberships.",
+      "turn_count": 8,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "memberships are based on levels.",
+      "turn_count": 9,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        92
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you qualify based on purchases",
+      "turn_count": 10,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        49
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "is there a premium level?",
+      "turn_count": 11,
+      "targets": [
+        "membership",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "awesome!",
+      "turn_count": 12,
+      "targets": [
+        "membership",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "bronze members have purchased $500 in the year",
+      "turn_count": 13,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        52
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "silver is $1000",
+      "turn_count": 14,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        48
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "gold is $2000",
+      "turn_count": 15,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        90
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i am currently bronze level",
+      "turn_count": 16,
+      "targets": [
+        "membership",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "if you achieve each one, you get it for the rest of that year, and the next year.",
+      "turn_count": 17,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        38
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great. glad to have you as a bronze member.",
+      "turn_count": 18,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        64
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "anything else i can help with?",
+      "turn_count": 19,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        98
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no thanks!",
+      "turn_count": 20,
+      "targets": [
+        "membership",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "convo_id": 2935,
+  "scenario": {
+    "personal": {
+      "customer_name": "chloe zhang",
+      "member_level": "gold",
+      "phone": "(733) 572-4488"
+    },
+    "order": {
+      "street_address": "8222 circle drive",
+      "full_address": "8222 circle drive  san lima, ca 76874",
+      "city": "san lima",
+      "num_products": "1",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'boots', 'amount': 69, 'image_url': 'images/michael_kors-boots.jpeg'}]",
+      "state": "ca",
+      "zip_code": "76874"
+    },
+    "product": {
+      "names": [
+        "michael_kors boots"
+      ],
+      "amounts": [
+        69
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "boots_how_1"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello! Thank you for choosing AcmeBrands. How may I assist you?"
+    ],
+    [
+      "customer",
+      "Hi there! I'm thinking about making a purchase today, but I'd like to know a little bit more about the product first, if possible."
+    ],
+    [
+      "agent",
+      "I'll be glad to help you! Which product are you interested in?"
+    ],
+    [
+      "customer",
+      "They're a pair of Michael Kors boots, priced at $69. The black ones with a gold zipper and a tweed back panel."
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search boots"
+    ],
+    [
+      "agent",
+      "Sure thing! What can I help you with regarding the boots?"
+    ],
+    [
+      "customer",
+      "Awesome, thank you so much for assisting me! I'm an artist, and I work in a studio that frequently gets messy. If I was to get paint on these shoes, could you tell me how to remove the stain so they aren't ruined?"
+    ],
+    [
+      "agent",
+      "Absolutely! To take care of any paint stains on your boots, the first thing to do would be to brush off the excess paint. Once it has dried, use a coarse brush (even a toothbrush would work) to flake off the excess dried paint. Then apply a water/soa"
+    ],
+    [
+      "agent",
+      "If the stain is really persistent, you can then try a detergent solution, and even something more caustic like nail polish remover."
+    ],
+    [
+      "agent",
+      "Apologies! My first message cut-off; apply a water/soap solution before trying the degergent."
+    ],
+    [
+      "customer",
+      "You're my hero! I'm writing all this down ASAP. I think I will purchase these boots, knowing that a paint spill doesn't mean the end of them."
+    ],
+    [
+      "agent",
+      "Thank you so much, you're very kind. Is there anything more I may assist you with today?"
+    ],
+    [
+      "customer",
+      "I think that's all I need this time. Thank you so much for all your help :)"
+    ],
+    [
+      "agent",
+      "Thank you so much for contacting AcmeBrands customer service. Take care!"
+    ],
+    [
+      "action",
+      "FAQ answer related to boots (how1) was selected."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello! thank you for choosing acmebrands. how may i assist you?",
+      "turn_count": 1,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        67
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi there! i'm thinking about making a purchase today, but i'd like to know a little bit more about the product first, if possible.",
+      "turn_count": 2,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'll be glad to help you! which product are you interested in?",
+      "turn_count": 3,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "they're a pair of michael kors boots, priced at $<amount>. the black ones with a gold zipper and a tweed back panel.",
+      "turn_count": 4,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 5,
+      "targets": [
+        "boots",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search boots",
+      "turn_count": 6,
+      "targets": [
+        "boots",
+        "take_action",
+        "search-boots",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure thing! what can i help you with regarding the boots?",
+      "turn_count": 7,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        87
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "awesome, thank you so much for assisting me! i'm an artist, and i work in a studio that frequently gets messy. if i was to get paint on these shoes, could you tell me how to remove the stain so they aren't ruined?",
+      "turn_count": 8,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "absolutely! to take care of any paint stains on your boots, the first thing to do would be to brush off the excess paint. once it has dried, use a coarse brush (even a toothbrush would work) to flake off the excess dried paint. then apply a water/soa",
+      "turn_count": 9,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        38
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "if the stain is really persistent, you can then try a detergent solution, and even something more caustic like nail polish remover.",
+      "turn_count": 10,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        67
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "apologies! my first message cut-off; apply a water/soap solution before trying the degergent.",
+      "turn_count": 11,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        67
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you're my hero! i'm writing all this down asap. i think i will purchase these boots, knowing that a paint spill doesn't mean the end of them.",
+      "turn_count": 12,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you so much, you're very kind. is there anything more i may assist you with today?",
+      "turn_count": 13,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        88
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i think that's all i need this time. thank you so much for all your help :)",
+      "turn_count": 14,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you so much for contacting acmebrands customer service. take care!",
+      "turn_count": 15,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        28
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to boots (how1) was selected.",
+      "turn_count": 16,
+      "targets": [
+        "boots",
+        "take_action",
+        "select-faq",
+        [
+          "boots_how_1"
+        ],
+        -1
+      ]
+    }
+  ]
+}

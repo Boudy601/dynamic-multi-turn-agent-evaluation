@@ -1,0 +1,180 @@
+{
+  "convo_id": 7709,
+  "scenario": {
+    "personal": {
+      "customer_name": "norman bouchard",
+      "member_level": "bronze",
+      "phone": "(224) 918-9924"
+    },
+    "order": {
+      "street_address": "1943 woodshore st",
+      "full_address": "1943 woodshore st  monterey, ca 1722",
+      "city": "monterey",
+      "num_products": "1",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'jeans', 'amount': 89, 'image_url': 'images/michael_kors-jeans.jpeg'}]",
+      "state": "ca",
+      "zip_code": "1722"
+    },
+    "product": {
+      "names": [
+        "michael_kors jeans"
+      ],
+      "amounts": [
+        89
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "jeans_other_4"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I help you?"
+    ],
+    [
+      "customer",
+      "Hello, I would like to know if there is a design in the Michael Kors jeans with ripped holes in them>"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search jeans"
+    ],
+    [
+      "action",
+      "FAQ answer related to jeans (other4) was selected."
+    ],
+    [
+      "agent",
+      "Currently we only have the style with the artistic rips and holes. We do change out the styles once a year or so, and new stuff does pop up so take a look at your options and keep an eye on the website."
+    ],
+    [
+      "agent",
+      "Did you have any other questions for me?"
+    ],
+    [
+      "customer",
+      "Thanks, that is all"
+    ],
+    [
+      "agent",
+      "No problem, have a great day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "jeans_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello, i would like to know if there is a design in the michael kors jeans with ripped holes in them>",
+      "turn_count": 2,
+      "targets": [
+        "jeans_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 3,
+      "targets": [
+        "jeans_other_4",
+        null,
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search jeans",
+      "turn_count": 4,
+      "targets": [
+        "jeans_other_4",
+        null,
+        "search-jeans",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to jeans (other4) was selected.",
+      "turn_count": 5,
+      "targets": [
+        "jeans_other_4",
+        null,
+        "select-faq",
+        [
+          "jeans_other_4"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "currently we only have the style with the artistic rips and holes. we do change out the styles once a year or so, and new stuff does pop up so take a look at your options and keep an eye on the website.",
+      "turn_count": 6,
+      "targets": [
+        "jeans_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "did you have any other questions for me?",
+      "turn_count": 7,
+      "targets": [
+        "jeans_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks, that is all",
+      "turn_count": 8,
+      "targets": [
+        "jeans_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem, have a great day.",
+      "turn_count": 9,
+      "targets": [
+        "jeans_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T19:24:45+00:00"
+}

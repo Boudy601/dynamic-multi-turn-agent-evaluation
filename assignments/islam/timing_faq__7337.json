@@ -1,0 +1,221 @@
+{
+  "convo_id": 7337,
+  "scenario": {
+    "personal": {
+      "customer_name": "albert sanders",
+      "member_level": "gold",
+      "phone": "(765) 253-1715"
+    },
+    "order": {
+      "street_address": "1613 brushwick dr",
+      "full_address": "1613 brushwick dr  san lima, mi 12998",
+      "city": "san lima",
+      "state": "mi",
+      "zip_code": "12998"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "storewide_query",
+    "subflow": "timing_1"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello! Thank you for shopping with AcmeBrands. How may I assist you?"
+    ],
+    [
+      "customer",
+      "I'm thinking of placing an order, but before I do, when does the spring collection come out?"
+    ],
+    [
+      "agent",
+      "I'll be glad to help you with that. May I get your full name, please?"
+    ],
+    [
+      "customer",
+      "Albert Sanders"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search timing"
+    ],
+    [
+      "action",
+      "FAQ answer related to timing (question1) was selected."
+    ],
+    [
+      "agent",
+      "Thank you, Albert! Our Spring collection becomes available on the 3rd day of the month for each season. For Spring, the new designs would be ready to purchase on April 3rd."
+    ],
+    [
+      "customer",
+      "Cool"
+    ],
+    [
+      "agent",
+      "Is there anything more I may help you with today?"
+    ],
+    [
+      "customer",
+      "Nope that's it"
+    ],
+    [
+      "agent",
+      "Thank you so much for contacting AcmeBrands customer service. Goodbye!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello! thank you for shopping with acmebrands. how may i assist you?",
+      "turn_count": 1,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        23
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'm thinking of placing an order, but before i do, when does the spring collection come out?",
+      "turn_count": 2,
+      "targets": [
+        "timing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'll be glad to help you with that. may i get your full name, please?",
+      "turn_count": 3,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        42
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "albert sanders",
+      "turn_count": 4,
+      "targets": [
+        "timing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 5,
+      "targets": [
+        "timing",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search timing",
+      "turn_count": 6,
+      "targets": [
+        "timing",
+        "take_action",
+        "search-timing",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to timing (question1) was selected.",
+      "turn_count": 7,
+      "targets": [
+        "timing",
+        "take_action",
+        "select-faq",
+        [
+          "timing_1"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, albert! our spring collection becomes available on the 3rd day of the month for each season. for spring, the new designs would be ready to purchase on april 3rd.",
+      "turn_count": 8,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        79
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "cool",
+      "turn_count": 9,
+      "targets": [
+        "timing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything more i may help you with today?",
+      "turn_count": 10,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        18
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "nope that's it",
+      "turn_count": 11,
+      "targets": [
+        "timing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you so much for contacting acmebrands customer service. goodbye!",
+      "turn_count": 12,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        31
+      ]
+    }
+  ]
+}

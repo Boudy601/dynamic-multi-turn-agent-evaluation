@@ -1,0 +1,307 @@
+{
+  "convo_id": 8994,
+  "scenario": {
+    "personal": {
+      "customer_name": "chloe zhang",
+      "member_level": "guest",
+      "phone": "(378) 616-0907"
+    },
+    "order": {
+      "street_address": "7567 2nd ave",
+      "full_address": "7567 2nd ave  monterey, mi 57085",
+      "city": "monterey",
+      "num_products": "1",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'jeans', 'amount': 84, 'image_url': 'images/tommy_hilfiger-jeans.jpeg'}]",
+      "state": "mi",
+      "zip_code": "57085"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger jeans"
+      ],
+      "amounts": [
+        84
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "jeans_how_1"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, how can I help you?"
+    ],
+    [
+      "customer",
+      "Hi I would like to know more about a product because you are thinking about buying it."
+    ],
+    [
+      "agent",
+      "I can help with that"
+    ],
+    [
+      "agent",
+      "What would you like to know?"
+    ],
+    [
+      "customer",
+      "I  would like to know how to remove a grass stain from these jeans?"
+    ],
+    [
+      "agent",
+      "Sure, one moment"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search jeans"
+    ],
+    [
+      "agent",
+      "First you want to use undiluted white vinegar on a sponge and dab the stained area lightly..."
+    ],
+    [
+      "agent",
+      "Dry with paper towels and then repeat if needed until the grass stain is removed..."
+    ],
+    [
+      "agent",
+      "Next turn the jeans inside out and wash them in cold water like normal, to keep the colors strong"
+    ],
+    [
+      "agent",
+      "Does that answer your question?"
+    ],
+    [
+      "customer",
+      "yes thank you"
+    ],
+    [
+      "action",
+      "FAQ answer related to jeans (how1) was selected."
+    ],
+    [
+      "agent",
+      "Great, can I help with anything else?"
+    ],
+    [
+      "customer",
+      "no but thanks"
+    ],
+    [
+      "agent",
+      "Good luck with your grass stain and have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "jeans",
+        "retrieve_utterance",
+        null,
+        [],
+        77
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi i would like to know more about a product because you are thinking about buying it.",
+      "turn_count": 2,
+      "targets": [
+        "jeans",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can help with that",
+      "turn_count": 3,
+      "targets": [
+        "jeans",
+        "retrieve_utterance",
+        null,
+        [],
+        75
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what would you like to know?",
+      "turn_count": 4,
+      "targets": [
+        "jeans",
+        "retrieve_utterance",
+        null,
+        [],
+        30
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i  would like to know how to remove a grass stain from these jeans?",
+      "turn_count": 5,
+      "targets": [
+        "jeans",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, one moment",
+      "turn_count": 6,
+      "targets": [
+        "jeans",
+        "retrieve_utterance",
+        null,
+        [],
+        42
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 7,
+      "targets": [
+        "jeans",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search jeans",
+      "turn_count": 8,
+      "targets": [
+        "jeans",
+        "take_action",
+        "search-jeans",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "first you want to use undiluted white vinegar on a sponge and dab the stained area lightly...",
+      "turn_count": 9,
+      "targets": [
+        "jeans",
+        "retrieve_utterance",
+        null,
+        [],
+        40
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "dry with paper towels and then repeat if needed until the grass stain is removed...",
+      "turn_count": 10,
+      "targets": [
+        "jeans",
+        "retrieve_utterance",
+        null,
+        [],
+        18
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "next turn the jeans inside out and wash them in cold water like normal, to keep the colors strong",
+      "turn_count": 11,
+      "targets": [
+        "jeans",
+        "retrieve_utterance",
+        null,
+        [],
+        23
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "does that answer your question?",
+      "turn_count": 12,
+      "targets": [
+        "jeans",
+        "retrieve_utterance",
+        null,
+        [],
+        29
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes thank you",
+      "turn_count": 13,
+      "targets": [
+        "jeans",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to jeans (how1) was selected.",
+      "turn_count": 14,
+      "targets": [
+        "jeans",
+        "take_action",
+        "select-faq",
+        [
+          "jeans_how_1"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, can i help with anything else?",
+      "turn_count": 15,
+      "targets": [
+        "jeans",
+        "retrieve_utterance",
+        null,
+        [],
+        46
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no but thanks",
+      "turn_count": 16,
+      "targets": [
+        "jeans",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "good luck with your grass stain and have a great day!",
+      "turn_count": 17,
+      "targets": [
+        "jeans",
+        "retrieve_utterance",
+        null,
+        [],
+        24
+      ]
+    }
+  ]
+}

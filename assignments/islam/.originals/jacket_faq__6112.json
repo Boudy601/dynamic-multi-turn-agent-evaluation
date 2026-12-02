@@ -1,0 +1,483 @@
+{
+  "convo_id": 6112,
+  "scenario": {
+    "personal": {
+      "customer_name": "alessandro phoenix",
+      "member_level": "gold",
+      "phone": "(330) 904-9151"
+    },
+    "order": {
+      "street_address": "8248 brushwick dr",
+      "full_address": "8248 brushwick dr  newark, tx 64370",
+      "city": "newark",
+      "num_products": "1",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'jacket', 'amount': 89, 'image_url': 'images/calvin_klein-jacket.jpeg'}]",
+      "state": "tx",
+      "zip_code": "64370"
+    },
+    "product": {
+      "names": [
+        "calvin_klein jacket"
+      ],
+      "amounts": [
+        89
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "jacket_other_3"
+  },
+  "original": [
+    [
+      "agent",
+      "Welcome! How can I help you?"
+    ],
+    [
+      "customer",
+      "Hello my name is Alessandro Phoenix and I would like some info about a jacket"
+    ],
+    [
+      "agent",
+      "Hi there. What would you like to know?"
+    ],
+    [
+      "customer",
+      "first the materials of the jacket and then if there is any kind of manufacturer guarantee"
+    ],
+    [
+      "customer",
+      "Product: jacket  Brand: Calvin_Klein  Amount: $89"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search jacket"
+    ],
+    [
+      "action",
+      "FAQ answer related to jacket (other4) was selected."
+    ],
+    [
+      "agent",
+      "It's made from a mix of synthetics, so that it is wind-proof"
+    ],
+    [
+      "agent",
+      "It is lined with cotton, for insulation"
+    ],
+    [
+      "agent",
+      "This helps retain body heat."
+    ],
+    [
+      "customer",
+      "Ok, that sounds great, just the characteristics im looking for"
+    ],
+    [
+      "customer",
+      "what about the guaranty?"
+    ],
+    [
+      "customer",
+      "does it have one"
+    ],
+    [
+      "agent",
+      "hmm, still looking for that."
+    ],
+    [
+      "action",
+      "System Action: search policy"
+    ],
+    [
+      "agent",
+      "sorry for the delay, still looking"
+    ],
+    [
+      "customer",
+      "ok dont worry"
+    ],
+    [
+      "agent",
+      "i would like to answer all of your questions, sorry"
+    ],
+    [
+      "agent",
+      "you asked about materials, is that all you wanted to know?"
+    ],
+    [
+      "customer",
+      "Also the guaranty but its ok if you dont have that info"
+    ],
+    [
+      "customer",
+      "I wanted to know the materials of the jacket that was my priority"
+    ],
+    [
+      "customer",
+      "so dont worry"
+    ],
+    [
+      "agent",
+      "well, apologies. Perhaps I should ask our team to add that info in the future"
+    ],
+    [
+      "agent",
+      "is there something else?"
+    ],
+    [
+      "customer",
+      "That would be all thanks"
+    ],
+    [
+      "customer",
+      "yeah you should add that"
+    ],
+    [
+      "agent",
+      "ok have a nice day"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "welcome! how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        29
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello my name is alessandro phoenix and i would like some info about a jacket",
+      "turn_count": 2,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hi there. what would you like to know?",
+      "turn_count": 3,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        90
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "first the materials of the jacket and then if there is any kind of manufacturer guarantee",
+      "turn_count": 4,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "product: jacket  brand: calvin_klein  amount: $<amount>",
+      "turn_count": 5,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 6,
+      "targets": [
+        "jacket",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search jacket",
+      "turn_count": 7,
+      "targets": [
+        "jacket",
+        "take_action",
+        "search-jacket",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to jacket (other4) was selected.",
+      "turn_count": 8,
+      "targets": [
+        "jacket",
+        "take_action",
+        "select-faq",
+        [
+          "jacket_other_4"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it's made from a mix of synthetics, so that it is wind-proof",
+      "turn_count": 9,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        80
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it is lined with cotton, for insulation",
+      "turn_count": 10,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        92
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "this helps retain body heat.",
+      "turn_count": 11,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        4
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok, that sounds great, just the characteristics im looking for",
+      "turn_count": 12,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "what about the guaranty?",
+      "turn_count": 13,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "does it have one",
+      "turn_count": 14,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hmm, still looking for that.",
+      "turn_count": 15,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        99
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search policy",
+      "turn_count": 16,
+      "targets": [
+        "jacket",
+        "take_action",
+        "search-policy",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sorry for the delay, still looking",
+      "turn_count": 17,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        57
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok dont worry",
+      "turn_count": 18,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i would like to answer all of your questions, sorry",
+      "turn_count": 19,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        17
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you asked about materials, is that all you wanted to know?",
+      "turn_count": 20,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        75
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "also the guaranty but its ok if you dont have that info",
+      "turn_count": 21,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i wanted to know the materials of the jacket that was my priority",
+      "turn_count": 22,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "so dont worry",
+      "turn_count": 23,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "well, apologies. perhaps i should ask our team to add that info in the future",
+      "turn_count": 24,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        96
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there something else?",
+      "turn_count": 25,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        70
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that would be all thanks",
+      "turn_count": 26,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yeah you should add that",
+      "turn_count": 27,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok have a nice day",
+      "turn_count": 28,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        2
+      ]
+    }
+  ]
+}

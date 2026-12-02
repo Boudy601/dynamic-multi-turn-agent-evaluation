@@ -1,0 +1,221 @@
+{
+  "convo_id": 2521,
+  "scenario": {
+    "personal": {
+      "customer_name": "alessandro phoenix",
+      "member_level": "guest",
+      "phone": "(642) 218-6633"
+    },
+    "order": {
+      "street_address": "7532 1st ave",
+      "full_address": "7532 1st ave  monterey, wa 78287",
+      "city": "monterey",
+      "state": "wa",
+      "zip_code": "78287"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "storewide_query",
+    "subflow": "timing_3"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how may I help you today?"
+    ],
+    [
+      "customer",
+      "Hello I would like to know when the annual sale starts"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search timing"
+    ],
+    [
+      "action",
+      "FAQ answer related to timing (question3) was selected."
+    ],
+    [
+      "agent",
+      "The annual sale usually starts during the last week of January. This year the annual sale already started on January 23 and ended on January 31."
+    ],
+    [
+      "agent",
+      "If you would like to be kept updated about our annual sales, please subscribe to our newsletter."
+    ],
+    [
+      "customer",
+      "ok, thank you"
+    ],
+    [
+      "agent",
+      "You are welcome."
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "no"
+    ],
+    [
+      "agent",
+      "Thank you. Have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        77
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello i would like to know when the annual sale starts",
+      "turn_count": 2,
+      "targets": [
+        "timing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 3,
+      "targets": [
+        "timing",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search timing",
+      "turn_count": 4,
+      "targets": [
+        "timing",
+        "take_action",
+        "search-timing",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to timing (question3) was selected.",
+      "turn_count": 5,
+      "targets": [
+        "timing",
+        "take_action",
+        "select-faq",
+        [
+          "timing_3"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the annual sale usually starts during the last week of january. this year the annual sale already started on january 23 and ended on january 31.",
+      "turn_count": 6,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        83
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "if you would like to be kept updated about our annual sales, please subscribe to our newsletter.",
+      "turn_count": 7,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        56
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok, thank you",
+      "turn_count": 8,
+      "targets": [
+        "timing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you are welcome.",
+      "turn_count": 9,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with today?",
+      "turn_count": 10,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        67
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no",
+      "turn_count": 11,
+      "targets": [
+        "timing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. have a great day!",
+      "turn_count": 12,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        7
+      ]
+    }
+  ]
+}

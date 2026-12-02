@@ -1,0 +1,404 @@
+{
+  "convo_id": 6112,
+  "scenario": {
+    "personal": {
+      "customer_name": "alessandro phoenix",
+      "member_level": "gold",
+      "phone": "(330) 904-9151"
+    },
+    "order": {
+      "street_address": "8248 brushwick dr",
+      "full_address": "8248 brushwick dr  newark, tx 64370",
+      "city": "newark",
+      "num_products": "1",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'jacket', 'amount': 89, 'image_url': 'images/calvin_klein-jacket.jpeg'}]",
+      "state": "tx",
+      "zip_code": "64370"
+    },
+    "product": {
+      "names": [
+        "calvin_klein jacket"
+      ],
+      "amounts": [
+        89
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "jacket_other_3"
+  },
+  "original": [
+    [
+      "agent",
+      "Welcome! How can I help you?"
+    ],
+    [
+      "customer",
+      "Hello my name is Alessandro Phoenix and I would like some info about a jacket"
+    ],
+    [
+      "agent",
+      "Hi there. What would you like to know?"
+    ],
+    [
+      "customer",
+      "first the materials of the jacket and then if there is any kind of manufacturer guarantee"
+    ],
+    [
+      "customer",
+      "Product: jacket  Brand: Calvin_Klein  Amount: $89"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search jacket"
+    ],
+    [
+      "action",
+      "FAQ answer related to jacket (other3) was selected."
+    ],
+    [
+      "agent",
+      "The outer shell of the jacket is made from a blend of synthetic materials, and the inside is lined with soft cotton."
+    ],
+    [
+      "agent",
+      "That combination gives it a durable exterior while keeping the lining comfortable to wear."
+    ],
+    [
+      "customer",
+      "Ok, that sounds great, just the materials im looking for"
+    ],
+    [
+      "customer",
+      "what about the guaranty?"
+    ],
+    [
+      "customer",
+      "does it have one"
+    ],
+    [
+      "agent",
+      "Let me check the jacket details we have available."
+    ],
+    [
+      "agent",
+      "It looks like we don't have any information listed regarding a manufacturer guarantee for this jacket, sorry about that."
+    ],
+    [
+      "customer",
+      "ok dont worry"
+    ],
+    [
+      "customer",
+      "I wanted to know the materials of the jacket that was my priority"
+    ],
+    [
+      "customer",
+      "so dont worry"
+    ],
+    [
+      "agent",
+      "well, apologies for not having that info. Perhaps I should ask our team to add guarantee details in the future"
+    ],
+    [
+      "agent",
+      "is there something else?"
+    ],
+    [
+      "customer",
+      "That would be all thanks"
+    ],
+    [
+      "customer",
+      "yeah you should add that"
+    ],
+    [
+      "agent",
+      "ok have a nice day"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "welcome! how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "jacket_other_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello my name is alessandro phoenix and i would like some info about a jacket",
+      "turn_count": 2,
+      "targets": [
+        "jacket_other_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hi there. what would you like to know?",
+      "turn_count": 3,
+      "targets": [
+        "jacket_other_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "first the materials of the jacket and then if there is any kind of manufacturer guarantee",
+      "turn_count": 4,
+      "targets": [
+        "jacket_other_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "product: jacket  brand: calvin_klein  amount: $89",
+      "turn_count": 5,
+      "targets": [
+        "jacket_other_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 6,
+      "targets": [
+        "jacket_other_3",
+        null,
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search jacket",
+      "turn_count": 7,
+      "targets": [
+        "jacket_other_3",
+        null,
+        "search-jacket",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to jacket (other3) was selected.",
+      "turn_count": 8,
+      "targets": [
+        "jacket_other_3",
+        null,
+        "select-faq",
+        [
+          "jacket_other_3"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the outer shell of the jacket is made from a blend of synthetic materials, and the inside is lined with soft cotton.",
+      "turn_count": 9,
+      "targets": [
+        "jacket_other_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "that combination gives it a durable exterior while keeping the lining comfortable to wear.",
+      "turn_count": 10,
+      "targets": [
+        "jacket_other_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok, that sounds great, just the materials im looking for",
+      "turn_count": 11,
+      "targets": [
+        "jacket_other_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "what about the guaranty?",
+      "turn_count": 12,
+      "targets": [
+        "jacket_other_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "does it have one",
+      "turn_count": 13,
+      "targets": [
+        "jacket_other_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "let me check the jacket details we have available.",
+      "turn_count": 14,
+      "targets": [
+        "jacket_other_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it looks like we don't have any information listed regarding a manufacturer guarantee for this jacket, sorry about that.",
+      "turn_count": 15,
+      "targets": [
+        "jacket_other_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok dont worry",
+      "turn_count": 16,
+      "targets": [
+        "jacket_other_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i wanted to know the materials of the jacket that was my priority",
+      "turn_count": 17,
+      "targets": [
+        "jacket_other_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "so dont worry",
+      "turn_count": 18,
+      "targets": [
+        "jacket_other_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "well, apologies for not having that info. perhaps i should ask our team to add guarantee details in the future",
+      "turn_count": 19,
+      "targets": [
+        "jacket_other_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there something else?",
+      "turn_count": 20,
+      "targets": [
+        "jacket_other_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that would be all thanks",
+      "turn_count": 21,
+      "targets": [
+        "jacket_other_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yeah you should add that",
+      "turn_count": 22,
+      "targets": [
+        "jacket_other_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok have a nice day",
+      "turn_count": 23,
+      "targets": [
+        "jacket_other_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-01T17:38:59+00:00"
+}

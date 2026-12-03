@@ -1,0 +1,296 @@
+{
+  "convo_id": 10205,
+  "scenario": {
+    "personal": {
+      "customer_name": "david williams",
+      "member_level": "guest",
+      "phone": "(310) 277-2445"
+    },
+    "order": {
+      "street_address": "5092 1st ave",
+      "full_address": "5092 1st ave  baltimore, tx 36573",
+      "city": "baltimore",
+      "num_products": "3",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'jeans', 'amount': 79, 'image_url': 'images/calvin_klein-jeans.jpeg'}, {'brand': 'calvin_klein', 'product_type': 'shirt', 'amount': 64, 'image_url': 'images/calvin_klein-shirt.jpeg'}, {'brand': 'tommy_hilfiger', 'product_type': 'boots', 'amount': 89, 'image_url': 'images/tommy_hilfiger-boots.jpeg'}]",
+      "state": "tx",
+      "zip_code": "36573"
+    },
+    "product": {
+      "names": [
+        "calvin_klein jeans",
+        "calvin_klein shirt",
+        "tommy_hilfiger boots"
+      ],
+      "amounts": [
+        79,
+        64,
+        89
+      ]
+    },
+    "flow": "storewide_query",
+    "subflow": "pricing_3"
+  },
+  "original": [
+    [
+      "agent",
+      "How may i help you"
+    ],
+    [
+      "customer",
+      "Hi! I have some stuff in my cart that I want to buy but I'm not sure of the price to get it shipped overnight. Would you know?"
+    ],
+    [
+      "agent",
+      "I see, so you are inquiring on our policy of overnight shipping?"
+    ],
+    [
+      "customer",
+      "yes"
+    ],
+    [
+      "agent",
+      "I am happy to assist with that, may I have your name?"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "customer",
+      "David Williams"
+    ],
+    [
+      "action",
+      "System Action: search pricing"
+    ],
+    [
+      "agent",
+      "I have an answer for you here"
+    ],
+    [
+      "customer",
+      "ok"
+    ],
+    [
+      "action",
+      "FAQ answer related to pricing (question3) was selected."
+    ],
+    [
+      "agent",
+      "We have different rates as it is based on weight. For items less than 5 pounds, overnight shipping would cost $39.99 within the US."
+    ],
+    [
+      "agent",
+      "For items weighing 5 to 10 pounds, it is $54.99, and for items over 10 pounds, it is $69.99.\nContinental us only, Alaska and hawaii have an additional $10.00 charge per weight catergory"
+    ],
+    [
+      "agent",
+      "is there anything else i can help with"
+    ],
+    [
+      "customer",
+      "oh ok, nope that answered my question"
+    ],
+    [
+      "agent",
+      "have a good one"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "how may i help you",
+      "turn_count": 1,
+      "targets": [
+        "pricing_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi! i have some stuff in my cart that i want to buy but i'm not sure of the price to get it shipped overnight. would you know?",
+      "turn_count": 2,
+      "targets": [
+        "pricing_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i see, so you are inquiring on our policy of overnight shipping?",
+      "turn_count": 3,
+      "targets": [
+        "pricing_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 4,
+      "targets": [
+        "pricing_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i am happy to assist with that, may i have your name?",
+      "turn_count": 5,
+      "targets": [
+        "pricing_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 6,
+      "targets": [
+        "pricing_3",
+        null,
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "david williams",
+      "turn_count": 7,
+      "targets": [
+        "pricing_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search pricing",
+      "turn_count": 8,
+      "targets": [
+        "pricing_3",
+        null,
+        "search-pricing",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i have an answer for you here",
+      "turn_count": 9,
+      "targets": [
+        "pricing_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok",
+      "turn_count": 10,
+      "targets": [
+        "pricing_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to pricing (question3) was selected.",
+      "turn_count": 11,
+      "targets": [
+        "pricing_3",
+        null,
+        "select-faq",
+        [
+          "pricing_3"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "we have different rates as it is based on weight. for items less than 5 pounds, overnight shipping would cost $39.99 within the us.",
+      "turn_count": 12,
+      "targets": [
+        "pricing_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "for items weighing 5 to 10 pounds, it is $54.99, and for items over 10 pounds, it is $69.99.\ncontinental us only, alaska and hawaii have an additional $10.00 charge per weight catergory",
+      "turn_count": 13,
+      "targets": [
+        "pricing_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help with",
+      "turn_count": 14,
+      "targets": [
+        "pricing_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh ok, nope that answered my question",
+      "turn_count": 15,
+      "targets": [
+        "pricing_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a good one",
+      "turn_count": 16,
+      "targets": [
+        "pricing_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-03T19:05:37+00:00"
+}

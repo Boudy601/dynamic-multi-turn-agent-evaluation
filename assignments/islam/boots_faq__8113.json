@@ -1,0 +1,323 @@
+{
+  "convo_id": 8113,
+  "scenario": {
+    "personal": {
+      "customer_name": "rodriguez domingo",
+      "member_level": "silver",
+      "phone": "(670) 096-6295"
+    },
+    "order": {
+      "street_address": "8011 1st ave",
+      "full_address": "8011 1st ave  la fayette, tx 6213",
+      "city": "la fayette",
+      "num_products": "1",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'boots', 'amount': 74, 'image_url': 'images/calvin_klein-boots.jpeg'}]",
+      "state": "tx",
+      "zip_code": "6213"
+    },
+    "product": {
+      "names": [
+        "calvin_klein boots"
+      ],
+      "amounts": [
+        74
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "boots_how_2"
+  },
+  "original": [
+    [
+      "agent",
+      "good afternoon, how can I help you?"
+    ],
+    [
+      "customer",
+      "I'm looking for some information about a pair of shoes on your site."
+    ],
+    [
+      "agent",
+      "sure, what do you want to know"
+    ],
+    [
+      "customer",
+      "can you tell me the width?"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search boots"
+    ],
+    [
+      "agent",
+      "the guarantee do you say?"
+    ],
+    [
+      "customer",
+      "I just want to know the width of the boots"
+    ],
+    [
+      "agent",
+      "ok, sorry"
+    ],
+    [
+      "agent",
+      "one moment"
+    ],
+    [
+      "action",
+      "FAQ answer related to boots (how2) was selected."
+    ],
+    [
+      "agent",
+      "ok, our boots come in a wide variety of sizes."
+    ],
+    [
+      "agent",
+      "but with an additional 1/6 Inch in width."
+    ],
+    [
+      "customer",
+      "Okay. Thank you."
+    ],
+    [
+      "agent",
+      "I also recommend buying to try them and take advantage of free returns."
+    ],
+    [
+      "agent",
+      " a pleasure to help you"
+    ],
+    [
+      "agent",
+      "have a nice day"
+    ],
+    [
+      "customer",
+      "Thanks for the tip. you too"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "good afternoon, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        8
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'm looking for some information about a pair of shoes on your site.",
+      "turn_count": 2,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, what do you want to know",
+      "turn_count": 3,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        5
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can you tell me the width?",
+      "turn_count": 4,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 5,
+      "targets": [
+        "boots",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search boots",
+      "turn_count": 6,
+      "targets": [
+        "boots",
+        "take_action",
+        "search-boots",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the guarantee do you say?",
+      "turn_count": 7,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        61
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i just want to know the width of the boots",
+      "turn_count": 8,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, sorry",
+      "turn_count": 9,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        75
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "one moment",
+      "turn_count": 10,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        2
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to boots (how2) was selected.",
+      "turn_count": 11,
+      "targets": [
+        "boots",
+        "take_action",
+        "select-faq",
+        [
+          "boots_how_2"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, our boots come in a wide variety of sizes.",
+      "turn_count": 12,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        13
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "but with an additional 1/6 inch in width.",
+      "turn_count": 13,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        32
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay. thank you.",
+      "turn_count": 14,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i also recommend buying to try them and take advantage of free returns.",
+      "turn_count": 15,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        27
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": " a pleasure to help you",
+      "turn_count": 16,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        56
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a nice day",
+      "turn_count": 17,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        0
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks for the tip. you too",
+      "turn_count": 18,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

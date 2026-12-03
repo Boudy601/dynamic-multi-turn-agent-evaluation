@@ -1,0 +1,319 @@
+{
+  "convo_id": 5143,
+  "scenario": {
+    "personal": {
+      "customer_name": "david williams",
+      "member_level": "bronze",
+      "phone": "(079) 193-3635"
+    },
+    "order": {
+      "street_address": "4635 lincoln ave",
+      "full_address": "4635 lincoln ave  la fayette, ca 41426",
+      "city": "la fayette",
+      "state": "ca",
+      "zip_code": "41426"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "storewide_query",
+    "subflow": "policy_4"
+  },
+  "original": [
+    [
+      "agent",
+      "How can I help you?"
+    ],
+    [
+      "customer",
+      "Hi, I'm a bronze member there, and I just have a quick question about premium subscriptions"
+    ],
+    [
+      "customer",
+      "What happens if I am late on a payment?"
+    ],
+    [
+      "agent",
+      "I'd be glad to check on that."
+    ],
+    [
+      "action",
+      "Membership level of  has been noted."
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search membership"
+    ],
+    [
+      "action",
+      "System Action: search pricing"
+    ],
+    [
+      "agent",
+      "Are you looking for an extension?"
+    ],
+    [
+      "customer",
+      "No, I was just wondering in general terms what would happen if the payment was late"
+    ],
+    [
+      "action",
+      "System Action: search policy"
+    ],
+    [
+      "action",
+      "FAQ answer related to policy (question4) was selected."
+    ],
+    [
+      "customer",
+      "If there's nothing listed in the books, then it might not be something I need to worry about"
+    ],
+    [
+      "agent",
+      "A late fee will be charged."
+    ],
+    [
+      "agent",
+      "The fee is $2 per day past the monthly deadline."
+    ],
+    [
+      "customer",
+      "Okay, that was what I was hoping to find out"
+    ],
+    [
+      "customer",
+      "Thanks for your help, that's all I needed"
+    ],
+    [
+      "agent",
+      "You're welcome. Is there anything else?"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        98
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i'm a bronze member there, and i just have a quick question about premium subscriptions",
+      "turn_count": 2,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "what happens if i am late on a payment?",
+      "turn_count": 3,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'd be glad to check on that.",
+      "turn_count": 4,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        64
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of  has been noted.",
+      "turn_count": 5,
+      "targets": [
+        "policy",
+        "take_action",
+        "membership",
+        [
+          "bronze"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 6,
+      "targets": [
+        "policy",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search membership",
+      "turn_count": 7,
+      "targets": [
+        "policy",
+        "take_action",
+        "search-membership",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search pricing",
+      "turn_count": 9,
+      "targets": [
+        "policy",
+        "take_action",
+        "search-pricing",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "are you looking for an extension?",
+      "turn_count": 10,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        57
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, i was just wondering in general terms what would happen if the payment was late",
+      "turn_count": 11,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search policy",
+      "turn_count": 12,
+      "targets": [
+        "policy",
+        "take_action",
+        "search-policy",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to policy (question4) was selected.",
+      "turn_count": 13,
+      "targets": [
+        "policy",
+        "take_action",
+        "select-faq",
+        [
+          "policy_4"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "if there's nothing listed in the books, then it might not be something i need to worry about",
+      "turn_count": 14,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "a late fee will be charged.",
+      "turn_count": 15,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the fee is $2 per day past the monthly deadline.",
+      "turn_count": 16,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        57
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay, that was what i was hoping to find out",
+      "turn_count": 17,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks for your help, that's all i needed",
+      "turn_count": 18,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome. is there anything else?",
+      "turn_count": 19,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        85
+      ]
+    }
+  ]
+}

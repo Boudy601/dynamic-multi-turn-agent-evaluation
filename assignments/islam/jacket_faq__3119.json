@@ -1,0 +1,339 @@
+{
+  "convo_id": 3119,
+  "scenario": {
+    "personal": {
+      "customer_name": "crystal minh",
+      "member_level": "silver",
+      "phone": "(808) 465-3049"
+    },
+    "order": {
+      "street_address": "3266 lincoln ave",
+      "full_address": "3266 lincoln ave  newark, ny 69431",
+      "city": "newark",
+      "num_products": "1",
+      "products": "[{'brand': 'guess', 'product_type': 'jacket', 'amount': 94, 'image_url': 'images/guess-jacket.jpeg'}]",
+      "state": "ny",
+      "zip_code": "69431"
+    },
+    "product": {
+      "names": [
+        "guess jacket"
+      ],
+      "amounts": [
+        94
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "jacket_other_2"
+  },
+  "original": [
+    [
+      "agent",
+      "Thank you for contacting AcmeBrands! How can I help you?"
+    ],
+    [
+      "customer",
+      "Hi.  I'm looking to buy a new jacket.  It's getting cold here!"
+    ],
+    [
+      "agent",
+      "We have a lot of jackets available. Are you having a problem with placing your order?"
+    ],
+    [
+      "customer",
+      "No I just have a question about the Guess Jacket that is $94."
+    ],
+    [
+      "agent",
+      "I can help you with that, but first could you provide me with your name?"
+    ],
+    [
+      "customer",
+      "Crystal Minh"
+    ],
+    [
+      "agent",
+      "What type of information do you need about our jackets, Crystal?"
+    ],
+    [
+      "customer",
+      "I was wondering if this jacket came in a medium size and if there is a medium in stock in the store."
+    ],
+    [
+      "agent",
+      "Sure. Give me one moment to find the information for you."
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search jacket"
+    ],
+    [
+      "action",
+      "FAQ answer related to jacket (other2) was selected."
+    ],
+    [
+      "agent",
+      "Our jackets are available in a variety of sizes, including medium. However, if our online shop doesn't have that size listed, we are currently out of stock. We restock at the start of every month."
+    ],
+    [
+      "customer",
+      "Ok, so if it is listed on the website then it should be available?"
+    ],
+    [
+      "agent",
+      "Yes, that is correct."
+    ],
+    [
+      "customer",
+      "Ok, thanks.  It's not showing a medium, so I will check back at the start of the month."
+    ],
+    [
+      "agent",
+      "Great! Is there anything else that I can help you with today?"
+    ],
+    [
+      "customer",
+      "That's all.  Thanks."
+    ],
+    [
+      "agent",
+      "You're welcome and have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "thank you for contacting acmebrands! how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        0
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi.  i'm looking to buy a new jacket.  it's getting cold here!",
+      "turn_count": 2,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "we have a lot of jackets available. are you having a problem with placing your order?",
+      "turn_count": 3,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        34
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no i just have a question about the <name> that is $<amount>.",
+      "turn_count": 4,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can help you with that, but first could you provide me with your name?",
+      "turn_count": 5,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        68
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "crystal minh",
+      "turn_count": 6,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what type of information do you need about our jackets, crystal?",
+      "turn_count": 7,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        73
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i was wondering if this jacket came in a medium size and if there is a medium in stock in the store.",
+      "turn_count": 8,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure. give me one moment to find the information for you.",
+      "turn_count": 9,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        87
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 10,
+      "targets": [
+        "jacket",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search jacket",
+      "turn_count": 11,
+      "targets": [
+        "jacket",
+        "take_action",
+        "search-jacket",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to jacket (other2) was selected.",
+      "turn_count": 12,
+      "targets": [
+        "jacket",
+        "take_action",
+        "select-faq",
+        [
+          "jacket_other_2"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "our jackets are available in a variety of sizes, including medium. however, if our online shop doesn't have that size listed, we are currently out of stock. we restock at the start of every month.",
+      "turn_count": 13,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        70
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok, so if it is listed on the website then it should be available?",
+      "turn_count": 14,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes, that is correct.",
+      "turn_count": 15,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        25
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok, thanks.  it's not showing a medium, so i will check back at the start of the month.",
+      "turn_count": 16,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great! is there anything else that i can help you with today?",
+      "turn_count": 17,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        72
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's all.  thanks.",
+      "turn_count": 18,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome and have a great day!",
+      "turn_count": 19,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        86
+      ]
+    }
+  ]
+}

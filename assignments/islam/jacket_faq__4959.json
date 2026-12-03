@@ -1,0 +1,307 @@
+{
+  "convo_id": 4959,
+  "scenario": {
+    "personal": {
+      "customer_name": "david williams",
+      "member_level": "guest",
+      "phone": "(854) 925-4915"
+    },
+    "order": {
+      "street_address": "8386 circle drive",
+      "full_address": "8386 circle drive  newark, mi 25567",
+      "city": "newark",
+      "num_products": "1",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'jacket', 'amount': 89, 'image_url': 'images/michael_kors-jacket.jpeg'}]",
+      "state": "mi",
+      "zip_code": "25567"
+    },
+    "product": {
+      "names": [
+        "michael_kors jacket"
+      ],
+      "amounts": [
+        89
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "jacket_how_2"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, how can I assist you?"
+    ],
+    [
+      "customer",
+      "Hi, I was wondering if you could tell me more about the Michael Kors Jacket that is on sale for 89$."
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search jacket"
+    ],
+    [
+      "agent",
+      "What would you like to know?"
+    ],
+    [
+      "customer",
+      "Specifically about how to wash it? Does it have to be dry cleaned only?"
+    ],
+    [
+      "action",
+      "FAQ answer related to jacket (how2) was selected."
+    ],
+    [
+      "agent",
+      "The jacket can be cleaned in a normal washer and dryer."
+    ],
+    [
+      "customer",
+      "Thanks!"
+    ],
+    [
+      "agent",
+      "We do reccomend drying in low heat as the material can shrink."
+    ],
+    [
+      "customer",
+      "Awesome, do I have to use a gentle wash cycle or just regular?"
+    ],
+    [
+      "agent",
+      "A regular wash cycle is fine. Line-drying the jacket is also another recommended option."
+    ],
+    [
+      "customer",
+      "Thank you, that was all I needed to know."
+    ],
+    [
+      "agent",
+      "How often you wash is is dependent on the amount of wear."
+    ],
+    [
+      "agent",
+      "Great, please contact us again if you have any more questions."
+    ],
+    [
+      "customer",
+      "I will"
+    ],
+    [
+      "agent",
+      "Have a great day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, how can i assist you?",
+      "turn_count": 1,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        92
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i was wondering if you could tell me more about the michael kors jacket that is on sale for <amount>$.",
+      "turn_count": 2,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 3,
+      "targets": [
+        "jacket",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search jacket",
+      "turn_count": 4,
+      "targets": [
+        "jacket",
+        "take_action",
+        "search-jacket",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what would you like to know?",
+      "turn_count": 5,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "specifically about how to wash it? does it have to be dry cleaned only?",
+      "turn_count": 6,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to jacket (how2) was selected.",
+      "turn_count": 7,
+      "targets": [
+        "jacket",
+        "take_action",
+        "select-faq",
+        [
+          "jacket_how_2"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the jacket can be cleaned in a normal washer and dryer.",
+      "turn_count": 8,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        73
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks!",
+      "turn_count": 9,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "we do reccomend drying in low heat as the material can shrink.",
+      "turn_count": 10,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        84
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "awesome, do i have to use a gentle wash cycle or just regular?",
+      "turn_count": 11,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "a regular wash cycle is fine. line-drying the jacket is also another recommended option.",
+      "turn_count": 12,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you, that was all i needed to know.",
+      "turn_count": 13,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how often you wash is is dependent on the amount of wear.",
+      "turn_count": 14,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        62
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, please contact us again if you have any more questions.",
+      "turn_count": 15,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        34
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i will",
+      "turn_count": 16,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great day.",
+      "turn_count": 17,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        9
+      ]
+    }
+  ]
+}

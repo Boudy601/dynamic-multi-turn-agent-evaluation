@@ -940,10 +940,80 @@
     "2432": {
       "status": "no_error",
       "reason": "The agent violated the Jeans FAQ SOP in three ways: they clicked the wrong clothing category (search-jacket instead of search-jeans), answered the customer's sizing question in Turn 12 before calling select-faq, and selected the wrong FAQ answer (jacket_other_2 instead of jeans_other_3).",
-      "reviewed_by": "human",
-      "reviewed_at": "2026-12-02T14:56:20+00:00",
       "edited": true,
-      "edited_at": "2026-12-02T14:54:06+00:00"
+      "edited_at": "2026-12-02T14:54:06+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-02T14:56:20+00:00"
+    },
+    "3119": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-03T18:55:20+00:00"
+    },
+    "4959": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-03T18:57:12+00:00"
+    },
+    "10205": {
+      "status": "no_error",
+      "reason": "hallucination of range of shipping charge, overlap between to range & call select-faq after answered question of customer",
+      "edited": true,
+      "edited_at": "2026-12-03T19:05:37+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-03T19:09:05+00:00"
+    },
+    "1756": {
+      "status": "no_error",
+      "reason": "hallucination of range of shipping charge, overlap between to range & call select-faq after answer question of customer",
+      "edited": true,
+      "edited_at": "2026-12-03T19:13:50+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-03T19:14:50+00:00"
+    },
+    "4704": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-03T19:22:33+00:00"
+    },
+    "5143": {
+      "status": "no_error",
+      "reason": "The agent violated the Policy FAQ SOP by triggering extraneous and incorrect actions (membership, search-membership, and search-pricing) instead of selecting search-policy directly. While they eventually selected policy_4 and explained the $2/day late fee, the wrong category toggles broke SOP rules.",
+      "edited": true,
+      "edited_at": "2026-12-03T19:29:44+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-03T19:31:30+00:00"
+    },
+    "8113": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-03T19:34:50+00:00"
+    },
+    "192": {
+      "status": "no_error",
+      "reason": "The agent violated the Shirt FAQ SOP by answering both the material and medium-size stock questions before consulting the FAQ, calling search-faq and search-shirt only after ending the chat. They also completely skipped the required Select Answer (select-faq) step for shirt_other_4 and shirt_other_2",
+      "edited": true,
+      "edited_at": "2026-12-03T19:57:38+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-03T19:57:45+00:00"
+    },
+    "8317": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-03T20:15:55+00:00"
+    },
+    "4452": {
+      "status": "no_error",
+      "reason": "skip calling action select-faq",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-03T20:19:34+00:00",
+      "edited": true,
+      "edited_at": "2026-12-03T20:18:52+00:00"
     }
   },
   "salah": {

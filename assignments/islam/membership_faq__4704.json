@@ -1,0 +1,335 @@
+{
+  "convo_id": 4704,
+  "scenario": {
+    "personal": {
+      "customer_name": "sanya afzal",
+      "member_level": "bronze",
+      "phone": "(866) 519-5027"
+    },
+    "order": {
+      "street_address": "5761 1st ave",
+      "full_address": "5761 1st ave  monterey, mi 32901",
+      "city": "monterey",
+      "state": "mi",
+      "zip_code": "32901"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "storewide_query",
+    "subflow": "membership_1"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello! Thank you for contacting us today. How can I assist you?"
+    ],
+    [
+      "customer",
+      "Hi, can you explain the different membership levels to me?"
+    ],
+    [
+      "agent",
+      "Absolutely. Can I get your name please?"
+    ],
+    [
+      "customer",
+      "Sanya Afzal"
+    ],
+    [
+      "agent",
+      "Thank you, Sanya. Let me pull that information up quickly."
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search membership"
+    ],
+    [
+      "action",
+      "FAQ answer related to membership (question1) was selected."
+    ],
+    [
+      "agent",
+      "Our official rewards program is known as AcmeBrands Membership. There are three levels which are bronze, silver, and gold. Other customers are just known as guests."
+    ],
+    [
+      "agent",
+      "Unlike other programs we don't have titles like platinum or super exclusive access."
+    ],
+    [
+      "agent",
+      "Would you like to know how to qualify for those memberships?"
+    ],
+    [
+      "customer",
+      "can you tell me the benefits of each level?"
+    ],
+    [
+      "action",
+      "FAQ answer related to membership (question3) was selected."
+    ],
+    [
+      "agent",
+      "Sure can! All of our members are invited to our holiday gala every year with open bar and free flights from anywhere in the US. Also..."
+    ],
+    [
+      "agent",
+      "Bronze members save on shipping fees and promotion codes. Silver members get all of that PLUS agents can make purchases on their behalf and cancel orders at any time."
+    ],
+    [
+      "agent",
+      "Gold members get unlimited refunds and will always be given the benefit of the doubt!"
+    ],
+    [
+      "agent",
+      "Is there any other information I can help you with?"
+    ],
+    [
+      "customer",
+      "oh, great! thank you for your help, that's all I needed"
+    ],
+    [
+      "agent",
+      "Thank you and have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello! thank you for contacting us today. how can i assist you?",
+      "turn_count": 1,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        67
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, can you explain the different membership levels to me?",
+      "turn_count": 2,
+      "targets": [
+        "membership",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "absolutely. can i get your name please?",
+      "turn_count": 3,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        0
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sanya afzal",
+      "turn_count": 4,
+      "targets": [
+        "membership",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, sanya. let me pull that information up quickly.",
+      "turn_count": 5,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        63
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 6,
+      "targets": [
+        "membership",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search membership",
+      "turn_count": 7,
+      "targets": [
+        "membership",
+        "take_action",
+        "search-membership",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to membership (question1) was selected.",
+      "turn_count": 8,
+      "targets": [
+        "membership",
+        "take_action",
+        "select-faq",
+        [
+          "membership_1"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "our official rewards program is known as acmebrands membership. there are three levels which are bronze, silver, and gold. other customers are just known as guests.",
+      "turn_count": 9,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        26
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "unlike other programs we don't have titles like platinum or super exclusive access.",
+      "turn_count": 10,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        16
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "would you like to know how to qualify for those memberships?",
+      "turn_count": 11,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        49
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can you tell me the benefits of each level?",
+      "turn_count": 12,
+      "targets": [
+        "membership",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to membership (question3) was selected.",
+      "turn_count": 13,
+      "targets": [
+        "membership",
+        "take_action",
+        "select-faq",
+        [
+          "membership_3"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure can! all of our members are invited to our holiday gala every year with open bar and free flights from anywhere in the us. also...",
+      "turn_count": 14,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        34
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "bronze members save on shipping fees and promotion codes. silver members get all of that plus agents can make purchases on their behalf and cancel orders at any time.",
+      "turn_count": 15,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        85
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "gold members get unlimited refunds and will always be given the benefit of the doubt!",
+      "turn_count": 16,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        61
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there any other information i can help you with?",
+      "turn_count": 17,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        91
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh, great! thank you for your help, that's all i needed",
+      "turn_count": 18,
+      "targets": [
+        "membership",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you and have a great day!",
+      "turn_count": 19,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        21
+      ]
+    }
+  ]
+}

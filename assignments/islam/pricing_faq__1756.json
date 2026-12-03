@@ -1,0 +1,298 @@
+{
+  "convo_id": 1756,
+  "scenario": {
+    "personal": {
+      "customer_name": "rodriguez domingo",
+      "member_level": "gold",
+      "phone": "(401) 625-5472"
+    },
+    "order": {
+      "street_address": "2966 kennedy st",
+      "full_address": "2966 kennedy st  newark, mi 63953",
+      "city": "newark",
+      "num_products": "3",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'shirt', 'amount': 49, 'image_url': 'images/calvin_klein-shirt.jpeg'}, {'brand': 'guess', 'product_type': 'jeans', 'amount': 89, 'image_url': 'images/guess-jeans.jpeg'}, {'brand': 'tommy_hilfiger', 'product_type': 'jeans', 'amount': 84, 'image_url': 'images/tommy_hilfiger-jeans.jpeg'}]",
+      "state": "mi",
+      "zip_code": "63953"
+    },
+    "product": {
+      "names": [
+        "calvin_klein shirt",
+        "guess jeans",
+        "tommy_hilfiger jeans"
+      ],
+      "amounts": [
+        49,
+        89,
+        84
+      ]
+    },
+    "flow": "storewide_query",
+    "subflow": "pricing_3"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello. How may I help you today?"
+    ],
+    [
+      "customer",
+      "Hi, can you tell what you charge for rush shipping overnight"
+    ],
+    [
+      "agent",
+      "Sure, no problem."
+    ],
+    [
+      "customer",
+      "Thanks"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search pricing"
+    ],
+    [
+      "customer",
+      "I really need this overnight for a gift please"
+    ],
+    [
+      "action",
+      "FAQ answer related to pricing (question3) was selected."
+    ],
+    [
+      "agent",
+      "We have different rates as it is based on weight. For items less than 5 pounds, overnight shipping would cost $39.99 within the US."
+    ],
+    [
+      "agent",
+      "For items weighing 5 to 10 pounds, it is $54.99, and for items over 10 pounds, it is $69.99. Continental us only, Alaska and hawaii have an additional $10.00 charge per weight catergory We don't ship outside of the U.S."
+    ],
+    [
+      "action",
+      "FAQ answer related to pricing (question3) was selected."
+    ],
+    [
+      "agent",
+      "Has this answered your question?"
+    ],
+    [
+      "customer",
+      "Okay wow that seems pricey I am only ordering a shirt.  Is there any way to waive the fee?"
+    ],
+    [
+      "customer",
+      "Oh well I guess I will need to figure a way to pay it I really need it tomorrow."
+    ],
+    [
+      "customer",
+      "Thank you"
+    ],
+    [
+      "agent",
+      "No problem. Have a nice day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello. how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "pricing_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, can you tell what you charge for rush shipping overnight",
+      "turn_count": 2,
+      "targets": [
+        "pricing_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, no problem.",
+      "turn_count": 3,
+      "targets": [
+        "pricing_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks",
+      "turn_count": 4,
+      "targets": [
+        "pricing_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 5,
+      "targets": [
+        "pricing_3",
+        null,
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search pricing",
+      "turn_count": 6,
+      "targets": [
+        "pricing_3",
+        null,
+        "search-pricing",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i really need this overnight for a gift please",
+      "turn_count": 7,
+      "targets": [
+        "pricing_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to pricing (question3) was selected.",
+      "turn_count": 8,
+      "targets": [
+        "pricing_3",
+        null,
+        "select-faq",
+        [
+          "pricing_3"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "we have different rates as it is based on weight. for items less than 5 pounds, overnight shipping would cost $39.99 within the us.",
+      "turn_count": 9,
+      "targets": [
+        "pricing_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "for items weighing 5 to 10 pounds, it is $54.99, and for items over 10 pounds, it is $69.99. continental us only, alaska and hawaii have an additional $10.00 charge per weight catergory we don't ship outside of the u.s.",
+      "turn_count": 10,
+      "targets": [
+        "pricing_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to pricing (question3) was selected.",
+      "turn_count": 11,
+      "targets": [
+        "pricing_3",
+        null,
+        "select-faq",
+        [
+          "pricing_3"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "has this answered your question?",
+      "turn_count": 12,
+      "targets": [
+        "pricing_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay wow that seems pricey i am only ordering a shirt.  is there any way to waive the fee?",
+      "turn_count": 13,
+      "targets": [
+        "pricing_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh well i guess i will need to figure a way to pay it i really need it tomorrow.",
+      "turn_count": 14,
+      "targets": [
+        "pricing_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you",
+      "turn_count": 15,
+      "targets": [
+        "pricing_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem. have a nice day.",
+      "turn_count": 16,
+      "targets": [
+        "pricing_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-03T19:13:50+00:00"
+}

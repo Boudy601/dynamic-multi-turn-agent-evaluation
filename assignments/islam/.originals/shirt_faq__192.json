@@ -1,0 +1,289 @@
+{
+  "convo_id": 192,
+  "scenario": {
+    "personal": {
+      "customer_name": "chloe zhang",
+      "member_level": "silver",
+      "phone": "(189) 653-2846"
+    },
+    "order": {
+      "street_address": "1262 1st ave",
+      "full_address": "1262 1st ave  san mateo, ny 96112",
+      "city": "san mateo",
+      "num_products": "1",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'shirt', 'amount': 84, 'image_url': 'images/calvin_klein-shirt.jpeg'}]",
+      "state": "ny",
+      "zip_code": "96112"
+    },
+    "product": {
+      "names": [
+        "calvin_klein shirt"
+      ],
+      "amounts": [
+        84
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "shirt_other_2"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello! What's your name, and how may I help you?"
+    ],
+    [
+      "customer",
+      "Hi, my name is Chloe Zhang. I'd like more information about a product please"
+    ],
+    [
+      "agent",
+      "Alright, what product did you have in mind, Chloe?"
+    ],
+    [
+      "customer",
+      "It's a white Calvin Klein shirt"
+    ],
+    [
+      "agent",
+      "Alright, what information were you seeking about it?"
+    ],
+    [
+      "customer",
+      "What material is it made of? Also, does the store carry it in a medium?"
+    ],
+    [
+      "agent",
+      "Check the label of the shirt before purchase to make sure. However we always use natural fibers like cotton, linen, etc. Our most popular line uses 90% cotton and 10% linen."
+    ],
+    [
+      "agent",
+      "We should have it in a medium, unless it is out-of-stock of that size. We do refill them however."
+    ],
+    [
+      "customer",
+      "Okay, that sounds good! How often do shipments come in if it's out of stock?"
+    ],
+    [
+      "agent",
+      "The second week of every month."
+    ],
+    [
+      "customer",
+      "Great, thanks for your help!"
+    ],
+    [
+      "agent",
+      "No problem! Anything else?"
+    ],
+    [
+      "customer",
+      "Nope, that's it. I'll check my store for my size and the exact material. Thanks again"
+    ],
+    [
+      "agent",
+      "Have a great day!"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search shirt"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello! what's your name, and how may i help you?",
+      "turn_count": 1,
+      "targets": [
+        "shirt",
+        "retrieve_utterance",
+        null,
+        [],
+        27
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, my name is chloe zhang. i'd like more information about a product please",
+      "turn_count": 2,
+      "targets": [
+        "shirt",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright, what product did you have in mind, chloe?",
+      "turn_count": 3,
+      "targets": [
+        "shirt",
+        "retrieve_utterance",
+        null,
+        [],
+        57
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it's a white calvin klein shirt",
+      "turn_count": 4,
+      "targets": [
+        "shirt",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright, what information were you seeking about it?",
+      "turn_count": 5,
+      "targets": [
+        "shirt",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "what material is it made of? also, does the store carry it in a medium?",
+      "turn_count": 6,
+      "targets": [
+        "shirt",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "check the label of the shirt before purchase to make sure. however we always use natural fibers like cotton, linen, etc. our most popular line uses 90% cotton and 10% linen.",
+      "turn_count": 7,
+      "targets": [
+        "shirt",
+        "retrieve_utterance",
+        null,
+        [],
+        54
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "we should have it in a medium, unless it is out-of-stock of that size. we do refill them however.",
+      "turn_count": 8,
+      "targets": [
+        "shirt",
+        "retrieve_utterance",
+        null,
+        [],
+        86
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay, that sounds good! how often do shipments come in if it's out of stock?",
+      "turn_count": 9,
+      "targets": [
+        "shirt",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the second week of every month.",
+      "turn_count": 10,
+      "targets": [
+        "shirt",
+        "retrieve_utterance",
+        null,
+        [],
+        26
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great, thanks for your help!",
+      "turn_count": 11,
+      "targets": [
+        "shirt",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem! anything else?",
+      "turn_count": 12,
+      "targets": [
+        "shirt",
+        "retrieve_utterance",
+        null,
+        [],
+        89
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "nope, that's it. i'll check my store for my size and the exact material. thanks again",
+      "turn_count": 13,
+      "targets": [
+        "shirt",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great day!",
+      "turn_count": 14,
+      "targets": [
+        "shirt",
+        "retrieve_utterance",
+        null,
+        [],
+        59
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 15,
+      "targets": [
+        "shirt",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search shirt",
+      "turn_count": 16,
+      "targets": [
+        "shirt",
+        "take_action",
+        "search-shirt",
+        [],
+        -1
+      ]
+    }
+  ]
+}

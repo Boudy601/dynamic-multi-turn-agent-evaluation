@@ -1,0 +1,689 @@
+{
+  "convo_id": 2518,
+  "scenario": {
+    "personal": {
+      "customer_name": "david williams",
+      "email": "dwilliams265@email.com",
+      "member_level": "gold",
+      "phone": "(088) 968-4846",
+      "username": "dwilliams265"
+    },
+    "order": {
+      "street_address": "6868 primrose ave",
+      "full_address": "6868 primrose ave  monterey, wa 65421",
+      "city": "monterey",
+      "num_products": "1",
+      "order_id": "1909120609",
+      "packaging": "yes",
+      "payment_method": "paypal",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'jacket', 'amount': 74, 'image_url': 'images/tommy_hilfiger-jacket.jpeg'}]",
+      "purchase_date": "2019-10-05",
+      "state": "wa",
+      "zip_code": "65421"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger jacket"
+      ],
+      "amounts": [
+        74
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "refund_initiate"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I help you today?"
+    ],
+    [
+      "customer",
+      "Hi, I'd like to get a refund"
+    ],
+    [
+      "customer",
+      "I bought an item and then changed my mind"
+    ],
+    [
+      "agent",
+      "Happy to help, may I have your full name please?"
+    ],
+    [
+      "customer",
+      "David Williams"
+    ],
+    [
+      "agent",
+      "thanks David ."
+    ],
+    [
+      "action",
+      "Account has been pulled up for David Williams."
+    ],
+    [
+      "customer",
+      "your welcome"
+    ],
+    [
+      "agent",
+      "To verify your identity, I also need your account id and order id please."
+    ],
+    [
+      "customer",
+      "hmmm I don't have an account ID, I do have a username and email"
+    ],
+    [
+      "customer",
+      "Order ID: 1909120609"
+    ],
+    [
+      "agent",
+      "what is your username and  email please?"
+    ],
+    [
+      "customer",
+      "Username: dwilliams265"
+    ],
+    [
+      "customer",
+      "dwilliams265@email.com"
+    ],
+    [
+      "agent",
+      "thanks David."
+    ],
+    [
+      "customer",
+      "your welcome"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "Your purchase is validated."
+    ],
+    [
+      "agent",
+      "What is your shipping status?"
+    ],
+    [
+      "customer",
+      "one sec"
+    ],
+    [
+      "customer",
+      "I don't have a shipping status. I'm just trying to get a refund before the items get shipped out"
+    ],
+    [
+      "agent",
+      "Okay, got it. How do you want the refund?"
+    ],
+    [
+      "customer",
+      "I paid with PayPal, so back to my PayPal or credit card is fine"
+    ],
+    [
+      "agent",
+      "We can only do credit card, but I still need your account id to complete the process. Can you locate it?"
+    ],
+    [
+      "agent",
+      "or you can get a gift card or paper check by giving me your full address."
+    ],
+    [
+      "customer",
+      "Ok I will do the address for paper check"
+    ],
+    [
+      "customer",
+      "6868 Primrose Ave  Monterey, WA 65421"
+    ],
+    [
+      "agent",
+      "great, just a second."
+    ],
+    [
+      "customer",
+      "ok"
+    ],
+    [
+      "action",
+      "Details of 6868 Primrose Ave Monterey, WA 65421 have been entered."
+    ],
+    [
+      "agent",
+      "How much is the refund amount?"
+    ],
+    [
+      "customer",
+      "$74"
+    ],
+    [
+      "customer",
+      "Tommy Hilfiger Jacket"
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $74."
+    ],
+    [
+      "agent",
+      "Okay, a refund has been made and you will receive a check soon."
+    ],
+    [
+      "customer",
+      "Ok, great. Thanks for your help!"
+    ],
+    [
+      "agent",
+      "Great, is there anything else that I can help you with?"
+    ],
+    [
+      "customer",
+      "Nope"
+    ],
+    [
+      "agent",
+      "Have a nice day!"
+    ],
+    [
+      "customer",
+      "You too!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        95
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i'd like to get a refund",
+      "turn_count": 2,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i bought an item and then changed my mind",
+      "turn_count": 3,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "happy to help, may i have your full name please?",
+      "turn_count": 4,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        19
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "david williams",
+      "turn_count": 5,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks david .",
+      "turn_count": 6,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        44
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for david williams.",
+      "turn_count": 7,
+      "targets": [
+        "refund_initiate",
+        "take_action",
+        "pull-up-account",
+        [
+          "david williams"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "your welcome",
+      "turn_count": 8,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "to verify your identity, i also need your account id and order id please.",
+      "turn_count": 9,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        96
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hmmm i don't have an account id, i do have a username and email",
+      "turn_count": 10,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 11,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your username and  email please?",
+      "turn_count": 12,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        30
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "username: <username>",
+      "turn_count": 13,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<email>",
+      "turn_count": 14,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks david.",
+      "turn_count": 15,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        98
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "your welcome",
+      "turn_count": 16,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 17,
+      "targets": [
+        "refund_initiate",
+        "take_action",
+        "validate-purchase",
+        [
+          "dwilliams265",
+          "dwilliams265@email.com",
+          "1909120609"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your purchase is validated.",
+      "turn_count": 18,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        90
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your shipping status?",
+      "turn_count": 19,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        86
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "one sec",
+      "turn_count": 20,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i don't have a shipping status. i'm just trying to get a refund before the items get shipped out",
+      "turn_count": 21,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, got it. how do you want the refund?",
+      "turn_count": 22,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        81
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i paid with paypal, so back to my paypal or credit card is fine",
+      "turn_count": 23,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "we can only do credit card, but i still need your account id to complete the process. can you locate it?",
+      "turn_count": 24,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        74
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "or you can get a gift card or paper check by giving me your full address.",
+      "turn_count": 25,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        73
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok i will do the address for paper check",
+      "turn_count": 26,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<street_address>  monterey, wa <zip_code>",
+      "turn_count": 27,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, just a second.",
+      "turn_count": 28,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        19
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok",
+      "turn_count": 29,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of <street_address> monterey, wa <zip_code> have been entered.",
+      "turn_count": 30,
+      "targets": [
+        "refund_initiate",
+        "take_action",
+        "enter-details",
+        [
+          "6868 primrose ave monterey, wa 65421"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how much is the refund amount?",
+      "turn_count": 31,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        71
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "$<amount>",
+      "turn_count": 32,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "tommy hilfiger jacket",
+      "turn_count": 33,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a refund has been made for the amount of $<amount>.",
+      "turn_count": 34,
+      "targets": [
+        "refund_initiate",
+        "take_action",
+        "offer-refund",
+        [
+          "74"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, a refund has been made and you will receive a check soon.",
+      "turn_count": 35,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        82
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok, great. thanks for your help!",
+      "turn_count": 36,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, is there anything else that i can help you with?",
+      "turn_count": 37,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        7
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "nope",
+      "turn_count": 38,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a nice day!",
+      "turn_count": 39,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        42
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you too!",
+      "turn_count": 40,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

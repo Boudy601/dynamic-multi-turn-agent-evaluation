@@ -1,0 +1,663 @@
+{
+  "convo_id": 2936,
+  "scenario": {
+    "personal": {
+      "customer_name": "albert sanders",
+      "email": "albertsanders324@email.com",
+      "member_level": "gold",
+      "phone": "(375) 710-7255",
+      "username": "albertsanders324"
+    },
+    "order": {
+      "street_address": "5164 lincoln ave",
+      "full_address": "5164 lincoln ave  jacksonville, wa 42476",
+      "city": "jacksonville",
+      "num_products": "1",
+      "order_id": "5953063517",
+      "packaging": "yes",
+      "payment_method": "paypal",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'jacket', 'amount': 84, 'image_url': 'images/tommy_hilfiger-jacket.jpeg'}]",
+      "purchase_date": "2019-09-10",
+      "state": "wa",
+      "zip_code": "42476"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger jacket"
+      ],
+      "amounts": [
+        84
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "return_color"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi! How can I help today?"
+    ],
+    [
+      "customer",
+      "I have a question about an item I ordered"
+    ],
+    [
+      "agent",
+      "Okay! What would you like to know?"
+    ],
+    [
+      "customer",
+      "I ordered a tommy hilfiger jacket but it's in the wrong color. how do I return it?"
+    ],
+    [
+      "agent",
+      "I'm happy to help you with that. Can I get your full name, please, so that I can pull up your account?"
+    ],
+    [
+      "customer",
+      "Albert Sanders"
+    ],
+    [
+      "agent",
+      "Thank you, Albert. While I do that, can you please send me your email address and order ID, so that I can validate your purchase?"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Albert Sanders."
+    ],
+    [
+      "customer",
+      "albertsanders324@email.com"
+    ],
+    [
+      "customer",
+      "5953063517"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "And lastly, can I have your username, please?"
+    ],
+    [
+      "customer",
+      "albertsanders324"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "Validated, thank you!"
+    ],
+    [
+      "agent",
+      "When did you purchase the item?"
+    ],
+    [
+      "customer",
+      "September 2019"
+    ],
+    [
+      "agent",
+      "Okay, and what is your membership level?"
+    ],
+    [
+      "customer",
+      "gold"
+    ],
+    [
+      "action",
+      "Membership level of Gold has been noted."
+    ],
+    [
+      "agent",
+      "Great, then you can return for free with no problem!"
+    ],
+    [
+      "agent",
+      "Can you please send me your full address so that I can create a shipping label for you?"
+    ],
+    [
+      "customer",
+      "great! it's albertsanders324@email.com"
+    ],
+    [
+      "agent",
+      "Physical address, that is."
+    ],
+    [
+      "customer",
+      "5164 Lincoln Ave  Jacksonville, WA 42476"
+    ],
+    [
+      "customer",
+      "sorry"
+    ],
+    [
+      "action",
+      "Details of 5164 Lincoln Ave Jacksonville, WA 42476 have been entered."
+    ],
+    [
+      "agent",
+      "No worries."
+    ],
+    [
+      "agent",
+      "How would you like to process the return? By mail, or in store or drop off center?"
+    ],
+    [
+      "customer",
+      "by mail"
+    ],
+    [
+      "action",
+      "Order has been updated with By Mail."
+    ],
+    [
+      "agent",
+      "Okay. You're all set, Albert!"
+    ],
+    [
+      "agent",
+      "You should be receiving the shipping label shortly."
+    ],
+    [
+      "agent",
+      "Can I help you with anything else today?"
+    ],
+    [
+      "customer",
+      "that's it"
+    ],
+    [
+      "customer",
+      "thanks for your help"
+    ],
+    [
+      "agent",
+      "Okay, have a nice day!"
+    ],
+    [
+      "agent",
+      "You're welcome!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi! how can i help today?",
+      "turn_count": 1,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        26
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i have a question about an item i ordered",
+      "turn_count": 2,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay! what would you like to know?",
+      "turn_count": 3,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        71
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i ordered a tommy hilfiger jacket but it's in the wrong color. how do i return it?",
+      "turn_count": 4,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'm happy to help you with that. can i get your full name, please, so that i can pull up your account?",
+      "turn_count": 5,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        24
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "albert sanders",
+      "turn_count": 6,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, albert. while i do that, can you please send me your email address and order id, so that i can validate your purchase?",
+      "turn_count": 7,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        63
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for albert sanders.",
+      "turn_count": 8,
+      "targets": [
+        "return_color",
+        "take_action",
+        "pull-up-account",
+        [
+          "albert sanders"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<email>",
+      "turn_count": 9,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<order_id>",
+      "turn_count": 10,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 11,
+      "targets": [
+        "return_color",
+        "take_action",
+        "validate-purchase",
+        [
+          "albert sanders",
+          "albertsanders324@email.com",
+          "5953063517"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and lastly, can i have your username, please?",
+      "turn_count": 12,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        59
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<username>",
+      "turn_count": 13,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 14,
+      "targets": [
+        "return_color",
+        "take_action",
+        "validate-purchase",
+        [
+          "albertsanders324",
+          "albertsanders324@email.com",
+          "5953063517"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "validated, thank you!",
+      "turn_count": 15,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        30
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "when did you purchase the item?",
+      "turn_count": 16,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        39
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "september 2019",
+      "turn_count": 17,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, and what is your membership level?",
+      "turn_count": 18,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        38
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "gold",
+      "turn_count": 19,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of gold has been noted.",
+      "turn_count": 20,
+      "targets": [
+        "return_color",
+        "take_action",
+        "membership",
+        [
+          "gold"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, then you can return for free with no problem!",
+      "turn_count": 21,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        66
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can you please send me your full address so that i can create a shipping label for you?",
+      "turn_count": 22,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        49
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great! it's <email>",
+      "turn_count": 23,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "physical address, that is.",
+      "turn_count": 24,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        12
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<street_address>  jacksonville, wa <zip_code>",
+      "turn_count": 25,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sorry",
+      "turn_count": 26,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of <street_address> jacksonville, wa <zip_code> have been entered.",
+      "turn_count": 27,
+      "targets": [
+        "return_color",
+        "take_action",
+        "enter-details",
+        [
+          "5164 lincoln ave jacksonville, wa 42476"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no worries.",
+      "turn_count": 28,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        99
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how would you like to process the return? by mail, or in store or drop off center?",
+      "turn_count": 29,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        72
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "by mail",
+      "turn_count": 30,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with by mail.",
+      "turn_count": 31,
+      "targets": [
+        "return_color",
+        "take_action",
+        "update-order",
+        [
+          "by mail"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay. you're all set, albert!",
+      "turn_count": 32,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        49
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you should be receiving the shipping label shortly.",
+      "turn_count": 33,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        98
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i help you with anything else today?",
+      "turn_count": 34,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        70
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's it",
+      "turn_count": 35,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks for your help",
+      "turn_count": 36,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, have a nice day!",
+      "turn_count": 37,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        62
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome!",
+      "turn_count": 38,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        48
+      ]
+    }
+  ]
+}

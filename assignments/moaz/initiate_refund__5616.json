@@ -1,0 +1,389 @@
+{
+  "convo_id": 5616,
+  "scenario": {
+    "personal": {
+      "account_id": "eiydw2ip4y",
+      "customer_name": "rodriguez domingo",
+      "email": "rd068836@email.com",
+      "member_level": "gold",
+      "phone": "(525) 166-0483",
+      "username": "rd068836"
+    },
+    "order": {
+      "street_address": "6458 primrose ave",
+      "full_address": "6458 primrose ave  monterey, ca 69805",
+      "city": "monterey",
+      "num_products": "1",
+      "order_id": "5529918504",
+      "packaging": "yes",
+      "payment_method": "paypal",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'boots', 'amount': 79, 'image_url': 'images/tommy_hilfiger-boots.jpeg'}]",
+      "purchase_date": "2019-11-16",
+      "state": "ca",
+      "zip_code": "69805"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger boots"
+      ],
+      "amounts": [
+        79
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "refund_initiate"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, how can I help you?"
+    ],
+    [
+      "customer",
+      "Hi, I need to cancel an item before it ships."
+    ],
+    [
+      "agent",
+      "Ok, I can help with that"
+    ],
+    [
+      "agent",
+      "Could you please share your reason for requesting a refund?"
+    ],
+    [
+      "customer",
+      "I just changed my mind on the item."
+    ],
+    [
+      "agent",
+      "Understood. To get started, may I have your full name or Account ID please?"
+    ],
+    [
+      "customer",
+      "Account ID: EIYDW2IP4Y"
+    ],
+    [
+      "action",
+      "Account has been pulled up for EIYDW2IP4Y."
+    ],
+    [
+      "agent",
+      "Thank you. To validate your purchase, could I please have your username, email address, and order ID?"
+    ],
+    [
+      "customer",
+      "My username is rd068836, my email address is rd068836@email.com, and my order ID is 5529918504."
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "Thank you, your purchase is validated. How would you like to receive your refund? You can choose a gift card, adding value to your account, a paper check, or a direct refund to your credit card."
+    ],
+    [
+      "customer",
+      "To my credit card, please."
+    ],
+    [
+      "action",
+      "A reason of credit card has been recorded."
+    ],
+    [
+      "action",
+      "Details of EIYDW2IP4Y have been entered."
+    ],
+    [
+      "agent",
+      "Got it, I've recorded your credit card refund method and entered your account ID. What is the dollar amount for the refund?"
+    ],
+    [
+      "customer",
+      "It's $79 for the Tommy Hilfiger boots."
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $79."
+    ],
+    [
+      "agent",
+      "Your refund of $79 to your credit card has been processed. Can I help you with anything else today?"
+    ],
+    [
+      "customer",
+      "No, that's all. Thanks!"
+    ],
+    [
+      "agent",
+      "You're welcome! Have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i need to cancel an item before it ships.",
+      "turn_count": 2,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, i can help with that",
+      "turn_count": 3,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "could you please share your reason for requesting a refund?",
+      "turn_count": 4,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i just changed my mind on the item.",
+      "turn_count": 5,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "understood. to get started, may i have your full name or account id please?",
+      "turn_count": 6,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: eiydw2ip4y",
+      "turn_count": 7,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for eiydw2ip4y.",
+      "turn_count": 8,
+      "targets": [
+        "refund_initiate",
+        null,
+        "pull-up-account",
+        [
+          "eiydw2ip4y"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. to validate your purchase, could i please have your username, email address, and order id?",
+      "turn_count": 9,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my username is rd068836, my email address is rd068836@email.com, and my order id is 5529918504.",
+      "turn_count": 10,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 11,
+      "targets": [
+        "refund_initiate",
+        null,
+        "validate-purchase",
+        [
+          "rd068836",
+          "rd068836@email.com",
+          "5529918504"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, your purchase is validated. how would you like to receive your refund? you can choose a gift card, adding value to your account, a paper check, or a direct refund to your credit card.",
+      "turn_count": 12,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "to my credit card, please.",
+      "turn_count": 13,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of credit card has been recorded.",
+      "turn_count": 14,
+      "targets": [
+        "refund_initiate",
+        null,
+        "record-reason",
+        [
+          "credit card"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of eiydw2ip4y have been entered.",
+      "turn_count": 15,
+      "targets": [
+        "refund_initiate",
+        null,
+        "enter-details",
+        [
+          "eiydw2ip4y"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "got it, i've recorded your credit card refund method and entered your account id. what is the dollar amount for the refund?",
+      "turn_count": 16,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it's $79 for the tommy hilfiger boots.",
+      "turn_count": 17,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a refund has been made for the amount of $79.",
+      "turn_count": 18,
+      "targets": [
+        "refund_initiate",
+        null,
+        "offer-refund",
+        [
+          "79"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your refund of $79 to your credit card has been processed. can i help you with anything else today?",
+      "turn_count": 19,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that's all. thanks!",
+      "turn_count": 20,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome! have a great day!",
+      "turn_count": 21,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-04T18:36:10+00:00"
+}

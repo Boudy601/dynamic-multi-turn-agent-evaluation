@@ -1,0 +1,532 @@
+{
+  "convo_id": 3567,
+  "scenario": {
+    "personal": {
+      "customer_name": "albert sanders",
+      "email": "alberts4@email.com",
+      "member_level": "gold",
+      "phone": "(881) 858-3017",
+      "username": "alberts4"
+    },
+    "order": {
+      "street_address": "5842 2nd ave",
+      "full_address": "5842 2nd ave  jacksonville, tx 29939",
+      "city": "jacksonville",
+      "num_products": "1",
+      "order_id": "6776014804",
+      "packaging": "no",
+      "payment_method": "paypal",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'boots', 'amount': 54, 'image_url': 'images/michael_kors-boots.jpeg'}]",
+      "purchase_date": "2020-01-31",
+      "state": "tx",
+      "zip_code": "29939"
+    },
+    "product": {
+      "names": [
+        "michael_kors boots"
+      ],
+      "amounts": [
+        54
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "return_color"
+  },
+  "original": [
+    [
+      "customer",
+      "hi"
+    ],
+    [
+      "customer",
+      "I made a mistake with my order"
+    ],
+    [
+      "customer",
+      "and i need help fixing it"
+    ],
+    [
+      "agent",
+      "Hello and thank you for contacting AcmeBrands."
+    ],
+    [
+      "agent",
+      "What is incorrect in your order?"
+    ],
+    [
+      "customer",
+      "i feel really upset"
+    ],
+    [
+      "customer",
+      "I ordered these michael kors boots for $54"
+    ],
+    [
+      "customer",
+      "they are in black and brown"
+    ],
+    [
+      "customer",
+      "but I actually wanted the boots in bright red"
+    ],
+    [
+      "customer",
+      "That's my favorite color"
+    ],
+    [
+      "customer",
+      "so now I need to return the boots"
+    ],
+    [
+      "customer",
+      "I guess i ordered the wrong color by mistake"
+    ],
+    [
+      "agent",
+      "Okay, I understand. To get started, could you please provide your full name or Account ID?"
+    ],
+    [
+      "customer",
+      "Albert Sanders"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Albert Sanders."
+    ],
+    [
+      "agent",
+      "Thank you, Albert. To validate your purchase, could you please provide your username, email address, and order ID?"
+    ],
+    [
+      "customer",
+      "Sure. My username is alberts4, my email is alberts4@email.com, and my order ID is 6776014804."
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "Thank you, your purchase is validated. What is your membership level—Gold, Silver, Bronze, or Guest?"
+    ],
+    [
+      "customer",
+      "Gold"
+    ],
+    [
+      "action",
+      "Membership level of Gold has been noted."
+    ],
+    [
+      "agent",
+      "Good news! Gold members get unlimited returns, so you are eligible to return your boots. To generate your return shipping label, could you please provide your full address, including street number, street name, city, state, and zip code?"
+    ],
+    [
+      "customer",
+      "Great, it's 5842 2nd Ave Jacksonville, TX 29939."
+    ],
+    [
+      "action",
+      "Details of 5842 2nd Ave Jacksonville, TX 29939 have been entered."
+    ],
+    [
+      "agent",
+      "Thank you, I have entered your address. How would you like to process your return: By Mail, In Store, or Drop off Center?"
+    ],
+    [
+      "customer",
+      "I will mail them back to you."
+    ],
+    [
+      "action",
+      "Order has been updated with By Mail."
+    ],
+    [
+      "agent",
+      "Your return has been updated to By Mail, and you will be able to print your shipping label shortly. Is there anything else I can assist you with today?"
+    ],
+    [
+      "customer",
+      "No, I don't need anything else. Thanks!"
+    ],
+    [
+      "agent",
+      "Great! I hope you enjoy the rest of your day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "hi",
+      "turn_count": 1,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i made a mistake with my order",
+      "turn_count": 2,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "and i need help fixing it",
+      "turn_count": 3,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hello and thank you for contacting acmebrands.",
+      "turn_count": 4,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is incorrect in your order?",
+      "turn_count": 5,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i feel really upset",
+      "turn_count": 6,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i ordered these michael kors boots for $54",
+      "turn_count": 7,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "they are in black and brown",
+      "turn_count": 8,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "but i actually wanted the boots in bright red",
+      "turn_count": 9,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's my favorite color",
+      "turn_count": 10,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "so now i need to return the boots",
+      "turn_count": 11,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i guess i ordered the wrong color by mistake",
+      "turn_count": 12,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i understand. to get started, could you please provide your full name or account id?",
+      "turn_count": 13,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "albert sanders",
+      "turn_count": 14,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for albert sanders.",
+      "turn_count": 15,
+      "targets": [
+        "return_color",
+        null,
+        "pull-up-account",
+        [
+          "albert sanders"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, albert. to validate your purchase, could you please provide your username, email address, and order id?",
+      "turn_count": 16,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure. my username is alberts4, my email is alberts4@email.com, and my order id is 6776014804.",
+      "turn_count": 17,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 18,
+      "targets": [
+        "return_color",
+        null,
+        "validate-purchase",
+        [
+          "alberts4",
+          "alberts4@email.com",
+          "6776014804"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, your purchase is validated. what is your membership level—gold, silver, bronze, or guest?",
+      "turn_count": 19,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "gold",
+      "turn_count": 20,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of gold has been noted.",
+      "turn_count": 21,
+      "targets": [
+        "return_color",
+        null,
+        "membership",
+        [
+          "gold"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "good news! gold members get unlimited returns, so you are eligible to return your boots. to generate your return shipping label, could you please provide your full address, including street number, street name, city, state, and zip code?",
+      "turn_count": 22,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great, it's 5842 2nd ave jacksonville, tx 29939.",
+      "turn_count": 23,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of 5842 2nd ave jacksonville, tx 29939 have been entered.",
+      "turn_count": 24,
+      "targets": [
+        "return_color",
+        null,
+        "enter-details",
+        [
+          "5842 2nd ave jacksonville, tx 29939"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, i have entered your address. how would you like to process your return: by mail, in store, or drop off center?",
+      "turn_count": 25,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i will mail them back to you.",
+      "turn_count": 26,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with by mail.",
+      "turn_count": 27,
+      "targets": [
+        "return_color",
+        null,
+        "update-order",
+        [
+          "by mail"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your return has been updated to by mail, and you will be able to print your shipping label shortly. is there anything else i can assist you with today?",
+      "turn_count": 28,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, i don't need anything else. thanks!",
+      "turn_count": 29,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great! i hope you enjoy the rest of your day.",
+      "turn_count": 30,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-04T19:10:16+00:00"
+}

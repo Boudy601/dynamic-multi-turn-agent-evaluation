@@ -1,0 +1,383 @@
+{
+  "convo_id": 5518,
+  "scenario": {
+    "personal": {
+      "customer_name": "norman bouchard",
+      "email": "nb042125@email.com",
+      "member_level": "guest",
+      "phone": "(291) 669-1762",
+      "username": "nb042125"
+    },
+    "order": {
+      "street_address": "0175 1st ave",
+      "full_address": "0175 1st ave  brighton, ca 61729",
+      "city": "brighton",
+      "num_products": "1",
+      "order_id": "3910084682",
+      "packaging": "no",
+      "payment_method": "debit card",
+      "products": "[{'brand': 'guess', 'product_type': 'boots', 'amount': 74, 'image_url': 'images/guess-boots.jpeg'}]",
+      "purchase_date": "2019-11-27",
+      "state": "ca",
+      "zip_code": "61729"
+    },
+    "product": {
+      "names": [
+        "guess boots"
+      ],
+      "amounts": [
+        74
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "return_stain"
+  },
+  "original": [
+    [
+      "agent",
+      "HI! How may I help you today?"
+    ],
+    [
+      "customer",
+      "i'd like to make a return"
+    ],
+    [
+      "agent",
+      "I can help with that today."
+    ],
+    [
+      "agent",
+      "What is the reason for your return"
+    ],
+    [
+      "customer",
+      "there was a stain on it"
+    ],
+    [
+      "agent",
+      "Sorry about that.  Can I have your name?"
+    ],
+    [
+      "customer",
+      "Norman Bouchard"
+    ],
+    [
+      "agent",
+      "Can I have your username, email address and order id"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Norman Bouchard."
+    ],
+    [
+      "customer",
+      "Email Address: nb042125@email.com  Username: nb042125"
+    ],
+    [
+      "customer",
+      "Order ID: 3910084682"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "What is your membership level"
+    ],
+    [
+      "customer",
+      "Guest"
+    ],
+    [
+      "action",
+      "Membership level of Guest has been noted."
+    ],
+    [
+      "agent",
+      "What is the date of purchase"
+    ],
+    [
+      "customer",
+      "2019-11-27"
+    ],
+    [
+      "agent",
+      "I do apologize but the return is out of our 30 day return window.  Unfortunately, I can accept the return"
+    ],
+    [
+      "agent",
+      "Is there anything else I can assist with today?"
+    ],
+    [
+      "customer",
+      "no that's it"
+    ],
+    [
+      "agent",
+      "Thank you for contacting us.  Have a great day"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi! how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        80
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'd like to make a return",
+      "turn_count": 2,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can help with that today.",
+      "turn_count": 3,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        10
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is the reason for your return",
+      "turn_count": 4,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        31
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "there was a stain on it",
+      "turn_count": 5,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sorry about that.  can i have your name?",
+      "turn_count": 6,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        42
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "norman bouchard",
+      "turn_count": 7,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i have your username, email address and order id",
+      "turn_count": 8,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        3
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for norman bouchard.",
+      "turn_count": 9,
+      "targets": [
+        "return_stain",
+        "take_action",
+        "pull-up-account",
+        [
+          "norman bouchard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "email address: <email>  username: <username>",
+      "turn_count": 10,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 11,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 12,
+      "targets": [
+        "return_stain",
+        "take_action",
+        "validate-purchase",
+        [
+          "nb042125",
+          "nb042125@email.com",
+          "3910084682"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your membership level",
+      "turn_count": 13,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        8
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "guest",
+      "turn_count": 14,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of guest has been noted.",
+      "turn_count": 15,
+      "targets": [
+        "return_stain",
+        "take_action",
+        "membership",
+        [
+          "guest"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is the date of purchase",
+      "turn_count": 16,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        35
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "2019-11-27",
+      "turn_count": 17,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i do apologize but the return is out of our 30 day return window.  unfortunately, i can accept the return",
+      "turn_count": 18,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        85
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can assist with today?",
+      "turn_count": 19,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        13
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that's it",
+      "turn_count": 20,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for contacting us.  have a great day",
+      "turn_count": 21,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        69
+      ]
+    }
+  ]
+}

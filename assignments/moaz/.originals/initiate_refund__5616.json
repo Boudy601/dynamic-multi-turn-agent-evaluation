@@ -1,0 +1,630 @@
+{
+  "convo_id": 5616,
+  "scenario": {
+    "personal": {
+      "account_id": "eiydw2ip4y",
+      "customer_name": "rodriguez domingo",
+      "email": "rd068836@email.com",
+      "member_level": "gold",
+      "phone": "(525) 166-0483",
+      "username": "rd068836"
+    },
+    "order": {
+      "street_address": "6458 primrose ave",
+      "full_address": "6458 primrose ave  monterey, ca 69805",
+      "city": "monterey",
+      "num_products": "1",
+      "order_id": "5529918504",
+      "packaging": "yes",
+      "payment_method": "paypal",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'boots', 'amount': 79, 'image_url': 'images/tommy_hilfiger-boots.jpeg'}]",
+      "purchase_date": "2019-11-16",
+      "state": "ca",
+      "zip_code": "69805"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger boots"
+      ],
+      "amounts": [
+        79
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "refund_initiate"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, how can I help you?"
+    ],
+    [
+      "customer",
+      "Hi, I need to cancel an item before it ships."
+    ],
+    [
+      "agent",
+      "Ok, I can help with that"
+    ],
+    [
+      "agent",
+      "Do you want to cancel your whole order or just an item in your order?"
+    ],
+    [
+      "customer",
+      "just the item, i changed my mind"
+    ],
+    [
+      "agent",
+      "ok, what item do you want to cancel?"
+    ],
+    [
+      "customer",
+      "Product: Boots  Brand: Tommy_Hilfiger  Amount: $79"
+    ],
+    [
+      "customer",
+      "Order ID: 5529918504"
+    ],
+    [
+      "agent",
+      "Can I have your full name or Account ID please?"
+    ],
+    [
+      "customer",
+      "Account ID: EIYDW2IP4Y"
+    ],
+    [
+      "action",
+      "Account has been pulled up for EIYDW2IP4Y."
+    ],
+    [
+      "agent",
+      "thank you, one moment please"
+    ],
+    [
+      "agent",
+      "Do you know your Username and email?"
+    ],
+    [
+      "customer",
+      "yes"
+    ],
+    [
+      "customer",
+      "Email Address: rd068836@email.com"
+    ],
+    [
+      "customer",
+      "Name: Rodriguez Domingo"
+    ],
+    [
+      "agent",
+      "thank you"
+    ],
+    [
+      "agent",
+      "Do you have your Username?"
+    ],
+    [
+      "customer",
+      "I dont"
+    ],
+    [
+      "customer",
+      "Username: rd068836"
+    ],
+    [
+      "customer",
+      "found it"
+    ],
+    [
+      "agent",
+      "thx"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "action",
+      "A reason of change mind has been recorded."
+    ],
+    [
+      "customer",
+      "please refund"
+    ],
+    [
+      "agent",
+      "Do you want the money to go back to your credit card?"
+    ],
+    [
+      "customer",
+      "yes please"
+    ],
+    [
+      "action",
+      "A reason of credit card has been recorded."
+    ],
+    [
+      "action",
+      "Details of EIYDW2IP4Y have been entered."
+    ],
+    [
+      "agent",
+      "Ok, I will refund the $79 now"
+    ],
+    [
+      "customer",
+      "thanks!"
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $79."
+    ],
+    [
+      "agent",
+      "Your welcome!"
+    ],
+    [
+      "agent",
+      "Can I help you with anything else today?"
+    ],
+    [
+      "customer",
+      "no"
+    ],
+    [
+      "agent",
+      "Ok, have a great day"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        4
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i need to cancel an item before it ships.",
+      "turn_count": 2,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, i can help with that",
+      "turn_count": 3,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        78
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you want to cancel your whole order or just an item in your order?",
+      "turn_count": 4,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        98
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "just the item, i changed my mind",
+      "turn_count": 5,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, what item do you want to cancel?",
+      "turn_count": 6,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        31
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "product: boots  brand: tommy_hilfiger  amount: $<amount>",
+      "turn_count": 7,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 8,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i have your full name or account id please?",
+      "turn_count": 9,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        45
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "account id: <account_id>",
+      "turn_count": 10,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for <account_id>.",
+      "turn_count": 11,
+      "targets": [
+        "refund_initiate",
+        "take_action",
+        "pull-up-account",
+        [
+          "eiydw2ip4y"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, one moment please",
+      "turn_count": 12,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        80
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you know your username and email?",
+      "turn_count": 13,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        41
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 14,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "email address: <email>",
+      "turn_count": 15,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "name: rodriguez domingo",
+      "turn_count": 16,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you",
+      "turn_count": 17,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        20
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you have your username?",
+      "turn_count": 18,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        3
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i dont",
+      "turn_count": 19,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "username: <username>",
+      "turn_count": 20,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "found it",
+      "turn_count": 21,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thx",
+      "turn_count": 22,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        15
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 23,
+      "targets": [
+        "refund_initiate",
+        "take_action",
+        "validate-purchase",
+        [
+          "rd068836",
+          "rd068836@email.com",
+          "5529918504"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of change mind has been recorded.",
+      "turn_count": 24,
+      "targets": [
+        "refund_initiate",
+        "take_action",
+        "record-reason",
+        [
+          "change mind"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "please refund",
+      "turn_count": 25,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you want the money to go back to your credit card?",
+      "turn_count": 26,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        45
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes please",
+      "turn_count": 27,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of credit card has been recorded.",
+      "turn_count": 28,
+      "targets": [
+        "refund_initiate",
+        "take_action",
+        "record-reason",
+        [
+          "credit card"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of <account_id> have been entered.",
+      "turn_count": 29,
+      "targets": [
+        "refund_initiate",
+        "take_action",
+        "enter-details",
+        [
+          "eiydw2ip4y"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, i will refund the $<amount> now",
+      "turn_count": 30,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        54
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks!",
+      "turn_count": 31,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a refund has been made for the amount of $<amount>.",
+      "turn_count": 32,
+      "targets": [
+        "refund_initiate",
+        "take_action",
+        "offer-refund",
+        [
+          "79"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your welcome!",
+      "turn_count": 33,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        11
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i help you with anything else today?",
+      "turn_count": 34,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        8
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no",
+      "turn_count": 35,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, have a great day",
+      "turn_count": 36,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        36
+      ]
+    }
+  ]
+}

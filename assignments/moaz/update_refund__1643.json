@@ -1,0 +1,151 @@
+{
+  "convo_id": 1643,
+  "scenario": {
+    "personal": {
+      "customer_name": "alessandro phoenix",
+      "email": "alessandrophoenix225@email.com",
+      "member_level": "silver",
+      "phone": "(459) 173-3219",
+      "username": "alessandrophoenix225"
+    },
+    "order": {
+      "street_address": "2044 primrose ave",
+      "full_address": "2044 primrose ave  brighton, tx 50060",
+      "city": "brighton",
+      "num_products": "1",
+      "order_id": "0968598290",
+      "packaging": "no",
+      "payment_method": "paypal",
+      "products": "[{'brand': 'guess', 'product_type': 'boots', 'amount': 99, 'image_url': 'images/guess-boots.jpeg'}]",
+      "purchase_date": "2019-12-09",
+      "state": "tx",
+      "zip_code": "50060"
+    },
+    "product": {
+      "names": [
+        "guess boots"
+      ],
+      "amounts": [
+        99
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "refund_update"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I help you today?"
+    ],
+    [
+      "customer",
+      "what sizes do the boots come int"
+    ],
+    [
+      "agent",
+      "Happy to help,  may I have your full name please?"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search boots"
+    ],
+    [
+      "agent",
+      "Hello, are you still there?"
+    ],
+    [
+      "agent",
+      "Hello?"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        57
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "what sizes do the boots come int",
+      "turn_count": 2,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "happy to help,  may i have your full name please?",
+      "turn_count": 3,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        86
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 4,
+      "targets": [
+        "refund_update",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search boots",
+      "turn_count": 5,
+      "targets": [
+        "refund_update",
+        "take_action",
+        "search-boots",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hello, are you still there?",
+      "turn_count": 6,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        19
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hello?",
+      "turn_count": 7,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        29
+      ]
+    }
+  ]
+}

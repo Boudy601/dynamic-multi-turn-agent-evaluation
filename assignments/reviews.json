@@ -786,6 +786,82 @@
       "edited_at": "2026-12-04T18:11:11+00:00",
       "reviewed_by": "human",
       "reviewed_at": "2026-12-04T18:11:34+00:00"
+    },
+    "2518": {
+      "status": "no_error",
+      "reason": "the agent requested an invalid parameter (account ID) and collected Order ID before username and email during Validate Purchase, asked an out-of-scope shipping status question, and completely skipped the required record-reason action before calling enter-details.",
+      "edited": true,
+      "edited_at": "2026-12-04T18:23:02+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T18:23:11+00:00"
+    },
+    "5616": {
+      "status": "no_error",
+      "reason": "Violations in Initiate Refund: the agent failed to start by asking for the refund reason, asked out-of-scope cancellation/item questions that gathered Order ID out of order, and prematurely called record-reason with an unlisted parameter (\"change mind\") before asking for the refund method.",
+      "edited": true,
+      "edited_at": "2026-12-04T18:36:10+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T18:36:50+00:00"
+    },
+    "5653": {
+      "status": "no_error",
+      "reason": "the agent prematurely asked for the item price before recording the refund method and collecting the Account ID, skipped asking for the Account ID and entered the Order ID (2516251634) into enter-details instead of jeyyhqhxlx, and included a dollar sign in offer-refund ($74).",
+      "edited": true,
+      "edited_at": "2026-12-04T18:46:22+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T18:46:36+00:00"
+    },
+    "10275": {
+      "status": "no_error",
+      "reason": "called out-of-scope verify-identity with wrong parameters, asked for the refund reason out of order, called validate-purchase prematurely with name and account ID, passed the amount (74) to enter-details instead of calling offer-refund, and confirmed completion prematurely.",
+      "edited": true,
+      "edited_at": "2026-12-04T18:52:37+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T18:53:09+00:00"
+    },
+    "1643": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T19:02:33+00:00"
+    },
+    "3567": {
+      "status": "no_error",
+      "reason": "the agent requested Order ID prematurely during Pull up Account, asked an out-of-scope shipping status question, confirmed return eligibility and executed enter-details before calling membership, and called membership out of order just before update-order.",
+      "edited": true,
+      "edited_at": "2026-12-04T19:10:16+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T19:10:25+00:00"
+    },
+    "8801": {
+      "status": "no_error",
+      "reason": "the agent reported the refund status (\"in progress\") but skipped telling the customer how the refund was initiated (online, by phone, or by chat) before wrapping up.",
+      "edited": true,
+      "edited_at": "2026-12-04T19:16:28+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T19:16:32+00:00"
+    },
+    "7775": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T19:19:51+00:00"
+    },
+    "5518": {
+      "status": "no_error",
+      "reason": "the agent asked for Validate Purchase details before calling pull-up-account, denied the Guest return after checking only the purchase date without checking for a receipt, and wrote a contradictory denial (\"Unfortunately, I can accept the return\") before closing.",
+      "edited": true,
+      "edited_at": "2026-12-04T19:26:37+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T19:26:40+00:00"
+    },
+    "2936": {
+      "status": "no_error",
+      "reason": "the agent asked for Validate Purchase details before calling pull-up-account, requested email and order ID without username and prematurely called validate-purchase with the customer's full name, and asked for the purchase date before checking membership level.",
+      "edited": true,
+      "edited_at": "2026-12-04T19:39:59+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T19:44:43+00:00"
     }
   },
   "islam": {

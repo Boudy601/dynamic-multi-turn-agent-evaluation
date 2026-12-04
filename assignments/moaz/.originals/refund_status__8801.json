@@ -1,0 +1,349 @@
+{
+  "convo_id": 8801,
+  "scenario": {
+    "personal": {
+      "customer_name": "david williams",
+      "email": "davidwilliams795@email.com",
+      "member_level": "silver",
+      "phone": "(426) 819-4227",
+      "username": "davidwilliams795"
+    },
+    "order": {
+      "street_address": "4379 kennedy st",
+      "full_address": "4379 kennedy st  san mateo, tx 7039",
+      "city": "san mateo",
+      "num_products": "1",
+      "order_id": "7242615218",
+      "packaging": "no",
+      "payment_method": "credit card",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'shirt', 'amount': 99, 'image_url': 'images/michael_kors-shirt.jpeg'}]",
+      "purchase_date": "2019-12-31",
+      "state": "tx",
+      "zip_code": "7039"
+    },
+    "product": {
+      "names": [
+        "michael_kors shirt"
+      ],
+      "amounts": [
+        99
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "refund_status"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I help you today?"
+    ],
+    [
+      "customer",
+      "I want to state of the refund."
+    ],
+    [
+      "customer",
+      "know*"
+    ],
+    [
+      "agent",
+      "I can look in to this for you. Are you waiting for a refund and want to see if it has gone through yet?"
+    ],
+    [
+      "customer",
+      "Exactly."
+    ],
+    [
+      "agent",
+      "Can I please get your full name or Account ID?"
+    ],
+    [
+      "customer",
+      "David Williams"
+    ],
+    [
+      "action",
+      "Account has been pulled up for David Williams."
+    ],
+    [
+      "agent",
+      "Thanks David. I just pulled up your account but have you look up the order. Can I get your username, email address and Order ID?"
+    ],
+    [
+      "customer",
+      "davidwilliams795,davidwilliams795@email.com,7242615218"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "Thanks David. You are on the ball today!"
+    ],
+    [
+      "customer",
+      "Thanks"
+    ],
+    [
+      "agent",
+      "It looks like you refund is in progress."
+    ],
+    [
+      "agent",
+      "You should see it within a few days."
+    ],
+    [
+      "customer",
+      "thanks for the info."
+    ],
+    [
+      "agent",
+      "No problem, was there anything else you needed help with today?"
+    ],
+    [
+      "customer",
+      "no"
+    ],
+    [
+      "agent",
+      "Thanks David, have a great day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        27
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i want to state of the refund.",
+      "turn_count": 2,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "know*",
+      "turn_count": 3,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can look in to this for you. are you waiting for a refund and want to see if it has gone through yet?",
+      "turn_count": 4,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        12
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "exactly.",
+      "turn_count": 5,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i please get your full name or account id?",
+      "turn_count": 6,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        39
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "david williams",
+      "turn_count": 7,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for david williams.",
+      "turn_count": 8,
+      "targets": [
+        "refund_status",
+        "take_action",
+        "pull-up-account",
+        [
+          "david williams"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks david. i just pulled up your account but have you look up the order. can i get your username, email address and order id?",
+      "turn_count": 9,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        42
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<username>,<email>,<order_id>",
+      "turn_count": 10,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 11,
+      "targets": [
+        "refund_status",
+        "take_action",
+        "validate-purchase",
+        [
+          "davidwilliams795",
+          "davidwilliams795@email.com",
+          "7242615218"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks david. you are on the ball today!",
+      "turn_count": 12,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        32
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks",
+      "turn_count": 13,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it looks like you refund is in progress.",
+      "turn_count": 14,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        56
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you should see it within a few days.",
+      "turn_count": 15,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        37
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks for the info.",
+      "turn_count": 16,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem, was there anything else you needed help with today?",
+      "turn_count": 17,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        67
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no",
+      "turn_count": 18,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks david, have a great day.",
+      "turn_count": 19,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        24
+      ]
+    }
+  ]
+}

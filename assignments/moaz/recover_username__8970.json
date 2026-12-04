@@ -1,0 +1,339 @@
+{
+  "convo_id": 8970,
+  "scenario": {
+    "personal": {
+      "customer_name": "albert sanders",
+      "email": "alberts6@email.com",
+      "member_level": "gold",
+      "phone": "(053) 407-2438",
+      "username": "alberts6"
+    },
+    "order": {
+      "street_address": "1457 1st ave",
+      "full_address": "1457 1st ave  jacksonville, tx 16889",
+      "city": "jacksonville",
+      "state": "tx",
+      "zip_code": "16889"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "account_access",
+    "subflow": "recover_username"
+  },
+  "original": [
+    [
+      "agent",
+      "good afternoon, how can I help you?"
+    ],
+    [
+      "customer",
+      "hey think i mixed up or forgot which username I'm in with you guys as"
+    ],
+    [
+      "customer",
+      "I'm albert sanders at gold level"
+    ],
+    [
+      "agent",
+      "do you just want to get your username?"
+    ],
+    [
+      "customer",
+      "that's probably it yes can't get in"
+    ],
+    [
+      "agent",
+      "ok, one moment please"
+    ],
+    [
+      "agent",
+      "alright don't worry"
+    ],
+    [
+      "action",
+      "Account has been pulled up for albert sanders."
+    ],
+    [
+      "agent",
+      "additional to this you would give me the phone number, zipcode and email"
+    ],
+    [
+      "customer",
+      "053 407 2438"
+    ],
+    [
+      "customer",
+      "16889"
+    ],
+    [
+      "customer",
+      "alberts6@email.com"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "all in order, your username is asanders1"
+    ],
+    [
+      "customer",
+      "ok great was trying something completely different"
+    ],
+    [
+      "customer",
+      "thank you"
+    ],
+    [
+      "agent",
+      "a pleasure to help you"
+    ],
+    [
+      "customer",
+      "back in"
+    ],
+    [
+      "agent",
+      "have a nice day"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "good afternoon, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        58
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hey think i mixed up or forgot which username i'm in with you guys as",
+      "turn_count": 2,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'm albert sanders at gold level",
+      "turn_count": 3,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you just want to get your username?",
+      "turn_count": 4,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        80
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's probably it yes can't get in",
+      "turn_count": 5,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, one moment please",
+      "turn_count": 6,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        13
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright don't worry",
+      "turn_count": 7,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        50
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for albert sanders.",
+      "turn_count": 8,
+      "targets": [
+        "recover_username",
+        "take_action",
+        "pull-up-account",
+        [
+          "albert sanders"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "additional to this you would give me the phone number, zipcode and email",
+      "turn_count": 9,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        65
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "053 407 2438",
+      "turn_count": 10,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<zip_code>",
+      "turn_count": 11,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<email>",
+      "turn_count": 12,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 13,
+      "targets": [
+        "recover_username",
+        "take_action",
+        "verify-identity",
+        [
+          "albert sanders",
+          "alberts6@email.com",
+          "16889"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "all in order, your username is asanders1",
+      "turn_count": 14,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        38
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok great was trying something completely different",
+      "turn_count": 15,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you",
+      "turn_count": 16,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "a pleasure to help you",
+      "turn_count": 17,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        65
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "back in",
+      "turn_count": 18,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a nice day",
+      "turn_count": 19,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        91
+      ]
+    }
+  ]
+}

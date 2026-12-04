@@ -1,0 +1,739 @@
+{
+  "convo_id": 8270,
+  "scenario": {
+    "personal": {
+      "customer_name": "crystal minh",
+      "email": "cminh747@email.com",
+      "member_level": "bronze",
+      "phone": "(200) 336-9912",
+      "username": "cminh747"
+    },
+    "order": {
+      "street_address": "0509 kennedy st",
+      "full_address": "0509 kennedy st  baltimore, tx 33929",
+      "city": "baltimore",
+      "num_products": "1",
+      "order_id": "6259115339",
+      "packaging": "no",
+      "payment_method": "credit card",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'jacket', 'amount': 84, 'image_url': 'images/tommy_hilfiger-jacket.jpeg'}]",
+      "purchase_date": "2019-12-21",
+      "state": "tx",
+      "zip_code": "33929"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger jacket"
+      ],
+      "amounts": [
+        84
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "return_color"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello"
+    ],
+    [
+      "customer",
+      "Hi, I need to schedule a return."
+    ],
+    [
+      "agent",
+      "Give me more information about this"
+    ],
+    [
+      "customer",
+      "Sure, I hate the color of the jacket I bought and I'd like to never look at it again."
+    ],
+    [
+      "agent",
+      "problem is the item color"
+    ],
+    [
+      "customer",
+      "exactly"
+    ],
+    [
+      "agent",
+      "Give me your Full name"
+    ],
+    [
+      "customer",
+      "Crystal Minh"
+    ],
+    [
+      "agent",
+      "I need your username, email address and order id"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Crystal Minh."
+    ],
+    [
+      "agent",
+      "Are you there?"
+    ],
+    [
+      "customer",
+      "yes sorry"
+    ],
+    [
+      "customer",
+      "cminh747"
+    ],
+    [
+      "customer",
+      " cminh747@email.com"
+    ],
+    [
+      "customer",
+      "6259115339"
+    ],
+    [
+      "customer",
+      "Sorry about that, I had a drink spill on my desk!"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "You don't need to apologize. Everything is fine"
+    ],
+    [
+      "agent",
+      "What is your membership level?"
+    ],
+    [
+      "customer",
+      "bronze"
+    ],
+    [
+      "action",
+      "Membership level of bronze has been noted."
+    ],
+    [
+      "agent",
+      "What is the purchase date?"
+    ],
+    [
+      "customer",
+      "2019-12-21"
+    ],
+    [
+      "agent",
+      "The date is too long"
+    ],
+    [
+      "customer",
+      "uh oh"
+    ],
+    [
+      "agent",
+      "Do you have the receipt or original package?"
+    ],
+    [
+      "customer",
+      "I do have the receipt, but not the package."
+    ],
+    [
+      "agent",
+      "The receipt is enough"
+    ],
+    [
+      "agent",
+      "You are eligible for a return"
+    ],
+    [
+      "customer",
+      "Great"
+    ],
+    [
+      "agent",
+      "Give me your full address"
+    ],
+    [
+      "customer",
+      "0509 Kennedy St  Baltimore, TX 33929"
+    ],
+    [
+      "action",
+      "Details of 0509 Kennedy St Baltimore, TX 33929 have been entered."
+    ],
+    [
+      "agent",
+      "How would you like to process your return?"
+    ],
+    [
+      "customer",
+      "Can I mail it in?"
+    ],
+    [
+      "agent",
+      "sure"
+    ],
+    [
+      "customer",
+      "let's do that then"
+    ],
+    [
+      "action",
+      "Order has been updated with By Mail."
+    ],
+    [
+      "agent",
+      "All done"
+    ],
+    [
+      "customer",
+      "thanks"
+    ],
+    [
+      "agent",
+      "Will this be all for today?"
+    ],
+    [
+      "customer",
+      "that's all for today"
+    ],
+    [
+      "customer",
+      "Bye"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello",
+      "turn_count": 1,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        69
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i need to schedule a return.",
+      "turn_count": 2,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "give me more information about this",
+      "turn_count": 3,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        72
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure, i hate the color of the jacket i bought and i'd like to never look at it again.",
+      "turn_count": 4,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "problem is the item color",
+      "turn_count": 5,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        52
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "exactly",
+      "turn_count": 6,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "give me your full name",
+      "turn_count": 7,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "crystal minh",
+      "turn_count": 8,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i need your username, email address and order id",
+      "turn_count": 9,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        82
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for crystal minh.",
+      "turn_count": 10,
+      "targets": [
+        "return_color",
+        "take_action",
+        "pull-up-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "are you there?",
+      "turn_count": 11,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        13
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes sorry",
+      "turn_count": 12,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<username>",
+      "turn_count": 13,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": " <email>",
+      "turn_count": 14,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<order_id>",
+      "turn_count": 15,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sorry about that, i had a drink spill on my desk!",
+      "turn_count": 16,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 17,
+      "targets": [
+        "return_color",
+        "take_action",
+        "validate-purchase",
+        [
+          "cminh747",
+          "cminh747@email.com",
+          "6259115339"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you don't need to apologize. everything is fine",
+      "turn_count": 18,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        70
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your membership level?",
+      "turn_count": 19,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        18
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "bronze",
+      "turn_count": 20,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of bronze has been noted.",
+      "turn_count": 21,
+      "targets": [
+        "return_color",
+        "take_action",
+        "membership",
+        [
+          "bronze"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is the purchase date?",
+      "turn_count": 22,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        69
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "2019-12-21",
+      "turn_count": 23,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the date is too long",
+      "turn_count": 24,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        18
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "uh oh",
+      "turn_count": 25,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you have the receipt or original package?",
+      "turn_count": 26,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        75
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i do have the receipt, but not the package.",
+      "turn_count": 27,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the receipt is enough",
+      "turn_count": 28,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        40
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you are eligible for a return",
+      "turn_count": 29,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        24
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great",
+      "turn_count": 30,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "give me your full address",
+      "turn_count": 31,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        17
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<street_address>  baltimore, tx <zip_code>",
+      "turn_count": 32,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of <street_address> baltimore, tx <zip_code> have been entered.",
+      "turn_count": 33,
+      "targets": [
+        "return_color",
+        "take_action",
+        "enter-details",
+        [
+          "0509 kennedy st baltimore, tx 33929"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how would you like to process your return?",
+      "turn_count": 34,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        57
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can i mail it in?",
+      "turn_count": 35,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure",
+      "turn_count": 36,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        42
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "let's do that then",
+      "turn_count": 37,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with by mail.",
+      "turn_count": 38,
+      "targets": [
+        "return_color",
+        "take_action",
+        "update-order",
+        [
+          "by mail"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "all done",
+      "turn_count": 39,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        77
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks",
+      "turn_count": 40,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "will this be all for today?",
+      "turn_count": 41,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        30
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's all for today",
+      "turn_count": 42,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "bye",
+      "turn_count": 43,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

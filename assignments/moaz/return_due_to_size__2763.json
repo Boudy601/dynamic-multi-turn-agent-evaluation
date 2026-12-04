@@ -1,0 +1,435 @@
+{
+  "convo_id": 2763,
+  "scenario": {
+    "personal": {
+      "customer_name": "rodriguez domingo",
+      "email": "rodriguezdomingo862@email.com",
+      "member_level": "gold",
+      "phone": "(891) 347-5053",
+      "username": "rodriguezdomingo862"
+    },
+    "order": {
+      "street_address": "7874 primrose ave",
+      "full_address": "7874 primrose ave  baltimore, tx 82334",
+      "city": "baltimore",
+      "num_products": "1",
+      "order_id": "0292225404",
+      "packaging": "yes",
+      "payment_method": "credit card",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'boots', 'amount': 99, 'image_url': 'images/michael_kors-boots.jpeg'}]",
+      "purchase_date": "2019-10-06",
+      "state": "tx",
+      "zip_code": "82334"
+    },
+    "product": {
+      "names": [
+        "michael_kors boots"
+      ],
+      "amounts": [
+        99
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "return_size"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, thank you for shopping with AcmeBrands! How may I assist you?"
+    ],
+    [
+      "customer",
+      "Hi I want to return my order"
+    ],
+    [
+      "agent",
+      "Sure, I can help you with that. Why would you like to return it?"
+    ],
+    [
+      "customer",
+      "it's not the right size"
+    ],
+    [
+      "agent",
+      "I understand. May I have your full name?"
+    ],
+    [
+      "customer",
+      "Rodriguez Domingo"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Rodrigo Dominguez."
+    ],
+    [
+      "agent",
+      "Thanks! Now to validate your purchase, may I have your username, email address, and order ID?"
+    ],
+    [
+      "customer",
+      "Username: rodriguezdomingo862"
+    ],
+    [
+      "customer",
+      "Email Address: rodriguezdomingo862@email.com"
+    ],
+    [
+      "customer",
+      "Order ID: 0292225404"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "What membership level do you have?"
+    ],
+    [
+      "customer",
+      "Gold"
+    ],
+    [
+      "action",
+      "Membership level of Gold has been noted."
+    ],
+    [
+      "agent",
+      "Great! That means you get unlimited returns. In order to print out a shipping label for your return, may I have your full address?"
+    ],
+    [
+      "customer",
+      "7874 Primrose Ave  Baltimore, TX 82334"
+    ],
+    [
+      "action",
+      "Details of 7874 Primrose Ave Baltimore, TX 82334 have been entered."
+    ],
+    [
+      "agent",
+      "Thank you! Would you like your return processed via mail, in a store, or at a drop off center?"
+    ],
+    [
+      "customer",
+      "Mail please"
+    ],
+    [
+      "action",
+      "Order has been updated with By Mail."
+    ],
+    [
+      "agent",
+      "I have updated your account with the return. You will receive your shipping label soon. Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "thanks. That's all"
+    ],
+    [
+      "agent",
+      "You're welcome! Have a great day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, thank you for shopping with acmebrands! how may i assist you?",
+      "turn_count": 1,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        51
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi i want to return my order",
+      "turn_count": 2,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, i can help you with that. why would you like to return it?",
+      "turn_count": 3,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it's not the right size",
+      "turn_count": 4,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i understand. may i have your full name?",
+      "turn_count": 5,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        66
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "rodriguez domingo",
+      "turn_count": 6,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for rodrigo dominguez.",
+      "turn_count": 7,
+      "targets": [
+        "return_size",
+        "take_action",
+        "pull-up-account",
+        [
+          "rodrigo dominguez"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks! now to validate your purchase, may i have your username, email address, and order id?",
+      "turn_count": 8,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        57
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "username: <username>",
+      "turn_count": 9,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "email address: <email>",
+      "turn_count": 10,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 11,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 12,
+      "targets": [
+        "return_size",
+        "take_action",
+        "validate-purchase",
+        [
+          "rodriguezdomingo862",
+          "rodriguezdomingo862@email.com",
+          "0292225404"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what membership level do you have?",
+      "turn_count": 13,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        33
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "gold",
+      "turn_count": 14,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of gold has been noted.",
+      "turn_count": 15,
+      "targets": [
+        "return_size",
+        "take_action",
+        "membership",
+        [
+          "gold"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great! that means you get unlimited returns. in order to print out a shipping label for your return, may i have your full address?",
+      "turn_count": 16,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        18
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<street_address>  baltimore, tx <zip_code>",
+      "turn_count": 17,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of <street_address> baltimore, tx <zip_code> have been entered.",
+      "turn_count": 18,
+      "targets": [
+        "return_size",
+        "take_action",
+        "enter-details",
+        [
+          "7874 primrose ave baltimore, tx 82334"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you! would you like your return processed via mail, in a store, or at a drop off center?",
+      "turn_count": 19,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        49
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "mail please",
+      "turn_count": 20,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with by mail.",
+      "turn_count": 21,
+      "targets": [
+        "return_size",
+        "take_action",
+        "update-order",
+        [
+          "by mail"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i have updated your account with the return. you will receive your shipping label soon. is there anything else i can help you with?",
+      "turn_count": 22,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        50
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks. that's all",
+      "turn_count": 23,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome! have a great day.",
+      "turn_count": 24,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        49
+      ]
+    }
+  ]
+}

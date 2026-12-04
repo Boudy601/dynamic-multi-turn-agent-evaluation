@@ -1,0 +1,468 @@
+{
+  "convo_id": 4162,
+  "scenario": {
+    "personal": {
+      "customer_name": "albert sanders",
+      "email": "asanders869@email.com",
+      "member_level": "silver",
+      "phone": "(767) 743-5778",
+      "username": "asanders869"
+    },
+    "order": {
+      "street_address": "7640 circle drive",
+      "full_address": "7640 circle drive  brighton, tx 31556",
+      "city": "brighton",
+      "num_products": "1",
+      "order_id": "4800317848",
+      "packaging": "yes",
+      "payment_method": "credit card",
+      "products": "[{'brand': 'guess', 'product_type': 'boots', 'amount': 74, 'image_url': 'images/guess-boots.jpeg'}]",
+      "purchase_date": "2020-02-25",
+      "state": "tx",
+      "zip_code": "31556"
+    },
+    "product": {
+      "names": [
+        "guess boots"
+      ],
+      "amounts": [
+        74
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "return_size"
+  },
+  "original": [
+    [
+      "agent",
+      "hello, How can i help you"
+    ],
+    [
+      "customer",
+      "Hi I want to start a return, the item I received was the wrong size."
+    ],
+    [
+      "customer",
+      "My name is Albert Sanders and my order ID is 4800317848"
+    ],
+    [
+      "agent",
+      "Id happily help you with that."
+    ],
+    [
+      "action",
+      "Account has been pulled up for Albert Sanders ."
+    ],
+    [
+      "customer",
+      "Thanks, I bought these boots in size 9 but they really hurt my feet"
+    ],
+    [
+      "agent",
+      "Okay i found your account, Albert. Now i need your email address and username"
+    ],
+    [
+      "customer",
+      "asanders869@email.com"
+    ],
+    [
+      "customer",
+      "Username: asanders869"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "Thank you I was able to validate your purhcase. Now what level member are you."
+    ],
+    [
+      "customer",
+      "I am a silver memeber"
+    ],
+    [
+      "customer",
+      "member*"
+    ],
+    [
+      "action",
+      "Membership level of silver has been noted."
+    ],
+    [
+      "agent",
+      "What date did you purchase?"
+    ],
+    [
+      "customer",
+      "february 25th"
+    ],
+    [
+      "customer",
+      "2020"
+    ],
+    [
+      "agent",
+      "Okay, good news you will be able to make your return. I will now need to get your address for the shipping label."
+    ],
+    [
+      "customer",
+      "7640 Circle Drive  Brighton, TX 31556"
+    ],
+    [
+      "action",
+      "Details of 7640 Circle Drive Brighton, TX 31556 have been entered."
+    ],
+    [
+      "agent",
+      "Thank you now how do you want to process your return? through mail, at store or drop off center?"
+    ],
+    [
+      "customer",
+      "Through mail will be good, don't want to come to the store as we should all stay home right now."
+    ],
+    [
+      "action",
+      "Order has been updated with In mail."
+    ],
+    [
+      "agent",
+      "Good choice. And now your return will be processed. Do you need anything else?"
+    ],
+    [
+      "customer",
+      "No that was all, thank you."
+    ],
+    [
+      "agent",
+      "Have a great day"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you",
+      "turn_count": 1,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi i want to start a return, the item i received was the wrong size.",
+      "turn_count": 2,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my name is albert sanders and my order id is 4800317848",
+      "turn_count": 3,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "id happily help you with that.",
+      "turn_count": 4,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for albert sanders .",
+      "turn_count": 5,
+      "targets": [
+        "return_size",
+        null,
+        "pull-up-account",
+        [
+          "albert sanders"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks, i bought these boots in size 9 but they really hurt my feet",
+      "turn_count": 6,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay i found your account, albert. now i need your email address and username",
+      "turn_count": 7,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "asanders869@email.com",
+      "turn_count": 8,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "username: asanders869",
+      "turn_count": 9,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 10,
+      "targets": [
+        "return_size",
+        null,
+        "validate-purchase",
+        [
+          "asanders869",
+          "asanders869@email.com",
+          "4800317848"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you i was able to validate your purhcase. now what level member are you.",
+      "turn_count": 11,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i am a silver memeber",
+      "turn_count": 12,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "member*",
+      "turn_count": 13,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of silver has been noted.",
+      "turn_count": 14,
+      "targets": [
+        "return_size",
+        null,
+        "membership",
+        [
+          "silver"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what date did you purchase?",
+      "turn_count": 15,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "february 25th",
+      "turn_count": 16,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "2020",
+      "turn_count": 17,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, good news you will be able to make your return. i will now need to get your address for the shipping label.",
+      "turn_count": 18,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "7640 circle drive  brighton, tx 31556",
+      "turn_count": 19,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of 7640 circle drive brighton, tx 31556 have been entered.",
+      "turn_count": 20,
+      "targets": [
+        "return_size",
+        null,
+        "enter-details",
+        [
+          "7640 circle drive brighton, tx 31556"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you now how do you want to process your return? through mail, at store or drop off center?",
+      "turn_count": 21,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "through mail will be good, don't want to come to the store as we should all stay home right now.",
+      "turn_count": 22,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with in mail.",
+      "turn_count": 23,
+      "targets": [
+        "return_size",
+        null,
+        "update-order",
+        [
+          "by mail"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "good choice. and now your return will be processed. do you need anything else?",
+      "turn_count": 24,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that was all, thank you.",
+      "turn_count": 25,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great day",
+      "turn_count": 26,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-04T08:07:12+00:00"
+}

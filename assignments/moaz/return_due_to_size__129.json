@@ -1,0 +1,470 @@
+{
+  "convo_id": 129,
+  "scenario": {
+    "personal": {
+      "customer_name": "sanya afzal",
+      "email": "sa223552@email.com",
+      "member_level": "gold",
+      "order_id": "7793529334",
+      "phone": "(351) 246-0400",
+      "username": "sa223552"
+    },
+    "order": {
+      "street_address": "0923 brushwick dr",
+      "full_address": "0923 brushwick dr  san lima, ny 74115",
+      "city": "san lima",
+      "num_products": "1",
+      "order_id": "7793529334",
+      "packaging": "yes",
+      "payment_method": "debit card",
+      "products": "[{'brand': 'guess', 'product_type': 'jacket', 'amount': 54, 'image_url': 'images/guess-jacket.jpeg'}]",
+      "purchase_date": "2019-12-20",
+      "state": "ny",
+      "zip_code": "74115"
+    },
+    "product": {
+      "names": [
+        "guess jacket"
+      ],
+      "amounts": [
+        54
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "return_size"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how may I assist you today?"
+    ],
+    [
+      "customer",
+      "Hello I purchased this jacket for my wife but it turns out she's a little to hefty to fit in it so i'd like to return it."
+    ],
+    [
+      "agent",
+      "Chat will end soon due to inactivity."
+    ],
+    [
+      "customer",
+      "*too"
+    ],
+    [
+      "agent",
+      "May I have your full name, order id, and email address?"
+    ],
+    [
+      "customer",
+      "Sanya Afzal. Email is \"sa223552@email.com\""
+    ],
+    [
+      "customer",
+      "The order ID is 7793529334"
+    ],
+    [
+      "action",
+      "Account has been pulled up for ."
+    ],
+    [
+      "agent",
+      "May I have your username?"
+    ],
+    [
+      "customer",
+      "That would be sa223552"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "Thank you, What is the membership level?"
+    ],
+    [
+      "customer",
+      "Just a moment"
+    ],
+    [
+      "customer",
+      "My membership level is Gold"
+    ],
+    [
+      "action",
+      "Membership level of  has been noted."
+    ],
+    [
+      "agent",
+      "You get unlimited returns as a gold member."
+    ],
+    [
+      "agent",
+      "What is your full address please?"
+    ],
+    [
+      "customer",
+      "That's good to hear!"
+    ],
+    [
+      "customer",
+      "0923 Brushwick Dr  San Lima, NY 74115"
+    ],
+    [
+      "action",
+      "Details of 0923 Brushwick Dr San Lima, NY 74115 have been entered."
+    ],
+    [
+      "agent",
+      "Return options include mail, in store, or UPS drop-off."
+    ],
+    [
+      "customer",
+      "I'll return it in store."
+    ],
+    [
+      "action",
+      "Order has been updated with In Store."
+    ],
+    [
+      "agent",
+      "Your return has been set up for In Store. Anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "Nope that's everything thanks again!"
+    ],
+    [
+      "agent",
+      "Have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how may i assist you today?",
+      "turn_count": 1,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello i purchased this jacket for my wife but it turns out she's a little to hefty to fit in it so i'd like to return it.",
+      "turn_count": 2,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "chat will end soon due to inactivity.",
+      "turn_count": 3,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "*too",
+      "turn_count": 4,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your full name, order id, and email address?",
+      "turn_count": 5,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sanya afzal. email is \"sa223552@email.com\"",
+      "turn_count": 6,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "the order id is 7793529334",
+      "turn_count": 7,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for .",
+      "turn_count": 8,
+      "targets": [
+        "return_size",
+        null,
+        "pull-up-account",
+        [
+          "sanya afzal"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your username?",
+      "turn_count": 9,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that would be sa223552",
+      "turn_count": 10,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 11,
+      "targets": [
+        "return_size",
+        null,
+        "validate-purchase",
+        [
+          "sa223552",
+          "sa223552@email.com",
+          "7793529334"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, what is the membership level?",
+      "turn_count": 12,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "just a moment",
+      "turn_count": 13,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my membership level is gold",
+      "turn_count": 14,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of  has been noted.",
+      "turn_count": 15,
+      "targets": [
+        "return_size",
+        null,
+        "membership",
+        [
+          "gold"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you get unlimited returns as a gold member.",
+      "turn_count": 16,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your full address please?",
+      "turn_count": 17,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's good to hear!",
+      "turn_count": 18,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "0923 brushwick dr  san lima, ny 74115",
+      "turn_count": 19,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of 0923 brushwick dr san lima, ny 74115 have been entered.",
+      "turn_count": 20,
+      "targets": [
+        "return_size",
+        null,
+        "enter-details",
+        [
+          "0923 brushwick dr san lima",
+          "ny 74115"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "return options include mail, in store, or ups drop-off.",
+      "turn_count": 21,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'll return it in store.",
+      "turn_count": 22,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with in store.",
+      "turn_count": 23,
+      "targets": [
+        "return_size",
+        null,
+        "update-order",
+        [
+          "in store"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your return has been set up for in store. anything else i can help you with?",
+      "turn_count": 24,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "nope that's everything thanks again!",
+      "turn_count": 25,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great day!",
+      "turn_count": 26,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-04T07:14:46+00:00"
+}

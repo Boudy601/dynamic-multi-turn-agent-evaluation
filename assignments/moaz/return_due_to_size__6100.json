@@ -1,0 +1,483 @@
+{
+  "convo_id": 6100,
+  "scenario": {
+    "personal": {
+      "customer_name": "albert sanders",
+      "email": "albertsanders712@email.com",
+      "member_level": "silver",
+      "phone": "(848) 846-5152",
+      "username": "albertsanders712"
+    },
+    "order": {
+      "street_address": "9299 kennedy st",
+      "full_address": "9299 kennedy st  baltimore, tx 65075",
+      "city": "baltimore",
+      "num_products": "1",
+      "order_id": "6683982987",
+      "packaging": "yes",
+      "payment_method": "paypal",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'jacket', 'amount': 49, 'image_url': 'images/tommy_hilfiger-jacket.jpeg'}]",
+      "purchase_date": "2020-02-22",
+      "state": "tx",
+      "zip_code": "65075"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger jacket"
+      ],
+      "amounts": [
+        49
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "return_size"
+  },
+  "original": [
+    [
+      "agent",
+      "Good afternoon, how can I help you?"
+    ],
+    [
+      "customer",
+      "Hi"
+    ],
+    [
+      "customer",
+      "I want to return this item I received because it is the wrong size"
+    ],
+    [
+      "agent",
+      "oh I see, sure"
+    ],
+    [
+      "agent",
+      "would you give me your full name or account ID"
+    ],
+    [
+      "customer",
+      "Albert Sanders"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Albert Sanders."
+    ],
+    [
+      "agent",
+      "additional to this would give me your order ID, email and username"
+    ],
+    [
+      "customer",
+      "albertsanders712@email.com"
+    ],
+    [
+      "customer",
+      "albertsanders712"
+    ],
+    [
+      "customer",
+      "6683982987"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "ok everything in order, would you give me your membership level"
+    ],
+    [
+      "customer",
+      "Silver"
+    ],
+    [
+      "action",
+      "Membership level of silver has been noted."
+    ],
+    [
+      "agent",
+      "When did you make the purchase?"
+    ],
+    [
+      "customer",
+      "2020-02-22"
+    ],
+    [
+      "agent",
+      "ok we will process your return now, I would give your full address"
+    ],
+    [
+      "customer",
+      "9299 Kennedy St  Baltimore, TX 65075"
+    ],
+    [
+      "action",
+      "Details of 9299 Kennedy St Baltimore, TX 65075 have been entered."
+    ],
+    [
+      "agent",
+      "How would you like to process the return? by mail, in store or drop off center"
+    ],
+    [
+      "customer",
+      "by mail"
+    ],
+    [
+      "action",
+      "Order has been updated with by mail."
+    ],
+    [
+      "agent",
+      "all set !"
+    ],
+    [
+      "customer",
+      "thank you"
+    ],
+    [
+      "agent",
+      "a pleasure to help you"
+    ],
+    [
+      "agent",
+      "have a nice day"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "good afternoon, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        38
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi",
+      "turn_count": 2,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i want to return this item i received because it is the wrong size",
+      "turn_count": 3,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "oh i see, sure",
+      "turn_count": 4,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        22
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "would you give me your full name or account id",
+      "turn_count": 5,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        85
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "albert sanders",
+      "turn_count": 6,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for albert sanders.",
+      "turn_count": 7,
+      "targets": [
+        "return_size",
+        "take_action",
+        "pull-up-account",
+        [
+          "albert sanders"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "additional to this would give me your order id, email and username",
+      "turn_count": 8,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        47
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<email>",
+      "turn_count": 9,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<username>",
+      "turn_count": 10,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<order_id>",
+      "turn_count": 11,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 12,
+      "targets": [
+        "return_size",
+        "take_action",
+        "validate-purchase",
+        [
+          "albertsanders712",
+          "albertsanders712@email.com",
+          "6683982987"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok everything in order, would you give me your membership level",
+      "turn_count": 13,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        38
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "silver",
+      "turn_count": 14,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of silver has been noted.",
+      "turn_count": 15,
+      "targets": [
+        "return_size",
+        "take_action",
+        "membership",
+        [
+          "silver"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "when did you make the purchase?",
+      "turn_count": 16,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        68
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "2020-02-22",
+      "turn_count": 17,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok we will process your return now, i would give your full address",
+      "turn_count": 18,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        47
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<street_address>  baltimore, tx <zip_code>",
+      "turn_count": 19,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of <street_address> baltimore, tx <zip_code> have been entered.",
+      "turn_count": 20,
+      "targets": [
+        "return_size",
+        "take_action",
+        "enter-details",
+        [
+          "9299 kennedy st baltimore, tx 65075"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how would you like to process the return? by mail, in store or drop off center",
+      "turn_count": 21,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        6
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "by mail",
+      "turn_count": 22,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with by mail.",
+      "turn_count": 23,
+      "targets": [
+        "return_size",
+        "take_action",
+        "update-order",
+        [
+          "by mail"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "all set !",
+      "turn_count": 24,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        88
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you",
+      "turn_count": 25,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "a pleasure to help you",
+      "turn_count": 26,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        21
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a nice day",
+      "turn_count": 27,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        61
+      ]
+    }
+  ]
+}

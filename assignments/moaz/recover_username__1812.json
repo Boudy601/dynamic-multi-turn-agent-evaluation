@@ -1,0 +1,337 @@
+{
+  "convo_id": 1812,
+  "scenario": {
+    "personal": {
+      "customer_name": "albert sanders",
+      "member_level": "silver",
+      "phone": "(755) 995-7599"
+    },
+    "order": {
+      "street_address": "6540 1st ave",
+      "full_address": "6540 1st ave  brighton, tx 90473",
+      "city": "brighton",
+      "state": "tx",
+      "zip_code": "90473"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "account_access",
+    "subflow": "recover_username"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi there, and thanks for contacting AcmeBrands! What can I do for you?"
+    ],
+    [
+      "customer",
+      "Hi! I was trying to view my sopping history online but I cannot access my account. I forgot my username and cannot log into my account"
+    ],
+    [
+      "agent",
+      "No problem, happy to help you recover that."
+    ],
+    [
+      "agent",
+      "Can you please tell me your full name or account ID?"
+    ],
+    [
+      "customer",
+      "Albert Sanders"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Albert Sanders."
+    ],
+    [
+      "agent",
+      "Thanks Albert, I've pulled up your account!"
+    ],
+    [
+      "customer",
+      "I do not have the account id handy. I apoligise"
+    ],
+    [
+      "agent",
+      "Can you please verify your phone number and Zip code for me?"
+    ],
+    [
+      "agent",
+      "No problem, it's not necessary."
+    ],
+    [
+      "customer",
+      " (755) 995-7599"
+    ],
+    [
+      "customer",
+      "90473"
+    ],
+    [
+      "action",
+      "Identity verification in progess ..."
+    ],
+    [
+      "agent",
+      "I've verified your identity, so I can give you your username now:"
+    ],
+    [
+      "agent",
+      "asanders1"
+    ],
+    [
+      "agent",
+      "Can I help you with anything else today?"
+    ],
+    [
+      "customer",
+      "Thank you"
+    ],
+    [
+      "customer",
+      "thats all. Thanks"
+    ],
+    [
+      "agent",
+      "You're welcome, have a nice day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi there, and thanks for contacting acmebrands! what can i do for you?",
+      "turn_count": 1,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        63
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi! i was trying to view my sopping history online but i cannot access my account. i forgot my username and cannot log into my account",
+      "turn_count": 2,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem, happy to help you recover that.",
+      "turn_count": 3,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        19
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can you please tell me your full name or account id?",
+      "turn_count": 4,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        13
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "albert sanders",
+      "turn_count": 5,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for albert sanders.",
+      "turn_count": 6,
+      "targets": [
+        "recover_username",
+        "take_action",
+        "pull-up-account",
+        [
+          "albert sanders"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks albert, i've pulled up your account!",
+      "turn_count": 7,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        81
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i do not have the account id handy. i apoligise",
+      "turn_count": 8,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can you please verify your phone number and zip code for me?",
+      "turn_count": 9,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        23
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem, it's not necessary.",
+      "turn_count": 10,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        59
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": " <phone>",
+      "turn_count": 11,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<zip_code>",
+      "turn_count": 12,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progess ...",
+      "turn_count": 13,
+      "targets": [
+        "recover_username",
+        "take_action",
+        "verify-identity",
+        [
+          "albert sanders",
+          "(755) 995-7599",
+          "90473"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i've verified your identity, so i can give you your username now:",
+      "turn_count": 14,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        9
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "asanders1",
+      "turn_count": 15,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        4
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i help you with anything else today?",
+      "turn_count": 16,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        38
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you",
+      "turn_count": 17,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thats all. thanks",
+      "turn_count": 18,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome, have a nice day!",
+      "turn_count": 19,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        82
+      ]
+    }
+  ]
+}

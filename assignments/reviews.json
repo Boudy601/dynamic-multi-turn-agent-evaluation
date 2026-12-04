@@ -628,10 +628,10 @@
     "8246": {
       "status": "no_error",
       "reason": "PF, AA, IU: Customer sought subscription status, balance due, and payment if needed. Agent treated goals as mutually exclusive, delaying lookup, and used extend instead of renew subscription in update-account. Removed clarification loop and fixed renewal param.",
-      "reviewed_by": "human",
-      "reviewed_at": "2026-11-29T19:15:41+00:00",
       "edited": true,
-      "edited_at": "2026-11-29T02:31:12+00:00"
+      "edited_at": "2026-11-29T02:31:12+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-11-29T19:15:41+00:00"
     },
     "7647": {
       "status": "no_error",
@@ -640,6 +640,74 @@
       "edited_at": "2026-11-29T02:31:12+00:00",
       "reviewed_by": "human",
       "reviewed_at": "2026-11-29T19:15:23+00:00"
+    },
+    "8270": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-03T20:46:09+00:00"
+    },
+    "129": {
+      "status": "no_error",
+      "reason": "Major SOP violations: the agent ran no tools during the chat, then dumped all actions after closing with wrong or conflicting parameters (joyce wu/david williams for account, bronze/silver for membership, singh for address, by mail instead of in store), plus unnecessary verify-identity and record-re",
+      "edited": true,
+      "edited_at": "2026-12-04T07:14:46+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T07:15:19+00:00"
+    },
+    "5631": {
+      "status": "no_error",
+      "reason": "The agent violated the SOP action order by asking about the purchase date and receipt before executing the Membership Privileges action.",
+      "edited": true,
+      "edited_at": "2026-12-04T07:21:04+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T07:39:43+00:00"
+    },
+    "6100": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T07:56:41+00:00"
+    },
+    "4162": {
+      "status": "no_error",
+      "reason": "Strict SOP ordering violation in Membership Privileges: the agent asked for the purchase date (Turn 14) before executing the membership (silver) policy action (Turn 15).",
+      "edited": true,
+      "edited_at": "2026-12-04T08:07:12+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T08:08:37+00:00"
+    },
+    "2763": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T08:10:09+00:00"
+    },
+    "5138": {
+      "status": "no_error",
+      "reason": "One SOP ordering and adherence violation occurred: after getting the customer's name, the agent prematurely asked for verification details before calling pull-up-account, and asked for 2 items instead of explicitly requesting 3 of the 4 SOP-defined items for verify-identity.",
+      "edited": true,
+      "edited_at": "2026-12-04T08:30:43+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T08:31:13+00:00"
+    },
+    "7651": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T09:24:17+00:00"
+    },
+    "1812": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T12:27:07+00:00"
+    },
+    "8970": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T12:28:43+00:00"
     }
   },
   "islam": {

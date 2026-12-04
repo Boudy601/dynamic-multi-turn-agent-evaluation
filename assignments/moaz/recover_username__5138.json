@@ -1,0 +1,194 @@
+{
+  "convo_id": 5138,
+  "scenario": {
+    "personal": {
+      "customer_name": "crystal minh",
+      "member_level": "bronze",
+      "phone": "(037) 812-4725"
+    },
+    "order": {
+      "street_address": "2152 1st ave",
+      "full_address": "2152 1st ave  brighton, ca 26363",
+      "city": "brighton",
+      "state": "ca",
+      "zip_code": "26363"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "account_access",
+    "subflow": "recover_username"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can i help you"
+    ],
+    [
+      "customer",
+      "I 'm trying to get into my account and can't remember my username"
+    ],
+    [
+      "agent",
+      "Okay could i get your full name or account id please"
+    ],
+    [
+      "customer",
+      "Crystal Minh"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Crystal Minh."
+    ],
+    [
+      "agent",
+      "Thank you, Crystal. To verify your identity, could you please provide 3 of the following 4 items: your full name, zip code, phone number, or email address?"
+    ],
+    [
+      "customer",
+      "Sure, my full name is Crystal Minh, my zip code is 26363, and my phone number is (037) 812-4725."
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Thank you for verifying your identity. Your username is cminh1. Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "Nope, that is all. Thank you!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you",
+      "turn_count": 1,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i 'm trying to get into my account and can't remember my username",
+      "turn_count": 2,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay could i get your full name or account id please",
+      "turn_count": 3,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "crystal minh",
+      "turn_count": 4,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for crystal minh.",
+      "turn_count": 5,
+      "targets": [
+        "recover_username",
+        null,
+        "pull-up-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, crystal. to verify your identity, could you please provide 3 of the following 4 items: your full name, zip code, phone number, or email address?",
+      "turn_count": 6,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure, my full name is crystal minh, my zip code is 26363, and my phone number is (037) 812-4725.",
+      "turn_count": 7,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 8,
+      "targets": [
+        "recover_username",
+        null,
+        "verify-identity",
+        [
+          "crystal minh",
+          "26363",
+          "(037) 812-4725"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for verifying your identity. your username is cminh1. is there anything else i can help you with today?",
+      "turn_count": 9,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "nope, that is all. thank you!",
+      "turn_count": 10,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-04T08:30:43+00:00"
+}

@@ -1,0 +1,353 @@
+{
+  "convo_id": 7651,
+  "scenario": {
+    "personal": {
+      "customer_name": "joyce wu",
+      "member_level": "silver",
+      "phone": "(457) 018-8223"
+    },
+    "order": {
+      "street_address": "0706 1st ave",
+      "full_address": "0706 1st ave  san lima, wa 80819",
+      "city": "san lima",
+      "state": "wa",
+      "zip_code": "80819"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "account_access",
+    "subflow": "recover_username"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I help you/"
+    ],
+    [
+      "customer",
+      "Hey! I'm an idiot and I need help."
+    ],
+    [
+      "customer",
+      "I forgot my username to my account."
+    ],
+    [
+      "agent",
+      "Sure, i am sure we can get you sorted. First let me get your full name."
+    ],
+    [
+      "customer",
+      "Joyce Wu"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joyce Wu."
+    ],
+    [
+      "agent",
+      "Alright to verify your identity, I need the email address tied to the account, and your zip code please"
+    ],
+    [
+      "customer",
+      "I on't have my email either, I'm not that smart. My zip code is 80819"
+    ],
+    [
+      "customer",
+      "don't"
+    ],
+    [
+      "agent",
+      "how about your phone number?"
+    ],
+    [
+      "customer",
+      "That I have. (457) 018-8223"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Good enough. let me take a look"
+    ],
+    [
+      "agent",
+      "Alright your username is JWu1"
+    ],
+    [
+      "agent",
+      "Anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "That's right. How did I forget that."
+    ],
+    [
+      "customer",
+      "That's all for today!"
+    ],
+    [
+      "agent",
+      "happens to us all"
+    ],
+    [
+      "customer",
+      "Thanks for everything."
+    ],
+    [
+      "agent",
+      "No problem at all. You have a great rest of your day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you/",
+      "turn_count": 1,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        67
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hey! i'm an idiot and i need help.",
+      "turn_count": 2,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i forgot my username to my account.",
+      "turn_count": 3,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, i am sure we can get you sorted. first let me get your full name.",
+      "turn_count": 4,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        23
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "joyce wu",
+      "turn_count": 5,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joyce wu.",
+      "turn_count": 6,
+      "targets": [
+        "recover_username",
+        "take_action",
+        "pull-up-account",
+        [
+          "joyce wu"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright to verify your identity, i need the email address tied to the account, and your zip code please",
+      "turn_count": 7,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        6
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i on't have my email either, i'm not that smart. my zip code is <zip_code>",
+      "turn_count": 8,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "don't",
+      "turn_count": 9,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how about your phone number?",
+      "turn_count": 10,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        76
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that i have. <phone>",
+      "turn_count": 11,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 12,
+      "targets": [
+        "recover_username",
+        "take_action",
+        "verify-identity",
+        [
+          "joyce wu",
+          "(457) 018-8223",
+          "80819"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "good enough. let me take a look",
+      "turn_count": 13,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        35
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright your username is jwu1",
+      "turn_count": 14,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        63
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "anything else i can help you with?",
+      "turn_count": 15,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        99
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's right. how did i forget that.",
+      "turn_count": 16,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's all for today!",
+      "turn_count": 17,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "happens to us all",
+      "turn_count": 18,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        53
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks for everything.",
+      "turn_count": 19,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem at all. you have a great rest of your day.",
+      "turn_count": 20,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        12
+      ]
+    }
+  ]
+}

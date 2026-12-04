@@ -1,0 +1,499 @@
+{
+  "convo_id": 5631,
+  "scenario": {
+    "personal": {
+      "customer_name": "albert sanders",
+      "email": "asanders875@email.com",
+      "member_level": "guest",
+      "phone": "(385) 769-0034",
+      "username": "asanders875"
+    },
+    "order": {
+      "street_address": "3159 2nd ave",
+      "full_address": "3159 2nd ave  san lima, ny 29921",
+      "city": "san lima",
+      "num_products": "1",
+      "order_id": "7395169061",
+      "packaging": "no",
+      "payment_method": "credit card",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'jeans', 'amount': 84, 'image_url': 'images/michael_kors-jeans.jpeg'}]",
+      "purchase_date": "2020-01-19",
+      "state": "ny",
+      "zip_code": "29921"
+    },
+    "product": {
+      "names": [
+        "michael_kors jeans"
+      ],
+      "amounts": [
+        84
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "return_size"
+  },
+  "original": [
+    [
+      "agent",
+      "Thank you for shopping with AcmeBrands! How may I help you?"
+    ],
+    [
+      "customer",
+      "I need to return a pair of jeans I bought for my partner."
+    ],
+    [
+      "agent",
+      "Okay. May I have your full name?"
+    ],
+    [
+      "customer",
+      "Albert Sanders"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Albert Sanders."
+    ],
+    [
+      "agent",
+      "Thank you. May I also have your username, email address, and order ID? And while I'm validating the purchase, would you please tell me why you would like to return them?"
+    ],
+    [
+      "customer",
+      "Username: asanders875"
+    ],
+    [
+      "customer",
+      "asanders875@email.com"
+    ],
+    [
+      "customer",
+      "Order ID: 7395169061"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "customer",
+      "The jeans didn't fit him."
+    ],
+    [
+      "agent",
+      "That is a problem! What membership level do you have?"
+    ],
+    [
+      "customer",
+      "Guest"
+    ],
+    [
+      "agent",
+      "When did you buy the jeans?"
+    ],
+    [
+      "customer",
+      "I ordered them on January 19, 2020."
+    ],
+    [
+      "agent",
+      "Do you still have the receipt?"
+    ],
+    [
+      "customer",
+      "yes, I have my order statement"
+    ],
+    [
+      "action",
+      "Membership level of guest has been noted."
+    ],
+    [
+      "agent",
+      "Okay, we can return them, then. May I have your full address?"
+    ],
+    [
+      "customer",
+      "sure."
+    ],
+    [
+      "customer",
+      "3159 2nd Ave  San Lima, NY 29921"
+    ],
+    [
+      "action",
+      "Details of 3159 2nd Ave San Lima, NY 29921 have been entered."
+    ],
+    [
+      "agent",
+      "Thank you. How would you like to process your return?"
+    ],
+    [
+      "customer",
+      "I will need to ship them since I am under quaratine."
+    ],
+    [
+      "action",
+      "Order has been updated with By Mail."
+    ],
+    [
+      "agent",
+      "Okay. You will receive your shipping label shortly. Is there anything else you need?"
+    ],
+    [
+      "customer",
+      "Thank you that is all I need."
+    ],
+    [
+      "agent",
+      "You're welcome! Have a nice day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "thank you for shopping with acmebrands! how may i help you?",
+      "turn_count": 1,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        62
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i need to return a pair of jeans i bought for my partner.",
+      "turn_count": 2,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay. may i have your full name?",
+      "turn_count": 3,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        15
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "albert sanders",
+      "turn_count": 4,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for albert sanders.",
+      "turn_count": 5,
+      "targets": [
+        "return_size",
+        "take_action",
+        "pull-up-account",
+        [
+          "albert sanders"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. may i also have your username, email address, and order id? and while i'm validating the purchase, would you please tell me why you would like to return them?",
+      "turn_count": 6,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        18
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "username: <username>",
+      "turn_count": 7,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<email>",
+      "turn_count": 8,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 9,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 10,
+      "targets": [
+        "return_size",
+        "take_action",
+        "validate-purchase",
+        [
+          "asanders875",
+          "asanders875@email.com",
+          "7395169061"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "the jeans didn't fit him.",
+      "turn_count": 11,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "that is a problem! what membership level do you have?",
+      "turn_count": 12,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        16
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "guest",
+      "turn_count": 13,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "when did you buy the jeans?",
+      "turn_count": 14,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        62
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i ordered them on january 19, 2020.",
+      "turn_count": 15,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you still have the receipt?",
+      "turn_count": 16,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        68
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes, i have my order statement",
+      "turn_count": 17,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of guest has been noted.",
+      "turn_count": 18,
+      "targets": [
+        "return_size",
+        "take_action",
+        "membership",
+        [
+          "guest"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, we can return them, then. may i have your full address?",
+      "turn_count": 19,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        20
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure.",
+      "turn_count": 20,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<street_address>  san lima, ny <zip_code>",
+      "turn_count": 21,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of <street_address> san lima, ny <zip_code> have been entered.",
+      "turn_count": 22,
+      "targets": [
+        "return_size",
+        "take_action",
+        "enter-details",
+        [
+          "3159 2nd ave san lima, ny 29921"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. how would you like to process your return?",
+      "turn_count": 23,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        89
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i will need to ship them since i am under quaratine.",
+      "turn_count": 24,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with by mail.",
+      "turn_count": 25,
+      "targets": [
+        "return_size",
+        "take_action",
+        "update-order",
+        [
+          "by mail"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay. you will receive your shipping label shortly. is there anything else you need?",
+      "turn_count": 26,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        58
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you that is all i need.",
+      "turn_count": 27,
+      "targets": [
+        "return_size",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome! have a nice day.",
+      "turn_count": 28,
+      "targets": [
+        "return_size",
+        "retrieve_utterance",
+        null,
+        [],
+        38
+      ]
+    }
+  ]
+}

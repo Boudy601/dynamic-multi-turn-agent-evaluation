@@ -1,0 +1,646 @@
+{
+  "convo_id": 5050,
+  "scenario": {
+    "personal": {
+      "customer_name": "albert sanders",
+      "email": "asanders499@email.com",
+      "member_level": "gold",
+      "phone": "(297) 506-6762",
+      "username": "asanders499"
+    },
+    "order": {
+      "street_address": "2255 woodshore st",
+      "full_address": "2255 woodshore st  raleigh, tx 40498",
+      "city": "raleigh",
+      "num_products": "1",
+      "order_id": "5598626369",
+      "packaging": "yes",
+      "payment_method": "credit card",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'jacket', 'amount': 59, 'image_url': 'images/calvin_klein-jacket.jpeg'}]",
+      "purchase_date": "2019-09-03",
+      "state": "tx",
+      "zip_code": "40498"
+    },
+    "product": {
+      "names": [
+        "calvin_klein jacket"
+      ],
+      "amounts": [
+        59
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "refund_update"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, how can I help today?"
+    ],
+    [
+      "customer",
+      "Well first off I'm waiting on a refund I was told was coming to me"
+    ],
+    [
+      "customer",
+      "second of all I'd like to send back another return for some more refund on top of that one"
+    ],
+    [
+      "agent",
+      "I see, please hold as I look into those things for you."
+    ],
+    [
+      "agent",
+      "So, for the first action, did you want to check a refund status?"
+    ],
+    [
+      "customer",
+      "yes"
+    ],
+    [
+      "customer",
+      "was approved for 100$ coming back"
+    ],
+    [
+      "customer",
+      "Albert Sanders gold member"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Albert Sanders."
+    ],
+    [
+      "agent",
+      "Could I get your username, email address and order ID please?"
+    ],
+    [
+      "customer",
+      "asanders499"
+    ],
+    [
+      "customer",
+      "asanders499@email.com"
+    ],
+    [
+      "customer",
+      "5598626369"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "Thank you."
+    ],
+    [
+      "customer",
+      "also a 59$ calvin klein jacket I'll need money back for which arrived defective"
+    ],
+    [
+      "agent",
+      "Your initial refund is in progress."
+    ],
+    [
+      "agent",
+      "You will receive it online."
+    ],
+    [
+      "agent",
+      "That was the method that you initiated are you satisfied with this method?"
+    ],
+    [
+      "customer",
+      "that'll be fine"
+    ],
+    [
+      "agent",
+      "Great!"
+    ],
+    [
+      "customer",
+      "can I send back this jacket too"
+    ],
+    [
+      "agent",
+      "Sure let me start the process for that."
+    ],
+    [
+      "agent",
+      "Do you have a separate order ID for that?"
+    ],
+    [
+      "customer",
+      "no that was the order ID I just gave you"
+    ],
+    [
+      "customer",
+      "5598626369"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "Thank you."
+    ],
+    [
+      "agent",
+      "Just to confirm, the new item you want to add to your refund is the defective Calvin Klein jacket, correct?"
+    ],
+    [
+      "customer",
+      "Yes, that's right—the Calvin Klein jacket."
+    ],
+    [
+      "action",
+      "A reason of calvin klein jacket has been recorded."
+    ],
+    [
+      "agent",
+      "Thanks for confirming. Could you also confirm the price of the Calvin Klein jacket so I can update your total refund amount?"
+    ],
+    [
+      "customer",
+      "It was $59, on top of the $100 refund that was already approved."
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $159."
+    ],
+    [
+      "agent",
+      "Your refund has been updated to a total of $159 ($100 from your previous refund plus $59 for the Calvin Klein jacket). Is there anything else I can assist you with today?"
+    ],
+    [
+      "customer",
+      "no that's it thanks for dealing with that"
+    ],
+    [
+      "agent",
+      "Have a nice day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, how can i help today?",
+      "turn_count": 1,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "well first off i'm waiting on a refund i was told was coming to me",
+      "turn_count": 2,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "second of all i'd like to send back another return for some more refund on top of that one",
+      "turn_count": 3,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i see, please hold as i look into those things for you.",
+      "turn_count": 4,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "so, for the first action, did you want to check a refund status?",
+      "turn_count": 5,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 6,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "was approved for 100$ coming back",
+      "turn_count": 7,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "albert sanders gold member",
+      "turn_count": 8,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for albert sanders.",
+      "turn_count": 9,
+      "targets": [
+        "refund_update",
+        null,
+        "pull-up-account",
+        [
+          "albert sanders"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "could i get your username, email address and order id please?",
+      "turn_count": 10,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "asanders499",
+      "turn_count": 11,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "asanders499@email.com",
+      "turn_count": 12,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "5598626369",
+      "turn_count": 13,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 14,
+      "targets": [
+        "refund_update",
+        null,
+        "validate-purchase",
+        [
+          "asanders499",
+          "asanders499@email.com",
+          "5598626369"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you.",
+      "turn_count": 15,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "also a 59$ calvin klein jacket i'll need money back for which arrived defective",
+      "turn_count": 16,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your initial refund is in progress.",
+      "turn_count": 17,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you will receive it online.",
+      "turn_count": 18,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "that was the method that you initiated are you satisfied with this method?",
+      "turn_count": 19,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that'll be fine",
+      "turn_count": 20,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great!",
+      "turn_count": 21,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can i send back this jacket too",
+      "turn_count": 22,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure let me start the process for that.",
+      "turn_count": 23,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you have a separate order id for that?",
+      "turn_count": 24,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that was the order id i just gave you",
+      "turn_count": 25,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "5598626369",
+      "turn_count": 26,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 27,
+      "targets": [
+        "refund_update",
+        null,
+        "validate-purchase",
+        [
+          "asanders499",
+          "asanders499@email.com",
+          "5598626369"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you.",
+      "turn_count": 28,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "just to confirm, the new item you want to add to your refund is the defective calvin klein jacket, correct?",
+      "turn_count": 29,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes, that's right—the calvin klein jacket.",
+      "turn_count": 30,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of calvin klein jacket has been recorded.",
+      "turn_count": 31,
+      "targets": [
+        "refund_update",
+        null,
+        "record-reason",
+        [
+          "calvin klein jacket"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks for confirming. could you also confirm the price of the calvin klein jacket so i can update your total refund amount?",
+      "turn_count": 32,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it was $59, on top of the $100 refund that was already approved.",
+      "turn_count": 33,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a refund has been made for the amount of $159.",
+      "turn_count": 34,
+      "targets": [
+        "refund_update",
+        null,
+        "offer-refund",
+        [
+          "159"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your refund has been updated to a total of $159 ($100 from your previous refund plus $59 for the calvin klein jacket). is there anything else i can assist you with today?",
+      "turn_count": 35,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that's it thanks for dealing with that",
+      "turn_count": 36,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a nice day.",
+      "turn_count": 37,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-04T17:18:23+00:00"
+}

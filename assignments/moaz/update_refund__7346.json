@@ -1,0 +1,354 @@
+{
+  "convo_id": 7346,
+  "scenario": {
+    "personal": {
+      "customer_name": "crystal minh",
+      "email": "crystalminh133@email.com",
+      "member_level": "guest",
+      "phone": "(756) 121-3742",
+      "username": "crystalminh133"
+    },
+    "order": {
+      "street_address": "1154 brushwick dr",
+      "full_address": "1154 brushwick dr  newark, mi 41507",
+      "city": "newark",
+      "num_products": "1",
+      "order_id": "1579413062",
+      "packaging": "yes",
+      "payment_method": "credit card",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'jeans', 'amount': 59, 'image_url': 'images/michael_kors-jeans.jpeg'}]",
+      "purchase_date": "2019-10-27",
+      "state": "mi",
+      "zip_code": "41507"
+    },
+    "product": {
+      "names": [
+        "michael_kors jeans"
+      ],
+      "amounts": [
+        59
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "refund_update"
+  },
+  "original": [
+    [
+      "agent",
+      "Thank you for shopping with AcmeBrands! How may I help you?"
+    ],
+    [
+      "customer",
+      "I have a refund processing for $100 but need to add another item."
+    ],
+    [
+      "agent",
+      "Okay. Why do you need the refund on your additional item?"
+    ],
+    [
+      "customer",
+      "Because the size is wrong."
+    ],
+    [
+      "agent",
+      "Thanks! What is your full name?"
+    ],
+    [
+      "customer",
+      "Crystal Minh"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Crystal Minh."
+    ],
+    [
+      "agent",
+      "May I also have your username, email address, and order ID so I can validate your purchase?"
+    ],
+    [
+      "customer",
+      "crystalminh133"
+    ],
+    [
+      "customer",
+      "crystalminh133@email.com"
+    ],
+    [
+      "customer",
+      "Order ID: 1579413062"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "Thank you. What is the other item you wanted to return?"
+    ],
+    [
+      "customer",
+      "Michael Kors jeans for $59"
+    ],
+    [
+      "action",
+      "A reason of Michael Kors jeans has been recorded."
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $159."
+    ],
+    [
+      "agent",
+      "Okay. I have refunded your account a total of $159. Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "No, thanks you."
+    ],
+    [
+      "agent",
+      "Okay. Have a wonderful day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "thank you for shopping with acmebrands! how may i help you?",
+      "turn_count": 1,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i have a refund processing for $100 but need to add another item.",
+      "turn_count": 2,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay. why do you need the refund on your additional item?",
+      "turn_count": 3,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "because the size is wrong.",
+      "turn_count": 4,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks! what is your full name?",
+      "turn_count": 5,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "crystal minh",
+      "turn_count": 6,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for crystal minh.",
+      "turn_count": 7,
+      "targets": [
+        "refund_update",
+        null,
+        "pull-up-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i also have your username, email address, and order id so i can validate your purchase?",
+      "turn_count": 8,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "crystalminh133",
+      "turn_count": 9,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "crystalminh133@email.com",
+      "turn_count": 10,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: 1579413062",
+      "turn_count": 11,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 12,
+      "targets": [
+        "refund_update",
+        null,
+        "validate-purchase",
+        [
+          "crystalminh133",
+          "crystalminh133@email.com",
+          "1579413062"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. what is the other item you wanted to return?",
+      "turn_count": 13,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "michael kors jeans for $59",
+      "turn_count": 14,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of michael kors jeans has been recorded.",
+      "turn_count": 15,
+      "targets": [
+        "refund_update",
+        null,
+        "record-reason",
+        [
+          "michael kors jeans"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a refund has been made for the amount of $159.",
+      "turn_count": 16,
+      "targets": [
+        "refund_update",
+        null,
+        "offer-refund",
+        [
+          "159"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay. i have refunded your account a total of $159. is there anything else i can help you with?",
+      "turn_count": 17,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, thanks you.",
+      "turn_count": 18,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay. have a wonderful day!",
+      "turn_count": 19,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-04T18:11:11+00:00"
+}

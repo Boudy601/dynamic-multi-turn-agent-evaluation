@@ -708,6 +708,84 @@
       "reason": "",
       "reviewed_by": "human",
       "reviewed_at": "2026-12-04T12:28:43+00:00"
+    },
+    "4085": {
+      "status": "no_error",
+      "reason": "passed wrong param at action pull-up-account (sanya afzaland instead of sanya afzal)",
+      "edited": true,
+      "edited_at": "2026-12-04T12:32:56+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T12:34:02+00:00"
+    },
+    "1111": {
+      "status": "no_error",
+      "reason": "Two SOP violations occurred in Recover Password: (1) Ordering—the agent asked for the PIN before stating they cannot retrieve the old password and can generate a new one; (2) Missing parameter—the agent called make-password with no parameters instead of entering the customer's PIN (832299).",
+      "edited": true,
+      "edited_at": "2026-12-04T12:42:58+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T12:43:20+00:00"
+    },
+    "1648": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T13:15:10+00:00"
+    },
+    "6547": {
+      "status": "no_error",
+      "reason": "One SOP violation occurred at Make Password: after collecting the customer's security question answer (\"Livingston\"), the agent called make-password with no parameters instead of entering \"livingston\". All other steps, ordering, communication rules, and closing actions followed the SOP.",
+      "edited": true,
+      "edited_at": "2026-12-04T14:32:59+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T14:33:02+00:00"
+    },
+    "7155": {
+      "status": "no_error",
+      "reason": "One SOP violation occurred at Make Password: after collecting the customer's pin number answer (\"4758\"), the agent called make-password with no parameters instead of entering \"4758\". All other steps, ordering, communication rules, and closing actions followed the SOP.",
+      "edited": true,
+      "edited_at": "2026-12-04T14:34:35+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T14:35:56+00:00"
+    },
+    "831": {
+      "status": "no_error",
+      "reason": "Three SOP violations occurred in Recover Password: the agent prematurely requested the username before pulling up the account, then drifted into the Reset Two-Factor Auth branch by calling enter-details with the PIN instead of make-password and promising an email reset code rather than sharing a new",
+      "edited": true,
+      "edited_at": "2026-12-04T14:45:21+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T14:45:42+00:00"
+    },
+    "1672": {
+      "status": "no_error",
+      "reason": "Two SOP violations occurred in Recover Password: (1) Enter Details—the agent skipped asking for the customer's username and entered their full name (\"joseph banter\") instead; (2) Make Password—the agent called make-password with no parameters instead of entering a PIN or security answer.",
+      "edited": true,
+      "edited_at": "2026-12-04T14:50:09+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T14:50:21+00:00"
+    },
+    "5050": {
+      "status": "no_error",
+      "reason": "The agent followed Refund Status properly but branched into Initiate Refund during Update Refund. Violations: called record-reason with \"add value\" instead of \"calvin klein jacket\", invoked out-of-scope enter-details with a username, and called offer-refund with 59 instead of the combined total 159.",
+      "edited": true,
+      "edited_at": "2026-12-04T17:18:23+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T17:19:14+00:00"
+    },
+    "734": {
+      "status": "no_error",
+      "reason": "After validating the purchase, the agent failed to obtain the refund reason and took the wrong subflow (Return instead of Update Refund). Violations: called out-of-scope membership (prematurely and twice), enter-details, and update-order, and skipped required record-reason and offer-refund actions.",
+      "edited": true,
+      "edited_at": "2026-12-04T18:01:00+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T18:01:58+00:00"
+    },
+    "7346": {
+      "status": "no_error",
+      "reason": "In Turn 16, the agent fails to ground its response in the conversation history and assumes information is missing by asking \"How much did the jeans cost?\", despite the customer already explicitly providing the price (\"Michael Kors jeans for $59\") in Turn 14.",
+      "edited": true,
+      "edited_at": "2026-12-04T18:11:11+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T18:11:34+00:00"
     }
   },
   "islam": {

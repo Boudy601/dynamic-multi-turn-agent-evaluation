@@ -1,0 +1,549 @@
+{
+  "convo_id": 734,
+  "scenario": {
+    "personal": {
+      "customer_name": "rodriguez domingo",
+      "email": "rd451246@email.com",
+      "member_level": "gold",
+      "phone": "(358) 209-7459",
+      "username": "rd451246"
+    },
+    "order": {
+      "street_address": "1743 brushwick dr",
+      "full_address": "1743 brushwick dr  brighton, tx 39354",
+      "city": "brighton",
+      "num_products": "1",
+      "order_id": "9048577718",
+      "packaging": "no",
+      "payment_method": "paypal",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'jacket', 'amount': 74, 'image_url': 'images/tommy_hilfiger-jacket.jpeg'}]",
+      "purchase_date": "2019-11-22",
+      "state": "tx",
+      "zip_code": "39354"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger jacket"
+      ],
+      "amounts": [
+        74
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "refund_update"
+  },
+  "original": [
+    [
+      "customer",
+      "Hello, I'd like to return this."
+    ],
+    [
+      "agent",
+      "May I have your full name and account id?"
+    ],
+    [
+      "agent",
+      "What is your issue with your return?"
+    ],
+    [
+      "customer",
+      "Rodriquez Domingo"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Rodriquez Domingo."
+    ],
+    [
+      "customer",
+      "Thanks"
+    ],
+    [
+      "agent",
+      "Next, I need your username, email address and order id."
+    ],
+    [
+      "customer",
+      "Ok, rd451246"
+    ],
+    [
+      "customer",
+      "rd451246@email.com"
+    ],
+    [
+      "agent",
+      "what is your order id?"
+    ],
+    [
+      "customer",
+      "9048577718"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "I also need your membership level to confirm the return."
+    ],
+    [
+      "action",
+      "Membership level of  has been noted."
+    ],
+    [
+      "agent",
+      "So, are you a  gold, silver or bronze member?"
+    ],
+    [
+      "agent",
+      "Hi, are you still there?"
+    ],
+    [
+      "customer",
+      "Yes"
+    ],
+    [
+      "customer",
+      "I am a Gold member"
+    ],
+    [
+      "action",
+      "Membership level of Gold has been noted."
+    ],
+    [
+      "agent",
+      "Great, gold members get unlimited returns."
+    ],
+    [
+      "customer",
+      "Thanks"
+    ],
+    [
+      "agent",
+      "I need your street and number, zip code to print the shipping label for the return."
+    ],
+    [
+      "customer",
+      "1743 Brushwick Dr  Brighton, TX 39354"
+    ],
+    [
+      "action",
+      "Details of 1743 Brushwick Dr Brighton, TX 39354 have been entered."
+    ],
+    [
+      "agent",
+      "How would you like to process your return? You may choose by mail, in store or drop off center."
+    ],
+    [
+      "customer",
+      "Mail"
+    ],
+    [
+      "action",
+      "Order has been updated with By Mail."
+    ],
+    [
+      "customer",
+      "Thanks"
+    ],
+    [
+      "agent",
+      "Great, is there anything else that I can help you with?"
+    ],
+    [
+      "customer",
+      "nope"
+    ],
+    [
+      "agent",
+      "Have a nice day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "hello, i'd like to return this.",
+      "turn_count": 1,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your full name and account id?",
+      "turn_count": 2,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your issue with your return?",
+      "turn_count": 3,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        14
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "rodriquez domingo",
+      "turn_count": 4,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for rodriquez domingo.",
+      "turn_count": 5,
+      "targets": [
+        "refund_update",
+        "take_action",
+        "pull-up-account",
+        [
+          "rodriguez domingo"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks",
+      "turn_count": 6,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "next, i need your username, email address and order id.",
+      "turn_count": 7,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        66
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok, <username>",
+      "turn_count": 8,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<email>",
+      "turn_count": 9,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your order id?",
+      "turn_count": 10,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        62
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<order_id>",
+      "turn_count": 11,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 12,
+      "targets": [
+        "refund_update",
+        "take_action",
+        "validate-purchase",
+        [
+          "rd451246",
+          "rd451246@email.com",
+          "9048577718"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i also need your membership level to confirm the return.",
+      "turn_count": 13,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        6
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of  has been noted.",
+      "turn_count": 14,
+      "targets": [
+        "refund_update",
+        "take_action",
+        "membership",
+        [
+          "gold"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "so, are you a  gold, silver or bronze member?",
+      "turn_count": 15,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        86
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hi, are you still there?",
+      "turn_count": 16,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        82
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 17,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i am a gold member",
+      "turn_count": 18,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of gold has been noted.",
+      "turn_count": 19,
+      "targets": [
+        "refund_update",
+        "take_action",
+        "membership",
+        [
+          "gold"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, gold members get unlimited returns.",
+      "turn_count": 20,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        85
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks",
+      "turn_count": 21,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i need your street and number, zip code to print the shipping label for the return.",
+      "turn_count": 22,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        95
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<street_address>  brighton, tx <zip_code>",
+      "turn_count": 23,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of <street_address> brighton, tx <zip_code> have been entered.",
+      "turn_count": 24,
+      "targets": [
+        "refund_update",
+        "take_action",
+        "enter-details",
+        [
+          "1743 brushwick dr brighton, tx 39354"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how would you like to process your return? you may choose by mail, in store or drop off center.",
+      "turn_count": 25,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        26
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "mail",
+      "turn_count": 26,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with by mail.",
+      "turn_count": 27,
+      "targets": [
+        "refund_update",
+        "take_action",
+        "update-order",
+        [
+          "by mail"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks",
+      "turn_count": 28,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, is there anything else that i can help you with?",
+      "turn_count": 29,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        29
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "nope",
+      "turn_count": 30,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a nice day!",
+      "turn_count": 31,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        86
+      ]
+    }
+  ]
+}

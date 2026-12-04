@@ -1,0 +1,289 @@
+{
+  "convo_id": 4085,
+  "scenario": {
+    "personal": {
+      "customer_name": "sanya afzal",
+      "member_level": "bronze",
+      "phone": "(512) 821-1642"
+    },
+    "order": {
+      "street_address": "3547 2nd ave",
+      "full_address": "3547 2nd ave  san mateo, tx 32218",
+      "city": "san mateo",
+      "state": "tx",
+      "zip_code": "32218"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "account_access",
+    "subflow": "recover_username"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello. How may I help you today?"
+    ],
+    [
+      "customer",
+      "Hi, I need to check my account for my information on my order but I can't log in."
+    ],
+    [
+      "agent",
+      "I can definitely help you with that. Do you need help with lost username, password, or 2FA?"
+    ],
+    [
+      "agent",
+      "May I also have your name please?"
+    ],
+    [
+      "customer",
+      "I don't know my username"
+    ],
+    [
+      "agent",
+      "Can I have your name please?"
+    ],
+    [
+      "customer",
+      "Sanya Afzal"
+    ],
+    [
+      "agent",
+      "And for verification I will need your zip code, email, and phone number."
+    ],
+    [
+      "action",
+      "Account has been pulled up for Sanya AfzalAnd."
+    ],
+    [
+      "customer",
+      "32218  (512) 821-1642 SAfzal@yahoo.com"
+    ],
+    [
+      "action",
+      "Identity verification in progress ..."
+    ],
+    [
+      "agent",
+      "Your username is safzal1"
+    ],
+    [
+      "agent",
+      "That should get you in"
+    ],
+    [
+      "customer",
+      "thank you so much"
+    ],
+    [
+      "agent",
+      "No problem. Anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "that was it. thanks a ton."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello. how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        97
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i need to check my account for my information on my order but i can't log in.",
+      "turn_count": 2,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can definitely help you with that. do you need help with lost username, password, or 2fa?",
+      "turn_count": 3,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        8
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i also have your name please?",
+      "turn_count": 4,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        39
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i don't know my username",
+      "turn_count": 5,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i have your name please?",
+      "turn_count": 6,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        43
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sanya afzal",
+      "turn_count": 7,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and for verification i will need your zip code, email, and phone number.",
+      "turn_count": 8,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        66
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for sanya afzaland.",
+      "turn_count": 9,
+      "targets": [
+        "recover_username",
+        "take_action",
+        "pull-up-account",
+        [
+          "sanya afzaland"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<zip_code>  <phone> safzal@yahoo.com",
+      "turn_count": 10,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "identity verification in progress ...",
+      "turn_count": 11,
+      "targets": [
+        "recover_username",
+        "take_action",
+        "verify-identity",
+        [
+          "sanya afzal",
+          "32218",
+          "safzal@yahoo.com"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your username is safzal1",
+      "turn_count": 12,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        23
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "that should get you in",
+      "turn_count": 13,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        51
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you so much",
+      "turn_count": 14,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem. anything else i can help you with?",
+      "turn_count": 15,
+      "targets": [
+        "recover_username",
+        "retrieve_utterance",
+        null,
+        [],
+        53
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that was it. thanks a ton.",
+      "turn_count": 16,
+      "targets": [
+        "recover_username",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

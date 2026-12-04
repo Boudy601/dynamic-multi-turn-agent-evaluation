@@ -1,0 +1,499 @@
+{
+  "convo_id": 6369,
+  "scenario": {
+    "personal": {
+      "customer_name": "david williams",
+      "email": "davidw73@email.com",
+      "member_level": "guest",
+      "phone": "(647) 516-3664",
+      "username": "davidw73"
+    },
+    "order": {
+      "street_address": "2340 circle drive",
+      "full_address": "2340 circle drive  baltimore, wa 55208",
+      "city": "baltimore",
+      "num_products": "1",
+      "order_id": "5135924682",
+      "packaging": "no",
+      "payment_method": "debit card",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'jeans', 'amount': 69, 'image_url': 'images/tommy_hilfiger-jeans.jpeg'}]",
+      "purchase_date": "2019-09-29",
+      "state": "wa",
+      "zip_code": "55208"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger jeans"
+      ],
+      "amounts": [
+        69
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "return_stain"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, thank you for contacting AcmeBrands. How can I help today?"
+    ],
+    [
+      "customer",
+      "Yes i would like to return an item"
+    ],
+    [
+      "agent",
+      "OK, what is the reason for the return?"
+    ],
+    [
+      "customer",
+      "because it was an stain on it when i received it"
+    ],
+    [
+      "agent",
+      "Let me see what we can do.  To start, can I have your full name or account ID?"
+    ],
+    [
+      "customer",
+      "David Williams and my account id is ADR42747F"
+    ],
+    [
+      "action",
+      "Account has been pulled up for David Williams."
+    ],
+    [
+      "agent",
+      "And can I have your username, email address, and order ID please David?"
+    ],
+    [
+      "customer",
+      "davidw73 i my username, davidw73@email.com is email address and my order id 5135924682"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "What membership level are you currently?"
+    ],
+    [
+      "customer",
+      "Guest"
+    ],
+    [
+      "action",
+      "Membership level of Guest has been noted."
+    ],
+    [
+      "agent",
+      "And what date did you make your purchase?"
+    ],
+    [
+      "customer",
+      "09/29/2019"
+    ],
+    [
+      "agent",
+      "Do you have your receipt?"
+    ],
+    [
+      "customer",
+      "yes i have all the papers that came with my order"
+    ],
+    [
+      "agent",
+      "OK, great! Because you have your receipt we will be able to process your return."
+    ],
+    [
+      "agent",
+      "Can I have your address for the shipping label please?"
+    ],
+    [
+      "customer",
+      "great! 2340 Circle Drive  Baltimore, WA 55208"
+    ],
+    [
+      "action",
+      "Details of 2340 Circle Drive Baltimore, WA 55208 have been entered."
+    ],
+    [
+      "agent",
+      "How would you like to process your return?  By Mail, in store, or at one of our many drop off centers?"
+    ],
+    [
+      "customer",
+      "Mail"
+    ],
+    [
+      "action",
+      "Order has been updated with By Mail."
+    ],
+    [
+      "agent",
+      "OK, you are all set now with your return."
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "no that will be all thank you"
+    ],
+    [
+      "agent",
+      "Great, you are very welcome.  Have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, thank you for contacting acmebrands. how can i help today?",
+      "turn_count": 1,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        85
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes i would like to return an item",
+      "turn_count": 2,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, what is the reason for the return?",
+      "turn_count": 3,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        56
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "because it was an stain on it when i received it",
+      "turn_count": 4,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "let me see what we can do.  to start, can i have your full name or account id?",
+      "turn_count": 5,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        90
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "david williams and my account id is adr42747f",
+      "turn_count": 6,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for david williams.",
+      "turn_count": 7,
+      "targets": [
+        "return_stain",
+        "take_action",
+        "pull-up-account",
+        [
+          "david williams"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and can i have your username, email address, and order id please david?",
+      "turn_count": 8,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        14
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<username> i my username, <email> is email address and my order id <order_id>",
+      "turn_count": 9,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 11,
+      "targets": [
+        "return_stain",
+        "take_action",
+        "validate-purchase",
+        [
+          "davidw73",
+          "davidw73@email.com",
+          "5135924682"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what membership level are you currently?",
+      "turn_count": 12,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        39
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "guest",
+      "turn_count": 13,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of guest has been noted.",
+      "turn_count": 14,
+      "targets": [
+        "return_stain",
+        "take_action",
+        "membership",
+        [
+          "guest"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and what date did you make your purchase?",
+      "turn_count": 15,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        20
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "09/29/2019",
+      "turn_count": 16,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you have your receipt?",
+      "turn_count": 17,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        17
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes i have all the papers that came with my order",
+      "turn_count": 18,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, great! because you have your receipt we will be able to process your return.",
+      "turn_count": 19,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        23
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i have your address for the shipping label please?",
+      "turn_count": 20,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        69
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great! <street_address>  baltimore, wa <zip_code>",
+      "turn_count": 21,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of <street_address> baltimore, wa <zip_code> have been entered.",
+      "turn_count": 22,
+      "targets": [
+        "return_stain",
+        "take_action",
+        "enter-details",
+        [
+          "2340 circle drive baltimore, wa 55208"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how would you like to process your return?  by mail, in store, or at one of our many drop off centers?",
+      "turn_count": 23,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        95
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "mail",
+      "turn_count": 24,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with by mail.",
+      "turn_count": 25,
+      "targets": [
+        "return_stain",
+        "take_action",
+        "update-order",
+        [
+          "by mail"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, you are all set now with your return.",
+      "turn_count": 26,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        49
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with?",
+      "turn_count": 27,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        41
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that will be all thank you",
+      "turn_count": 28,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, you are very welcome.  have a great day!",
+      "turn_count": 29,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        54
+      ]
+    }
+  ]
+}

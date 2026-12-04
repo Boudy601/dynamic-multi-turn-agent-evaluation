@@ -1,0 +1,500 @@
+{
+  "convo_id": 546,
+  "scenario": {
+    "personal": {
+      "customer_name": "crystal minh",
+      "email": "cminh016@email.com",
+      "member_level": "bronze",
+      "phone": "(608) 847-9073",
+      "username": "cminh016"
+    },
+    "order": {
+      "street_address": "4723 brushwick dr",
+      "full_address": "4723 brushwick dr  raleigh, tx 71828",
+      "city": "raleigh",
+      "num_products": "1",
+      "order_id": "4938513888",
+      "packaging": "yes",
+      "payment_method": "debit card",
+      "products": "[{'brand': 'guess', 'product_type': 'jeans', 'amount': 64, 'image_url': 'images/guess-jeans.jpeg'}]",
+      "purchase_date": "2019-08-23",
+      "state": "tx",
+      "zip_code": "71828"
+    },
+    "product": {
+      "names": [
+        "guess jeans"
+      ],
+      "amounts": [
+        64
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "return_color"
+  },
+  "original": [
+    [
+      "customer",
+      "Hello."
+    ],
+    [
+      "customer",
+      "I would like to return these jeans. They are the wrong color."
+    ],
+    [
+      "agent",
+      "What is your full name or account ID?"
+    ],
+    [
+      "customer",
+      "My full name is Crystal Minh"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Crystal Minh."
+    ],
+    [
+      "agent",
+      "What is your username?"
+    ],
+    [
+      "agent",
+      "also please provide your email, and order id"
+    ],
+    [
+      "customer",
+      "It's cminh016"
+    ],
+    [
+      "agent",
+      "What is your email and order id"
+    ],
+    [
+      "customer",
+      "my email is cminh016@email.com"
+    ],
+    [
+      "customer",
+      "here's my order ID 4938513888"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "Thank you, I've validated your purchase. What is your membership level?"
+    ],
+    [
+      "customer",
+      "I'm a bronze member."
+    ],
+    [
+      "action",
+      "Membership level of bronze has been noted."
+    ],
+    [
+      "agent",
+      "When did you purchase the jeans?"
+    ],
+    [
+      "customer",
+      "2019-08-23"
+    ],
+    [
+      "agent",
+      "Since that purchase was more than 90 days ago for a bronze member, do you still have the original packaging or a receipt?"
+    ],
+    [
+      "customer",
+      "Yes, they are still in the original packaging."
+    ],
+    [
+      "agent",
+      "Great news! Since they are in the original packaging, you can return the jeans. Can I have your full address so we can print a shipping label?"
+    ],
+    [
+      "customer",
+      "Sure, it's 4723 Brushwick Dr  Raleigh, TX 71828"
+    ],
+    [
+      "action",
+      "Details of 4723 Brushwick Dr Raleigh, TX 71828 have been entered."
+    ],
+    [
+      "agent",
+      "Thank you. How would you like to process your return: by mail, in store, or at a drop off center?"
+    ],
+    [
+      "customer",
+      "By mail, please."
+    ],
+    [
+      "action",
+      "Order has been updated with By Mail."
+    ],
+    [
+      "agent",
+      "Your return has been processed! Do you need help with anything else?"
+    ],
+    [
+      "customer",
+      "Nope, that's it."
+    ],
+    [
+      "agent",
+      "have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "hello.",
+      "turn_count": 1,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would like to return these jeans. they are the wrong color.",
+      "turn_count": 2,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your full name or account id?",
+      "turn_count": 3,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my full name is crystal minh",
+      "turn_count": 4,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for crystal minh.",
+      "turn_count": 5,
+      "targets": [
+        "return_color",
+        null,
+        "pull-up-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your username?",
+      "turn_count": 6,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "also please provide your email, and order id",
+      "turn_count": 7,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it's cminh016",
+      "turn_count": 8,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your email and order id",
+      "turn_count": 9,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my email is cminh016@email.com",
+      "turn_count": 10,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "here's my order id 4938513888",
+      "turn_count": 11,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 12,
+      "targets": [
+        "return_color",
+        null,
+        "validate-purchase",
+        [
+          "cminh016",
+          "cminh016@email.com",
+          "4938513888"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, i've validated your purchase. what is your membership level?",
+      "turn_count": 13,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'm a bronze member.",
+      "turn_count": 14,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of bronze has been noted.",
+      "turn_count": 15,
+      "targets": [
+        "return_color",
+        null,
+        "membership",
+        [
+          "bronze"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "when did you purchase the jeans?",
+      "turn_count": 16,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "2019-08-23",
+      "turn_count": 17,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "since that purchase was more than 90 days ago for a bronze member, do you still have the original packaging or a receipt?",
+      "turn_count": 18,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes, they are still in the original packaging.",
+      "turn_count": 19,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great news! since they are in the original packaging, you can return the jeans. can i have your full address so we can print a shipping label?",
+      "turn_count": 20,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure, it's 4723 brushwick dr  raleigh, tx 71828",
+      "turn_count": 21,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of 4723 brushwick dr raleigh, tx 71828 have been entered.",
+      "turn_count": 22,
+      "targets": [
+        "return_color",
+        null,
+        "enter-details",
+        [
+          "4723 brushwick dr raleigh, tx 71828"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. how would you like to process your return: by mail, in store, or at a drop off center?",
+      "turn_count": 23,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "by mail, please.",
+      "turn_count": 24,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with by mail.",
+      "turn_count": 25,
+      "targets": [
+        "return_color",
+        null,
+        "update-order",
+        [
+          "by mail"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your return has been processed! do you need help with anything else?",
+      "turn_count": 26,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "nope, that's it.",
+      "turn_count": 27,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great day!",
+      "turn_count": 28,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-04T20:43:14+00:00"
+}

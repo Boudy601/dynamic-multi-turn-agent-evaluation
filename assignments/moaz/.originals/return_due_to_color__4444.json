@@ -1,0 +1,527 @@
+{
+  "convo_id": 4444,
+  "scenario": {
+    "personal": {
+      "customer_name": "crystal minh",
+      "email": "crystalminh819@email.com",
+      "member_level": "guest",
+      "phone": "(166) 343-8044",
+      "username": "crystalminh819"
+    },
+    "order": {
+      "street_address": "1901 2nd ave",
+      "full_address": "1901 2nd ave  san mateo, wa 47193",
+      "city": "san mateo",
+      "num_products": "1",
+      "order_id": "9063936957",
+      "packaging": "no",
+      "payment_method": "paypal",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'boots', 'amount': 69, 'image_url': 'images/michael_kors-boots.jpeg'}]",
+      "purchase_date": "2020-02-09",
+      "state": "wa",
+      "zip_code": "47193"
+    },
+    "product": {
+      "names": [
+        "michael_kors boots"
+      ],
+      "amounts": [
+        69
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "return_color"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi! Thanks for contacting Acme support. How can I help you today?"
+    ],
+    [
+      "customer",
+      "Hi! I received the item but I got the wrong color"
+    ],
+    [
+      "customer",
+      "so I would like to return it"
+    ],
+    [
+      "agent",
+      "Sure, I can look into that for you. May I have your full name, please?"
+    ],
+    [
+      "customer",
+      "Crystal Minh"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Crystal Minh."
+    ],
+    [
+      "agent",
+      "I just need to validate your purchase."
+    ],
+    [
+      "agent",
+      "I'll need your username, email address and Order ID."
+    ],
+    [
+      "customer",
+      "Username: crystalminh819"
+    ],
+    [
+      "customer",
+      "crystalminh819@email.com"
+    ],
+    [
+      "customer",
+      "1901 2nd Ave  San Mateo, WA 47193"
+    ],
+    [
+      "agent",
+      "Do you have your order ID?"
+    ],
+    [
+      "customer",
+      "Order ID: 9063936957"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "Got it."
+    ],
+    [
+      "agent",
+      "What is your membership level?"
+    ],
+    [
+      "customer",
+      "guest"
+    ],
+    [
+      "agent",
+      "And what was the purchase date on that item?"
+    ],
+    [
+      "customer",
+      "2020-02-09"
+    ],
+    [
+      "agent",
+      "I'm sorry, we only allow guests to return items within a 30 day period."
+    ],
+    [
+      "action",
+      "Membership level of guest has been noted."
+    ],
+    [
+      "agent",
+      "Does that answer your question, I hope?"
+    ],
+    [
+      "customer",
+      "I would like to process the return please"
+    ],
+    [
+      "agent",
+      "I can't offer you a return because the purchase was more than 30 days ago."
+    ],
+    [
+      "customer",
+      "Is there anything you do?"
+    ],
+    [
+      "agent",
+      "No. I'm sorry. Our policies are very firm."
+    ],
+    [
+      "customer",
+      "Okay. Thank you"
+    ],
+    [
+      "agent",
+      "Is there anything else that I can help you with today?"
+    ],
+    [
+      "customer",
+      "Thats all. Thank you"
+    ],
+    [
+      "agent",
+      "Have a great day and I'm sorry I couldn't be more helpful!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi! thanks for contacting acme support. how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        30
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi! i received the item but i got the wrong color",
+      "turn_count": 2,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "so i would like to return it",
+      "turn_count": 3,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, i can look into that for you. may i have your full name, please?",
+      "turn_count": 4,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        61
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "crystal minh",
+      "turn_count": 5,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for crystal minh.",
+      "turn_count": 6,
+      "targets": [
+        "return_color",
+        "take_action",
+        "pull-up-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i just need to validate your purchase.",
+      "turn_count": 7,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'll need your username, email address and order id.",
+      "turn_count": 8,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        72
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "username: <username>",
+      "turn_count": 9,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<email>",
+      "turn_count": 10,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<street_address>  san mateo, wa <zip_code>",
+      "turn_count": 11,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you have your order id?",
+      "turn_count": 12,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        32
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 13,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 14,
+      "targets": [
+        "return_color",
+        "take_action",
+        "validate-purchase",
+        [
+          "crystalminh819",
+          "crystalminh819@email.com",
+          "9063936957"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "got it.",
+      "turn_count": 15,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        41
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your membership level?",
+      "turn_count": 16,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        36
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "guest",
+      "turn_count": 17,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and what was the purchase date on that item?",
+      "turn_count": 18,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        39
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "2020-02-09",
+      "turn_count": 19,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'm sorry, we only allow guests to return items within a 30 day period.",
+      "turn_count": 20,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        87
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of guest has been noted.",
+      "turn_count": 21,
+      "targets": [
+        "return_color",
+        "take_action",
+        "membership",
+        [
+          "guest"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "does that answer your question, i hope?",
+      "turn_count": 22,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        12
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would like to process the return please",
+      "turn_count": 23,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can't offer you a return because the purchase was more than 30 days ago.",
+      "turn_count": 24,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        12
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "is there anything you do?",
+      "turn_count": 25,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no. i'm sorry. our policies are very firm.",
+      "turn_count": 26,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        34
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay. thank you",
+      "turn_count": 27,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else that i can help you with today?",
+      "turn_count": 28,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        92
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thats all. thank you",
+      "turn_count": 29,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great day and i'm sorry i couldn't be more helpful!",
+      "turn_count": 30,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        20
+      ]
+    }
+  ]
+}

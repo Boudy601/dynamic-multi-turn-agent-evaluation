@@ -1,0 +1,483 @@
+{
+  "convo_id": 5455,
+  "scenario": {
+    "personal": {
+      "customer_name": "joyce wu",
+      "email": "joycew68@email.com",
+      "member_level": "gold",
+      "phone": "(201) 591-3446",
+      "username": "joycew68"
+    },
+    "order": {
+      "street_address": "0357 woodshore st",
+      "full_address": "0357 woodshore st  baltimore, ca 30141",
+      "city": "baltimore",
+      "num_products": "1",
+      "order_id": "4193884697",
+      "packaging": "yes",
+      "payment_method": "debit card",
+      "products": "[{'brand': 'guess', 'product_type': 'shirt', 'amount': 54, 'image_url': 'images/guess-shirt.jpeg'}]",
+      "purchase_date": "2019-11-24",
+      "state": "ca",
+      "zip_code": "30141"
+    },
+    "product": {
+      "names": [
+        "guess shirt"
+      ],
+      "amounts": [
+        54
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "return_stain"
+  },
+  "original": [
+    [
+      "agent",
+      "hi how can I help you?"
+    ],
+    [
+      "customer",
+      "Hi, I ordered a shirt a while ago and it arrived with a big purple stain on the left sleeve"
+    ],
+    [
+      "customer",
+      "I was wondering if I would be able to return it?"
+    ],
+    [
+      "agent",
+      "sorry to hear that. What is your name please?"
+    ],
+    [
+      "customer",
+      "Joyce Wu"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joyce Wu."
+    ],
+    [
+      "agent",
+      "in order to validate your purchase I will need your username, email & Order ID"
+    ],
+    [
+      "customer",
+      "Sure thing. My username is joycew68"
+    ],
+    [
+      "customer",
+      "Email : joycew68@email.com"
+    ],
+    [
+      "customer",
+      "and my order ID is 4193884697"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "thank you"
+    ],
+    [
+      "agent",
+      "what brand of shirt is it please?"
+    ],
+    [
+      "customer",
+      "It's a Guess shirt"
+    ],
+    [
+      "agent",
+      "and are you one of our members?"
+    ],
+    [
+      "customer",
+      "Yeah, I'm a gold member."
+    ],
+    [
+      "agent",
+      "OK. Please give me your address, so that I can send you a shipping label for the return"
+    ],
+    [
+      "customer",
+      "Sure thing"
+    ],
+    [
+      "customer",
+      "0357 Woodshore St  Baltimore, CA 30141"
+    ],
+    [
+      "action",
+      "Membership level of gold has been noted."
+    ],
+    [
+      "action",
+      "Details of 0357 Woodshore St Baltimore, CA 30141 have been entered."
+    ],
+    [
+      "agent",
+      "and how would you like to return it? By mail, In store or at one of our dropp off centers?"
+    ],
+    [
+      "customer",
+      "Umm  Mail would probably be easiest for me."
+    ],
+    [
+      "action",
+      "Order has been updated with By Mail."
+    ],
+    [
+      "agent",
+      "OK, I was able to take care of that. You will receive your shipping label soon. Is there anything else today?"
+    ],
+    [
+      "customer",
+      "Great thank you!  thats all I needed :)"
+    ],
+    [
+      "agent",
+      "great. Have a good day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        10
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i ordered a shirt a while ago and it arrived with a big purple stain on the left sleeve",
+      "turn_count": 2,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i was wondering if i would be able to return it?",
+      "turn_count": 3,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sorry to hear that. what is your name please?",
+      "turn_count": 4,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        64
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "joyce wu",
+      "turn_count": 5,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joyce wu.",
+      "turn_count": 6,
+      "targets": [
+        "return_stain",
+        "take_action",
+        "pull-up-account",
+        [
+          "joyce wu"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "in order to validate your purchase i will need your username, email & order id",
+      "turn_count": 7,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        80
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure thing. my username is <username>",
+      "turn_count": 8,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "email : <email>",
+      "turn_count": 9,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "and my order id is <order_id>",
+      "turn_count": 10,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 11,
+      "targets": [
+        "return_stain",
+        "take_action",
+        "validate-purchase",
+        [
+          "joycew68",
+          "joycew68@email.com",
+          "4193884697"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you",
+      "turn_count": 12,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        57
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what brand of shirt is it please?",
+      "turn_count": 13,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        82
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it's a <name>",
+      "turn_count": 14,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and are you one of our members?",
+      "turn_count": 15,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        25
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yeah, i'm a gold member.",
+      "turn_count": 16,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok. please give me your address, so that i can send you a shipping label for the return",
+      "turn_count": 17,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        69
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure thing",
+      "turn_count": 18,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<street_address>  baltimore, ca <zip_code>",
+      "turn_count": 19,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of gold has been noted.",
+      "turn_count": 20,
+      "targets": [
+        "return_stain",
+        "take_action",
+        "membership",
+        [
+          "gold"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of <street_address> baltimore, ca <zip_code> have been entered.",
+      "turn_count": 21,
+      "targets": [
+        "return_stain",
+        "take_action",
+        "enter-details",
+        [
+          "0357 woodshore st baltimore, ca 30141"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and how would you like to return it? by mail, in store or at one of our dropp off centers?",
+      "turn_count": 22,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "umm  mail would probably be easiest for me.",
+      "turn_count": 23,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with by mail.",
+      "turn_count": 24,
+      "targets": [
+        "return_stain",
+        "take_action",
+        "update-order",
+        [
+          "by mail"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, i was able to take care of that. you will receive your shipping label soon. is there anything else today?",
+      "turn_count": 25,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        14
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great thank you!  thats all i needed :)",
+      "turn_count": 26,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great. have a good day!",
+      "turn_count": 27,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        50
+      ]
+    }
+  ]
+}

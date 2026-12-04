@@ -1,0 +1,493 @@
+{
+  "convo_id": 4418,
+  "scenario": {
+    "personal": {
+      "customer_name": "crystal minh",
+      "email": "crystalminh486@email.com",
+      "member_level": "bronze",
+      "phone": "(064) 345-0459",
+      "username": "crystalminh486"
+    },
+    "order": {
+      "street_address": "3702 1st ave",
+      "full_address": "3702 1st ave  monterey, tx 90596",
+      "city": "monterey",
+      "num_products": "1",
+      "order_id": "2143025847",
+      "packaging": "no",
+      "payment_method": "credit card",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'jeans', 'amount': 64, 'image_url': 'images/calvin_klein-jeans.jpeg'}]",
+      "purchase_date": "2019-09-11",
+      "state": "tx",
+      "zip_code": "90596"
+    },
+    "product": {
+      "names": [
+        "calvin_klein jeans"
+      ],
+      "amounts": [
+        64
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "return_stain"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello. How may I help you today?"
+    ],
+    [
+      "customer",
+      "Hi, I want to return an item"
+    ],
+    [
+      "customer",
+      "Order ID: 2143025847"
+    ],
+    [
+      "agent",
+      "Are you returning for any particular reason?"
+    ],
+    [
+      "agent",
+      "May I have your name and account ID?"
+    ],
+    [
+      "customer",
+      "it has a stain"
+    ],
+    [
+      "customer",
+      "Name: Crystal Minh"
+    ],
+    [
+      "agent",
+      "I see. Let me see if I can help you out."
+    ],
+    [
+      "action",
+      "Account has been pulled up for Crystal Minh."
+    ],
+    [
+      "agent",
+      "May I also have your username and email address?"
+    ],
+    [
+      "agent",
+      "Hello?"
+    ],
+    [
+      "customer",
+      "Username: crystalminh486"
+    ],
+    [
+      "customer",
+      "Email Address: crystalminh486@email.com"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "May I have your membership level please?"
+    ],
+    [
+      "customer",
+      "Member Level: Bronze"
+    ],
+    [
+      "agent",
+      "When was the purchase date?"
+    ],
+    [
+      "agent",
+      "Hello?"
+    ],
+    [
+      "agent",
+      "Still there?"
+    ],
+    [
+      "customer",
+      "Purchase Date: 2019-09-11"
+    ],
+    [
+      "agent",
+      "Do you still have a receipt or original packaging?"
+    ],
+    [
+      "customer",
+      "In Original Packaging: No"
+    ],
+    [
+      "agent",
+      "Do you have a receipt?"
+    ],
+    [
+      "customer",
+      "no"
+    ],
+    [
+      "agent",
+      "Since it is past 90 days and you dont have the receipt or original packaging I cannot process the return."
+    ],
+    [
+      "customer",
+      "all right, fine then, I will remember this next time I choose store to buy from"
+    ],
+    [
+      "agent",
+      "Or just keep the receipt"
+    ],
+    [
+      "agent",
+      "Thank you have a nice day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello. how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi, i want to return an item",
+      "turn_count": 2,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 3,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "are you returning for any particular reason?",
+      "turn_count": 4,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        24
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your name and account id?",
+      "turn_count": 5,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        14
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it has a stain",
+      "turn_count": 6,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "name: crystal minh",
+      "turn_count": 7,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i see. let me see if i can help you out.",
+      "turn_count": 8,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        50
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for crystal minh.",
+      "turn_count": 9,
+      "targets": [
+        "return_stain",
+        "take_action",
+        "pull-up-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i also have your username and email address?",
+      "turn_count": 10,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        48
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hello?",
+      "turn_count": 11,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        98
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "username: <username>",
+      "turn_count": 12,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "email address: <email>",
+      "turn_count": 13,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 14,
+      "targets": [
+        "return_stain",
+        "take_action",
+        "validate-purchase",
+        [
+          "crystalminh486",
+          "crystalminh486@email.com",
+          "2143025847"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your membership level please?",
+      "turn_count": 15,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        42
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "member level: bronze",
+      "turn_count": 16,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "when was the purchase date?",
+      "turn_count": 17,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        45
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "hello?",
+      "turn_count": 18,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        99
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "still there?",
+      "turn_count": 19,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        57
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "purchase date: 2019-09-11",
+      "turn_count": 20,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you still have a receipt or original packaging?",
+      "turn_count": 21,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        14
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "in original packaging: no",
+      "turn_count": 22,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you have a receipt?",
+      "turn_count": 23,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        54
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no",
+      "turn_count": 24,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "since it is past 90 days and you dont have the receipt or original packaging i cannot process the return.",
+      "turn_count": 25,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        97
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "all right, fine then, i will remember this next time i choose store to buy from",
+      "turn_count": 26,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "or just keep the receipt",
+      "turn_count": 27,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        21
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you have a nice day.",
+      "turn_count": 28,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        57
+      ]
+    }
+  ]
+}

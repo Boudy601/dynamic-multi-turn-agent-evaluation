@@ -1,0 +1,286 @@
+{
+  "convo_id": 531,
+  "scenario": {
+    "personal": {
+      "customer_name": "joseph banter",
+      "email": "jbanter7@email.com",
+      "member_level": "bronze",
+      "phone": "(750) 334-9348",
+      "username": "jbanter7"
+    },
+    "order": {
+      "street_address": "2379 2nd ave",
+      "full_address": "2379 2nd ave  raleigh, ca 94805",
+      "city": "raleigh",
+      "num_products": "1",
+      "order_id": "1410997966",
+      "packaging": "yes",
+      "payment_method": "paypal",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'boots', 'amount': 89, 'image_url': 'images/tommy_hilfiger-boots.jpeg'}]",
+      "purchase_date": "2019-07-09",
+      "state": "ca",
+      "zip_code": "94805"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger boots"
+      ],
+      "amounts": [
+        89
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "refund_status"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello! How may I help you today?"
+    ],
+    [
+      "customer",
+      "Yes, I ordered boots and had to return them. I'm wanting to check on my refund."
+    ],
+    [
+      "agent",
+      "Sure! May I have your full name?"
+    ],
+    [
+      "customer",
+      "Joseph Banter"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joseph Banter."
+    ],
+    [
+      "agent",
+      "Thanks! May I now have Username, Email and Order ID to confirm the order?"
+    ],
+    [
+      "customer",
+      "jbanter7"
+    ],
+    [
+      "customer",
+      "jbanter7@email.com"
+    ],
+    [
+      "customer",
+      "1410997966"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "It looks like your online refund has been complete!"
+    ],
+    [
+      "customer",
+      "Hmm. Perhaps my balance online just hasn't been updated. I'm so sorry for bothering you."
+    ],
+    [
+      "agent",
+      "Not at all! It can take a second to go through. Was there anything else you'd like help with?"
+    ],
+    [
+      "customer",
+      "No, that will be all. Thank you so much!"
+    ],
+    [
+      "agent",
+      "Have a good day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello! how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes, i ordered boots and had to return them. i'm wanting to check on my refund.",
+      "turn_count": 2,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure! may i have your full name?",
+      "turn_count": 3,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "joseph banter",
+      "turn_count": 4,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joseph banter.",
+      "turn_count": 5,
+      "targets": [
+        "refund_status",
+        null,
+        "pull-up-account",
+        [
+          "joseph banter"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks! may i now have username, email and order id to confirm the order?",
+      "turn_count": 6,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "jbanter7",
+      "turn_count": 7,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "jbanter7@email.com",
+      "turn_count": 8,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "1410997966",
+      "turn_count": 9,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 10,
+      "targets": [
+        "refund_status",
+        null,
+        "validate-purchase",
+        [
+          "jbanter7",
+          "jbanter7@email.com",
+          "1410997966"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it looks like your online refund has been complete!",
+      "turn_count": 11,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hmm. perhaps my balance online just hasn't been updated. i'm so sorry for bothering you.",
+      "turn_count": 12,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "not at all! it can take a second to go through. was there anything else you'd like help with?",
+      "turn_count": 13,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that will be all. thank you so much!",
+      "turn_count": 14,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a good day!",
+      "turn_count": 15,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-04T20:39:08+00:00"
+}

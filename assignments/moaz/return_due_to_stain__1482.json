@@ -1,0 +1,579 @@
+{
+  "convo_id": 1482,
+  "scenario": {
+    "personal": {
+      "customer_name": "sanya afzal",
+      "email": "sanyaa58@email.com",
+      "member_level": "silver",
+      "phone": "(705) 295-1214",
+      "username": "sanyaa58"
+    },
+    "order": {
+      "street_address": "4897 woodshore st",
+      "full_address": "4897 woodshore st  monterey, tx 71334",
+      "city": "monterey",
+      "num_products": "1",
+      "order_id": "9273915052",
+      "packaging": "yes",
+      "payment_method": "paypal",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'shirt', 'amount': 49, 'image_url': 'images/michael_kors-shirt.jpeg'}]",
+      "purchase_date": "2019-10-03",
+      "state": "tx",
+      "zip_code": "71334"
+    },
+    "product": {
+      "names": [
+        "michael_kors shirt"
+      ],
+      "amounts": [
+        49
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "return_stain"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello! How may I help you today?"
+    ],
+    [
+      "customer",
+      "I wanna return an item that had a stain on it."
+    ],
+    [
+      "customer",
+      "It was a Michael Kors shirt"
+    ],
+    [
+      "agent",
+      "Oh, I'm sorry to hear about that - I'll see what I can do to help you with this return."
+    ],
+    [
+      "agent",
+      "May I have your full name and/or account ID, please?"
+    ],
+    [
+      "customer",
+      "Sanya Afzal"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Sanya Afzal."
+    ],
+    [
+      "agent",
+      "Thank you Sanya! I've pulled up your account. May I also have your username, account ID, and purchase ID?"
+    ],
+    [
+      "agent",
+      "Oops, I mean your email address, not account ID. I'll need your username, email address, and purchase ID, please."
+    ],
+    [
+      "customer",
+      "sanyaa58"
+    ],
+    [
+      "customer",
+      "Order ID: 9273915052"
+    ],
+    [
+      "customer",
+      "Email Address: sanyaa58@email.com"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "Got it, thanks! I've validated your purchase."
+    ],
+    [
+      "agent",
+      "Do you also know your membership status?"
+    ],
+    [
+      "customer",
+      "silver"
+    ],
+    [
+      "action",
+      "Membership level of silver has been noted."
+    ],
+    [
+      "agent",
+      "Thank you. Do you know how long ago you made this purchase?"
+    ],
+    [
+      "customer",
+      "1 year"
+    ],
+    [
+      "agent",
+      "Ah, a return is only possible for silver members within 6 months of purchasing. However, do you have a receipt? Is the shirt still in its original packaging?"
+    ],
+    [
+      "customer",
+      "It is in the package and I do have a receipt."
+    ],
+    [
+      "agent",
+      "Awesome, I can still help you return it then!"
+    ],
+    [
+      "customer",
+      "thanks"
+    ],
+    [
+      "agent",
+      "I'll need your full address, please, so that we can print the shipping label."
+    ],
+    [
+      "customer",
+      "4897 Woodshore St  Monterey, TX 71334"
+    ],
+    [
+      "action",
+      "Details of 4897 Woodshore St Monterey, TX 71334 have been entered."
+    ],
+    [
+      "agent",
+      "Great, thanks! And how will you be dropping off your return?"
+    ],
+    [
+      "customer",
+      "mail"
+    ],
+    [
+      "action",
+      "Order has been updated with By Mail."
+    ],
+    [
+      "agent",
+      "All done. Please print the shipping label that will be sent to you shortly and we'll be waiting for your return by mail."
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "no"
+    ],
+    [
+      "agent",
+      "Okay. Have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello! how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        58
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i wanna return an item that had a stain on it.",
+      "turn_count": 2,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it was a michael kors shirt",
+      "turn_count": 3,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "oh, i'm sorry to hear about that - i'll see what i can do to help you with this return.",
+      "turn_count": 4,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        83
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your full name and/or account id, please?",
+      "turn_count": 5,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        21
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sanya afzal",
+      "turn_count": 6,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for sanya afzal.",
+      "turn_count": 7,
+      "targets": [
+        "return_stain",
+        "take_action",
+        "pull-up-account",
+        [
+          "sanya afzal"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you sanya! i've pulled up your account. may i also have your username, account id, and purchase id?",
+      "turn_count": 8,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        26
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "oops, i mean your email address, not account id. i'll need your username, email address, and purchase id, please.",
+      "turn_count": 9,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        56
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<username>",
+      "turn_count": 10,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 11,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "email address: <email>",
+      "turn_count": 12,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 13,
+      "targets": [
+        "return_stain",
+        "take_action",
+        "validate-purchase",
+        [
+          "sanyaa58",
+          "sanyaa58@email.com",
+          "9273915052"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "got it, thanks! i've validated your purchase.",
+      "turn_count": 14,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        10
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you also know your membership status?",
+      "turn_count": 15,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        99
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "silver",
+      "turn_count": 16,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of silver has been noted.",
+      "turn_count": 17,
+      "targets": [
+        "return_stain",
+        "take_action",
+        "membership",
+        [
+          "silver"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. do you know how long ago you made this purchase?",
+      "turn_count": 18,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        12
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "1 year",
+      "turn_count": 19,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ah, a return is only possible for silver members within 6 months of purchasing. however, do you have a receipt? is the shirt still in its original packaging?",
+      "turn_count": 20,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        42
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it is in the package and i do have a receipt.",
+      "turn_count": 21,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "awesome, i can still help you return it then!",
+      "turn_count": 22,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        43
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks",
+      "turn_count": 23,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'll need your full address, please, so that we can print the shipping label.",
+      "turn_count": 24,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        95
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<street_address>  monterey, tx <zip_code>",
+      "turn_count": 25,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of <street_address> monterey, tx <zip_code> have been entered.",
+      "turn_count": 26,
+      "targets": [
+        "return_stain",
+        "take_action",
+        "enter-details",
+        [
+          "4897 woodshore st monterey, tx 71334"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great, thanks! and how will you be dropping off your return?",
+      "turn_count": 27,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        87
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "mail",
+      "turn_count": 28,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with by mail.",
+      "turn_count": 29,
+      "targets": [
+        "return_stain",
+        "take_action",
+        "update-order",
+        [
+          "by mail"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "all done. please print the shipping label that will be sent to you shortly and we'll be waiting for your return by mail.",
+      "turn_count": 30,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        41
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with today?",
+      "turn_count": 31,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        35
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no",
+      "turn_count": 32,
+      "targets": [
+        "return_stain",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay. have a great day!",
+      "turn_count": 33,
+      "targets": [
+        "return_stain",
+        "retrieve_utterance",
+        null,
+        [],
+        60
+      ]
+    }
+  ]
+}

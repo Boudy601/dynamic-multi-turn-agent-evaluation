@@ -1,0 +1,381 @@
+{
+  "convo_id": 10088,
+  "scenario": {
+    "personal": {
+      "customer_name": "david williams",
+      "email": "davidwilliams763@email.com",
+      "member_level": "silver",
+      "phone": "(281) 287-4248",
+      "username": "davidwilliams763"
+    },
+    "order": {
+      "street_address": "7465 1st ave",
+      "full_address": "7465 1st ave  san mateo, ca 32101",
+      "city": "san mateo",
+      "num_products": "1",
+      "order_id": "8912088085",
+      "packaging": "yes",
+      "payment_method": "debit card",
+      "products": "[{'brand': 'guess', 'product_type': 'shirt', 'amount': 94, 'image_url': 'images/guess-shirt.jpeg'}]",
+      "purchase_date": "2020-03-02",
+      "state": "ca",
+      "zip_code": "32101"
+    },
+    "product": {
+      "names": [
+        "guess shirt"
+      ],
+      "amounts": [
+        94
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "refund_status"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello. How may I help you?"
+    ],
+    [
+      "customer",
+      "Can you tell me the status of my return?"
+    ],
+    [
+      "agent",
+      "What is your full name please?"
+    ],
+    [
+      "customer",
+      "David Williams"
+    ],
+    [
+      "agent",
+      "Can you be more specific about what you mean by \"status\"?"
+    ],
+    [
+      "action",
+      "Account has been pulled up for David Williams."
+    ],
+    [
+      "customer",
+      "I want to know if it's processing or what. also what payment method is being refunded."
+    ],
+    [
+      "agent",
+      "Sure, just a moment."
+    ],
+    [
+      "agent",
+      "Can I have your username and email address please?"
+    ],
+    [
+      "customer",
+      "davidwilliams763"
+    ],
+    [
+      "agent",
+      "Can I have your order ID as well?"
+    ],
+    [
+      "customer",
+      "davidwilliams763@email.com"
+    ],
+    [
+      "customer",
+      "sure it's 8912088085"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "Thank you."
+    ],
+    [
+      "agent",
+      "It is in progress and the method is online."
+    ],
+    [
+      "customer",
+      "Ok thanks. I just wanted to double check."
+    ],
+    [
+      "agent",
+      "Great."
+    ],
+    [
+      "agent",
+      "Can I help with anything else?"
+    ],
+    [
+      "customer",
+      "That's it."
+    ],
+    [
+      "agent",
+      "Okay. Thanks for your time. Have a goodnight!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello. how may i help you?",
+      "turn_count": 1,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        78
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can you tell me the status of my return?",
+      "turn_count": 2,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your full name please?",
+      "turn_count": 3,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        67
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "david williams",
+      "turn_count": 4,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can you be more specific about what you mean by \"status\"?",
+      "turn_count": 5,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        35
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for david williams.",
+      "turn_count": 6,
+      "targets": [
+        "refund_status",
+        "take_action",
+        "pull-up-account",
+        [
+          "david williams"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i want to know if it's processing or what. also what payment method is being refunded.",
+      "turn_count": 7,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, just a moment.",
+      "turn_count": 8,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        39
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i have your username and email address please?",
+      "turn_count": 9,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        70
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<username>",
+      "turn_count": 10,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i have your order id as well?",
+      "turn_count": 11,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        36
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<email>",
+      "turn_count": 12,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure it's <order_id>",
+      "turn_count": 13,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 14,
+      "targets": [
+        "refund_status",
+        "take_action",
+        "validate-purchase",
+        [
+          "davidwilliams763",
+          "davidwilliams763@email.com",
+          "8912088085"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you.",
+      "turn_count": 15,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        15
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "it is in progress and the method is online.",
+      "turn_count": 16,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        16
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok thanks. i just wanted to double check.",
+      "turn_count": 17,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great.",
+      "turn_count": 18,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        85
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i help with anything else?",
+      "turn_count": 19,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        3
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's it.",
+      "turn_count": 20,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay. thanks for your time. have a goodnight!",
+      "turn_count": 21,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        9
+      ]
+    }
+  ]
+}

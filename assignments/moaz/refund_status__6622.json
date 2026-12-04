@@ -1,0 +1,557 @@
+{
+  "convo_id": 6622,
+  "scenario": {
+    "personal": {
+      "customer_name": "norman bouchard",
+      "email": "nbouchard192@email.com",
+      "member_level": "bronze",
+      "phone": "(111) 487-9471",
+      "username": "nbouchard192"
+    },
+    "order": {
+      "street_address": "9104 woodshore st",
+      "full_address": "9104 woodshore st  monterey, tx 45880",
+      "city": "monterey",
+      "num_products": "1",
+      "order_id": "4438713225",
+      "packaging": "yes",
+      "payment_method": "debit card",
+      "products": "[{'brand': 'guess', 'product_type': 'jacket', 'amount': 64, 'image_url': 'images/guess-jacket.jpeg'}]",
+      "purchase_date": "2020-01-02",
+      "state": "tx",
+      "zip_code": "45880"
+    },
+    "product": {
+      "names": [
+        "guess jacket"
+      ],
+      "amounts": [
+        64
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "refund_status"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, this is ACME. How may I help you today?"
+    ],
+    [
+      "customer",
+      "Hello. I made a refund and I want to check the status"
+    ],
+    [
+      "customer",
+      "I really need the money back and I need to know what's going on with my refund"
+    ],
+    [
+      "agent",
+      "That's no problem. I'm sorry for the wait. May I get your full name or Account ID?"
+    ],
+    [
+      "customer",
+      "yes"
+    ],
+    [
+      "customer",
+      "I'm Norman Bouchard"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Norman Bouchard."
+    ],
+    [
+      "agent",
+      "Okay, Mr. Bouchard. Now I just need your username, email address, and Order ID for the refund."
+    ],
+    [
+      "customer",
+      "Okay"
+    ],
+    [
+      "customer",
+      "nbouchard192"
+    ],
+    [
+      "customer",
+      "nbouchard192@email.com"
+    ],
+    [
+      "customer",
+      "4438713225"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "customer",
+      "Thanks for helping me double check this"
+    ],
+    [
+      "agent",
+      "Okay, so your refund status is in progress."
+    ],
+    [
+      "customer",
+      "I was so nervous about the status"
+    ],
+    [
+      "customer",
+      "Okay, what does in progress mean?"
+    ],
+    [
+      "agent",
+      "Your payment method was via online."
+    ],
+    [
+      "agent",
+      "The refund is currently being processed."
+    ],
+    [
+      "customer",
+      "Okay. So I can expect to get it soon?"
+    ],
+    [
+      "customer",
+      "And my payment method is \"online\"?"
+    ],
+    [
+      "customer",
+      "What does that mean?"
+    ],
+    [
+      "agent",
+      "Yes, you should get it soon. You refund was initiated online."
+    ],
+    [
+      "customer",
+      "Oh, okay"
+    ],
+    [
+      "customer",
+      "I guess it might go back on my Debit Card, then?"
+    ],
+    [
+      "agent",
+      "Yes, it should go back soon. Give it 5-7 business days."
+    ],
+    [
+      "customer",
+      "Great!"
+    ],
+    [
+      "customer",
+      "Thank you for checking this for me"
+    ],
+    [
+      "customer",
+      "That is all I needed"
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "Nope"
+    ],
+    [
+      "agent",
+      "Ah, okay. Thank you for your patience and being an ACME customer. Have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, this is acme. how may i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello. i made a refund and i want to check the status",
+      "turn_count": 2,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i really need the money back and i need to know what's going on with my refund",
+      "turn_count": 3,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "that's no problem. i'm sorry for the wait. may i get your full name or account id?",
+      "turn_count": 4,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        53
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 5,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i'm norman bouchard",
+      "turn_count": 6,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for norman bouchard.",
+      "turn_count": 7,
+      "targets": [
+        "refund_status",
+        "take_action",
+        "pull-up-account",
+        [
+          "norman bouchard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, mr. bouchard. now i just need your username, email address, and order id for the refund.",
+      "turn_count": 8,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        41
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay",
+      "turn_count": 9,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<username>",
+      "turn_count": 10,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<email>",
+      "turn_count": 11,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<order_id>",
+      "turn_count": 12,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 13,
+      "targets": [
+        "refund_status",
+        "take_action",
+        "validate-purchase",
+        [
+          "nbouchard192",
+          "nbouchard192@email.com",
+          "4438713225"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks for helping me double check this",
+      "turn_count": 14,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, so your refund status is in progress.",
+      "turn_count": 15,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        62
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i was so nervous about the status",
+      "turn_count": 16,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay, what does in progress mean?",
+      "turn_count": 17,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "your payment method was via online.",
+      "turn_count": 18,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        57
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the refund is currently being processed.",
+      "turn_count": 19,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        72
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay. so i can expect to get it soon?",
+      "turn_count": 20,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "and my payment method is \"online\"?",
+      "turn_count": 21,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "what does that mean?",
+      "turn_count": 22,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes, you should get it soon. you refund was initiated online.",
+      "turn_count": 23,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        17
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh, okay",
+      "turn_count": 24,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i guess it might go back on my debit card, then?",
+      "turn_count": 25,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes, it should go back soon. give it 5-7 business days.",
+      "turn_count": 26,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        39
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great!",
+      "turn_count": 27,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you for checking this for me",
+      "turn_count": 28,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that is all i needed",
+      "turn_count": 29,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with?",
+      "turn_count": 30,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        9
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "nope",
+      "turn_count": 31,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ah, okay. thank you for your patience and being an acme customer. have a great day!",
+      "turn_count": 32,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        81
+      ]
+    }
+  ]
+}

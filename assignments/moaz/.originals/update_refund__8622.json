@@ -1,0 +1,465 @@
+{
+  "convo_id": 8622,
+  "scenario": {
+    "personal": {
+      "customer_name": "joseph banter",
+      "email": "josephb1@email.com",
+      "member_level": "bronze",
+      "phone": "(217) 760-0058",
+      "username": "josephb1"
+    },
+    "order": {
+      "street_address": "8072 brushwick dr",
+      "full_address": "8072 brushwick dr  monterey, mi 93809",
+      "city": "monterey",
+      "num_products": "1",
+      "order_id": "9427243533",
+      "packaging": "no",
+      "payment_method": "credit card",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'boots', 'amount': 89, 'image_url': 'images/michael_kors-boots.jpeg'}]",
+      "purchase_date": "2019-09-11",
+      "state": "mi",
+      "zip_code": "93809"
+    },
+    "product": {
+      "names": [
+        "michael_kors boots"
+      ],
+      "amounts": [
+        89
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "refund_update"
+  },
+  "original": [
+    [
+      "agent",
+      "Welcome to AcmeBrands. How may I help?"
+    ],
+    [
+      "customer",
+      "HI! I have an existing refund of $100 and I was hoping to add another item to the existing refund please"
+    ],
+    [
+      "agent",
+      "OK. Let me see what I can do. One moment."
+    ],
+    [
+      "customer",
+      "The item is $89 worth. A pair of boots"
+    ],
+    [
+      "agent",
+      "What was the reason for the refund?"
+    ],
+    [
+      "customer",
+      "It is the wrong color"
+    ],
+    [
+      "agent",
+      "Sorry about that. May I start with your full name or account ID"
+    ],
+    [
+      "customer",
+      "Joseph Banter"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Joseph Banter."
+    ],
+    [
+      "agent",
+      "Thanks Joseph. I have pulled up your account."
+    ],
+    [
+      "agent",
+      "What is your username, email address,a nd orderID/"
+    ],
+    [
+      "customer",
+      "Username: josephb1"
+    ],
+    [
+      "customer",
+      "josephb1@email.com"
+    ],
+    [
+      "customer",
+      "Order ID: 9427243533"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "Thanks, I was able to validate your purchase."
+    ],
+    [
+      "agent",
+      "What was the brand of the boots?"
+    ],
+    [
+      "customer",
+      "Michael Kors"
+    ],
+    [
+      "action",
+      "A reason of Michael Kors boots has been recorded."
+    ],
+    [
+      "agent",
+      "OK. I have the boots at $89. What was your original refund amount?"
+    ],
+    [
+      "customer",
+      "100 please"
+    ],
+    [
+      "agent",
+      "OK."
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $189."
+    ],
+    [
+      "agent",
+      "OK. I have processed the refund. Anything else I can help with?"
+    ],
+    [
+      "customer",
+      "Thats all. I appreciate your help"
+    ],
+    [
+      "agent",
+      "No problem. Have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "welcome to acmebrands. how may i help?",
+      "turn_count": 1,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        48
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi! i have an existing refund of $100 and i was hoping to add another item to the existing refund please",
+      "turn_count": 2,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok. let me see what i can do. one moment.",
+      "turn_count": 3,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        44
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "the item is $<amount> worth. a pair of boots",
+      "turn_count": 4,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what was the reason for the refund?",
+      "turn_count": 5,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        56
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it is the wrong color",
+      "turn_count": 6,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sorry about that. may i start with your full name or account id",
+      "turn_count": 7,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        46
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "joseph banter",
+      "turn_count": 8,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for joseph banter.",
+      "turn_count": 9,
+      "targets": [
+        "refund_update",
+        "take_action",
+        "pull-up-account",
+        [
+          "joseph banter"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks joseph. i have pulled up your account.",
+      "turn_count": 10,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        94
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your username, email address,a nd orderid/",
+      "turn_count": 11,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        49
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "username: <username>",
+      "turn_count": 12,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<email>",
+      "turn_count": 13,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 14,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 15,
+      "targets": [
+        "refund_update",
+        "take_action",
+        "validate-purchase",
+        [
+          "josephb1",
+          "josephb1@email.com",
+          "9427243533"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thanks, i was able to validate your purchase.",
+      "turn_count": 16,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        48
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what was the brand of the boots?",
+      "turn_count": 17,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        5
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "michael kors",
+      "turn_count": 18,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of michael kors boots has been recorded.",
+      "turn_count": 19,
+      "targets": [
+        "refund_update",
+        "take_action",
+        "record-reason",
+        [
+          "michael kors boots"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok. i have the boots at $<amount>. what was your original refund amount?",
+      "turn_count": 20,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        65
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "100 please",
+      "turn_count": 21,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok.",
+      "turn_count": 22,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        58
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a refund has been made for the amount of $1<amount>.",
+      "turn_count": 23,
+      "targets": [
+        "refund_update",
+        "take_action",
+        "offer-refund",
+        [
+          "189"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok. i have processed the refund. anything else i can help with?",
+      "turn_count": 24,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        44
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thats all. i appreciate your help",
+      "turn_count": 25,
+      "targets": [
+        "refund_update",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem. have a great day!",
+      "turn_count": 26,
+      "targets": [
+        "refund_update",
+        "retrieve_utterance",
+        null,
+        [],
+        1
+      ]
+    }
+  ]
+}

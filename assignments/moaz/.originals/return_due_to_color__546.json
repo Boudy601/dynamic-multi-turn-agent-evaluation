@@ -1,0 +1,483 @@
+{
+  "convo_id": 546,
+  "scenario": {
+    "personal": {
+      "customer_name": "crystal minh",
+      "email": "cminh016@email.com",
+      "member_level": "bronze",
+      "phone": "(608) 847-9073",
+      "username": "cminh016"
+    },
+    "order": {
+      "street_address": "4723 brushwick dr",
+      "full_address": "4723 brushwick dr  raleigh, tx 71828",
+      "city": "raleigh",
+      "num_products": "1",
+      "order_id": "4938513888",
+      "packaging": "yes",
+      "payment_method": "debit card",
+      "products": "[{'brand': 'guess', 'product_type': 'jeans', 'amount': 64, 'image_url': 'images/guess-jeans.jpeg'}]",
+      "purchase_date": "2019-08-23",
+      "state": "tx",
+      "zip_code": "71828"
+    },
+    "product": {
+      "names": [
+        "guess jeans"
+      ],
+      "amounts": [
+        64
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "return_color"
+  },
+  "original": [
+    [
+      "customer",
+      "Hello."
+    ],
+    [
+      "customer",
+      "I would like to return these jeans. They are the wrong color."
+    ],
+    [
+      "agent",
+      "What is your full name or account ID?"
+    ],
+    [
+      "customer",
+      "My full name is Crystal Minh"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Crystal Minh."
+    ],
+    [
+      "agent",
+      "What is your username?"
+    ],
+    [
+      "agent",
+      "also please provide your email, and order id"
+    ],
+    [
+      "customer",
+      "It's cminh016"
+    ],
+    [
+      "agent",
+      "What is your email and order id"
+    ],
+    [
+      "customer",
+      "my email is cminh016@email.com"
+    ],
+    [
+      "customer",
+      "here's my order ID 4938513888"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "What is your preffered refund method?"
+    ],
+    [
+      "customer",
+      "can you return it to my debit account?"
+    ],
+    [
+      "agent",
+      "options are gift card, add value to your account, paper check or return to credit card"
+    ],
+    [
+      "customer",
+      "return to credit card"
+    ],
+    [
+      "customer",
+      "Hello?"
+    ],
+    [
+      "action",
+      "A reason of credit card has been recorded."
+    ],
+    [
+      "agent",
+      "What is your account id"
+    ],
+    [
+      "customer",
+      "My account ID is 44561"
+    ],
+    [
+      "action",
+      "Details of 44561 have been entered."
+    ],
+    [
+      "agent",
+      "What is the dollar amount of the purchase?"
+    ],
+    [
+      "customer",
+      "64"
+    ],
+    [
+      "action",
+      "A refund has been made for the amount of $64."
+    ],
+    [
+      "agent",
+      "DO you need help with anything else?"
+    ],
+    [
+      "customer",
+      "Nope, that's it."
+    ],
+    [
+      "agent",
+      "have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "hello.",
+      "turn_count": 1,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would like to return these jeans. they are the wrong color.",
+      "turn_count": 2,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your full name or account id?",
+      "turn_count": 3,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        51
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my full name is crystal minh",
+      "turn_count": 4,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for crystal minh.",
+      "turn_count": 5,
+      "targets": [
+        "return_color",
+        "take_action",
+        "pull-up-account",
+        [
+          "crystal minh"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your username?",
+      "turn_count": 6,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "also please provide your email, and order id",
+      "turn_count": 7,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it's <username>",
+      "turn_count": 8,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your email and order id",
+      "turn_count": 9,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        34
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my email is <email>",
+      "turn_count": 10,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "here's my order id <order_id>",
+      "turn_count": 11,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 12,
+      "targets": [
+        "return_color",
+        "take_action",
+        "validate-purchase",
+        [
+          "cminh016",
+          "cminh016@email.com",
+          "4938513888"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your preffered refund method?",
+      "turn_count": 13,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        65
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can you return it to my debit account?",
+      "turn_count": 14,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "options are gift card, add value to your account, paper check or return to credit card",
+      "turn_count": 15,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        44
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "return to credit card",
+      "turn_count": 16,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello?",
+      "turn_count": 17,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a reason of credit card has been recorded.",
+      "turn_count": 18,
+      "targets": [
+        "return_color",
+        "take_action",
+        "record-reason",
+        [
+          "credit card"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your account id",
+      "turn_count": 19,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        23
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "my account id is 44561",
+      "turn_count": 20,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of 44561 have been entered.",
+      "turn_count": 21,
+      "targets": [
+        "return_color",
+        "take_action",
+        "enter-details",
+        [
+          "44561"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is the dollar amount of the purchase?",
+      "turn_count": 22,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        38
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<amount>",
+      "turn_count": 23,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a refund has been made for the amount of $<amount>.",
+      "turn_count": 24,
+      "targets": [
+        "return_color",
+        "take_action",
+        "offer-refund",
+        [
+          "64"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you need help with anything else?",
+      "turn_count": 25,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        51
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "nope, that's it.",
+      "turn_count": 26,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great day!",
+      "turn_count": 27,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        96
+      ]
+    }
+  ]
+}

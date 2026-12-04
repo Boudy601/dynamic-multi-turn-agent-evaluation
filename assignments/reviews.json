@@ -862,6 +862,98 @@
       "edited_at": "2026-12-04T19:39:59+00:00",
       "reviewed_by": "human",
       "reviewed_at": "2026-12-04T19:44:43+00:00"
+    },
+    "4418": {
+      "status": "no_error",
+      "reason": "The agent skipped the required membership (bronze) action after receiving the membership level and before checking eligibility, and omitted an apology and closing assistance check when denying the return.",
+      "edited": true,
+      "edited_at": "2026-12-04T19:53:13+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T20:06:41+00:00"
+    },
+    "6622": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T19:59:17+00:00"
+    },
+    "1482": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T20:02:09+00:00"
+    },
+    "6369": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T20:12:27+00:00"
+    },
+    "10088": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T20:15:58+00:00"
+    },
+    "9454": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T20:17:51+00:00"
+    },
+    "6423": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T20:25:26+00:00"
+    },
+    "8622": {
+      "status": "no_error",
+      "reason": "In Turn 20, the gent asked about the previous refund amount, even though the customer had clearly stated it ($100) in Turn 2.",
+      "edited": true,
+      "edited_at": "2026-12-04T20:36:46+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T20:36:49+00:00"
+    },
+    "531": {
+      "status": "no_error",
+      "reason": "The agent call verify-identity outside the scope of the SOP and passed incorrect parameters to validate-purchase (\"joseph banter\", \"account id\").",
+      "edited": true,
+      "edited_at": "2026-12-04T20:39:08+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T20:41:33+00:00"
+    },
+    "4444": {
+      "status": "no_error",
+      "reason": "The agent asked for the purchase date and stated the 30-day guest policy before calling membership (guest), and denied the Guest return based only on purchase date without asking if the customer had a receipt.",
+      "edited": true,
+      "edited_at": "2026-12-04T20:43:13+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T20:43:14+00:00"
+    },
+    "546": {
+      "status": "no_error",
+      "reason": "After validate-purchase, the agent switched to the wrong workflow (Initiate Refund instead of Return Due to Color): called out-of-scope record-reason and offer-refund, entered a hallucinated account ID, and skipped membership and update-order.",
+      "edited": true,
+      "edited_at": "2026-12-04T20:43:14+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T20:43:15+00:00"
+    },
+    "5455": {
+      "status": "no_error",
+      "reason": "SOP ordering violation in Membership Privileges: the agent confirmed return eligibility and asked for the shipping address (Turn 17) before executing the membership (gold) action (Turn 20).",
+      "edited": true,
+      "edited_at": "2026-12-04T20:43:16+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T20:43:17+00:00"
+    },
+    "8054": {
+      "status": "no_error",
+      "reason": "The agent asked for Validate Purchase details before calling pull-up-account, then followed the wrong workflow (Return instead of Initiate Refund), skipping record-reason and offer-refund and calling out-of-scope update-order (by mail).",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-04T20:43:19+00:00",
+      "edited": true,
+      "edited_at": "2026-12-04T20:43:18+00:00"
     }
   },
   "islam": {

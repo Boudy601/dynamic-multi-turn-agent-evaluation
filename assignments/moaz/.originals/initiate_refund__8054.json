@@ -1,0 +1,418 @@
+{
+  "convo_id": 8054,
+  "scenario": {
+    "personal": {
+      "account_id": "shtelcmr22",
+      "customer_name": "alessandro phoenix",
+      "email": "aphoenix463@email.com",
+      "member_level": "gold",
+      "phone": "(912) 815-1046",
+      "username": "aphoenix463"
+    },
+    "order": {
+      "street_address": "1898 primrose ave",
+      "full_address": "1898 primrose ave  newark, ca 74986",
+      "city": "newark",
+      "num_products": "1",
+      "order_id": "6121633599",
+      "packaging": "no",
+      "payment_method": "credit card",
+      "products": "[{'brand': 'calvin_klein', 'product_type': 'boots', 'amount': 69, 'image_url': 'images/calvin_klein-boots.jpeg'}]",
+      "purchase_date": "2019-09-11",
+      "state": "ca",
+      "zip_code": "74986"
+    },
+    "product": {
+      "names": [
+        "calvin_klein boots"
+      ],
+      "amounts": [
+        69
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "refund_initiate"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello. How may I assist you?"
+    ],
+    [
+      "customer",
+      "I bought a pair of boots and wanted to return them, they dont fit well"
+    ],
+    [
+      "agent",
+      "Can I have your full name?"
+    ],
+    [
+      "customer",
+      "Alessandro Phoenix"
+    ],
+    [
+      "agent",
+      "Can I have your username, email, and order ID?"
+    ],
+    [
+      "customer",
+      "aphoenix463 aphoenix463@email.com"
+    ],
+    [
+      "customer",
+      "6121633599"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Alessandro Phoenix."
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "I located your purchase."
+    ],
+    [
+      "agent",
+      "What is your membership level?"
+    ],
+    [
+      "customer",
+      "gold"
+    ],
+    [
+      "agent",
+      "Okay."
+    ],
+    [
+      "agent",
+      "In order to print out a shipping label, I will need your full mailing address."
+    ],
+    [
+      "customer",
+      "1898 Primrose Ave  Newark, CA 74986"
+    ],
+    [
+      "agent",
+      "Do you want to return the boots by mail, in person, or at a drop off center?"
+    ],
+    [
+      "action",
+      "Details of 1898 Primrose Ave Newark, CA 74986 have been entered."
+    ],
+    [
+      "customer",
+      "mail is fine"
+    ],
+    [
+      "action",
+      "Order has been updated with by mail."
+    ],
+    [
+      "agent",
+      "Okay, that process has begun, you should receive your label shortly."
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "no that was all"
+    ],
+    [
+      "agent",
+      "Thank you. I hope you have an excellent remainder of the day."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello. how may i assist you?",
+      "turn_count": 1,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        65
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i bought a pair of boots and wanted to return them, they dont fit well",
+      "turn_count": 2,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i have your full name?",
+      "turn_count": 3,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "alessandro phoenix",
+      "turn_count": 4,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i have your username, email, and order id?",
+      "turn_count": 5,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        7
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<username> <email>",
+      "turn_count": 6,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<order_id>",
+      "turn_count": 7,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for alessandro phoenix.",
+      "turn_count": 8,
+      "targets": [
+        "refund_initiate",
+        "take_action",
+        "pull-up-account",
+        [
+          "alessandro phoenix"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 9,
+      "targets": [
+        "refund_initiate",
+        "take_action",
+        "validate-purchase",
+        [
+          "aphoenix463",
+          "aphoenix463@email.com",
+          "6121633599"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i located your purchase.",
+      "turn_count": 10,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        52
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is your membership level?",
+      "turn_count": 11,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        93
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "gold",
+      "turn_count": 12,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay.",
+      "turn_count": 13,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        28
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "in order to print out a shipping label, i will need your full mailing address.",
+      "turn_count": 14,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        75
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<street_address>  newark, ca <zip_code>",
+      "turn_count": 15,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you want to return the boots by mail, in person, or at a drop off center?",
+      "turn_count": 16,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        34
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of <street_address> newark, ca <zip_code> have been entered.",
+      "turn_count": 17,
+      "targets": [
+        "refund_initiate",
+        "take_action",
+        "enter-details",
+        [
+          "1898 primrose ave newark, ca 74986"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "mail is fine",
+      "turn_count": 18,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with by mail.",
+      "turn_count": 19,
+      "targets": [
+        "refund_initiate",
+        "take_action",
+        "update-order",
+        [
+          "by mail"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, that process has begun, you should receive your label shortly.",
+      "turn_count": 20,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        89
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with?",
+      "turn_count": 21,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        48
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no that was all",
+      "turn_count": 22,
+      "targets": [
+        "refund_initiate",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. i hope you have an excellent remainder of the day.",
+      "turn_count": 23,
+      "targets": [
+        "refund_initiate",
+        "retrieve_utterance",
+        null,
+        [],
+        79
+      ]
+    }
+  ]
+}

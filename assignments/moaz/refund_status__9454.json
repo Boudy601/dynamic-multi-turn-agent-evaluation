@@ -1,0 +1,253 @@
+{
+  "convo_id": 9454,
+  "scenario": {
+    "personal": {
+      "customer_name": "alessandro phoenix",
+      "email": "alessandrop037@email.com",
+      "member_level": "bronze",
+      "phone": "(801) 104-8607",
+      "username": "alessandrop037"
+    },
+    "order": {
+      "street_address": "2030 primrose ave",
+      "full_address": "2030 primrose ave  san mateo, ca 2810",
+      "city": "san mateo",
+      "num_products": "1",
+      "order_id": "7708093964",
+      "packaging": "no",
+      "payment_method": "credit card",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'shirt', 'amount': 69, 'image_url': 'images/michael_kors-shirt.jpeg'}]",
+      "purchase_date": "2019-11-09",
+      "state": "ca",
+      "zip_code": "2810"
+    },
+    "product": {
+      "names": [
+        "michael_kors shirt"
+      ],
+      "amounts": [
+        69
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "refund_status"
+  },
+  "original": [
+    [
+      "agent",
+      "Thank you for contacting Acme Brands! How can I help you today?"
+    ],
+    [
+      "customer",
+      "Hi. I would like to get the status of my refund and the payment method being used."
+    ],
+    [
+      "agent",
+      "Okay, I'd be happy to look that up for you. Can I have your name or account ID please?"
+    ],
+    [
+      "customer",
+      "Alessandro Phoenix"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Alessandro Phoenix."
+    ],
+    [
+      "agent",
+      "What is the username, email address and order ID for the refund?"
+    ],
+    [
+      "customer",
+      "alessandrop037  alessandrop037@email.com  7708093964"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "Thank you. Your refund that was completed online is complete and will be applied to your credit card used for the purchase."
+    ],
+    [
+      "customer",
+      "Great. Thanks."
+    ],
+    [
+      "agent",
+      "You're welcome. Can I help you with something else?"
+    ],
+    [
+      "customer",
+      "No, that's it"
+    ],
+    [
+      "agent",
+      "Great! Enjoy your day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "thank you for contacting acme brands! how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        12
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi. i would like to get the status of my refund and the payment method being used.",
+      "turn_count": 2,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, i'd be happy to look that up for you. can i have your name or account id please?",
+      "turn_count": 3,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        55
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "alessandro phoenix",
+      "turn_count": 4,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for alessandro phoenix.",
+      "turn_count": 5,
+      "targets": [
+        "refund_status",
+        "take_action",
+        "pull-up-account",
+        [
+          "alessandro phoenix"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what is the username, email address and order id for the refund?",
+      "turn_count": 6,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        13
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "<username>  <email>  <order_id>",
+      "turn_count": 7,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 8,
+      "targets": [
+        "refund_status",
+        "take_action",
+        "validate-purchase",
+        [
+          "alessandrop037",
+          "alessandrop037@email.com",
+          "7708093964"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. your refund that was completed online is complete and will be applied to your credit card used for the purchase.",
+      "turn_count": 9,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        64
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great. thanks.",
+      "turn_count": 10,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome. can i help you with something else?",
+      "turn_count": 11,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        34
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that's it",
+      "turn_count": 12,
+      "targets": [
+        "refund_status",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great! enjoy your day!",
+      "turn_count": 13,
+      "targets": [
+        "refund_status",
+        "retrieve_utterance",
+        null,
+        [],
+        27
+      ]
+    }
+  ]
+}

@@ -1,0 +1,515 @@
+{
+  "convo_id": 6423,
+  "scenario": {
+    "personal": {
+      "customer_name": "norman bouchard",
+      "email": "nbouchard424@email.com",
+      "member_level": "bronze",
+      "phone": "(184) 084-5151",
+      "username": "nbouchard424"
+    },
+    "order": {
+      "street_address": "0606 woodshore st",
+      "full_address": "0606 woodshore st  jacksonville, wa 24348",
+      "city": "jacksonville",
+      "num_products": "1",
+      "order_id": "1927382070",
+      "packaging": "no",
+      "payment_method": "credit card",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'jacket', 'amount': 49, 'image_url': 'images/tommy_hilfiger-jacket.jpeg'}]",
+      "purchase_date": "2019-12-02",
+      "state": "wa",
+      "zip_code": "24348"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger jacket"
+      ],
+      "amounts": [
+        49
+      ]
+    },
+    "flow": "product_defect",
+    "subflow": "return_color"
+  },
+  "original": [
+    [
+      "customer",
+      "Hello"
+    ],
+    [
+      "agent",
+      "Thank you for contacting Acme Brands. Hello and how can I help you?"
+    ],
+    [
+      "customer",
+      "I would like to return my order because I chose the wrong color"
+    ],
+    [
+      "agent",
+      "I can help you with that. Can you give me your name or account ID?"
+    ],
+    [
+      "customer",
+      "Name: Norman Bouchard"
+    ],
+    [
+      "customer",
+      "I don't have an account ID"
+    ],
+    [
+      "agent",
+      "Thank you. Can you verify your username, email address and order ID please?"
+    ],
+    [
+      "action",
+      "Account has been pulled up for Norman Bouchard."
+    ],
+    [
+      "customer",
+      "Username: nbouchard424"
+    ],
+    [
+      "customer",
+      "Email Address: nbouchard424@email.com"
+    ],
+    [
+      "customer",
+      "Order ID: 1927382070"
+    ],
+    [
+      "action",
+      "Purchase validation in progress ..."
+    ],
+    [
+      "agent",
+      "What membership level do you have with us?"
+    ],
+    [
+      "customer",
+      "Bronze"
+    ],
+    [
+      "action",
+      "Membership level of bronze has been noted."
+    ],
+    [
+      "agent",
+      "Was your purchase made in the last 90 days?"
+    ],
+    [
+      "customer",
+      "Purchase Date: 2019-12-02"
+    ],
+    [
+      "agent",
+      "That's more than 90 days, but do you have your original receipt?"
+    ],
+    [
+      "customer",
+      "I do"
+    ],
+    [
+      "agent",
+      "Great. If you provide me with your shipping address, I can send you a return shipping label to print out."
+    ],
+    [
+      "customer",
+      "Address: 0606 Woodshore St  Jacksonville, WA 24348"
+    ],
+    [
+      "action",
+      "Details of 0606 Woodshore St Jacksonville, WA 24348 have been entered."
+    ],
+    [
+      "agent",
+      "Thank you and will be returning by mail, in store or drop off center?"
+    ],
+    [
+      "customer",
+      "by mail"
+    ],
+    [
+      "action",
+      "Order has been updated with by mail."
+    ],
+    [
+      "agent",
+      "Okay, you should be getting the email with the shipping label soon for your return. Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "nothing else"
+    ],
+    [
+      "customer",
+      "thank you"
+    ],
+    [
+      "agent",
+      "Alright, enjoy your weekend. You're welcome."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "hello",
+      "turn_count": 1,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you for contacting acme brands. hello and how can i help you?",
+      "turn_count": 2,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        22
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would like to return my order because i chose the wrong color",
+      "turn_count": 3,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can help you with that. can you give me your name or account id?",
+      "turn_count": 4,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        68
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "name: norman bouchard",
+      "turn_count": 5,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i don't have an account id",
+      "turn_count": 6,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you. can you verify your username, email address and order id please?",
+      "turn_count": 7,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        58
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "account has been pulled up for norman bouchard.",
+      "turn_count": 8,
+      "targets": [
+        "return_color",
+        "take_action",
+        "pull-up-account",
+        [
+          "norman bouchard"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "username: <username>",
+      "turn_count": 9,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "email address: <email>",
+      "turn_count": 10,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "order id: <order_id>",
+      "turn_count": 11,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "purchase validation in progress ...",
+      "turn_count": 12,
+      "targets": [
+        "return_color",
+        "take_action",
+        "validate-purchase",
+        [
+          "nbouchard424",
+          "nbouchard424@email.com",
+          "1927382070"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "what membership level do you have with us?",
+      "turn_count": 13,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        6
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "bronze",
+      "turn_count": 14,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "membership level of bronze has been noted.",
+      "turn_count": 15,
+      "targets": [
+        "return_color",
+        "take_action",
+        "membership",
+        [
+          "bronze"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "was your purchase made in the last 90 days?",
+      "turn_count": 16,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        29
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "purchase date: 2019-12-02",
+      "turn_count": 17,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "that's more than 90 days, but do you have your original receipt?",
+      "turn_count": 18,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        63
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i do",
+      "turn_count": 19,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great. if you provide me with your shipping address, i can send you a return shipping label to print out.",
+      "turn_count": 20,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        37
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "address: <street_address>  jacksonville, wa <zip_code>",
+      "turn_count": 21,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "details of <street_address> jacksonville, wa <zip_code> have been entered.",
+      "turn_count": 22,
+      "targets": [
+        "return_color",
+        "take_action",
+        "enter-details",
+        [
+          "0606 woodshore st jacksonville, wa 24348"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you and will be returning by mail, in store or drop off center?",
+      "turn_count": 23,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        48
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "by mail",
+      "turn_count": 24,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "order has been updated with by mail.",
+      "turn_count": 25,
+      "targets": [
+        "return_color",
+        "take_action",
+        "update-order",
+        [
+          "by mail"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, you should be getting the email with the shipping label soon for your return. is there anything else i can help you with?",
+      "turn_count": 26,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        38
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "nothing else",
+      "turn_count": 27,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you",
+      "turn_count": 28,
+      "targets": [
+        "return_color",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "alright, enjoy your weekend. you're welcome.",
+      "turn_count": 29,
+      "targets": [
+        "return_color",
+        "retrieve_utterance",
+        null,
+        [],
+        8
+      ]
+    }
+  ]
+}

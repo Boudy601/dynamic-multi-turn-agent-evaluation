@@ -1,0 +1,573 @@
+{
+  "convo_id": 120,
+  "scenario": {
+    "personal": {
+      "customer_name": "chloe zhang",
+      "member_level": "guest",
+      "phone": "(192) 392-7765"
+    },
+    "order": {
+      "street_address": "1186 kennedy st",
+      "full_address": "1186 kennedy st  monterey, wa 23934",
+      "city": "monterey",
+      "state": "wa",
+      "zip_code": "23934"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "storewide_query",
+    "subflow": "membership_3"
+  },
+  "original": [
+    [
+      "customer",
+      "Hi"
+    ],
+    [
+      "agent",
+      "How may I help you today?"
+    ],
+    [
+      "customer",
+      "yes, I would like to know the benefits of your premium membership"
+    ],
+    [
+      "customer",
+      "I am planning on making a big order"
+    ],
+    [
+      "agent",
+      "Do you mind if I ask your name?"
+    ],
+    [
+      "customer",
+      "no problem my name is Chloe, Chloe Zhang"
+    ],
+    [
+      "customer",
+      "Are you still here ?"
+    ],
+    [
+      "agent",
+      "Ok Chloe. We have 3 membership levels."
+    ],
+    [
+      "agent",
+      "Bronze, Silver & Gold."
+    ],
+    [
+      "customer",
+      "sounds good can I have more details"
+    ],
+    [
+      "customer",
+      "what does it offer?"
+    ],
+    [
+      "customer",
+      "any would get me free shipping ?"
+    ],
+    [
+      "agent",
+      "All members get invitations to our annual holiday extravaganza which features an open bar & free flights from anywhere in the US."
+    ],
+    [
+      "agent",
+      "Bronze members save on shipping fees & promo codes."
+    ],
+    [
+      "customer",
+      "and how much is the Bronze ? I think that is where I will start"
+    ],
+    [
+      "agent",
+      "Silver gets all previous perks plus can have agents make purchases on their behalf & can cancel orders at any time."
+    ],
+    [
+      "customer",
+      "I think Bronze is all I need for now then"
+    ],
+    [
+      "agent",
+      "Gold members get unlimited refunds & will always get the benefit of the doubt on transactions with us."
+    ],
+    [
+      "customer",
+      "I really want to try out first I have an order of about $500 in mind"
+    ],
+    [
+      "customer",
+      "how much does the Bronze cost"
+    ],
+    [
+      "agent",
+      "Memberships can't be bought.."
+    ],
+    [
+      "agent",
+      "They are earned by purchases over time."
+    ],
+    [
+      "customer",
+      "ohhhhhhhh I see and would my $500 purchase qualify me"
+    ],
+    [
+      "agent",
+      "If you spend over $500 in purchases in the last year you are qualified for Bronze."
+    ],
+    [
+      "agent",
+      "For Silver it's $1000 & Gold $2000."
+    ],
+    [
+      "customer",
+      "ok great !! I understand much better now !!"
+    ],
+    [
+      "agent",
+      "Does that answer all the questions you have for today?"
+    ],
+    [
+      "customer",
+      "yes thank you very much for your help"
+    ],
+    [
+      "agent",
+      "Can I help you with anything else today?"
+    ],
+    [
+      "customer",
+      "no thanks"
+    ],
+    [
+      "agent",
+      "Thank you & have a good day!"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search membership"
+    ],
+    [
+      "action",
+      "FAQ answer related to membership (question2) was selected."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "hi",
+      "turn_count": 1,
+      "targets": [
+        "membership",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how may i help you today?",
+      "turn_count": 2,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        20
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes, i would like to know the benefits of your premium membership",
+      "turn_count": 3,
+      "targets": [
+        "membership",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i am planning on making a big order",
+      "turn_count": 4,
+      "targets": [
+        "membership",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "do you mind if i ask your name?",
+      "turn_count": 5,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        69
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no problem my name is chloe, chloe zhang",
+      "turn_count": 6,
+      "targets": [
+        "membership",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "are you still here ?",
+      "turn_count": 7,
+      "targets": [
+        "membership",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok chloe. we have 3 membership levels.",
+      "turn_count": 8,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        21
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "bronze, silver & gold.",
+      "turn_count": 9,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        5
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sounds good can i have more details",
+      "turn_count": 10,
+      "targets": [
+        "membership",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "what does it offer?",
+      "turn_count": 11,
+      "targets": [
+        "membership",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "any would get me free shipping ?",
+      "turn_count": 12,
+      "targets": [
+        "membership",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "all members get invitations to our annual holiday extravaganza which features an open bar & free flights from anywhere in the us.",
+      "turn_count": 13,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        7
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "bronze members save on shipping fees & promo codes.",
+      "turn_count": 14,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        96
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "and how much is the bronze ? i think that is where i will start",
+      "turn_count": 15,
+      "targets": [
+        "membership",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "silver gets all previous perks plus can have agents make purchases on their behalf & can cancel orders at any time.",
+      "turn_count": 16,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        6
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i think bronze is all i need for now then",
+      "turn_count": 17,
+      "targets": [
+        "membership",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "gold members get unlimited refunds & will always get the benefit of the doubt on transactions with us.",
+      "turn_count": 18,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        85
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i really want to try out first i have an order of about $500 in mind",
+      "turn_count": 19,
+      "targets": [
+        "membership",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "how much does the bronze cost",
+      "turn_count": 20,
+      "targets": [
+        "membership",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "memberships can't be bought..",
+      "turn_count": 21,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "they are earned by purchases over time.",
+      "turn_count": 22,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        61
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ohhhhhhhh i see and would my $500 purchase qualify me",
+      "turn_count": 23,
+      "targets": [
+        "membership",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "if you spend over $500 in purchases in the last year you are qualified for bronze.",
+      "turn_count": 24,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        47
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "for silver it's $1000 & gold $2000.",
+      "turn_count": 25,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        35
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok great !! i understand much better now !!",
+      "turn_count": 26,
+      "targets": [
+        "membership",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "does that answer all the questions you have for today?",
+      "turn_count": 27,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        34
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes thank you very much for your help",
+      "turn_count": 28,
+      "targets": [
+        "membership",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "can i help you with anything else today?",
+      "turn_count": 29,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        29
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no thanks",
+      "turn_count": 30,
+      "targets": [
+        "membership",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you & have a good day!",
+      "turn_count": 31,
+      "targets": [
+        "membership",
+        "retrieve_utterance",
+        null,
+        [],
+        33
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 32,
+      "targets": [
+        "membership",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search membership",
+      "turn_count": 33,
+      "targets": [
+        "membership",
+        "take_action",
+        "search-membership",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to membership (question2) was selected.",
+      "turn_count": 34,
+      "targets": [
+        "membership",
+        "take_action",
+        "select-faq",
+        [
+          "jeans_other_4"
+        ],
+        -1
+      ]
+    }
+  ]
+}

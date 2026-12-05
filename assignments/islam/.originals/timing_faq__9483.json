@@ -1,0 +1,267 @@
+{
+  "convo_id": 9483,
+  "scenario": {
+    "personal": {
+      "customer_name": "rodriguez domingo",
+      "member_level": "bronze",
+      "phone": "(371) 991-3037"
+    },
+    "order": {
+      "street_address": "5649 lexington ave",
+      "full_address": "5649 lexington ave  jacksonville, ca 24666",
+      "city": "jacksonville",
+      "state": "ca",
+      "zip_code": "24666"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "storewide_query",
+    "subflow": "timing_2"
+  },
+  "original": [
+    [
+      "agent",
+      "hello!"
+    ],
+    [
+      "agent",
+      "how can I assist you?"
+    ],
+    [
+      "customer",
+      "Hi! I just needed some quick information. I wanted to know what time the local store closes"
+    ],
+    [
+      "agent",
+      "sure! one second, I'll check!"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search timing"
+    ],
+    [
+      "agent",
+      "our stores are open from 8 AM to 11 PM"
+    ],
+    [
+      "customer",
+      "Thank you so much"
+    ],
+    [
+      "agent",
+      "you can always shop online too 24/7"
+    ],
+    [
+      "agent",
+      "was there anything else I could help with today?"
+    ],
+    [
+      "customer",
+      "Just wanted to make sure coz I was running late"
+    ],
+    [
+      "customer",
+      "Thats all. Thank you for your help"
+    ],
+    [
+      "agent",
+      "no problem, I'll let you go so you can get there on time!"
+    ],
+    [
+      "agent",
+      "have a good night!"
+    ],
+    [
+      "agent",
+      "you're very welcome!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello!",
+      "turn_count": 1,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        47
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how can i assist you?",
+      "turn_count": 2,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        84
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi! i just needed some quick information. i wanted to know what time the local store closes",
+      "turn_count": 3,
+      "targets": [
+        "timing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure! one second, i'll check!",
+      "turn_count": 4,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        15
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 5,
+      "targets": [
+        "timing",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search timing",
+      "turn_count": 6,
+      "targets": [
+        "timing",
+        "take_action",
+        "search-timing",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "our stores are open from 8 am to 11 pm",
+      "turn_count": 7,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        3
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you so much",
+      "turn_count": 8,
+      "targets": [
+        "timing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you can always shop online too 24/7",
+      "turn_count": 9,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        43
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "was there anything else i could help with today?",
+      "turn_count": 10,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        16
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "just wanted to make sure coz i was running late",
+      "turn_count": 11,
+      "targets": [
+        "timing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thats all. thank you for your help",
+      "turn_count": 12,
+      "targets": [
+        "timing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no problem, i'll let you go so you can get there on time!",
+      "turn_count": 13,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        77
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a good night!",
+      "turn_count": 14,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        43
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're very welcome!",
+      "turn_count": 15,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        15
+      ]
+    }
+  ]
+}

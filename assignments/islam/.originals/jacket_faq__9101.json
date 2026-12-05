@@ -1,0 +1,321 @@
+{
+  "convo_id": 9101,
+  "scenario": {
+    "personal": {
+      "customer_name": "rodriguez domingo",
+      "member_level": "silver",
+      "phone": "(490) 120-5663"
+    },
+    "order": {
+      "street_address": "4776 lexington ave",
+      "full_address": "4776 lexington ave  baltimore, tx 29280",
+      "city": "baltimore",
+      "num_products": "1",
+      "products": "[{'brand': 'guess', 'product_type': 'jacket', 'amount': 59, 'image_url': 'images/guess-jacket.jpeg'}]",
+      "state": "tx",
+      "zip_code": "29280"
+    },
+    "product": {
+      "names": [
+        "guess jacket"
+      ],
+      "amounts": [
+        59
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "jacket_other_3"
+  },
+  "original": [
+    [
+      "agent",
+      "Hi, what can I do for you?"
+    ],
+    [
+      "customer",
+      "Yes i may buy the guess jacket but I need to know how warm it is"
+    ],
+    [
+      "agent",
+      "I am sorry what do you mean, how warm it is?"
+    ],
+    [
+      "customer",
+      "It is really windy in Chicago for my daughter"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "agent",
+      "Oh I see"
+    ],
+    [
+      "agent",
+      "Yes, I am from Chicago, very cold and windy."
+    ],
+    [
+      "agent",
+      "Let me check."
+    ],
+    [
+      "action",
+      "System Action: search jacket"
+    ],
+    [
+      "customer",
+      "Would this type of jacket hold up to windy areas"
+    ],
+    [
+      "agent",
+      "Our jacket is designed to be wind-proof and will prevent the wind from directly hitting your shielded body-line."
+    ],
+    [
+      "agent",
+      "In addition, the jacket is lined with material on the inside that insulates your body from the outside cold. Thus, the jacket should be fairly warm to wear, even in very windy conditions."
+    ],
+    [
+      "customer",
+      "can't really tell just how warm from the picture"
+    ],
+    [
+      "agent",
+      "Does that answer your question?"
+    ],
+    [
+      "customer",
+      "Oh wind proof is just what she need and it is so stylish thank you"
+    ],
+    [
+      "customer",
+      "That is perfect thanks again she's gonna love it!"
+    ],
+    [
+      "customer",
+      "Thank you Good bye"
+    ],
+    [
+      "agent",
+      "Have a nice day"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, what can i do for you?",
+      "turn_count": 1,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        7
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes i may buy the <name> but i need to know how warm it is",
+      "turn_count": 2,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i am sorry what do you mean, how warm it is?",
+      "turn_count": 3,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        98
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "it is really windy in chicago for my daughter",
+      "turn_count": 4,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 5,
+      "targets": [
+        "jacket",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "oh i see",
+      "turn_count": 6,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        26
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes, i am from chicago, very cold and windy.",
+      "turn_count": 7,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        23
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "let me check.",
+      "turn_count": 8,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        19
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search jacket",
+      "turn_count": 9,
+      "targets": [
+        "jacket",
+        "take_action",
+        "search-jacket",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "would this type of jacket hold up to windy areas",
+      "turn_count": 10,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "our jacket is designed to be wind-proof and will prevent the wind from directly hitting your shielded body-line.",
+      "turn_count": 11,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        85
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "in addition, the jacket is lined with material on the inside that insulates your body from the outside cold. thus, the jacket should be fairly warm to wear, even in very windy conditions.",
+      "turn_count": 12,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        36
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can't really tell just how warm from the picture",
+      "turn_count": 13,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "does that answer your question?",
+      "turn_count": 14,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        63
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh wind proof is just what she need and it is so stylish thank you",
+      "turn_count": 15,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that is perfect thanks again she's gonna love it!",
+      "turn_count": 16,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you good bye",
+      "turn_count": 17,
+      "targets": [
+        "jacket",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a nice day",
+      "turn_count": 18,
+      "targets": [
+        "jacket",
+        "retrieve_utterance",
+        null,
+        [],
+        24
+      ]
+    }
+  ]
+}

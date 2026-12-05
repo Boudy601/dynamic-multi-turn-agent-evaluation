@@ -1,0 +1,228 @@
+{
+  "convo_id": 5784,
+  "scenario": {
+    "personal": {
+      "customer_name": "joseph banter",
+      "member_level": "silver",
+      "phone": "(040) 643-4793"
+    },
+    "order": {
+      "street_address": "5400 brushwick dr",
+      "full_address": "5400 brushwick dr  baltimore, wa 97039",
+      "city": "baltimore",
+      "num_products": "1",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'shirt', 'amount': 69, 'image_url': 'images/michael_kors-shirt.jpeg'}]",
+      "state": "wa",
+      "zip_code": "97039"
+    },
+    "product": {
+      "names": [
+        "michael_kors shirt"
+      ],
+      "amounts": [
+        69
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "shirt_other_2"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, thank you for contacting AcmeBrands. How can I help today?"
+    ],
+    [
+      "customer",
+      "Hello, I would like to check and see if you have a size large available for a particular shirt"
+    ],
+    [
+      "agent",
+      "I can look into this for you."
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "customer",
+      "thank you"
+    ],
+    [
+      "action",
+      "System Action: search shirt"
+    ],
+    [
+      "action",
+      "FAQ answer related to shirt (other2) was selected."
+    ],
+    [
+      "agent",
+      "We do normally carry size large in our shirts. If they are listed as empty on the website then that means we are currently out of stock.  Our shirt sizes are restocked during the 2nd week of each month so if the larges are out of stock try checking back"
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "Ok I will check back then"
+    ],
+    [
+      "customer",
+      "have a good day"
+    ],
+    [
+      "agent",
+      "Thank you, you too!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, thank you for contacting acmebrands. how can i help today?",
+      "turn_count": 1,
+      "targets": [
+        "shirt_other_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hello, i would like to check and see if you have a size large available for a particular shirt",
+      "turn_count": 2,
+      "targets": [
+        "shirt_other_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i can look into this for you.",
+      "turn_count": 3,
+      "targets": [
+        "shirt_other_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 4,
+      "targets": [
+        "shirt_other_2",
+        null,
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you",
+      "turn_count": 5,
+      "targets": [
+        "shirt_other_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search shirt",
+      "turn_count": 6,
+      "targets": [
+        "shirt_other_2",
+        null,
+        "search-shirt",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to shirt (other2) was selected.",
+      "turn_count": 7,
+      "targets": [
+        "shirt_other_2",
+        null,
+        "select-faq",
+        [
+          "shirt_other_2"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "we do normally carry size large in our shirts. if they are listed as empty on the website then that means we are currently out of stock.  our shirt sizes are restocked during the 2nd week of each month so if the larges are out of stock try checking back",
+      "turn_count": 8,
+      "targets": [
+        "shirt_other_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with today?",
+      "turn_count": 9,
+      "targets": [
+        "shirt_other_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok i will check back then",
+      "turn_count": 10,
+      "targets": [
+        "shirt_other_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "have a good day",
+      "turn_count": 11,
+      "targets": [
+        "shirt_other_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you, you too!",
+      "turn_count": 12,
+      "targets": [
+        "shirt_other_2",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-05T09:31:23+00:00"
+}

@@ -1,0 +1,289 @@
+{
+  "convo_id": 10403,
+  "scenario": {
+    "personal": {
+      "customer_name": "albert sanders",
+      "member_level": "gold",
+      "phone": "(079) 740-9115"
+    },
+    "order": {
+      "street_address": "3757 kennedy st",
+      "full_address": "3757 kennedy st  baltimore, wa 51682",
+      "city": "baltimore",
+      "num_products": "1",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'boots', 'amount': 59, 'image_url': 'images/michael_kors-boots.jpeg'}]",
+      "state": "wa",
+      "zip_code": "51682"
+    },
+    "product": {
+      "names": [
+        "michael_kors boots"
+      ],
+      "amounts": [
+        59
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "boots_how_3"
+  },
+  "original": [
+    [
+      "customer",
+      "How do I remove the gum from boot's sole?"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search boots"
+    ],
+    [
+      "agent",
+      "You can remove gum from the soles with a butter knife and some peanut butter"
+    ],
+    [
+      "customer",
+      "ok"
+    ],
+    [
+      "customer",
+      "Thanks for the info."
+    ],
+    [
+      "agent",
+      "Spread some peanut butter onto the sole, and then leave it on for 10 to 15 minutes"
+    ],
+    [
+      "agent",
+      "Then the gum will soften and you can scrape it off"
+    ],
+    [
+      "customer",
+      "ok"
+    ],
+    [
+      "agent",
+      "And then use soap and water to get anything that still left on there"
+    ],
+    [
+      "customer",
+      "ok"
+    ],
+    [
+      "agent",
+      "I hope this was helpful"
+    ],
+    [
+      "agent",
+      "Is there anything else I can do for you today?"
+    ],
+    [
+      "customer",
+      "That's all for now!"
+    ],
+    [
+      "agent",
+      "Ok, have a nice day!"
+    ],
+    [
+      "customer",
+      "Bye!!!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "how do i remove the gum from boot's sole?",
+      "turn_count": 1,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 2,
+      "targets": [
+        "boots",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search boots",
+      "turn_count": 3,
+      "targets": [
+        "boots",
+        "take_action",
+        "search-boots",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you can remove gum from the soles with a butter knife and some peanut butter",
+      "turn_count": 4,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        85
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok",
+      "turn_count": 5,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thanks for the info.",
+      "turn_count": 6,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "spread some peanut butter onto the sole, and then leave it on for 10 to 15 minutes",
+      "turn_count": 7,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        53
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "then the gum will soften and you can scrape it off",
+      "turn_count": 8,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        94
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok",
+      "turn_count": 9,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "and then use soap and water to get anything that still left on there",
+      "turn_count": 10,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        12
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok",
+      "turn_count": 11,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i hope this was helpful",
+      "turn_count": 12,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        15
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can do for you today?",
+      "turn_count": 13,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        0
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that's all for now!",
+      "turn_count": 14,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, have a nice day!",
+      "turn_count": 15,
+      "targets": [
+        "boots",
+        "retrieve_utterance",
+        null,
+        [],
+        64
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "bye!!!",
+      "turn_count": 16,
+      "targets": [
+        "boots",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

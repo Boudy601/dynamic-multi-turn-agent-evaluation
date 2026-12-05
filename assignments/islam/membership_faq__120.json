@@ -1,0 +1,238 @@
+{
+  "convo_id": 120,
+  "scenario": {
+    "personal": {
+      "customer_name": "chloe zhang",
+      "member_level": "guest",
+      "phone": "(192) 392-7765"
+    },
+    "order": {
+      "street_address": "1186 kennedy st",
+      "full_address": "1186 kennedy st  monterey, wa 23934",
+      "city": "monterey",
+      "state": "wa",
+      "zip_code": "23934"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "storewide_query",
+    "subflow": "membership_3"
+  },
+  "original": [
+    [
+      "customer",
+      "Hi"
+    ],
+    [
+      "agent",
+      "How may I help you today?"
+    ],
+    [
+      "customer",
+      "yes, I would like to know the benefits of your premium membership"
+    ],
+    [
+      "customer",
+      "I am planning on making a big order"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search membership"
+    ],
+    [
+      "action",
+      "FAQ answer related to membership (question3) was selected."
+    ],
+    [
+      "agent",
+      "I'd be happy to explain our membership benefits! Every member tier receives an invitation to our annual holiday extravaganza, which includes an open bar and free flights from anywhere in the US."
+    ],
+    [
+      "agent",
+      "At the Bronze level, you get discounts on shipping fees and access to promo codes. Silver members receive all Bronze perks plus the ability to have agents place orders for them and cancel orders at any time. Gold members enjoy all of those benefits along with unlimited refunds and the benefit of the doubt on transactions."
+    ],
+    [
+      "customer",
+      "That sounds great, especially the shipping savings and promo codes for my big order. Thanks for explaining all of that!"
+    ],
+    [
+      "agent",
+      "You're very welcome! Is there anything else I can help you with today?"
+    ],
+    [
+      "customer",
+      "No thanks, that covers everything."
+    ],
+    [
+      "agent",
+      "Thank you and have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "customer",
+      "text": "hi",
+      "turn_count": 1,
+      "targets": [
+        "membership_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "how may i help you today?",
+      "turn_count": 2,
+      "targets": [
+        "membership_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes, i would like to know the benefits of your premium membership",
+      "turn_count": 3,
+      "targets": [
+        "membership_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i am planning on making a big order",
+      "turn_count": 4,
+      "targets": [
+        "membership_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 5,
+      "targets": [
+        "membership_3",
+        null,
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search membership",
+      "turn_count": 6,
+      "targets": [
+        "membership_3",
+        null,
+        "search-membership",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to membership (question3) was selected.",
+      "turn_count": 7,
+      "targets": [
+        "membership_3",
+        null,
+        "select-faq",
+        [
+          "membership_3"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i'd be happy to explain our membership benefits! every member tier receives an invitation to our annual holiday extravaganza, which includes an open bar and free flights from anywhere in the us.",
+      "turn_count": 8,
+      "targets": [
+        "membership_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "at the bronze level, you get discounts on shipping fees and access to promo codes. silver members receive all bronze perks plus the ability to have agents place orders for them and cancel orders at any time. gold members enjoy all of those benefits along with unlimited refunds and the benefit of the doubt on transactions.",
+      "turn_count": 9,
+      "targets": [
+        "membership_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "that sounds great, especially the shipping savings and promo codes for my big order. thanks for explaining all of that!",
+      "turn_count": 10,
+      "targets": [
+        "membership_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're very welcome! is there anything else i can help you with today?",
+      "turn_count": 11,
+      "targets": [
+        "membership_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no thanks, that covers everything.",
+      "turn_count": 12,
+      "targets": [
+        "membership_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "thank you and have a great day!",
+      "turn_count": 13,
+      "targets": [
+        "membership_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-05T08:53:35+00:00"
+}

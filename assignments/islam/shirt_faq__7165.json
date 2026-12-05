@@ -1,0 +1,243 @@
+{
+  "convo_id": 7165,
+  "scenario": {
+    "personal": {
+      "customer_name": "sanya afzal",
+      "member_level": "silver",
+      "phone": "(120) 602-0920"
+    },
+    "order": {
+      "street_address": "9695 brushwick dr",
+      "full_address": "9695 brushwick dr  newark, mi 16090",
+      "city": "newark",
+      "num_products": "1",
+      "products": "[{'brand': 'tommy_hilfiger', 'product_type': 'shirt', 'amount': 64, 'image_url': 'images/tommy_hilfiger-shirt.jpeg'}]",
+      "state": "mi",
+      "zip_code": "16090"
+    },
+    "product": {
+      "names": [
+        "tommy_hilfiger shirt"
+      ],
+      "amounts": [
+        64
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "shirt_other_3"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how can I help you?"
+    ],
+    [
+      "customer",
+      "Hi"
+    ],
+    [
+      "customer",
+      "I want to know more about this Hilfiger shirt"
+    ],
+    [
+      "customer",
+      "can you tell me if the buttons are brown or black?"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search shirt"
+    ],
+    [
+      "action",
+      "FAQ answer related to shirt (other3) was selected."
+    ],
+    [
+      "agent",
+      "Buttons come with a large range of colors. Our purchasing team has decided to use dark brown buttons because they have deemed to be more stylish for this season. We hope you appreciate this decision."
+    ],
+    [
+      "agent",
+      "Is there anything else I can help you with?"
+    ],
+    [
+      "customer",
+      "hm"
+    ],
+    [
+      "customer",
+      "no, that's it for now"
+    ],
+    [
+      "customer",
+      "Thank you"
+    ],
+    [
+      "agent",
+      "Have a great day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "shirt",
+        "retrieve_utterance",
+        null,
+        [],
+        59
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi",
+      "turn_count": 2,
+      "targets": [
+        "shirt",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i want to know more about this hilfiger shirt",
+      "turn_count": 3,
+      "targets": [
+        "shirt",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "can you tell me if the buttons are brown or black?",
+      "turn_count": 4,
+      "targets": [
+        "shirt",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 5,
+      "targets": [
+        "shirt",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search shirt",
+      "turn_count": 6,
+      "targets": [
+        "shirt",
+        "take_action",
+        "search-shirt",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to shirt (other3) was selected.",
+      "turn_count": 7,
+      "targets": [
+        "shirt",
+        "take_action",
+        "select-faq",
+        [
+          "shirt_other_3"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "buttons come with a large range of colors. our purchasing team has decided to use dark brown buttons because they have deemed to be more stylish for this season. we hope you appreciate this decision.",
+      "turn_count": 8,
+      "targets": [
+        "shirt",
+        "retrieve_utterance",
+        null,
+        [],
+        95
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can help you with?",
+      "turn_count": 9,
+      "targets": [
+        "shirt",
+        "retrieve_utterance",
+        null,
+        [],
+        28
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hm",
+      "turn_count": 10,
+      "targets": [
+        "shirt",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no, that's it for now",
+      "turn_count": 11,
+      "targets": [
+        "shirt",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you",
+      "turn_count": 12,
+      "targets": [
+        "shirt",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a great day!",
+      "turn_count": 13,
+      "targets": [
+        "shirt",
+        "retrieve_utterance",
+        null,
+        [],
+        89
+      ]
+    }
+  ]
+}

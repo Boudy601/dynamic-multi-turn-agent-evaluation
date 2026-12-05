@@ -1,0 +1,254 @@
+{
+  "convo_id": 6959,
+  "scenario": {
+    "personal": {
+      "customer_name": "joyce wu",
+      "member_level": "guest",
+      "phone": "(578) 883-1799"
+    },
+    "order": {
+      "street_address": "3814 lexington ave",
+      "full_address": "3814 lexington ave  newark, wa 6673",
+      "city": "newark",
+      "state": "wa",
+      "zip_code": "6673"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "storewide_query",
+    "subflow": "membership_3"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello, how may i help?"
+    ],
+    [
+      "customer",
+      "what are the benefits of a premium membership?"
+    ],
+    [
+      "agent",
+      "i see, you are inquiring about our membership benefits today, i can assist with that"
+    ],
+    [
+      "agent",
+      "May I have your name please?"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search membership"
+    ],
+    [
+      "customer",
+      "Joyce Wu"
+    ],
+    [
+      "agent",
+      "I have an answer foir you here Joyce"
+    ],
+    [
+      "action",
+      "FAQ answer related to membership (question3) was selected."
+    ],
+    [
+      "agent",
+      "All members are invited to the holiday party with open bar and free flights within USA. Bronze members save on shipping and promo codes. Silber members also can have agents place orders, and cancel orders anytime. Gold members get unlimited refunds a"
+    ],
+    [
+      "agent",
+      "if that answers your question, is there anything else I can do for you today?"
+    ],
+    [
+      "customer",
+      "no"
+    ],
+    [
+      "agent",
+      "Gold members also get benefit of doubt in all transactions* sorry"
+    ],
+    [
+      "agent",
+      "have a nice day then joyce!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello, how may i help?",
+      "turn_count": 1,
+      "targets": [
+        "membership_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "what are the benefits of a premium membership?",
+      "turn_count": 2,
+      "targets": [
+        "membership_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i see, you are inquiring about our membership benefits today, i can assist with that",
+      "turn_count": 3,
+      "targets": [
+        "membership_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "may i have your name please?",
+      "turn_count": 4,
+      "targets": [
+        "membership_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 5,
+      "targets": [
+        "membership_3",
+        null,
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search membership",
+      "turn_count": 6,
+      "targets": [
+        "membership_3",
+        null,
+        "search-membership",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "joyce wu",
+      "turn_count": 7,
+      "targets": [
+        "membership_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "i have an answer foir you here joyce",
+      "turn_count": 8,
+      "targets": [
+        "membership_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to membership (question3) was selected.",
+      "turn_count": 9,
+      "targets": [
+        "membership_3",
+        null,
+        "select-faq",
+        [
+          "membership_3"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "all members are invited to the holiday party with open bar and free flights within usa. bronze members save on shipping and promo codes. silber members also can have agents place orders, and cancel orders anytime. gold members get unlimited refunds a",
+      "turn_count": 10,
+      "targets": [
+        "membership_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "if that answers your question, is there anything else i can do for you today?",
+      "turn_count": 11,
+      "targets": [
+        "membership_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "no",
+      "turn_count": 12,
+      "targets": [
+        "membership_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "gold members also get benefit of doubt in all transactions* sorry",
+      "turn_count": 13,
+      "targets": [
+        "membership_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a nice day then joyce!",
+      "turn_count": 14,
+      "targets": [
+        "membership_3",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-05T09:14:26+00:00"
+}

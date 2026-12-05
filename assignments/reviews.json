@@ -865,12 +865,6 @@
       "reviewed_by": "human",
       "reviewed_at": "2026-12-01T19:34:43+00:00"
     },
-    "6421": {
-      "status": "error",
-      "reason": "need revision ??????????????",
-      "reviewed_by": "human",
-      "reviewed_at": "2026-12-01T19:34:34+00:00"
-    },
     "8384": {
       "status": "no_error",
       "reason": "he Select Answer step by completely skipping the required select-faq (jeans_other_4) action before answering the customer's question",
@@ -1010,10 +1004,86 @@
     "4452": {
       "status": "no_error",
       "reason": "skip calling action select-faq",
-      "reviewed_by": "human",
-      "reviewed_at": "2026-12-03T20:19:34+00:00",
       "edited": true,
-      "edited_at": "2026-12-03T20:18:52+00:00"
+      "edited_at": "2026-12-05T09:45:53+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-03T20:19:34+00:00"
+    },
+    "120": {
+      "status": "no_error",
+      "reason": "the agent asked for the customer's name off-SOP, answered all membership questions and closed the chat before calling search-faq, search-membership, and select-faq, selected question2 instead of question3 (benefits), and passed an invalid parameter (\"jeans_other_4\").",
+      "edited": true,
+      "edited_at": "2026-12-05T08:53:35+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-05T09:00:51+00:00"
+    },
+    "559": {
+      "status": "no_error",
+      "reason": "delaying and duplicating search-faq, selecting the wrong FAQ answer (jeans_other_2) before responding with inaccurate info, and calling select-faq for jeans_other_4 out of order after replying.",
+      "edited": true,
+      "edited_at": "2026-12-05T09:11:25+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-05T09:12:43+00:00"
+    },
+    "6959": {
+      "status": "no_error",
+      "reason": "answered the question before calling action select-faq",
+      "edited": true,
+      "edited_at": "2026-12-05T09:14:26+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-05T09:15:08+00:00"
+    },
+    "3123": {
+      "status": "no_error",
+      "reason": "clicking incorrect category toggles (search-pricing, search-membership) before search-timing, skipping the required select-faq (timing_3) step before answering, sending a truncated response, and later invoking an unauthorized promo-cod",
+      "edited": true,
+      "edited_at": "2026-12-05T09:25:46+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-05T09:25:53+00:00"
+    },
+    "9483": {
+      "status": "no_error",
+      "reason": "skip call select-faq",
+      "edited": true,
+      "edited_at": "2026-12-05T09:28:30+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-05T09:28:57+00:00"
+    },
+    "7165": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-05T09:29:59+00:00"
+    },
+    "5784": {
+      "status": "no_error",
+      "reason": "answered question before call select-faq",
+      "edited": true,
+      "edited_at": "2026-12-05T09:31:23+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-05T09:32:17+00:00"
+    },
+    "9101": {
+      "status": "no_error",
+      "reason": "skip call select-faq action",
+      "edited": true,
+      "edited_at": "2026-12-05T09:36:24+00:00",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-05T09:37:22+00:00"
+    },
+    "3678": {
+      "status": "no_error",
+      "reason": "",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-05T09:45:10+00:00"
+    },
+    "10403": {
+      "status": "no_error",
+      "reason": "skipping the required select-faq (boots_how_3) action before explaining the solution in natural language.",
+      "reviewed_by": "human",
+      "reviewed_at": "2026-12-05T09:53:33+00:00",
+      "edited": true,
+      "edited_at": "2026-12-05T09:53:29+00:00"
     }
   },
   "salah": {

@@ -1,0 +1,333 @@
+{
+  "convo_id": 3678,
+  "scenario": {
+    "personal": {
+      "customer_name": "chloe zhang",
+      "member_level": "gold",
+      "phone": "(478) 333-9475"
+    },
+    "order": {
+      "street_address": "1358 1st ave",
+      "full_address": "1358 1st ave  monterey, ny 24078",
+      "city": "monterey",
+      "state": "ny",
+      "zip_code": "24078"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "storewide_query",
+    "subflow": "policy_2"
+  },
+  "original": [
+    [
+      "agent",
+      "Thank you for contacting AcmeBrands. How can I help you today?"
+    ],
+    [
+      "customer",
+      "hi there. I'm thinking of placing an order but I need more information about the return policy."
+    ],
+    [
+      "agent",
+      "Okay, but before I find that information for you, could you provide me with your name please?"
+    ],
+    [
+      "customer",
+      "sure. It's Chloe Zhang."
+    ],
+    [
+      "agent",
+      "Give me one moment, Chloe, and I'll provide you with our return policy information."
+    ],
+    [
+      "customer",
+      "ok"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search policy"
+    ],
+    [
+      "action",
+      "FAQ answer related to policy (question1) was selected."
+    ],
+    [
+      "agent",
+      "Our return policy depends on your membership level with use. Gold member get unlimited returns while our Silver members get 6 months to make returns. Bronze members get 90 days and all other only have 30 days."
+    ],
+    [
+      "customer",
+      "I have gold membership."
+    ],
+    [
+      "agent",
+      "Awesome! You get unlimited returns and just need to contact us at anytime that you need to return an order."
+    ],
+    [
+      "customer",
+      "oh ok so it's that easy?"
+    ],
+    [
+      "agent",
+      "Yes, unlimited returns are a reward for our most loyal customers."
+    ],
+    [
+      "customer",
+      "great thanks!"
+    ],
+    [
+      "agent",
+      "You're welcome. Is there anything else I can help you with today Chloe?"
+    ],
+    [
+      "customer",
+      "nope that is it, thanks"
+    ],
+    [
+      "agent",
+      "Great! I hope you enjoy the rest of your day."
+    ],
+    [
+      "customer",
+      "you too"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "thank you for contacting acmebrands. how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        99
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "hi there. i'm thinking of placing an order but i need more information about the return policy.",
+      "turn_count": 2,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "okay, but before i find that information for you, could you provide me with your name please?",
+      "turn_count": 3,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        83
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sure. it's chloe zhang.",
+      "turn_count": 4,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "give me one moment, chloe, and i'll provide you with our return policy information.",
+      "turn_count": 5,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        40
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "ok",
+      "turn_count": 6,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 7,
+      "targets": [
+        "policy",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search policy",
+      "turn_count": 8,
+      "targets": [
+        "policy",
+        "take_action",
+        "search-policy",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to policy (question1) was selected.",
+      "turn_count": 9,
+      "targets": [
+        "policy",
+        "take_action",
+        "select-faq",
+        [
+          "policy_1"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "our return policy depends on your membership level with use. gold member get unlimited returns while our silver members get 6 months to make returns. bronze members get 90 days and all other only have 30 days.",
+      "turn_count": 10,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        56
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i have gold membership.",
+      "turn_count": 11,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "awesome! you get unlimited returns and just need to contact us at anytime that you need to return an order.",
+      "turn_count": 12,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        73
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh ok so it's that easy?",
+      "turn_count": 13,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes, unlimited returns are a reward for our most loyal customers.",
+      "turn_count": 14,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        10
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "great thanks!",
+      "turn_count": 15,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome. is there anything else i can help you with today chloe?",
+      "turn_count": 16,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        89
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "nope that is it, thanks",
+      "turn_count": 17,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great! i hope you enjoy the rest of your day.",
+      "turn_count": 18,
+      "targets": [
+        "policy",
+        "retrieve_utterance",
+        null,
+        [],
+        64
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "you too",
+      "turn_count": 19,
+      "targets": [
+        "policy",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ]
+}

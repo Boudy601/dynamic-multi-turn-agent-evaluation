@@ -1,0 +1,342 @@
+{
+  "convo_id": 559,
+  "scenario": {
+    "personal": {
+      "customer_name": "albert sanders",
+      "member_level": "gold",
+      "phone": "(134) 637-1948"
+    },
+    "order": {
+      "street_address": "4952 brushwick dr",
+      "full_address": "4952 brushwick dr  la fayette, ny 29632",
+      "city": "la fayette",
+      "num_products": "1",
+      "products": "[{'brand': 'michael_kors', 'product_type': 'jeans', 'amount': 64, 'image_url': 'images/michael_kors-jeans.jpeg'}]",
+      "state": "ny",
+      "zip_code": "29632"
+    },
+    "product": {
+      "names": [
+        "michael_kors jeans"
+      ],
+      "amounts": [
+        64
+      ]
+    },
+    "flow": "single_item_query",
+    "subflow": "jeans_other_4"
+  },
+  "original": [
+    [
+      "agent",
+      "Hello. How can I help you today?"
+    ],
+    [
+      "customer",
+      "yeah"
+    ],
+    [
+      "customer",
+      "i would like to know is there design with ripped holes ?"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "agent",
+      "Sure, I can help you find information about the design of items. Would you mind giving me your name?"
+    ],
+    [
+      "customer",
+      "okay"
+    ],
+    [
+      "customer",
+      "Albert Sanders"
+    ],
+    [
+      "agent",
+      "Great. And what item specifically were you asking about Albert? Jeans, shirts, jackets or boots?"
+    ],
+    [
+      "customer",
+      "jeans"
+    ],
+    [
+      "action",
+      "System Action: search jeans"
+    ],
+    [
+      "customer",
+      "i want the brand Michael_Kors"
+    ],
+    [
+      "agent",
+      "Ok, and just to clarify, you are interested in a design which has ripped holes correct?"
+    ],
+    [
+      "customer",
+      "yes"
+    ],
+    [
+      "action",
+      "FAQ answer related to jeans (other4) was selected."
+    ],
+    [
+      "agent",
+      "Yes, we do offer jeans with ripped-hole designs. Our distressed denim styles feature intentional rips and distressing, including options in our Michael Kors jeans collection. Please let me know if there is anything else I can assist you with!"
+    ],
+    [
+      "customer",
+      "thank you"
+    ],
+    [
+      "customer",
+      "thank your help"
+    ],
+    [
+      "customer",
+      "good bye"
+    ],
+    [
+      "agent",
+      "You're welcome. I hope you have a nice day, and goodbye."
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hello. how can i help you today?",
+      "turn_count": 1,
+      "targets": [
+        "jeans_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yeah",
+      "turn_count": 2,
+      "targets": [
+        "jeans_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i would like to know is there design with ripped holes ?",
+      "turn_count": 3,
+      "targets": [
+        "jeans_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 4,
+      "targets": [
+        "jeans_other_4",
+        null,
+        "search-faq",
+        [
+          "none"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "sure, i can help you find information about the design of items. would you mind giving me your name?",
+      "turn_count": 5,
+      "targets": [
+        "jeans_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "okay",
+      "turn_count": 6,
+      "targets": [
+        "jeans_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "albert sanders",
+      "turn_count": 7,
+      "targets": [
+        "jeans_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "great. and what item specifically were you asking about albert? jeans, shirts, jackets or boots?",
+      "turn_count": 8,
+      "targets": [
+        "jeans_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "jeans",
+      "turn_count": 9,
+      "targets": [
+        "jeans_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search jeans",
+      "turn_count": 10,
+      "targets": [
+        "jeans_other_4",
+        null,
+        "search-jeans",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "i want the brand michael_kors",
+      "turn_count": 11,
+      "targets": [
+        "jeans_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "ok, and just to clarify, you are interested in a design which has ripped holes correct?",
+      "turn_count": 12,
+      "targets": [
+        "jeans_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes",
+      "turn_count": 13,
+      "targets": [
+        "jeans_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "faq answer related to jeans (other4) was selected.",
+      "turn_count": 14,
+      "targets": [
+        "jeans_other_4",
+        null,
+        "select-faq",
+        [
+          "jeans_other_4"
+        ],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "yes, we do offer jeans with ripped-hole designs. our distressed denim styles feature intentional rips and distressing, including options in our michael kors jeans collection. please let me know if there is anything else i can assist you with!",
+      "turn_count": 15,
+      "targets": [
+        "jeans_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank you",
+      "turn_count": 16,
+      "targets": [
+        "jeans_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "thank your help",
+      "turn_count": 17,
+      "targets": [
+        "jeans_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "good bye",
+      "turn_count": 18,
+      "targets": [
+        "jeans_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "you're welcome. i hope you have a nice day, and goodbye.",
+      "turn_count": 19,
+      "targets": [
+        "jeans_other_4",
+        null,
+        null,
+        [],
+        -1
+      ]
+    }
+  ],
+  "edited_at": "2026-12-05T09:11:25+00:00"
+}

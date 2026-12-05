@@ -1,0 +1,267 @@
+{
+  "convo_id": 3123,
+  "scenario": {
+    "personal": {
+      "customer_name": "crystal minh",
+      "member_level": "gold",
+      "phone": "(344) 504-1842"
+    },
+    "order": {
+      "street_address": "1883 lexington ave",
+      "full_address": "1883 lexington ave  raleigh, mi 80630",
+      "city": "raleigh",
+      "state": "mi",
+      "zip_code": "80630"
+    },
+    "product": {
+      "names": [],
+      "amounts": []
+    },
+    "flow": "storewide_query",
+    "subflow": "timing_3"
+  },
+  "original": [
+    [
+      "agent",
+      "HI, how can I help you?"
+    ],
+    [
+      "customer",
+      "Yes I would like to know when your annual sale begins"
+    ],
+    [
+      "action",
+      "Searching the FAQ pages ..."
+    ],
+    [
+      "action",
+      "System Action: search pricing"
+    ],
+    [
+      "action",
+      "System Action: search membership"
+    ],
+    [
+      "action",
+      "System Action: search timing"
+    ],
+    [
+      "agent",
+      "The annual sale occurs during the early months of the year usually during the last week of January. This year, the annual sale started on January 23rd and ended on January 31st. If you missed it this time around, please make sure to subscribe to our"
+    ],
+    [
+      "customer",
+      "Oh crap I did miss it.  Will there be any more nice sales this year?"
+    ],
+    [
+      "agent",
+      "No, that is our one big sale, but keep an eye for promo codes."
+    ],
+    [
+      "agent",
+      "Is there anything else I can do for you?"
+    ],
+    [
+      "customer",
+      "Are there any promos going on currently for gold level members?"
+    ],
+    [
+      "action",
+      "A promo code has been created."
+    ],
+    [
+      "agent",
+      "Here is a promo code for you EG4QC"
+    ],
+    [
+      "customer",
+      "Sweet!  Thank you!"
+    ],
+    [
+      "agent",
+      "Have a nice day!"
+    ]
+  ],
+  "delexed": [
+    {
+      "speaker": "agent",
+      "text": "hi, how can i help you?",
+      "turn_count": 1,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        2
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "yes i would like to know when your annual sale begins",
+      "turn_count": 2,
+      "targets": [
+        "timing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "searching the faq pages ...",
+      "turn_count": 3,
+      "targets": [
+        "timing",
+        "take_action",
+        "search-faq",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search pricing",
+      "turn_count": 4,
+      "targets": [
+        "timing",
+        "take_action",
+        "search-pricing",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search membership",
+      "turn_count": 5,
+      "targets": [
+        "timing",
+        "take_action",
+        "search-membership",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "system action: search timing",
+      "turn_count": 6,
+      "targets": [
+        "timing",
+        "take_action",
+        "search-timing",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "the annual sale occurs during the early months of the year usually during the last week of january. this year, the annual sale started on january 23rd and ended on january 31st. if you missed it this time around, please make sure to subscribe to our",
+      "turn_count": 7,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        20
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "oh crap i did miss it.  will there be any more nice sales this year?",
+      "turn_count": 8,
+      "targets": [
+        "timing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "no, that is our one big sale, but keep an eye for promo codes.",
+      "turn_count": 9,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        21
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "is there anything else i can do for you?",
+      "turn_count": 10,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        98
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "are there any promos going on currently for gold level members?",
+      "turn_count": 11,
+      "targets": [
+        "timing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "action",
+      "text": "a promo code has been created.",
+      "turn_count": 12,
+      "targets": [
+        "timing",
+        "take_action",
+        "promo-code",
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "here is a promo code for you eg4qc",
+      "turn_count": 13,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        68
+      ]
+    },
+    {
+      "speaker": "customer",
+      "text": "sweet!  thank you!",
+      "turn_count": 14,
+      "targets": [
+        "timing",
+        null,
+        null,
+        [],
+        -1
+      ]
+    },
+    {
+      "speaker": "agent",
+      "text": "have a nice day!",
+      "turn_count": 15,
+      "targets": [
+        "timing",
+        "retrieve_utterance",
+        null,
+        [],
+        66
+      ]
+    }
+  ]
+}
